@@ -1,0 +1,6 @@
+# 공개 사이트에 올리지 않는 것.
+# README.md 는 이 폴더의 개발 메모라 사이트에 낼 이유가 없다.
+README.md
+.deploy-cache.json
+.deploy-purge.txt
+.DS_Store

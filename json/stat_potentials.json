@@ -1,7 +1,7 @@
 [
   {
     "id": 10001,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
     "str_id": "POTEN_STAT_POWER_EASY_1",
     "name": {
       "ko-KR": "힘 상승Ⅰ",
@@ -23,7 +23,7 @@
   },
   {
     "id": 10002,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
     "str_id": "POTEN_STAT_POWER_EASY_2",
     "name": {
       "ko-KR": "힘 상승 Ⅱ",
@@ -45,7 +45,7 @@
   },
   {
     "id": 10003,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
     "str_id": "POTEN_STAT_POWER_EASY_3",
     "name": {
       "ko-KR": "힘 상승 Ⅲ",
@@ -67,7 +67,7 @@
   },
   {
     "id": 10004,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
     "str_id": "POTEN_STAT_HEALTH_EASY_1",
     "name": {
       "ko-KR": "체력 상승Ⅰ",
@@ -89,7 +89,7 @@
   },
   {
     "id": 10005,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
     "str_id": "POTEN_STAT_HEALTH_EASY_2",
     "name": {
       "ko-KR": "체력 상승 Ⅱ",
@@ -111,7 +111,7 @@
   },
   {
     "id": 10006,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
     "str_id": "POTEN_STAT_HEALTH_EASY_3",
     "name": {
       "ko-KR": "체력 상승 Ⅲ",
@@ -133,7 +133,7 @@
   },
   {
     "id": 10007,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
     "str_id": "POTEN_STAT_ENDURANCE_EASY_1",
     "name": {
       "ko-KR": "인내 상승Ⅰ",
@@ -155,7 +155,7 @@
   },
   {
     "id": 10008,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
     "str_id": "POTEN_STAT_ENDURANCE_EASY_2",
     "name": {
       "ko-KR": "인내 상승 Ⅱ",
@@ -177,7 +177,7 @@
   },
   {
     "id": 10009,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
     "str_id": "POTEN_STAT_ENDURANCE_EASY_3",
     "name": {
       "ko-KR": "인내 상승 Ⅲ",
@@ -199,7 +199,7 @@
   },
   {
     "id": 10010,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
     "str_id": "POTEN_STAT_FOCUS_EASY_1",
     "name": {
       "ko-KR": "집중 상승Ⅰ",
@@ -221,7 +221,7 @@
   },
   {
     "id": 10011,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
     "str_id": "POTEN_STAT_FOCUS_EASY_2",
     "name": {
       "ko-KR": "집중 상승 Ⅱ",
@@ -243,7 +243,7 @@
   },
   {
     "id": 10012,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
     "str_id": "POTEN_STAT_FOCUS_EASY_3",
     "name": {
       "ko-KR": "집중 상승 Ⅲ",
@@ -265,7 +265,7 @@
   },
   {
     "id": 10013,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
     "str_id": "POTEN_STAT_PROTECT_EASY_1",
     "name": {
       "ko-KR": "보호 상승Ⅰ",
@@ -287,7 +287,7 @@
   },
   {
     "id": 10014,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
     "str_id": "POTEN_STAT_PROTECT_EASY_2",
     "name": {
       "ko-KR": "보호 상승 Ⅱ",
@@ -309,7 +309,7 @@
   },
   {
     "id": 10015,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
     "str_id": "POTEN_STAT_PROTECT_EASY_3",
     "name": {
       "ko-KR": "보호 상승 Ⅲ",
@@ -331,7 +331,7 @@
   },
   {
     "id": 10016,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
     "str_id": "POTEN_STAT_POWER_NORMAL_1",
     "name": {
       "ko-KR": "힘 증폭Ⅰ",
@@ -353,7 +353,7 @@
   },
   {
     "id": 10017,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
     "str_id": "POTEN_STAT_POWER_NORMAL_2",
     "name": {
       "ko-KR": "힘 증폭 Ⅱ",
@@ -375,7 +375,7 @@
   },
   {
     "id": 10018,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
     "str_id": "POTEN_STAT_POWER_NORMAL_3",
     "name": {
       "ko-KR": "힘 증폭 Ⅲ",
@@ -397,7 +397,7 @@
   },
   {
     "id": 10019,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
     "str_id": "POTEN_STAT_HEALTH_NORMAL_1",
     "name": {
       "ko-KR": "체력 증폭Ⅰ",
@@ -419,7 +419,7 @@
   },
   {
     "id": 10020,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
     "str_id": "POTEN_STAT_HEALTH_NORMAL_2",
     "name": {
       "ko-KR": "체력 증폭 Ⅱ",
@@ -441,7 +441,7 @@
   },
   {
     "id": 10021,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
     "str_id": "POTEN_STAT_HEALTH_NORMAL_3",
     "name": {
       "ko-KR": "체력 증폭 Ⅲ",
@@ -463,7 +463,7 @@
   },
   {
     "id": 10022,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
     "str_id": "POTEN_STAT_ENDURANCE_NORMAL_1",
     "name": {
       "ko-KR": "인내 증폭Ⅰ",
@@ -485,7 +485,7 @@
   },
   {
     "id": 10023,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
     "str_id": "POTEN_STAT_ENDURANCE_NORMAL_2",
     "name": {
       "ko-KR": "인내 증폭 Ⅱ",
@@ -507,7 +507,7 @@
   },
   {
     "id": 10024,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
     "str_id": "POTEN_STAT_ENDURANCE_NORMAL_3",
     "name": {
       "ko-KR": "인내 증폭 Ⅲ",
@@ -529,7 +529,7 @@
   },
   {
     "id": 10025,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
     "str_id": "POTEN_STAT_FOCUS_NORMAL_1",
     "name": {
       "ko-KR": "집중 증폭Ⅰ",
@@ -551,7 +551,7 @@
   },
   {
     "id": 10026,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
     "str_id": "POTEN_STAT_FOCUS_NORMAL_2",
     "name": {
       "ko-KR": "집중 증폭 Ⅱ",
@@ -573,7 +573,7 @@
   },
   {
     "id": 10027,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
     "str_id": "POTEN_STAT_FOCUS_NORMAL_3",
     "name": {
       "ko-KR": "집중 증폭 Ⅲ",
@@ -595,7 +595,7 @@
   },
   {
     "id": 10028,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
     "str_id": "POTEN_STAT_PROTECT_NORMAL_1",
     "name": {
       "ko-KR": "보호 증폭Ⅰ",
@@ -617,7 +617,7 @@
   },
   {
     "id": 10029,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
     "str_id": "POTEN_STAT_PROTECT_NORMAL_2",
     "name": {
       "ko-KR": "보호 증폭 Ⅱ",
@@ -639,7 +639,7 @@
   },
   {
     "id": 10030,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
     "str_id": "POTEN_STAT_PROTECT_NORMAL_3",
     "name": {
       "ko-KR": "보호 증폭 Ⅲ",
@@ -661,7 +661,7 @@
   },
   {
     "id": 10031,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
     "str_id": "POTEN_STAT_POWER_HARD_1",
     "name": {
       "ko-KR": "힘 초월Ⅰ",
@@ -683,7 +683,7 @@
   },
   {
     "id": 10032,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
     "str_id": "POTEN_STAT_POWER_HARD_2",
     "name": {
       "ko-KR": "힘 초월 Ⅱ",
@@ -705,7 +705,7 @@
   },
   {
     "id": 10033,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
     "str_id": "POTEN_STAT_POWER_HARD_3",
     "name": {
       "ko-KR": "힘 초월 Ⅲ",
@@ -727,7 +727,7 @@
   },
   {
     "id": 10034,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
     "str_id": "POTEN_STAT_HEALTH_HARD_1",
     "name": {
       "ko-KR": "체력 초월Ⅰ",
@@ -749,7 +749,7 @@
   },
   {
     "id": 10035,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
     "str_id": "POTEN_STAT_HEALTH_HARD_2",
     "name": {
       "ko-KR": "체력 초월 Ⅱ",
@@ -771,7 +771,7 @@
   },
   {
     "id": 10036,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
     "str_id": "POTEN_STAT_HEALTH_HARD_3",
     "name": {
       "ko-KR": "체력 초월 Ⅲ",
@@ -793,7 +793,7 @@
   },
   {
     "id": 10037,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
     "str_id": "POTEN_STAT_ENDURANCE_HARD_1",
     "name": {
       "ko-KR": "인내 초월Ⅰ",
@@ -815,7 +815,7 @@
   },
   {
     "id": 10038,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
     "str_id": "POTEN_STAT_ENDURANCE_HARD_2",
     "name": {
       "ko-KR": "인내 초월 Ⅱ",
@@ -837,7 +837,7 @@
   },
   {
     "id": 10039,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
     "str_id": "POTEN_STAT_ENDURANCE_HARD_3",
     "name": {
       "ko-KR": "인내 초월 Ⅲ",
@@ -859,7 +859,7 @@
   },
   {
     "id": 10040,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
     "str_id": "POTEN_STAT_FOCUS_HARD_1",
     "name": {
       "ko-KR": "집중 초월Ⅰ",
@@ -881,7 +881,7 @@
   },
   {
     "id": 10041,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
     "str_id": "POTEN_STAT_FOCUS_HARD_2",
     "name": {
       "ko-KR": "집중 초월 Ⅱ",
@@ -903,7 +903,7 @@
   },
   {
     "id": 10042,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
     "str_id": "POTEN_STAT_FOCUS_HARD_3",
     "name": {
       "ko-KR": "집중 초월 Ⅲ",
@@ -925,7 +925,7 @@
   },
   {
     "id": 10043,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
     "str_id": "POTEN_STAT_PROTECT_HARD_1",
     "name": {
       "ko-KR": "보호 초월Ⅰ",
@@ -947,7 +947,7 @@
   },
   {
     "id": 10044,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
     "str_id": "POTEN_STAT_PROTECT_HARD_2",
     "name": {
       "ko-KR": "보호 초월 Ⅱ",
@@ -969,7 +969,7 @@
   },
   {
     "id": 10045,
-    "img": null,
+    "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
     "str_id": "POTEN_STAT_PROTECT_HARD_3",
     "name": {
       "ko-KR": "보호 초월 Ⅲ",
