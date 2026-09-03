@@ -8,6 +8,7 @@
 .gitignore
 .assetsignore
 
+.wrangler
 .deploy-cache.json
 .deploy-purge.txt
 .DS_Store
