@@ -6566,6 +6566,50 @@
     ]
   },
   {
+    "id": 5011058,
+    "type": "NT_CHARM",
+    "rarity": "IG_LEGENDARY",
+    "name": {
+      "ko-KR": "밤의 별빛 귀걸이",
+      "en-US": "Starlight Earrings",
+      "ja-JP": "「夜の星灯り」耳飾り",
+      "zh-TW": "夜之星光耳環",
+      "zh-CN": "夜之星光耳环"
+    },
+    "description": {
+      "ko-KR": "아모라가 착용하고 있는 한 쌍의 귀걸이. 스트라니스 가주의 상징이며, 지니는 자는 강대한 힘을 얻을 수 있다고 한다.",
+      "en-US": "A pair of earrings worn by Amora. A symbol of the head of House Stranis, they are said to bestow tremendous power upon whoever possesses them.",
+      "ja-JP": "アモラが身に付けている一対の耳飾り。ストラニス家当主の象徴であり、これを手にした者は強大な力を得られるという。",
+      "zh-TW": "阿莫拉所佩戴的一對耳環。是斯特拉尼斯家主的象徵，據說持有者能夠獲得強大的力量。",
+      "zh-CN": "阿莫拉所佩戴的一对耳环。是斯特拉尼斯家主的象征，据说持有者能够获得强大的力量。"
+    },
+    "img": "images/items/JOURNEY_ITEM_STRANISEARL_ROSEBLADE.webp",
+    "image": "images/items/JOURNEY_ITEM_STRANISEARL_ROSEBLADE.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "타격 시 자신이 약화 효과 상태가 아니라면 치명타 확률과 치명타 피해가 50% 증가합니다. 약화 효과 상태인 적에게 피격 후 자신의 생명력을 회복합니다. 회복량은 자신의 <b><color=#DD982C>공격력</color></b>에 비례해 증가합니다.",
+          "en-US": "If self has no debuffs on attack, increases self CRIT Rate and CRIT DMG by 50%. Restores HP after being attacked by a debuffed enemy. Recovery is proportional to self <b><color=#DD982C>ATK</color></b>.",
+          "ja-JP": "攻撃時、自身が弱体化状態でない場合、会心率と会心ダメージが50％上がる。弱体化状態の敵の攻撃を受けた後、自身のHPを回復する。回復量は自身の<b><color=#DD982C>攻撃力</color></b>に比例して上がる。",
+          "zh-TW": "攻擊時，若自身並非弱化效果狀態，則暴擊率與暴擊傷害增加50%。受到處於弱化效果狀態的敵人攻擊後，則恢復自身的生命力。恢復量依自身<b><color=#DD982C>攻擊力</color></b>比例增加。",
+          "zh-CN": "攻击时，若自身并非弱化效果状态，则暴击率与暴击伤害增加50%。受到处于弱化效果状态的敌人攻击后，则恢复自身的生命力。恢复量依自身<b><color=#DD982C>攻击力</color></b>比例增加。"
+        }
+      ],
+      "pp": 12,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": [
+      {
+        "ko-KR": "[아모라(스트라니스 백작가)-구원자 이벤트] 첫 만남",
+        "en-US": "[Amora(House Stranis)-Savior Event] First Encounter",
+        "ja-JP": "[アモラ(ストラニス伯爵家)-救援者イベント] 出会い",
+        "zh-TW": "[阿莫拉(斯特拉尼斯伯爵家)-救援者事件] 初遇",
+        "zh-CN": "[阿莫拉(斯特拉尼斯伯爵家)-救援者事件] 初遇"
+      }
+    ]
+  },
+  {
     "id": 5011501,
     "type": "NT_CHARM",
     "rarity": "IG_LEGENDARY",

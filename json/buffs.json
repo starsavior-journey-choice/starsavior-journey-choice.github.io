@@ -3011,6 +3011,44 @@
     ]
   },
   {
+    "id": 4101,
+    "str_id": "BI_DOMAIN_UNKNOWN_BOSS_MAINSTORY_07_1",
+    "name": {
+      "ko-KR": "면역(영역 전개)",
+      "en-US": "Immunity (Domain Deployment)",
+      "ja-JP": "免疫(領域展開)",
+      "zh-TW": "免疫(領域展開)",
+      "zh-CN": "免疫(领域展开)"
+    },
+    "desc": {
+      "ko-KR": "지속 턴 동안 모든 약화 효과와 일부 감소, 연장, 단축 효과가 적용되지 않습니다. 강화 효과 해제로 해제될 수 있습니다.",
+      "en-US": "All debuffs and some reduction, extension, and shortening effects do not apply. Can be removed by buff removal.",
+      "ja-JP": "効果が続く間、全ての弱体化と一部の減少・延長・短縮効果が適用されない。強化解除により解除される場合がある。",
+      "zh-TW": "在持續回合期間不套用所有弱化效果及部分減少、延長、縮短效果。可用解除強化效果來解除。",
+      "zh-CN": "在持续回合期间不套用所有弱化效果及部分减少、延长、缩短效果。可用解除强化效果来解除。"
+    },
+    "stats": []
+  },
+  {
+    "id": 4102,
+    "str_id": "BI_DOMAIN_UNKNOWN_BOSS_COSMO_1",
+    "name": {
+      "ko-KR": "면역(영역 전개)",
+      "en-US": "Immunity (Domain Deployment)",
+      "ja-JP": "免疫(領域展開)",
+      "zh-TW": "免疫(領域展開)",
+      "zh-CN": "免疫(领域展开)"
+    },
+    "desc": {
+      "ko-KR": "지속 턴 동안 모든 약화 효과와 일부 감소, 연장, 단축 효과가 적용되지 않습니다. 강화 효과 해제로 해제될 수 있습니다.",
+      "en-US": "All debuffs and some reduction, extension, and shortening effects do not apply. Can be removed by buff removal.",
+      "ja-JP": "効果が続く間、全ての弱体化と一部の減少・延長・短縮効果が適用されない。強化解除により解除される場合がある。",
+      "zh-TW": "在持續回合期間不套用所有弱化效果及部分減少、延長、縮短效果。可用解除強化效果來解除。",
+      "zh-CN": "在持续回合期间不套用所有弱化效果及部分减少、延长、缩短效果。可用解除强化效果来解除。"
+    },
+    "stats": []
+  },
+  {
     "id": 4501,
     "str_id": "BI_CUBE_RETRO_100TON_HAMMER_1",
     "name": {
@@ -9344,6 +9382,55 @@
     "stats": []
   },
   {
+    "id": 10581,
+    "str_id": "BI_STRANISEARL_ROSEBLADE_1",
+    "name": {
+      "ko-KR": "밤에 피는 꽃(해제불가)",
+      "en-US": "Nocturnal Bloom (Undispellable)",
+      "ja-JP": "夜に咲く花(解除不可)",
+      "zh-TW": "夜綻之花（無法解除）",
+      "zh-CN": "夜绽之花（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "속도가 10% 증가하고 방어력을 20% 관통합니다.",
+      "en-US": "Increases SPD by 10%. Penetrates 20% of DEF.",
+      "ja-JP": "速度が10％上がり、防御力を20%貫通する。",
+      "zh-TW": "速度增加10%，貫穿20%防禦力。",
+      "zh-CN": "速度增加10%，贯穿20%防御力。"
+    },
+    "stats": [
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": 1000
+      },
+      {
+        "type": "penetrate_def",
+        "is_percent": true,
+        "value": 2000
+      }
+    ]
+  },
+  {
+    "id": 10582,
+    "str_id": "BI_STRANISEARL_ROSEBLADE_2",
+    "name": {
+      "ko-KR": "피격 체크용 버프",
+      "en-US": "Attacked State Tracking Buff",
+      "ja-JP": "攻撃を受けたかチェック用バフです。",
+      "zh-TW": "普攻檢查用增益",
+      "zh-CN": "普攻检查用增益"
+    },
+    "desc": {
+      "ko-KR": "피격 체크용 버프입니다.",
+      "en-US": "Attacked State Tracking Buff",
+      "ja-JP": "攻撃を受けたかチェック用バフです。",
+      "zh-TW": "普攻檢查用增益",
+      "zh-CN": "普攻检查用增益"
+    },
+    "stats": []
+  },
+  {
     "id": 15011,
     "str_id": "BI_WEST_LANCER_1",
     "name": {
@@ -12159,12 +12246,12 @@
       {
         "type": "def",
         "is_percent": true,
-        "value": -500
+        "value": -300
       },
       {
         "type": "spd",
         "is_percent": true,
-        "value": -500
+        "value": -300
       }
     ]
   },
@@ -13946,10 +14033,10 @@
     "str_id": "BI_MAGICIAN_HYPNOSIS_7",
     "name": {
       "ko-KR": "피격 체크용 버프",
-      "en-US": "피격 체크용 버프",
-      "ja-JP": "피격 체크용 버프",
-      "zh-TW": "피격 체크용 버프",
-      "zh-CN": "피격 체크용 버프"
+      "en-US": "Attacked State Tracking Buff",
+      "ja-JP": "攻撃を受けたかチェック用バフです。",
+      "zh-TW": "普攻檢查用增益",
+      "zh-CN": "普攻检查用增益"
     },
     "desc": {
       "ko-KR": "피격 시 행동 게이지 증가 효과 체크용 버프입니다.",
@@ -16297,6 +16384,56 @@
     "stats": [
       {
         "type": "damage_up",
+        "is_percent": true,
+        "value": 500
+      }
+    ]
+  },
+  {
+    "id": 301051,
+    "str_id": "BI_DEMORAIGIS_CORE_BLACK_BOSS_EVENT_1",
+    "name": {
+      "ko-KR": "공허 침식 농도 증가",
+      "en-US": "Void Corrosion Intensified",
+      "ja-JP": "空虚侵食濃度増加",
+      "zh-TW": "虛空侵蝕濃度增加",
+      "zh-CN": "虚空侵蚀浓度增加"
+    },
+    "desc": {
+      "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
+      "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
+      "zh-TW": "使用技能後，傷害量增加5%。",
+      "zh-CN": "使用技能后，伤害量增加5%。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 500
+      }
+    ]
+  },
+  {
+    "id": 301084,
+    "str_id": "BI_DARK_UNKNOWN_BOSS_MAINSTORY_4",
+    "name": {
+      "ko-KR": "종막 예고",
+      "en-US": "Finale Foretold",
+      "ja-JP": "終幕予告",
+      "zh-TW": "終幕預告",
+      "zh-CN": "终幕预告"
+    },
+    "desc": {
+      "ko-KR": "속도가 5%씩 증가합니다.",
+      "en-US": "Increases SPD by 5% each time.",
+      "ja-JP": "速度が5％ずつ上がる。",
+      "zh-TW": "速度增加5%。",
+      "zh-CN": "速度增加5%。"
+    },
+    "stats": [
+      {
+        "type": "spd",
         "is_percent": true,
         "value": 500
       }

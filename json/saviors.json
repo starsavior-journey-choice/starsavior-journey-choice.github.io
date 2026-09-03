@@ -129201,6 +129201,3164 @@
     ]
   },
   {
+    "id": 1058,
+    "name": {
+      "ko-KR": "아모라",
+      "en-US": "Amora",
+      "ja-JP": "アモラ",
+      "zh-TW": "阿莫拉",
+      "zh-CN": "阿莫拉"
+    },
+    "title": {
+      "ko-KR": "스트라니스 백작가",
+      "en-US": "House Stranis",
+      "ja-JP": "ストラニス伯爵家",
+      "zh-TW": "斯特拉尼斯伯爵家",
+      "zh-CN": "斯特拉尼斯伯爵家"
+    },
+    "rank": "SSR",
+    "attr": "NUAT_ORDER",
+    "class": "NURT_ASSASSIN",
+    "atk_type": "UAT_SLASH",
+    "img": null,
+    "image": null,
+    "inst": {
+      "birth": {
+        "month": 3,
+        "day": 16
+      },
+      "height": 171,
+      "origin": {
+        "ko-KR": "스트라니스 백작령",
+        "en-US": "County of Stranis",
+        "ja-JP": "ストラニス伯爵領",
+        "zh-TW": "斯特拉尼斯伯爵領地",
+        "zh-CN": "斯特拉尼斯伯爵领地"
+      },
+      "team": {
+        "ko-KR": "스트라니스 백작가",
+        "en-US": "House Stranis",
+        "ja-JP": "ストラニス伯爵家",
+        "zh-TW": "斯特拉尼斯伯爵家",
+        "zh-CN": "斯特拉尼斯伯爵家"
+      },
+      "cv_ko": {
+        "ko-KR": "김도영",
+        "en-US": "Kim Do-yeong",
+        "ja-JP": "キム・ドヨン",
+        "zh-TW": "Kim Do-young",
+        "zh-CN": "Kim Do-young"
+      },
+      "cv_jp": {
+        "ko-KR": "코마가타 유리",
+        "en-US": "Yuri Komagata",
+        "ja-JP": "駒形友梨",
+        "zh-TW": "駒形友梨",
+        "zh-CN": "驹形友梨"
+      },
+      "desc": {
+        "ko-KR": "스트라니스 백작가의 현 가주이자, 대마녀 알리시아를 따르는 집행자. 여유로운 성격으로 짓궂은 장난을 즐긴다. 술통을 손에서 놓지 않는 애주가지만, 실력 하나만큼은 확실한 편.",
+        "en-US": "The current head of House Stranis and an Executor who serves the Great Witch Alicia. Easygoing by nature, she has a mischievous streak and loves teasing others. An avid drinker rarely seen without her flask, she nevertheless possesses undeniable skill.",
+        "ja-JP": "ストラニス伯爵家の現当主であり、大魔女アリシアに従う執行者。余裕のある性格で、相手をからかうことを楽しむ。いつもスキットルを携えている酒好きだが、腕は確かだ。",
+        "zh-TW": "斯特拉尼斯伯爵家的現任家主，也是侍奉大魔女阿麗希亞的執行者。性格從容自在，平時很喜歡捉弄別人。雖然是個酒壺從不離手的愛酒之人，但她的實力絕對不容小覷。",
+        "zh-CN": "斯特拉尼斯伯爵家的现任家主，也是侍奉大魔女阿丽希亚的执行者。性格从容自在，平时很喜欢捉弄别人。虽然是个酒壶从不离手的爱酒之人，但她的实力绝对不容小觑。"
+      }
+    },
+    "base_stat": {
+      "atk": 305,
+      "hp": 1345,
+      "def": 11,
+      "spd": 93,
+      "crit_rate": 0.05,
+      "crit_dmg": 0.5,
+      "eff_rate": 1,
+      "eff_resist": 0,
+      "acc": 1
+    },
+    "stat_per_level": {
+      "atk": 10,
+      "hp": 60,
+      "def": 5
+    },
+    "blossom": null,
+    "journey_base_stat": {
+      "str": 30,
+      "hp": 20,
+      "end": 20,
+      "focus": 10,
+      "prot": 10
+    },
+    "resonances": [
+      {
+        "step": 1,
+        "unlock_level": 20,
+        "journey_stat": {
+          "type": "str",
+          "value": 30
+        },
+        "stats": [
+          {
+            "type": "atk",
+            "value": 100
+          },
+          {
+            "type": "hp",
+            "value": 720
+          }
+        ],
+        "req_items": [
+          {
+            "id": 200,
+            "count": 20
+          },
+          {
+            "id": 901,
+            "count": 8
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "unlock_level": 40,
+        "journey_stat": {
+          "type": "focus",
+          "value": 45
+        },
+        "stats": [
+          {
+            "type": "crit_rate",
+            "value": 0.03
+          }
+        ],
+        "req_items": [
+          {
+            "id": 200,
+            "count": 20
+          },
+          {
+            "id": 901,
+            "count": 16
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "unlock_level": 60,
+        "journey_stat": {},
+        "stats": [
+          {
+            "type": "atk",
+            "value": 125
+          },
+          {
+            "type": "def",
+            "value": 50
+          }
+        ],
+        "req_items": [
+          {
+            "id": 200,
+            "count": 30
+          },
+          {
+            "id": 906,
+            "count": 8
+          },
+          {
+            "id": 905,
+            "count": 4
+          }
+        ],
+        "potential": "POTEN_PASSIVE_0005"
+      },
+      {
+        "step": 4,
+        "unlock_level": 80,
+        "journey_stat": {
+          "type": "str",
+          "value": 40
+        },
+        "stats": [
+          {
+            "type": "atk_rate",
+            "value": 0.02
+          }
+        ],
+        "req_items": [
+          {
+            "id": 200,
+            "count": 30
+          },
+          {
+            "id": 906,
+            "count": 12
+          },
+          {
+            "id": 905,
+            "count": 6
+          }
+        ]
+      },
+      {
+        "step": 5,
+        "unlock_level": 100,
+        "journey_stat": {
+          "type": "focus",
+          "value": 60
+        },
+        "stats": [
+          {
+            "type": "hp",
+            "value": 900
+          },
+          {
+            "type": "def",
+            "value": 60
+          }
+        ],
+        "req_items": [
+          {
+            "id": 200,
+            "count": 40
+          },
+          {
+            "id": 906,
+            "count": 16
+          },
+          {
+            "id": 905,
+            "count": 8
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "unlock_level": 120,
+        "journey_stat": {},
+        "stats": [
+          {
+            "type": "spd",
+            "value": 4
+          }
+        ],
+        "req_items": [
+          {
+            "id": 200,
+            "count": 40
+          },
+          {
+            "id": 906,
+            "count": 20
+          },
+          {
+            "id": 905,
+            "count": 10
+          }
+        ],
+        "potential": "POTEN_PASSIVE_0001"
+      },
+      {
+        "step": 7,
+        "unlock_level": 140,
+        "journey_stat": {
+          "type": "str",
+          "value": 40
+        },
+        "stats": [
+          {
+            "type": "atk",
+            "value": 175
+          },
+          {
+            "type": "hp",
+            "value": 1080
+          }
+        ],
+        "req_items": [
+          {
+            "id": 200,
+            "count": 50
+          },
+          {
+            "id": 955,
+            "count": 4
+          },
+          {
+            "id": 954,
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "unlock_level": 160,
+        "journey_stat": {
+          "type": "str",
+          "value": 40
+        },
+        "stats": [
+          {
+            "type": "atk_rate",
+            "value": 0.04
+          }
+        ],
+        "req_items": [
+          {
+            "id": 200,
+            "count": 50
+          },
+          {
+            "id": 955,
+            "count": 6
+          },
+          {
+            "id": 954,
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 9,
+        "unlock_level": 180,
+        "journey_stat": {
+          "type": "focus",
+          "value": 75
+        },
+        "stats": [
+          {
+            "type": "atk",
+            "value": 200
+          },
+          {
+            "type": "def",
+            "value": 70
+          }
+        ],
+        "req_items": [
+          {
+            "id": 200,
+            "count": 60
+          },
+          {
+            "id": 955,
+            "count": 8
+          },
+          {
+            "id": 954,
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 10,
+        "unlock_level": 200,
+        "journey_stat": {},
+        "stats": [
+          {
+            "type": "crit_rate",
+            "value": 0.09
+          }
+        ],
+        "req_items": [
+          {
+            "id": 200,
+            "count": 60
+          },
+          {
+            "id": 955,
+            "count": 10
+          },
+          {
+            "id": 954,
+            "count": 5
+          }
+        ],
+        "potential": "POTEN_PASSIVE_1005"
+      }
+    ],
+    "favor_types": {
+      "x3": "화장품",
+      "x5": "꽃"
+    },
+    "favor_per_level": [
+      {
+        "level": 1,
+        "req_exp": 60,
+        "stats": []
+      },
+      {
+        "level": 2,
+        "req_exp": 70,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 10
+          },
+          {
+            "type": "hp",
+            "value": 60
+          },
+          {
+            "type": "def",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "level": 3,
+        "req_exp": 80,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 10
+          },
+          {
+            "type": "hp",
+            "value": 60
+          },
+          {
+            "type": "def",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "level": 4,
+        "req_exp": 90,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 10
+          },
+          {
+            "type": "hp",
+            "value": 60
+          },
+          {
+            "type": "def",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "level": 5,
+        "req_exp": 100,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 10
+          },
+          {
+            "type": "hp",
+            "value": 60
+          },
+          {
+            "type": "def",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "level": 6,
+        "req_exp": 110,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 10
+          },
+          {
+            "type": "hp",
+            "value": 60
+          },
+          {
+            "type": "def",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "level": 7,
+        "req_exp": 120,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 10
+          },
+          {
+            "type": "hp",
+            "value": 60
+          },
+          {
+            "type": "def",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "level": 8,
+        "req_exp": 130,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 10
+          },
+          {
+            "type": "hp",
+            "value": 60
+          },
+          {
+            "type": "def",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "level": 9,
+        "req_exp": 140,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 10
+          },
+          {
+            "type": "hp",
+            "value": 60
+          },
+          {
+            "type": "def",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "level": 10,
+        "req_exp": 150,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 10
+          },
+          {
+            "type": "hp",
+            "value": 60
+          },
+          {
+            "type": "def",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "level": 11,
+        "req_exp": 165,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 12,
+        "req_exp": 180,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 13,
+        "req_exp": 195,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 14,
+        "req_exp": 210,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 15,
+        "req_exp": 225,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 16,
+        "req_exp": 240,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 17,
+        "req_exp": 255,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 18,
+        "req_exp": 270,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 19,
+        "req_exp": 285,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 20,
+        "req_exp": 300,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 21,
+        "req_exp": 320,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 22,
+        "req_exp": 340,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 23,
+        "req_exp": 360,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 24,
+        "req_exp": 380,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 25,
+        "req_exp": 400,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 26,
+        "req_exp": 420,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 27,
+        "req_exp": 440,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 28,
+        "req_exp": 460,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 29,
+        "req_exp": 480,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 30,
+        "req_exp": 500,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 8
+          },
+          {
+            "type": "hp",
+            "value": 48
+          },
+          {
+            "type": "def",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "level": 31,
+        "req_exp": 510,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 32,
+        "req_exp": 520,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 33,
+        "req_exp": 530,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 34,
+        "req_exp": 540,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 35,
+        "req_exp": 550,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 36,
+        "req_exp": 560,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 37,
+        "req_exp": 570,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 38,
+        "req_exp": 580,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 39,
+        "req_exp": 590,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 40,
+        "req_exp": 600,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 41,
+        "req_exp": 610,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 42,
+        "req_exp": 620,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 43,
+        "req_exp": 630,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 44,
+        "req_exp": 640,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 45,
+        "req_exp": 650,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 46,
+        "req_exp": 660,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 47,
+        "req_exp": 670,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 48,
+        "req_exp": 680,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 49,
+        "req_exp": 690,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 50,
+        "req_exp": 700,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 51,
+        "req_exp": 710,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 52,
+        "req_exp": 720,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 53,
+        "req_exp": 730,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 54,
+        "req_exp": 740,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 55,
+        "req_exp": 750,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 56,
+        "req_exp": 760,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 57,
+        "req_exp": 770,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 58,
+        "req_exp": 780,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 59,
+        "req_exp": 790,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "level": 60,
+        "req_exp": 800,
+        "stats": [
+          {
+            "type": "atk",
+            "value": 5
+          },
+          {
+            "type": "hp",
+            "value": 30
+          },
+          {
+            "type": "def",
+            "value": 3
+          }
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "id": 10584,
+        "name": {
+          "ko-KR": "스트라니스의 주인",
+          "en-US": "Master of Stranis",
+          "ja-JP": "ストラニスの主",
+          "zh-TW": "斯特拉尼斯之主",
+          "zh-CN": "斯特拉尼斯之主"
+        },
+        "type": 0,
+        "atk_type": null,
+        "target": "NSTT_INVALID",
+        "cooltime": 0,
+        "break": 0,
+        "nova": 0,
+        "nova_desc": {
+          "ko-KR": "구원자",
+          "en-US": "Savior",
+          "ja-JP": "救援者",
+          "zh-TW": "救援者",
+          "zh-CN": "救援者"
+        },
+        "img": "images/skills/SKILL_STRANISEARL_ROSEBLADE_UNIQUE_PASSIVE.webp",
+        "image": "images/skills/SKILL_STRANISEARL_ROSEBLADE_UNIQUE_PASSIVE.webp",
+        "factors": {
+          "damage_factor": {
+            "atk_factor": 0,
+            "hp_factor": 0,
+            "def_factor": 0,
+            "spd_factor": 0
+          },
+          "heal_factor": {
+            "atk_factor": 0,
+            "hp_factor": 0,
+            "def_factor": 0,
+            "spd_factor": 0
+          }
+        },
+        "levels": [
+          {
+            "level": 1,
+            "skill_desc": {
+              "ko-KR": "아모라가 타격 시 자신이 약화 효과 상태가 아니라면 피해량이 <b><color=#2A80D8>10%</color></b> 증가합니다. 적이 자신을 타격 후 자신이 약화 효과 상태라면 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 3개 부여합니다. 턴 시작 시 자신의 <b><color=#DD982C>통찰</color></b>이 최대 스택이면 모두 소거하고 자신의 약화 효과를 모두 해제한 후 자신에게 2턴 간 <b><color=#DD982C>공격력 증가</color></b>와 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b>을 발생시킵니다.",
+              "en-US": "Increases damage dealt by <b><color=#2A80D8>10%</color></b> if self has no debuffs on attack. After being attacked by an enemy, if self has a debuff, grants self 3 stacks of <b><color=#DD982C>Insight</color></b>. At the start of the turn, if self <b><color=#DD982C>Insight</color></b> is at max stacks, consumes all stacks and removes all debuffs from self, then grants self <b><color=#DD982C>ATK Up</color></b> and <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> for 2 turns.",
+              "ja-JP": "攻撃時、自身が弱体化状態でないの場合、ダメージが<b><color=#2A80D8>10％</color></b>上がる。攻撃を受けた後、自身が弱体化状態の場合、自身に<b><color=#DD982C>洞察</color></b>スタックを3つ付与する。ターン開始時、自身の<b><color=#DD982C>洞察</color></b>が最大スタックの場合、スタックをすべて消費して、自身の弱体効果をすべて解除する。さらに、自身に<b><color=#DD982C>攻撃力アップ</color></b>を2ターン付与し、<b><color=#DD982C>夜に咲く花(解除不可)</color></b>を付与する。",
+              "zh-TW": "阿莫拉攻擊時若自身並非弱化效果狀態，則傷害量增加<b><color=#2A80D8>10%</color></b>。受到敵人攻擊後，若自身處於弱化效果狀態，則賦予自身3層<b><color=#DD982C>洞察</color></b>。回合開始時，若自身的<b><color=#DD982C>洞察</color></b>為最大層數，消耗所有層數並解除自身的所有弱化效果後，自身獲得2回合<b><color=#DD982C>攻擊力增加</color></b>與<b><color=#DD982C>夜綻之花（無法解除）</color></b>。",
+              "zh-CN": "阿莫拉攻击时若自身并非弱化效果状态，则伤害量增加<b><color=#2A80D8>10%</color></b>。受到敌人攻击后，若自身处于弱化效果状态，则赋予自身3层<b><color=#DD982C>洞察</color></b>。回合开始时，若自身的<b><color=#DD982C>洞察</color></b>为最大层数，消耗所有层数并解除自身的所有弱化效果后，自身获得2回合<b><color=#DD982C>攻击力增加</color></b>与<b><color=#DD982C>夜绽之花（无法解除）</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "기본 효과",
+              "en-US": "Base Effect",
+              "ja-JP": "基本効果",
+              "zh-TW": "基本效果",
+              "zh-CN": "基本效果"
+            },
+            "stat": null,
+            "req_items": [],
+            "se_list": [
+              {
+                "id": 10584011,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1000,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10584012,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STRANISEARL_ROSEBLADE_2",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10584013,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_ADJUSTTYPE_RESOURCE_ORDER",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10584014,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_DELETEDEBUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10584015,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_ATTACK_INCREASE",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10584016,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STRANISEARL_ROSEBLADE_1",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10584017,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 2,
+            "skill_desc": {
+              "ko-KR": "아모라의 공격력이 <b><color=#2A80D8>5%</color></b> 증가합니다. 아모라가 타격 시 자신이 약화 효과 상태가 아니라면 피해량이 <b><color=#2A80D8>10%</color></b> 증가합니다. 적이 자신을 타격 후 자신이 약화 효과 상태라면 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 3개 부여합니다. 턴 시작 시 자신의 <b><color=#DD982C>통찰</color></b>이 최대 스택이면 모두 소거하고 자신의 약화 효과를 모두 해제한 후 자신에게 2턴 간 <b><color=#DD982C>공격력 증가</color></b>와 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b>을 발생시킵니다.",
+              "en-US": "Increases self ATK by <b><color=#2A80D8>5%</color></b>. Increases damage dealt by <b><color=#2A80D8>10%</color></b> if self has no debuffs on attack. After being attacked by an enemy, if self has a debuff, grants self 3 stacks of <b><color=#DD982C>Insight</color></b>. At the start of the turn, if self <b><color=#DD982C>Insight</color></b> is at max stacks, consumes all stacks and removes all debuffs from self, then grants self <b><color=#DD982C>ATK Up</color></b> and <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> for 2 turns.",
+              "ja-JP": "アモラの攻撃力が<b><color=#2A80D8>5％</color></b>上がる。攻撃時、自身が弱体化状態でないの場合、ダメージが<b><color=#2A80D8>10％</color></b>上がる。攻撃を受けた後、自身が弱体化状態の場合、自身に<b><color=#DD982C>洞察</color></b>スタックを3つ付与する。ターン開始時、自身の<b><color=#DD982C>洞察</color></b>が最大スタックの場合、スタックをすべて消費して、自身の弱体効果をすべて解除する。さらに、自身に<b><color=#DD982C>攻撃力アップ</color></b>を2ターン付与し、<b><color=#DD982C>夜に咲く花(解除不可)</color></b>を付与する。",
+              "zh-TW": "阿莫拉的攻擊力增加<b><color=#2A80D8>5%</color></b>。阿莫拉攻擊時若自身並非弱化效果狀態，則傷害量增加<b><color=#2A80D8>10%</color></b>。受到敵人攻擊後，若自身處於弱化效果狀態，則賦予自身3層<b><color=#DD982C>洞察</color></b>。回合開始時，若自身的<b><color=#DD982C>洞察</color></b>為最大層數，消耗所有層數並解除自身的所有弱化效果後，自身獲得2回合<b><color=#DD982C>攻擊力增加</color></b>與<b><color=#DD982C>夜綻之花（無法解除）</color></b>。",
+              "zh-CN": "阿莫拉的攻击力增加<b><color=#2A80D8>5%</color></b>。阿莫拉攻击时若自身并非弱化效果状态，则伤害量增加<b><color=#2A80D8>10%</color></b>。受到敌人攻击后，若自身处于弱化效果状态，则赋予自身3层<b><color=#DD982C>洞察</color></b>。回合开始时，若自身的<b><color=#DD982C>洞察</color></b>为最大层数，消耗所有层数并解除自身的所有弱化效果后，自身获得2回合<b><color=#DD982C>攻击力增加</color></b>与<b><color=#DD982C>夜绽之花（无法解除）</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "기본 효과",
+              "en-US": "Base Effect",
+              "ja-JP": "基本効果",
+              "zh-TW": "基本效果",
+              "zh-CN": "基本效果"
+            },
+            "stat": [
+              {
+                "type": "atk_rate",
+                "value": 500
+              }
+            ],
+            "req_items": [],
+            "se_list": []
+          },
+          {
+            "level": 3,
+            "skill_desc": {
+              "ko-KR": "아모라의 공격력이 <b><color=#2A80D8>10%</color></b> 증가합니다. 아모라가 타격 시 자신이 약화 효과 상태가 아니라면 피해량이 <b><color=#2A80D8>20%</color></b> 증가합니다. 적이 자신을 타격 후 자신이 약화 효과 상태라면 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 3개 부여합니다. 턴 시작 시 자신의 <b><color=#DD982C>통찰</color></b>이 최대 스택이면 모두 소거하고 자신의 약화 효과를 모두 해제한 후 자신에게 2턴 간 <b><color=#DD982C>공격력 증가</color></b>와 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b>을 발생시킵니다.",
+              "en-US": "Increases self ATK by <b><color=#2A80D8>10%</color></b>. Increases damage dealt by <b><color=#2A80D8>20%</color></b> if self has no debuffs on attack. After being attacked by an enemy, if self has a debuff, grants self 3 stacks of <b><color=#DD982C>Insight</color></b>. At the start of the turn, if self <b><color=#DD982C>Insight</color></b> is at max stacks, consumes all stacks and removes all debuffs from self, then grants self <b><color=#DD982C>ATK Up</color></b> and <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> for 2 turns.",
+              "ja-JP": "アモラの攻撃力が<b><color=#2A80D8>10％</color></b>上がる。攻撃時、自身が弱体化状態でないの場合、ダメージが<b><color=#2A80D8>20％</color></b>上がる。攻撃を受けた後、自身が弱体化状態の場合、自身に<b><color=#DD982C>洞察</color></b>スタックを3つ付与する。ターン開始時、自身の<b><color=#DD982C>洞察</color></b>が最大スタックの場合、スタックをすべて消費して、自身の弱体効果をすべて解除する。さらに、自身に<b><color=#DD982C>攻撃力アップ</color></b>を2ターン付与し、<b><color=#DD982C>夜に咲く花(解除不可)</color></b>を付与する。",
+              "zh-TW": "阿莫拉的攻擊力增加<b><color=#2A80D8>10%</color></b>。阿莫拉攻擊時若自身並非弱化效果狀態，則傷害量增加<b><color=#2A80D8>20%</color></b>。受到敵人攻擊後，若自身處於弱化效果狀態，則賦予自身3層<b><color=#DD982C>洞察</color></b>。回合開始時，若自身的<b><color=#DD982C>洞察</color></b>為最大層數，消耗所有層數並解除自身的所有弱化效果後，自身獲得2回合<b><color=#DD982C>攻擊力增加</color></b>與<b><color=#DD982C>夜綻之花（無法解除）</color></b>。",
+              "zh-CN": "阿莫拉的攻击力增加<b><color=#2A80D8>10%</color></b>。阿莫拉攻击时若自身并非弱化效果状态，则伤害量增加<b><color=#2A80D8>20%</color></b>。受到敌人攻击后，若自身处于弱化效果状态，则赋予自身3层<b><color=#DD982C>洞察</color></b>。回合开始时，若自身的<b><color=#DD982C>洞察</color></b>为最大层数，消耗所有层数并解除自身的所有弱化效果后，自身获得2回合<b><color=#DD982C>攻击力增加</color></b>与<b><color=#DD982C>夜绽之花（无法解除）</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "기본 효과",
+              "en-US": "Base Effect",
+              "ja-JP": "基本効果",
+              "zh-TW": "基本效果",
+              "zh-CN": "基本效果"
+            },
+            "stat": [
+              {
+                "type": "atk_rate",
+                "value": 1000
+              }
+            ],
+            "req_items": [],
+            "se_list": [
+              {
+                "id": 10584031,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 2000,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 4,
+            "skill_desc": {
+              "ko-KR": "아모라의 공격력이 <b><color=#2A80D8>15%</color></b> 증가합니다. 아모라가 타격 시 자신이 약화 효과 상태가 아니라면 피해량이 <b><color=#2A80D8>30%</color></b> 증가합니다. 적이 자신을 타격 후 자신이 약화 효과 상태라면 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 3개 부여합니다. 턴 시작 시 자신의 <b><color=#DD982C>통찰</color></b>이 최대 스택이면 모두 소거하고 자신의 약화 효과를 모두 해제한 후 자신에게 2턴 간 <b><color=#DD982C>공격력 증가</color></b>와 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b>을 발생시킵니다.",
+              "en-US": "Increases self ATK by <b><color=#2A80D8>15%</color></b>. Increases damage dealt by <b><color=#2A80D8>30%</color></b> if self has no debuffs on attack. After being attacked by an enemy, if self has a debuff, grants self 3 stacks of <b><color=#DD982C>Insight</color></b>. At the start of the turn, if self <b><color=#DD982C>Insight</color></b> is at max stacks, consumes all stacks and removes all debuffs from self, then grants self <b><color=#DD982C>ATK Up</color></b> and <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> for 2 turns.",
+              "ja-JP": "アモラの攻撃力が<b><color=#2A80D8>15％</color></b>上がる。攻撃時、自身が弱体化状態でないの場合、ダメージが<b><color=#2A80D8>30％</color></b>上がる。攻撃を受けた後、自身が弱体化状態の場合、自身に<b><color=#DD982C>洞察</color></b>スタックを3つ付与する。ターン開始時、自身の<b><color=#DD982C>洞察</color></b>が最大スタックの場合、スタックをすべて消費して、自身の弱体効果をすべて解除する。さらに、自身に<b><color=#DD982C>攻撃力アップ</color></b>を2ターン付与し、<b><color=#DD982C>夜に咲く花(解除不可)</color></b>を付与する。",
+              "zh-TW": "阿莫拉的攻擊力增加<b><color=#2A80D8>15%</color></b>。阿莫拉攻擊時若自身並非弱化效果狀態，則傷害量增加<b><color=#2A80D8>30%</color></b>。受到敵人攻擊後，若自身處於弱化效果狀態，則賦予自身3層<b><color=#DD982C>洞察</color></b>。回合開始時，若自身的<b><color=#DD982C>洞察</color></b>為最大層數，消耗所有層數並解除自身的所有弱化效果後，自身獲得2回合<b><color=#DD982C>攻擊力增加</color></b>與<b><color=#DD982C>夜綻之花（無法解除）</color></b>。",
+              "zh-CN": "阿莫拉的攻击力增加<b><color=#2A80D8>15%</color></b>。阿莫拉攻击时若自身并非弱化效果状态，则伤害量增加<b><color=#2A80D8>30%</color></b>。受到敌人攻击后，若自身处于弱化效果状态，则赋予自身3层<b><color=#DD982C>洞察</color></b>。回合开始时，若自身的<b><color=#DD982C>洞察</color></b>为最大层数，消耗所有层数并解除自身的所有弱化效果后，自身获得2回合<b><color=#DD982C>攻击力增加</color></b>与<b><color=#DD982C>夜绽之花（无法解除）</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "기본 효과",
+              "en-US": "Base Effect",
+              "ja-JP": "基本効果",
+              "zh-TW": "基本效果",
+              "zh-CN": "基本效果"
+            },
+            "stat": [
+              {
+                "type": "atk_rate",
+                "value": 1500
+              }
+            ],
+            "req_items": [],
+            "se_list": [
+              {
+                "id": 10584041,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 3000,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          }
+        ],
+        "nova_se_list": []
+      },
+      {
+        "id": 10581,
+        "name": {
+          "ko-KR": "취하지 않는 창",
+          "en-US": "The Ever-Sober Spear",
+          "ja-JP": "酔わない槍",
+          "zh-TW": "不醉之槍",
+          "zh-CN": "不醉之枪"
+        },
+        "type": 1,
+        "atk_type": "UAT_SLASH",
+        "target": "NSTT_ENEMY_ONE",
+        "cooltime": 0,
+        "break": 0,
+        "nova": 0,
+        "nova_desc": {
+          "ko-KR": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가합니다.",
+          "en-US": "Self Toughness Fixed DMG temporarily increases by 1 on attack.",
+          "ja-JP": "攻撃時、一時的に自身の強靭度固定ダメージが1上がる。",
+          "zh-TW": "攻擊時，自身的強韌度固定傷害暫時增加1。",
+          "zh-CN": "攻击时，自身的强韧度固定伤害暂时增加1。"
+        },
+        "img": "images/skills/SKILL_STRANISEARL_ROSEBLADE_ATTACK.webp",
+        "image": "images/skills/SKILL_STRANISEARL_ROSEBLADE_ATTACK.webp",
+        "factors": {
+          "damage_factor": {
+            "atk_factor": 6500,
+            "hp_factor": 0,
+            "def_factor": 0,
+            "spd_factor": 0
+          },
+          "heal_factor": {
+            "atk_factor": 0,
+            "hp_factor": 0,
+            "def_factor": 0,
+            "spd_factor": 0
+          }
+        },
+        "levels": [
+          {
+            "level": 1,
+            "skill_desc": {
+              "ko-KR": "눈에 보이지 않을 정도로 빠르게 연격하여 적을 공격합니다. 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다.",
+              "en-US": "Attacks the enemy with a rapid series of strikes invisible to the naked eye. Grants self 1 stack of <b><color=#DD982C>Insight</color></b>.",
+              "ja-JP": "目にも留まらぬ速さで連撃を繰り出し、敵を攻撃する。自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。",
+              "zh-TW": "以肉眼難以捕捉的速度連續攻擊敵人。賦予自身1層<b><color=#DD982C>洞察</color></b>。",
+              "zh-CN": "以肉眼难以捕捉的速度连续攻击敌人。赋予自身1层<b><color=#DD982C>洞察</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "기본 효과",
+              "en-US": "Base Effect",
+              "ja-JP": "基本効果",
+              "zh-TW": "基本效果",
+              "zh-CN": "基本效果"
+            },
+            "stat": null,
+            "req_items": [],
+            "se_list": [
+              {
+                "id": 10581011,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_ADJUSTTYPE_RESOURCE_ORDER",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 2,
+            "skill_desc": {
+              "ko-KR": "눈에 보이지 않을 정도로 빠르게 연격하여 적을 공격합니다. 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다.",
+              "en-US": "Attacks the enemy with a rapid series of strikes invisible to the naked eye. Grants self 1 stack of <b><color=#DD982C>Insight</color></b>.",
+              "ja-JP": "目にも留まらぬ速さで連撃を繰り出し、敵を攻撃する。自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。",
+              "zh-TW": "以肉眼難以捕捉的速度連續攻擊敵人。賦予自身1層<b><color=#DD982C>洞察</color></b>。",
+              "zh-CN": "以肉眼难以捕捉的速度连续攻击敌人。赋予自身1层<b><color=#DD982C>洞察</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 1% 증가",
+              "en-US": "DMG +1%",
+              "ja-JP": "与ダメージ1%上昇",
+              "zh-TW": "傷害量增加1%",
+              "zh-CN": "伤害量增加1%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 4
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10581021,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 100,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "skill_desc": {
+              "ko-KR": "눈에 보이지 않을 정도로 빠르게 연격하여 적을 공격합니다. 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다.",
+              "en-US": "Attacks the enemy with a rapid series of strikes invisible to the naked eye. Grants self 1 stack of <b><color=#DD982C>Insight</color></b>.",
+              "ja-JP": "目にも留まらぬ速さで連撃を繰り出し、敵を攻撃する。自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。",
+              "zh-TW": "以肉眼難以捕捉的速度連續攻擊敵人。賦予自身1層<b><color=#DD982C>洞察</color></b>。",
+              "zh-CN": "以肉眼难以捕捉的速度连续攻击敌人。赋予自身1层<b><color=#DD982C>洞察</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 1% 증가",
+              "en-US": "DMG +1%",
+              "ja-JP": "与ダメージ1%上昇",
+              "zh-TW": "傷害量增加1%",
+              "zh-CN": "伤害量增加1%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 8
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10581031,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 200,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 4,
+            "skill_desc": {
+              "ko-KR": "눈에 보이지 않을 정도로 빠르게 연격하여 적을 공격합니다. 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다.",
+              "en-US": "Attacks the enemy with a rapid series of strikes invisible to the naked eye. Grants self 1 stack of <b><color=#DD982C>Insight</color></b>.",
+              "ja-JP": "目にも留まらぬ速さで連撃を繰り出し、敵を攻撃する。自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。",
+              "zh-TW": "以肉眼難以捕捉的速度連續攻擊敵人。賦予自身1層<b><color=#DD982C>洞察</color></b>。",
+              "zh-CN": "以肉眼难以捕捉的速度连续攻击敌人。赋予自身1层<b><color=#DD982C>洞察</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 1% 증가",
+              "en-US": "DMG +1%",
+              "ja-JP": "与ダメージ1%上昇",
+              "zh-TW": "傷害量增加1%",
+              "zh-CN": "伤害量增加1%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 14
+              },
+              {
+                "item_id": 204,
+                "count": 8
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10581041,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 300,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 5,
+            "skill_desc": {
+              "ko-KR": "눈에 보이지 않을 정도로 빠르게 연격하여 적을 공격합니다. 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다.",
+              "en-US": "Attacks the enemy with a rapid series of strikes invisible to the naked eye. Grants self 1 stack of <b><color=#DD982C>Insight</color></b>.",
+              "ja-JP": "目にも留まらぬ速さで連撃を繰り出し、敵を攻撃する。自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。",
+              "zh-TW": "以肉眼難以捕捉的速度連續攻擊敵人。賦予自身1層<b><color=#DD982C>洞察</color></b>。",
+              "zh-CN": "以肉眼难以捕捉的速度连续攻击敌人。赋予自身1层<b><color=#DD982C>洞察</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 1% 증가",
+              "en-US": "DMG +1%",
+              "ja-JP": "与ダメージ1%上昇",
+              "zh-TW": "傷害量增加1%",
+              "zh-CN": "伤害量增加1%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 20
+              },
+              {
+                "item_id": 204,
+                "count": 20
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10581051,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 400,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 6,
+            "skill_desc": {
+              "ko-KR": "눈에 보이지 않을 정도로 빠르게 연격하여 적을 공격합니다. 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다.",
+              "en-US": "Attacks the enemy with a rapid series of strikes invisible to the naked eye. Grants self 1 stack of <b><color=#DD982C>Insight</color></b>.",
+              "ja-JP": "目にも留まらぬ速さで連撃を繰り出し、敵を攻撃する。自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。",
+              "zh-TW": "以肉眼難以捕捉的速度連續攻擊敵人。賦予自身1層<b><color=#DD982C>洞察</color></b>。",
+              "zh-CN": "以肉眼难以捕捉的速度连续攻击敌人。赋予自身1层<b><color=#DD982C>洞察</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 28
+              },
+              {
+                "item_id": 204,
+                "count": 38
+              },
+              {
+                "item_id": 205,
+                "count": 10
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10581061,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 600,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 7,
+            "skill_desc": {
+              "ko-KR": "눈에 보이지 않을 정도로 빠르게 연격하여 적을 공격합니다. 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다.",
+              "en-US": "Attacks the enemy with a rapid series of strikes invisible to the naked eye. Grants self 1 stack of <b><color=#DD982C>Insight</color></b>.",
+              "ja-JP": "目にも留まらぬ速さで連撃を繰り出し、敵を攻撃する。自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。",
+              "zh-TW": "以肉眼難以捕捉的速度連續攻擊敵人。賦予自身1層<b><color=#DD982C>洞察</color></b>。",
+              "zh-CN": "以肉眼难以捕捉的速度连续攻击敌人。赋予自身1层<b><color=#DD982C>洞察</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 36
+              },
+              {
+                "item_id": 204,
+                "count": 56
+              },
+              {
+                "item_id": 205,
+                "count": 26
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10581071,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 800,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 8,
+            "skill_desc": {
+              "ko-KR": "눈에 보이지 않을 정도로 빠르게 연격하여 적을 공격합니다. 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다.",
+              "en-US": "Attacks the enemy with a rapid series of strikes invisible to the naked eye. Grants self 1 stack of <b><color=#DD982C>Insight</color></b>.",
+              "ja-JP": "目にも留まらぬ速さで連撃を繰り出し、敵を攻撃する。自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。",
+              "zh-TW": "以肉眼難以捕捉的速度連續攻擊敵人。賦予自身1層<b><color=#DD982C>洞察</color></b>。",
+              "zh-CN": "以肉眼难以捕捉的速度连续攻击敌人。赋予自身1层<b><color=#DD982C>洞察</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 204,
+                "count": 74
+              },
+              {
+                "item_id": 205,
+                "count": 48
+              },
+              {
+                "item_id": 207,
+                "count": 3
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10581081,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1000,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 9,
+            "skill_desc": {
+              "ko-KR": "눈에 보이지 않을 정도로 빠르게 연격하여 적을 공격합니다. 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다.",
+              "en-US": "Attacks the enemy with a rapid series of strikes invisible to the naked eye. Grants self 1 stack of <b><color=#DD982C>Insight</color></b>.",
+              "ja-JP": "目にも留まらぬ速さで連撃を繰り出し、敵を攻撃する。自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。",
+              "zh-TW": "以肉眼難以捕捉的速度連續攻擊敵人。賦予自身1層<b><color=#DD982C>洞察</color></b>。",
+              "zh-CN": "以肉眼难以捕捉的速度连续攻击敌人。赋予自身1层<b><color=#DD982C>洞察</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 204,
+                "count": 92
+              },
+              {
+                "item_id": 205,
+                "count": 76
+              },
+              {
+                "item_id": 207,
+                "count": 6
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10581091,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1200,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 10,
+            "skill_desc": {
+              "ko-KR": "눈에 보이지 않을 정도로 빠르게 연격하여 적을 공격합니다. 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다.",
+              "en-US": "Attacks the enemy with a rapid series of strikes invisible to the naked eye. Grants self 1 stack of <b><color=#DD982C>Insight</color></b>.",
+              "ja-JP": "目にも留まらぬ速さで連撃を繰り出し、敵を攻撃する。自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。",
+              "zh-TW": "以肉眼難以捕捉的速度連續攻擊敵人。賦予自身1層<b><color=#DD982C>洞察</color></b>。",
+              "zh-CN": "以肉眼难以捕捉的速度连续攻击敌人。赋予自身1层<b><color=#DD982C>洞察</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 3% 증가",
+              "en-US": "DMG +3%",
+              "ja-JP": "与ダメージ3%上昇",
+              "zh-TW": "傷害量增加3%",
+              "zh-CN": "伤害量增加3%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 204,
+                "count": 110
+              },
+              {
+                "item_id": 205,
+                "count": 110
+              },
+              {
+                "item_id": 207,
+                "count": 9
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10581101,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1500,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          }
+        ],
+        "nova_se_list": [
+          {
+            "id": 111011,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_STAT_NST_SUPER_ARMOR_TRUE_DAMAGE",
+            "buff_value": 1,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
+          }
+        ]
+      },
+      {
+        "id": 10582,
+        "name": {
+          "ko-KR": "꿰어내는 별",
+          "en-US": "Piercing Star",
+          "ja-JP": "貫く星",
+          "zh-TW": "穿星之芒",
+          "zh-CN": "穿星之芒"
+        },
+        "type": 2,
+        "atk_type": "UAT_SLASH",
+        "target": "NSTT_ENEMY_ONE",
+        "cooltime": 3,
+        "break": 1,
+        "nova": 1,
+        "nova_desc": {
+          "ko-KR": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가하고 타격 후 자신의 행동 게이지를 20% 증가시킵니다.",
+          "en-US": "Temporarily deals 1 more Toughness Fixed DMG on attack and increases self Action Gauge by 20% after attacking.",
+          "ja-JP": "攻撃時、一時的に自身の強靭度固定ダメージが1上がり、攻撃後、自身の行動ゲージを20%増やす。",
+          "zh-TW": "攻擊時，短時間內自身的強韌度固定傷害增加1；攻擊後，使自身的行動條增加20%。",
+          "zh-CN": "攻击时，短时间内自身的强韧度固定伤害增加1；攻击后，使自身的行动条增加20%。"
+        },
+        "img": "images/skills/SKILL_STRANISEARL_ROSEBLADE_SPECIAL.webp",
+        "image": "images/skills/SKILL_STRANISEARL_ROSEBLADE_SPECIAL.webp",
+        "factors": {
+          "damage_factor": {
+            "atk_factor": 10000,
+            "hp_factor": 0,
+            "def_factor": 0,
+            "spd_factor": 0
+          },
+          "heal_factor": {
+            "atk_factor": 0,
+            "hp_factor": 0,
+            "def_factor": 0,
+            "spd_factor": 0
+          }
+        },
+        "levels": [
+          {
+            "level": 1,
+            "skill_desc": {
+              "ko-KR": "높이 뛰어오른 뒤 강하게 힘을 내리꽂아 적을 공격합니다. 적에게 100% 확률로 1턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시키고 자신의 행동 게이지를 <b><color=#2A80D8>15%</color></b> 증가시킨 후 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다. 타격 후 자신이 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b> 상태이면 해당 스킬 쿨타임을 1턴 감소시킵니다.",
+              "en-US": "Attacks the enemy by leaping high into the air, then slamming down with tremendous force. 100% chance to inflict <b><color=#DD982C>ACC Down</color></b> on the enemy for 1 turn. Fills self action gauge by <b><color=#2A80D8>15%</color></b>, then grants self 1 stack of <b><color=#DD982C>Insight</color></b>. Reduces the cooldown of this skill by 1 turn if self has <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> after attacking.",
+              "ja-JP": "高く跳び上がった後、強烈な一撃を叩き込み、敵を攻撃する。敵に100％の確率で<b><color=#DD982C>命中率ダウン</color></b>を1ターン付与する。さらに、自身の行動ゲージを<b><color=#2A80D8>15％</color></b>増やし、自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。攻撃後、自身が<b><color=#DD982C>夜に咲く花(解除不可)</color></b>状態の場合、該当スキルのクールタイムを1ターン短縮する。",
+              "zh-TW": "高高躍起後，以強大的力量向下猛擊敵人。有100%機率使敵人發生1回合<b><color=#DD982C>命中率減少</color></b>，使自身行動條增加<b><color=#2A80D8>15%</color></b>，並賦予自身1層<b><color=#DD982C>洞察</color></b>。攻擊後，若自身處於<b><color=#DD982C>夜綻之花（無法解除）</color></b>狀態，則使該技能的冷卻時間減少1回合。",
+              "zh-CN": "高高跃起后，以强大的力量向下猛击敌人。有100%概率使敌人发生1回合<b><color=#DD982C>命中率减少</color></b>，使自身行动条增加<b><color=#2A80D8>15%</color></b>，并赋予自身1层<b><color=#DD982C>洞察</color></b>。攻击后，若自身处于<b><color=#DD982C>夜绽之花（无法解除）</color></b>状态，则使该技能的冷却时间减少1回合。"
+            },
+            "level_desc": {
+              "ko-KR": "기본 효과",
+              "en-US": "Base Effect",
+              "ja-JP": "基本効果",
+              "zh-TW": "基本效果",
+              "zh-CN": "基本效果"
+            },
+            "stat": null,
+            "req_items": [],
+            "se_list": [
+              {
+                "id": 10582011,
+                "target": "NSETT_TARGET",
+                "buff_str_id": "BI_RATE_HIT_DECREASE",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10582012,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10582013,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_ADJUSTTYPE_RESOURCE_ORDER",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10582014,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPECIAL_COOL_TURN_DOWN",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 2,
+            "skill_desc": {
+              "ko-KR": "높이 뛰어오른 뒤 강하게 힘을 내리꽂아 적을 공격합니다. 적에게 100% 확률로 1턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시키고 자신의 행동 게이지를 <b><color=#2A80D8>15%</color></b> 증가시킨 후 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다. 타격 후 자신이 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b> 상태이면 해당 스킬 쿨타임을 1턴 감소시킵니다.",
+              "en-US": "Attacks the enemy by leaping high into the air, then slamming down with tremendous force. 100% chance to inflict <b><color=#DD982C>ACC Down</color></b> on the enemy for 1 turn. Fills self action gauge by <b><color=#2A80D8>15%</color></b>, then grants self 1 stack of <b><color=#DD982C>Insight</color></b>. Reduces the cooldown of this skill by 1 turn if self has <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> after attacking.",
+              "ja-JP": "高く跳び上がった後、強烈な一撃を叩き込み、敵を攻撃する。敵に100％の確率で<b><color=#DD982C>命中率ダウン</color></b>を1ターン付与する。さらに、自身の行動ゲージを<b><color=#2A80D8>15％</color></b>増やし、自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。攻撃後、自身が<b><color=#DD982C>夜に咲く花(解除不可)</color></b>状態の場合、該当スキルのクールタイムを1ターン短縮する。",
+              "zh-TW": "高高躍起後，以強大的力量向下猛擊敵人。有100%機率使敵人發生1回合<b><color=#DD982C>命中率減少</color></b>，使自身行動條增加<b><color=#2A80D8>15%</color></b>，並賦予自身1層<b><color=#DD982C>洞察</color></b>。攻擊後，若自身處於<b><color=#DD982C>夜綻之花（無法解除）</color></b>狀態，則使該技能的冷卻時間減少1回合。",
+              "zh-CN": "高高跃起后，以强大的力量向下猛击敌人。有100%概率使敌人发生1回合<b><color=#DD982C>命中率减少</color></b>，使自身行动条增加<b><color=#2A80D8>15%</color></b>，并赋予自身1层<b><color=#DD982C>洞察</color></b>。攻击后，若自身处于<b><color=#DD982C>夜绽之花（无法解除）</color></b>状态，则使该技能的冷却时间减少1回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 1% 증가",
+              "en-US": "DMG +1%",
+              "ja-JP": "与ダメージ1%上昇",
+              "zh-TW": "傷害量增加1%",
+              "zh-CN": "伤害量增加1%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 4
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10582021,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 100,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "skill_desc": {
+              "ko-KR": "높이 뛰어오른 뒤 강하게 힘을 내리꽂아 적을 공격합니다. 적에게 100% 확률로 1턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시키고 자신의 행동 게이지를 <b><color=#2A80D8>15%</color></b> 증가시킨 후 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다. 타격 후 자신이 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b> 상태이면 해당 스킬 쿨타임을 1턴 감소시킵니다.",
+              "en-US": "Attacks the enemy by leaping high into the air, then slamming down with tremendous force. 100% chance to inflict <b><color=#DD982C>ACC Down</color></b> on the enemy for 1 turn. Fills self action gauge by <b><color=#2A80D8>15%</color></b>, then grants self 1 stack of <b><color=#DD982C>Insight</color></b>. Reduces the cooldown of this skill by 1 turn if self has <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> after attacking.",
+              "ja-JP": "高く跳び上がった後、強烈な一撃を叩き込み、敵を攻撃する。敵に100％の確率で<b><color=#DD982C>命中率ダウン</color></b>を1ターン付与する。さらに、自身の行動ゲージを<b><color=#2A80D8>15％</color></b>増やし、自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。攻撃後、自身が<b><color=#DD982C>夜に咲く花(解除不可)</color></b>状態の場合、該当スキルのクールタイムを1ターン短縮する。",
+              "zh-TW": "高高躍起後，以強大的力量向下猛擊敵人。有100%機率使敵人發生1回合<b><color=#DD982C>命中率減少</color></b>，使自身行動條增加<b><color=#2A80D8>15%</color></b>，並賦予自身1層<b><color=#DD982C>洞察</color></b>。攻擊後，若自身處於<b><color=#DD982C>夜綻之花（無法解除）</color></b>狀態，則使該技能的冷卻時間減少1回合。",
+              "zh-CN": "高高跃起后，以强大的力量向下猛击敌人。有100%概率使敌人发生1回合<b><color=#DD982C>命中率减少</color></b>，使自身行动条增加<b><color=#2A80D8>15%</color></b>，并赋予自身1层<b><color=#DD982C>洞察</color></b>。攻击后，若自身处于<b><color=#DD982C>夜绽之花（无法解除）</color></b>状态，则使该技能的冷却时间减少1回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 1% 증가",
+              "en-US": "DMG +1%",
+              "ja-JP": "与ダメージ1%上昇",
+              "zh-TW": "傷害量增加1%",
+              "zh-CN": "伤害量增加1%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 8
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10582031,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 200,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 4,
+            "skill_desc": {
+              "ko-KR": "높이 뛰어오른 뒤 강하게 힘을 내리꽂아 적을 공격합니다. 적에게 100% 확률로 1턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시키고 자신의 행동 게이지를 <b><color=#2A80D8>20%</color></b> 증가시킨 후 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다. 타격 후 자신이 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b> 상태이면 해당 스킬 쿨타임을 1턴 감소시킵니다.",
+              "en-US": "Attacks the enemy by leaping high into the air, then slamming down with tremendous force. 100% chance to inflict <b><color=#DD982C>ACC Down</color></b> on the enemy for 1 turn. Fills self action gauge by <b><color=#2A80D8>20%</color></b>, then grants self 1 stack of <b><color=#DD982C>Insight</color></b>. Reduces the cooldown of this skill by 1 turn if self has <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> after attacking.",
+              "ja-JP": "高く跳び上がった後、強烈な一撃を叩き込み、敵を攻撃する。敵に100％の確率で<b><color=#DD982C>命中率ダウン</color></b>を1ターン付与する。さらに、自身の行動ゲージを<b><color=#2A80D8>20％</color></b>増やし、自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。攻撃後、自身が<b><color=#DD982C>夜に咲く花(解除不可)</color></b>状態の場合、該当スキルのクールタイムを1ターン短縮する。",
+              "zh-TW": "高高躍起後，以強大的力量向下猛擊敵人。有100%機率使敵人發生1回合<b><color=#DD982C>命中率減少</color></b>，使自身行動條增加<b><color=#2A80D8>20%</color></b>，並賦予自身1層<b><color=#DD982C>洞察</color></b>。攻擊後，若自身處於<b><color=#DD982C>夜綻之花（無法解除）</color></b>狀態，則使該技能的冷卻時間減少1回合。",
+              "zh-CN": "高高跃起后，以强大的力量向下猛击敌人。有100%概率使敌人发生1回合<b><color=#DD982C>命中率减少</color></b>，使自身行动条增加<b><color=#2A80D8>20%</color></b>，并赋予自身1层<b><color=#DD982C>洞察</color></b>。攻击后，若自身处于<b><color=#DD982C>夜绽之花（无法解除）</color></b>状态，则使该技能的冷却时间减少1回合。"
+            },
+            "level_desc": {
+              "ko-KR": "행동 게이지 증가량 5% 증가",
+              "en-US": "Action Gauge Gain +5%",
+              "ja-JP": "行動ゲージ増加量5%増加",
+              "zh-TW": "行動條增加量增加5%",
+              "zh-CN": "行动条增加量增加5%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 14
+              },
+              {
+                "item_id": 204,
+                "count": 8
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10582041,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 5,
+            "skill_desc": {
+              "ko-KR": "높이 뛰어오른 뒤 강하게 힘을 내리꽂아 적을 공격합니다. 적에게 100% 확률로 1턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시키고 자신의 행동 게이지를 <b><color=#2A80D8>20%</color></b> 증가시킨 후 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다. 타격 후 자신이 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b> 상태이면 해당 스킬 쿨타임을 1턴 감소시킵니다.",
+              "en-US": "Attacks the enemy by leaping high into the air, then slamming down with tremendous force. 100% chance to inflict <b><color=#DD982C>ACC Down</color></b> on the enemy for 1 turn. Fills self action gauge by <b><color=#2A80D8>20%</color></b>, then grants self 1 stack of <b><color=#DD982C>Insight</color></b>. Reduces the cooldown of this skill by 1 turn if self has <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> after attacking.",
+              "ja-JP": "高く跳び上がった後、強烈な一撃を叩き込み、敵を攻撃する。敵に100％の確率で<b><color=#DD982C>命中率ダウン</color></b>を1ターン付与する。さらに、自身の行動ゲージを<b><color=#2A80D8>20％</color></b>増やし、自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。攻撃後、自身が<b><color=#DD982C>夜に咲く花(解除不可)</color></b>状態の場合、該当スキルのクールタイムを1ターン短縮する。",
+              "zh-TW": "高高躍起後，以強大的力量向下猛擊敵人。有100%機率使敵人發生1回合<b><color=#DD982C>命中率減少</color></b>，使自身行動條增加<b><color=#2A80D8>20%</color></b>，並賦予自身1層<b><color=#DD982C>洞察</color></b>。攻擊後，若自身處於<b><color=#DD982C>夜綻之花（無法解除）</color></b>狀態，則使該技能的冷卻時間減少1回合。",
+              "zh-CN": "高高跃起后，以强大的力量向下猛击敌人。有100%概率使敌人发生1回合<b><color=#DD982C>命中率减少</color></b>，使自身行动条增加<b><color=#2A80D8>20%</color></b>，并赋予自身1层<b><color=#DD982C>洞察</color></b>。攻击后，若自身处于<b><color=#DD982C>夜绽之花（无法解除）</color></b>状态，则使该技能的冷却时间减少1回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 1% 증가",
+              "en-US": "DMG +1%",
+              "ja-JP": "与ダメージ1%上昇",
+              "zh-TW": "傷害量增加1%",
+              "zh-CN": "伤害量增加1%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 20
+              },
+              {
+                "item_id": 204,
+                "count": 20
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10582051,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 300,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 6,
+            "skill_desc": {
+              "ko-KR": "높이 뛰어오른 뒤 강하게 힘을 내리꽂아 적을 공격합니다. 적에게 100% 확률로 1턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시키고 자신의 행동 게이지를 <b><color=#2A80D8>20%</color></b> 증가시킨 후 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다. 타격 후 자신이 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b> 상태이면 해당 스킬 쿨타임을 1턴 감소시킵니다.",
+              "en-US": "Attacks the enemy by leaping high into the air, then slamming down with tremendous force. 100% chance to inflict <b><color=#DD982C>ACC Down</color></b> on the enemy for 1 turn. Fills self action gauge by <b><color=#2A80D8>20%</color></b>, then grants self 1 stack of <b><color=#DD982C>Insight</color></b>. Reduces the cooldown of this skill by 1 turn if self has <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> after attacking.",
+              "ja-JP": "高く跳び上がった後、強烈な一撃を叩き込み、敵を攻撃する。敵に100％の確率で<b><color=#DD982C>命中率ダウン</color></b>を1ターン付与する。さらに、自身の行動ゲージを<b><color=#2A80D8>20％</color></b>増やし、自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。攻撃後、自身が<b><color=#DD982C>夜に咲く花(解除不可)</color></b>状態の場合、該当スキルのクールタイムを1ターン短縮する。",
+              "zh-TW": "高高躍起後，以強大的力量向下猛擊敵人。有100%機率使敵人發生1回合<b><color=#DD982C>命中率減少</color></b>，使自身行動條增加<b><color=#2A80D8>20%</color></b>，並賦予自身1層<b><color=#DD982C>洞察</color></b>。攻擊後，若自身處於<b><color=#DD982C>夜綻之花（無法解除）</color></b>狀態，則使該技能的冷卻時間減少1回合。",
+              "zh-CN": "高高跃起后，以强大的力量向下猛击敌人。有100%概率使敌人发生1回合<b><color=#DD982C>命中率减少</color></b>，使自身行动条增加<b><color=#2A80D8>20%</color></b>，并赋予自身1层<b><color=#DD982C>洞察</color></b>。攻击后，若自身处于<b><color=#DD982C>夜绽之花（无法解除）</color></b>状态，则使该技能的冷却时间减少1回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 28
+              },
+              {
+                "item_id": 204,
+                "count": 38
+              },
+              {
+                "item_id": 205,
+                "count": 10
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10582061,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 500,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 7,
+            "skill_desc": {
+              "ko-KR": "높이 뛰어오른 뒤 강하게 힘을 내리꽂아 적을 공격합니다. 적에게 100% 확률로 1턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시키고 자신의 행동 게이지를 <b><color=#2A80D8>20%</color></b> 증가시킨 후 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다. 타격 후 자신이 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b> 상태이면 해당 스킬 쿨타임을 1턴 감소시킵니다.",
+              "en-US": "Attacks the enemy by leaping high into the air, then slamming down with tremendous force. 100% chance to inflict <b><color=#DD982C>ACC Down</color></b> on the enemy for 1 turn. Fills self action gauge by <b><color=#2A80D8>20%</color></b>, then grants self 1 stack of <b><color=#DD982C>Insight</color></b>. Reduces the cooldown of this skill by 1 turn if self has <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> after attacking.",
+              "ja-JP": "高く跳び上がった後、強烈な一撃を叩き込み、敵を攻撃する。敵に100％の確率で<b><color=#DD982C>命中率ダウン</color></b>を1ターン付与する。さらに、自身の行動ゲージを<b><color=#2A80D8>20％</color></b>増やし、自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。攻撃後、自身が<b><color=#DD982C>夜に咲く花(解除不可)</color></b>状態の場合、該当スキルのクールタイムを1ターン短縮する。",
+              "zh-TW": "高高躍起後，以強大的力量向下猛擊敵人。有100%機率使敵人發生1回合<b><color=#DD982C>命中率減少</color></b>，使自身行動條增加<b><color=#2A80D8>20%</color></b>，並賦予自身1層<b><color=#DD982C>洞察</color></b>。攻擊後，若自身處於<b><color=#DD982C>夜綻之花（無法解除）</color></b>狀態，則使該技能的冷卻時間減少1回合。",
+              "zh-CN": "高高跃起后，以强大的力量向下猛击敌人。有100%概率使敌人发生1回合<b><color=#DD982C>命中率减少</color></b>，使自身行动条增加<b><color=#2A80D8>20%</color></b>，并赋予自身1层<b><color=#DD982C>洞察</color></b>。攻击后，若自身处于<b><color=#DD982C>夜绽之花（无法解除）</color></b>状态，则使该技能的冷却时间减少1回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 36
+              },
+              {
+                "item_id": 204,
+                "count": 56
+              },
+              {
+                "item_id": 205,
+                "count": 26
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10582071,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 700,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 8,
+            "skill_desc": {
+              "ko-KR": "높이 뛰어오른 뒤 강하게 힘을 내리꽂아 적을 공격합니다. 적에게 100% 확률로 1턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시키고 자신의 행동 게이지를 <b><color=#2A80D8>30%</color></b> 증가시킨 후 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다. 타격 후 자신이 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b> 상태이면 해당 스킬 쿨타임을 1턴 감소시킵니다.",
+              "en-US": "Attacks the enemy by leaping high into the air, then slamming down with tremendous force. 100% chance to inflict <b><color=#DD982C>ACC Down</color></b> on the enemy for 1 turn. Fills self action gauge by <b><color=#2A80D8>30%</color></b>, then grants self 1 stack of <b><color=#DD982C>Insight</color></b>. Reduces the cooldown of this skill by 1 turn if self has <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> after attacking.",
+              "ja-JP": "高く跳び上がった後、強烈な一撃を叩き込み、敵を攻撃する。敵に100％の確率で<b><color=#DD982C>命中率ダウン</color></b>を1ターン付与する。さらに、自身の行動ゲージを<b><color=#2A80D8>30％</color></b>増やし、自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。攻撃後、自身が<b><color=#DD982C>夜に咲く花(解除不可)</color></b>状態の場合、該当スキルのクールタイムを1ターン短縮する。",
+              "zh-TW": "高高躍起後，以強大的力量向下猛擊敵人。有100%機率使敵人發生1回合<b><color=#DD982C>命中率減少</color></b>，使自身行動條增加<b><color=#2A80D8>30%</color></b>，並賦予自身1層<b><color=#DD982C>洞察</color></b>。攻擊後，若自身處於<b><color=#DD982C>夜綻之花（無法解除）</color></b>狀態，則使該技能的冷卻時間減少1回合。",
+              "zh-CN": "高高跃起后，以强大的力量向下猛击敌人。有100%概率使敌人发生1回合<b><color=#DD982C>命中率减少</color></b>，使自身行动条增加<b><color=#2A80D8>30%</color></b>，并赋予自身1层<b><color=#DD982C>洞察</color></b>。攻击后，若自身处于<b><color=#DD982C>夜绽之花（无法解除）</color></b>状态，则使该技能的冷却时间减少1回合。"
+            },
+            "level_desc": {
+              "ko-KR": "행동 게이지 증가량 10% 증가",
+              "en-US": "Action Gauge Gain +10%",
+              "ja-JP": "行動ゲージ増加量10%増加",
+              "zh-TW": "行動條增加量增加10%",
+              "zh-CN": "行动条增加量增加10%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 204,
+                "count": 74
+              },
+              {
+                "item_id": 205,
+                "count": 48
+              },
+              {
+                "item_id": 207,
+                "count": 3
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10582081,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 9,
+            "skill_desc": {
+              "ko-KR": "높이 뛰어오른 뒤 강하게 힘을 내리꽂아 적을 공격합니다. 적에게 100% 확률로 1턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시키고 자신의 행동 게이지를 <b><color=#2A80D8>30%</color></b> 증가시킨 후 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다. 타격 후 자신이 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b> 상태이면 해당 스킬 쿨타임을 1턴 감소시킵니다.",
+              "en-US": "Attacks the enemy by leaping high into the air, then slamming down with tremendous force. 100% chance to inflict <b><color=#DD982C>ACC Down</color></b> on the enemy for 1 turn. Fills self action gauge by <b><color=#2A80D8>30%</color></b>, then grants self 1 stack of <b><color=#DD982C>Insight</color></b>. Reduces the cooldown of this skill by 1 turn if self has <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> after attacking.",
+              "ja-JP": "高く跳び上がった後、強烈な一撃を叩き込み、敵を攻撃する。敵に100％の確率で<b><color=#DD982C>命中率ダウン</color></b>を1ターン付与する。さらに、自身の行動ゲージを<b><color=#2A80D8>30％</color></b>増やし、自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。攻撃後、自身が<b><color=#DD982C>夜に咲く花(解除不可)</color></b>状態の場合、該当スキルのクールタイムを1ターン短縮する。",
+              "zh-TW": "高高躍起後，以強大的力量向下猛擊敵人。有100%機率使敵人發生1回合<b><color=#DD982C>命中率減少</color></b>，使自身行動條增加<b><color=#2A80D8>30%</color></b>，並賦予自身1層<b><color=#DD982C>洞察</color></b>。攻擊後，若自身處於<b><color=#DD982C>夜綻之花（無法解除）</color></b>狀態，則使該技能的冷卻時間減少1回合。",
+              "zh-CN": "高高跃起后，以强大的力量向下猛击敌人。有100%概率使敌人发生1回合<b><color=#DD982C>命中率减少</color></b>，使自身行动条增加<b><color=#2A80D8>30%</color></b>，并赋予自身1层<b><color=#DD982C>洞察</color></b>。攻击后，若自身处于<b><color=#DD982C>夜绽之花（无法解除）</color></b>状态，则使该技能的冷却时间减少1回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 3% 증가",
+              "en-US": "DMG +3%",
+              "ja-JP": "与ダメージ3%上昇",
+              "zh-TW": "傷害量增加3%",
+              "zh-CN": "伤害量增加3%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 204,
+                "count": 92
+              },
+              {
+                "item_id": 205,
+                "count": 76
+              },
+              {
+                "item_id": 207,
+                "count": 6
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10582091,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1000,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 10,
+            "skill_desc": {
+              "ko-KR": "높이 뛰어오른 뒤 강하게 힘을 내리꽂아 적을 공격합니다. 적에게 100% 확률로 1턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시키고 자신의 행동 게이지를 <b><color=#2A80D8>30%</color></b> 증가시킨 후 자신에게 <b><color=#DD982C>통찰</color></b> 스택을 1개 부여합니다. 타격 후 자신이 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b> 상태이면 해당 스킬 쿨타임을 1턴 감소시킵니다.",
+              "en-US": "Attacks the enemy by leaping high into the air, then slamming down with tremendous force. 100% chance to inflict <b><color=#DD982C>ACC Down</color></b> on the enemy for 1 turn. Fills self action gauge by <b><color=#2A80D8>30%</color></b>, then grants self 1 stack of <b><color=#DD982C>Insight</color></b>. Reduces the cooldown of this skill by 1 turn if self has <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> after attacking.",
+              "ja-JP": "高く跳び上がった後、強烈な一撃を叩き込み、敵を攻撃する。敵に100％の確率で<b><color=#DD982C>命中率ダウン</color></b>を1ターン付与する。さらに、自身の行動ゲージを<b><color=#2A80D8>30％</color></b>増やし、自身に<b><color=#DD982C>洞察</color></b>スタックを1つ付与する。攻撃後、自身が<b><color=#DD982C>夜に咲く花(解除不可)</color></b>状態の場合、該当スキルのクールタイムを1ターン短縮する。",
+              "zh-TW": "高高躍起後，以強大的力量向下猛擊敵人。有100%機率使敵人發生1回合<b><color=#DD982C>命中率減少</color></b>，使自身行動條增加<b><color=#2A80D8>30%</color></b>，並賦予自身1層<b><color=#DD982C>洞察</color></b>。攻擊後，若自身處於<b><color=#DD982C>夜綻之花（無法解除）</color></b>狀態，則使該技能的冷卻時間減少1回合。",
+              "zh-CN": "高高跃起后，以强大的力量向下猛击敌人。有100%概率使敌人发生1回合<b><color=#DD982C>命中率减少</color></b>，使自身行动条增加<b><color=#2A80D8>30%</color></b>，并赋予自身1层<b><color=#DD982C>洞察</color></b>。攻击后，若自身处于<b><color=#DD982C>夜绽之花（无法解除）</color></b>状态，则使该技能的冷却时间减少1回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 5% 증가",
+              "en-US": "DMG +5%",
+              "ja-JP": "与ダメージ5%上昇",
+              "zh-TW": "傷害量增加5%",
+              "zh-CN": "伤害量增加5%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 204,
+                "count": 110
+              },
+              {
+                "item_id": 205,
+                "count": 110
+              },
+              {
+                "item_id": 207,
+                "count": 9
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10582101,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1500,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          }
+        ],
+        "nova_se_list": [
+          {
+            "id": 111011,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_STAT_NST_SUPER_ARMOR_TRUE_DAMAGE",
+            "buff_value": 1,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
+          },
+          {
+            "id": 10580001,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_SPEED_GAUGE_UP",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
+          }
+        ]
+      },
+      {
+        "id": 10583,
+        "name": {
+          "ko-KR": "빛을 벼려낸 집행",
+          "en-US": "Light-Forged Execution",
+          "ja-JP": "光を研ぎ上げた執行",
+          "zh-TW": "光鑄裁決",
+          "zh-CN": "光铸裁决"
+        },
+        "type": 3,
+        "atk_type": "UAT_SLASH",
+        "target": "NSTT_ENEMY_ALL",
+        "cooltime": 6,
+        "break": 1,
+        "nova": 1,
+        "nova_desc": {
+          "ko-KR": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가합니다.",
+          "en-US": "Self Toughness Fixed DMG temporarily increases by 1 on attack.",
+          "ja-JP": "攻撃時、一時的に自身の強靭度固定ダメージが1上がる。",
+          "zh-TW": "攻擊時，自身的強韌度固定傷害暫時增加1。",
+          "zh-CN": "攻击时，自身的强韧度固定伤害暂时增加1。"
+        },
+        "img": "images/skills/SKILL_STRANISEARL_ROSEBLADE_HYPER.webp",
+        "image": "images/skills/SKILL_STRANISEARL_ROSEBLADE_HYPER.webp",
+        "factors": {
+          "damage_factor": {
+            "atk_factor": 26500,
+            "hp_factor": 0,
+            "def_factor": 0,
+            "spd_factor": 0
+          },
+          "heal_factor": {
+            "atk_factor": 0,
+            "hp_factor": 0,
+            "def_factor": 0,
+            "spd_factor": 0
+          }
+        },
+        "levels": [
+          {
+            "level": 1,
+            "skill_desc": {
+              "ko-KR": "집행을 선고하여 적 전체를 공격합니다. 자신에게 3턴 간 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b>을 발생시키고 적 전체에게 <b><color=#2A80D8>75%</color></b> 확률로 2턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시킵니다. 자신에게 추가 턴을 발생시킵니다.",
+              "en-US": "Attacks all enemies by delivering a sentence of execution. Grants self <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> for 3 turns. <b><color=#2A80D8>75%</color></b> chance to inflict <b><color=#DD982C>ACC Down</color></b> on all enemies for 2 turns. Grants self an extra turn.",
+              "ja-JP": "執行を宣告して敵全体を攻撃する。自身に<b><color=#DD982C>夜に咲く花(解除不可)</color></b>を3ターン付与し、敵全体に<b><color=#2A80D8>75％</color></b>の確率で<b><color=#DD982C>命中率ダウン</color></b>を2ターン付与する。自身に追加ターンを発生させる。",
+              "zh-TW": "宣告執行，攻擊全體敵人。自身獲得3回合<b><color=#DD982C>夜綻之花（無法解除）</color></b>，且有<b><color=#2A80D8>75%</color></b>的機率對全體敵人造成2回合<b><color=#DD982C>命中率減少</color></b>。自身獲得額外回合。",
+              "zh-CN": "声明运行，攻击全体敌人。自身获得3回合<b><color=#DD982C>夜绽之花（无法解除）</color></b>，且有<b><color=#2A80D8>75%</color></b>的概率对全体敌人造成2回合<b><color=#DD982C>命中率减少</color></b>。自身获得额外回合。"
+            },
+            "level_desc": {
+              "ko-KR": "기본 효과",
+              "en-US": "Base Effect",
+              "ja-JP": "基本効果",
+              "zh-TW": "基本效果",
+              "zh-CN": "基本效果"
+            },
+            "stat": null,
+            "req_items": [],
+            "se_list": [
+              {
+                "id": 10583011,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STRANISEARL_ROSEBLADE_1",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10583012,
+                "target": "NSETT_ENEMY_ALL",
+                "buff_str_id": "BI_RATE_HIT_DECREASE",
+                "buff_value": 0,
+                "buff_active_rate": 7500,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10583013,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_EXTRA_TURN",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 2,
+            "skill_desc": {
+              "ko-KR": "집행을 선고하여 적 전체를 공격합니다. 자신에게 3턴 간 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b>을 발생시키고 적 전체에게 <b><color=#2A80D8>75%</color></b> 확률로 2턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시킵니다. 자신에게 추가 턴을 발생시킵니다.",
+              "en-US": "Attacks all enemies by delivering a sentence of execution. Grants self <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> for 3 turns. <b><color=#2A80D8>75%</color></b> chance to inflict <b><color=#DD982C>ACC Down</color></b> on all enemies for 2 turns. Grants self an extra turn.",
+              "ja-JP": "執行を宣告して敵全体を攻撃する。自身に<b><color=#DD982C>夜に咲く花(解除不可)</color></b>を3ターン付与し、敵全体に<b><color=#2A80D8>75％</color></b>の確率で<b><color=#DD982C>命中率ダウン</color></b>を2ターン付与する。自身に追加ターンを発生させる。",
+              "zh-TW": "宣告執行，攻擊全體敵人。自身獲得3回合<b><color=#DD982C>夜綻之花（無法解除）</color></b>，且有<b><color=#2A80D8>75%</color></b>的機率對全體敵人造成2回合<b><color=#DD982C>命中率減少</color></b>。自身獲得額外回合。",
+              "zh-CN": "声明运行，攻击全体敌人。自身获得3回合<b><color=#DD982C>夜绽之花（无法解除）</color></b>，且有<b><color=#2A80D8>75%</color></b>的概率对全体敌人造成2回合<b><color=#DD982C>命中率减少</color></b>。自身获得额外回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 8
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10583021,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 200,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "skill_desc": {
+              "ko-KR": "집행을 선고하여 적 전체를 공격합니다. 자신에게 3턴 간 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b>을 발생시키고 적 전체에게 <b><color=#2A80D8>75%</color></b> 확률로 2턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시킵니다. 자신에게 추가 턴을 발생시킵니다.",
+              "en-US": "Attacks all enemies by delivering a sentence of execution. Grants self <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> for 3 turns. <b><color=#2A80D8>75%</color></b> chance to inflict <b><color=#DD982C>ACC Down</color></b> on all enemies for 2 turns. Grants self an extra turn.",
+              "ja-JP": "執行を宣告して敵全体を攻撃する。自身に<b><color=#DD982C>夜に咲く花(解除不可)</color></b>を3ターン付与し、敵全体に<b><color=#2A80D8>75％</color></b>の確率で<b><color=#DD982C>命中率ダウン</color></b>を2ターン付与する。自身に追加ターンを発生させる。",
+              "zh-TW": "宣告執行，攻擊全體敵人。自身獲得3回合<b><color=#DD982C>夜綻之花（無法解除）</color></b>，且有<b><color=#2A80D8>75%</color></b>的機率對全體敵人造成2回合<b><color=#DD982C>命中率減少</color></b>。自身獲得額外回合。",
+              "zh-CN": "声明运行，攻击全体敌人。自身获得3回合<b><color=#DD982C>夜绽之花（无法解除）</color></b>，且有<b><color=#2A80D8>75%</color></b>的概率对全体敌人造成2回合<b><color=#DD982C>命中率减少</color></b>。自身获得额外回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 16
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10583031,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 400,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 4,
+            "skill_desc": {
+              "ko-KR": "집행을 선고하여 적 전체를 공격합니다. 자신에게 3턴 간 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b>을 발생시키고 적 전체에게 <b><color=#2A80D8>85%</color></b> 확률로 2턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시킵니다. 자신에게 추가 턴을 발생시킵니다.",
+              "en-US": "Attacks all enemies by delivering a sentence of execution. Grants self <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> for 3 turns. <b><color=#2A80D8>85%</color></b> chance to inflict <b><color=#DD982C>ACC Down</color></b> on all enemies for 2 turns. Grants self an extra turn.",
+              "ja-JP": "執行を宣告して敵全体を攻撃する。自身に<b><color=#DD982C>夜に咲く花(解除不可)</color></b>を3ターン付与し、敵全体に<b><color=#2A80D8>85％</color></b>の確率で<b><color=#DD982C>命中率ダウン</color></b>を2ターン付与する。自身に追加ターンを発生させる。",
+              "zh-TW": "宣告執行，攻擊全體敵人。自身獲得3回合<b><color=#DD982C>夜綻之花（無法解除）</color></b>，且有<b><color=#2A80D8>85%</color></b>的機率對全體敵人造成2回合<b><color=#DD982C>命中率減少</color></b>。自身獲得額外回合。",
+              "zh-CN": "声明运行，攻击全体敌人。自身获得3回合<b><color=#DD982C>夜绽之花（无法解除）</color></b>，且有<b><color=#2A80D8>85%</color></b>的概率对全体敌人造成2回合<b><color=#DD982C>命中率减少</color></b>。自身获得额外回合。"
+            },
+            "level_desc": {
+              "ko-KR": "명중률 감소 발생 확률 10% 증가",
+              "en-US": "ACC Down chance +10%",
+              "ja-JP": "命中率低下の発生率10%上昇",
+              "zh-TW": "命中率減少發生機率增加10%",
+              "zh-CN": "命中率减少发生机率增加10%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 28
+              },
+              {
+                "item_id": 204,
+                "count": 16
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10583041,
+                "target": "NSETT_ENEMY_ALL",
+                "buff_str_id": "BI_RATE_HIT_DECREASE",
+                "buff_value": 0,
+                "buff_active_rate": 8500,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 5,
+            "skill_desc": {
+              "ko-KR": "집행을 선고하여 적 전체를 공격합니다. 자신에게 3턴 간 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b>을 발생시키고 적 전체에게 <b><color=#2A80D8>85%</color></b> 확률로 2턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시킵니다. 자신에게 추가 턴을 발생시킵니다.",
+              "en-US": "Attacks all enemies by delivering a sentence of execution. Grants self <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> for 3 turns. <b><color=#2A80D8>85%</color></b> chance to inflict <b><color=#DD982C>ACC Down</color></b> on all enemies for 2 turns. Grants self an extra turn.",
+              "ja-JP": "執行を宣告して敵全体を攻撃する。自身に<b><color=#DD982C>夜に咲く花(解除不可)</color></b>を3ターン付与し、敵全体に<b><color=#2A80D8>85％</color></b>の確率で<b><color=#DD982C>命中率ダウン</color></b>を2ターン付与する。自身に追加ターンを発生させる。",
+              "zh-TW": "宣告執行，攻擊全體敵人。自身獲得3回合<b><color=#DD982C>夜綻之花（無法解除）</color></b>，且有<b><color=#2A80D8>85%</color></b>的機率對全體敵人造成2回合<b><color=#DD982C>命中率減少</color></b>。自身獲得額外回合。",
+              "zh-CN": "声明运行，攻击全体敌人。自身获得3回合<b><color=#DD982C>夜绽之花（无法解除）</color></b>，且有<b><color=#2A80D8>85%</color></b>的概率对全体敌人造成2回合<b><color=#DD982C>命中率减少</color></b>。自身获得额外回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 40
+              },
+              {
+                "item_id": 204,
+                "count": 40
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10583051,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 600,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 6,
+            "skill_desc": {
+              "ko-KR": "집행을 선고하여 적 전체를 공격합니다. 자신에게 3턴 간 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b>을 발생시키고 적 전체에게 <b><color=#2A80D8>85%</color></b> 확률로 2턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시킵니다. 자신에게 추가 턴을 발생시킵니다.",
+              "en-US": "Attacks all enemies by delivering a sentence of execution. Grants self <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> for 3 turns. <b><color=#2A80D8>85%</color></b> chance to inflict <b><color=#DD982C>ACC Down</color></b> on all enemies for 2 turns. Grants self an extra turn.",
+              "ja-JP": "執行を宣告して敵全体を攻撃する。自身に<b><color=#DD982C>夜に咲く花(解除不可)</color></b>を3ターン付与し、敵全体に<b><color=#2A80D8>85％</color></b>の確率で<b><color=#DD982C>命中率ダウン</color></b>を2ターン付与する。自身に追加ターンを発生させる。",
+              "zh-TW": "宣告執行，攻擊全體敵人。自身獲得3回合<b><color=#DD982C>夜綻之花（無法解除）</color></b>，且有<b><color=#2A80D8>85%</color></b>的機率對全體敵人造成2回合<b><color=#DD982C>命中率減少</color></b>。自身獲得額外回合。",
+              "zh-CN": "声明运行，攻击全体敌人。自身获得3回合<b><color=#DD982C>夜绽之花（无法解除）</color></b>，且有<b><color=#2A80D8>85%</color></b>的概率对全体敌人造成2回合<b><color=#DD982C>命中率减少</color></b>。自身获得额外回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 3% 증가",
+              "en-US": "DMG +3%",
+              "ja-JP": "与ダメージ3%上昇",
+              "zh-TW": "傷害量增加3%",
+              "zh-CN": "伤害量增加3%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 56
+              },
+              {
+                "item_id": 204,
+                "count": 76
+              },
+              {
+                "item_id": 206,
+                "count": 10
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10583061,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 900,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 7,
+            "skill_desc": {
+              "ko-KR": "집행을 선고하여 적 전체를 공격합니다. 자신에게 3턴 간 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b>을 발생시키고 적 전체에게 <b><color=#2A80D8>85%</color></b> 확률로 2턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시킵니다. 자신에게 추가 턴을 발생시킵니다.",
+              "en-US": "Attacks all enemies by delivering a sentence of execution. Grants self <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> for 3 turns. <b><color=#2A80D8>85%</color></b> chance to inflict <b><color=#DD982C>ACC Down</color></b> on all enemies for 2 turns. Grants self an extra turn.",
+              "ja-JP": "執行を宣告して敵全体を攻撃する。自身に<b><color=#DD982C>夜に咲く花(解除不可)</color></b>を3ターン付与し、敵全体に<b><color=#2A80D8>85％</color></b>の確率で<b><color=#DD982C>命中率ダウン</color></b>を2ターン付与する。自身に追加ターンを発生させる。",
+              "zh-TW": "宣告執行，攻擊全體敵人。自身獲得3回合<b><color=#DD982C>夜綻之花（無法解除）</color></b>，且有<b><color=#2A80D8>85%</color></b>的機率對全體敵人造成2回合<b><color=#DD982C>命中率減少</color></b>。自身獲得額外回合。",
+              "zh-CN": "声明运行，攻击全体敌人。自身获得3回合<b><color=#DD982C>夜绽之花（无法解除）</color></b>，且有<b><color=#2A80D8>85%</color></b>的概率对全体敌人造成2回合<b><color=#DD982C>命中率减少</color></b>。自身获得额外回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 3% 증가",
+              "en-US": "DMG +3%",
+              "ja-JP": "与ダメージ3%上昇",
+              "zh-TW": "傷害量增加3%",
+              "zh-CN": "伤害量增加3%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 72
+              },
+              {
+                "item_id": 204,
+                "count": 102
+              },
+              {
+                "item_id": 206,
+                "count": 26
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10583071,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1200,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 8,
+            "skill_desc": {
+              "ko-KR": "집행을 선고하여 적 전체를 공격합니다. 자신에게 3턴 간 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b>을 발생시키고 적 전체에게 <b><color=#2A80D8>100%</color></b> 확률로 2턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시킵니다. 자신에게 추가 턴을 발생시킵니다.",
+              "en-US": "Attacks all enemies by delivering a sentence of execution. Grants self <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> for 3 turns. <b><color=#2A80D8>100%</color></b> chance to inflict <b><color=#DD982C>ACC Down</color></b> on all enemies for 2 turns. Grants self an extra turn.",
+              "ja-JP": "執行を宣告して敵全体を攻撃する。自身に<b><color=#DD982C>夜に咲く花(解除不可)</color></b>を3ターン付与し、敵全体に<b><color=#2A80D8>100％</color></b>の確率で<b><color=#DD982C>命中率ダウン</color></b>を2ターン付与する。自身に追加ターンを発生させる。",
+              "zh-TW": "宣告執行，攻擊全體敵人。自身獲得3回合<b><color=#DD982C>夜綻之花（無法解除）</color></b>，且有<b><color=#2A80D8>100%</color></b>的機率對全體敵人造成2回合<b><color=#DD982C>命中率減少</color></b>。自身獲得額外回合。",
+              "zh-CN": "声明运行，攻击全体敌人。自身获得3回合<b><color=#DD982C>夜绽之花（无法解除）</color></b>，且有<b><color=#2A80D8>100%</color></b>的概率对全体敌人造成2回合<b><color=#DD982C>命中率减少</color></b>。自身获得额外回合。"
+            },
+            "level_desc": {
+              "ko-KR": "명중률 감소 발생 확률 15% 증가",
+              "en-US": "ACC Down chance +15%",
+              "ja-JP": "命中率低下の発生率15%上昇",
+              "zh-TW": "命中率減少發生機率增加15%",
+              "zh-CN": "命中率减少发生机率增加15%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 204,
+                "count": 148
+              },
+              {
+                "item_id": 206,
+                "count": 48
+              },
+              {
+                "item_id": 207,
+                "count": 6
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10583081,
+                "target": "NSETT_ENEMY_ALL",
+                "buff_str_id": "BI_RATE_HIT_DECREASE",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 9,
+            "skill_desc": {
+              "ko-KR": "집행을 선고하여 적 전체를 공격합니다. 자신에게 3턴 간 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b>을 발생시키고 적 전체에게 <b><color=#2A80D8>100%</color></b> 확률로 2턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시킵니다. 자신에게 추가 턴을 발생시킵니다.",
+              "en-US": "Attacks all enemies by delivering a sentence of execution. Grants self <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> for 3 turns. <b><color=#2A80D8>100%</color></b> chance to inflict <b><color=#DD982C>ACC Down</color></b> on all enemies for 2 turns. Grants self an extra turn.",
+              "ja-JP": "執行を宣告して敵全体を攻撃する。自身に<b><color=#DD982C>夜に咲く花(解除不可)</color></b>を3ターン付与し、敵全体に<b><color=#2A80D8>100％</color></b>の確率で<b><color=#DD982C>命中率ダウン</color></b>を2ターン付与する。自身に追加ターンを発生させる。",
+              "zh-TW": "宣告執行，攻擊全體敵人。自身獲得3回合<b><color=#DD982C>夜綻之花（無法解除）</color></b>，且有<b><color=#2A80D8>100%</color></b>的機率對全體敵人造成2回合<b><color=#DD982C>命中率減少</color></b>。自身獲得額外回合。",
+              "zh-CN": "声明运行，攻击全体敌人。自身获得3回合<b><color=#DD982C>夜绽之花（无法解除）</color></b>，且有<b><color=#2A80D8>100%</color></b>的概率对全体敌人造成2回合<b><color=#DD982C>命中率减少</color></b>。自身获得额外回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 3% 증가",
+              "en-US": "DMG +3%",
+              "ja-JP": "与ダメージ3%上昇",
+              "zh-TW": "傷害量增加3%",
+              "zh-CN": "伤害量增加3%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 204,
+                "count": 184
+              },
+              {
+                "item_id": 206,
+                "count": 76
+              },
+              {
+                "item_id": 207,
+                "count": 12
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10583091,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1500,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 10,
+            "skill_desc": {
+              "ko-KR": "집행을 선고하여 적 전체를 공격합니다. 자신에게 3턴 간 <b><color=#DD982C>밤에 피는 꽃(해제불가)</color></b>을 발생시키고 적 전체에게 <b><color=#2A80D8>100%</color></b> 확률로 2턴 간 <b><color=#DD982C>명중률 감소</color></b>를 발생시킵니다. 자신에게 추가 턴을 발생시킵니다.",
+              "en-US": "Attacks all enemies by delivering a sentence of execution. Grants self <b><color=#DD982C>Nocturnal Bloom (Undispellable)</color></b> for 3 turns. <b><color=#2A80D8>100%</color></b> chance to inflict <b><color=#DD982C>ACC Down</color></b> on all enemies for 2 turns. Grants self an extra turn.",
+              "ja-JP": "執行を宣告して敵全体を攻撃する。自身に<b><color=#DD982C>夜に咲く花(解除不可)</color></b>を3ターン付与し、敵全体に<b><color=#2A80D8>100％</color></b>の確率で<b><color=#DD982C>命中率ダウン</color></b>を2ターン付与する。自身に追加ターンを発生させる。",
+              "zh-TW": "宣告執行，攻擊全體敵人。自身獲得3回合<b><color=#DD982C>夜綻之花（無法解除）</color></b>，且有<b><color=#2A80D8>100%</color></b>的機率對全體敵人造成2回合<b><color=#DD982C>命中率減少</color></b>。自身獲得額外回合。",
+              "zh-CN": "声明运行，攻击全体敌人。自身获得3回合<b><color=#DD982C>夜绽之花（无法解除）</color></b>，且有<b><color=#2A80D8>100%</color></b>的概率对全体敌人造成2回合<b><color=#DD982C>命中率减少</color></b>。自身获得额外回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 5% 증가",
+              "en-US": "DMG +5%",
+              "ja-JP": "与ダメージ5%上昇",
+              "zh-TW": "傷害量增加5%",
+              "zh-CN": "伤害量增加5%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 204,
+                "count": 220
+              },
+              {
+                "item_id": 206,
+                "count": 110
+              },
+              {
+                "item_id": 207,
+                "count": 18
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10583101,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 2000,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          }
+        ],
+        "nova_se_list": [
+          {
+            "id": 111011,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_STAT_NST_SUPER_ARMOR_TRUE_DAMAGE",
+            "buff_value": 1,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": 1501,
     "name": {
       "ko-KR": "베스타",
@@ -162010,7 +165168,7 @@
               "skill_desc": {
                 "ko-KR": "클라리사의 치명타 확률이 <b><color=#2A80D8>10%</color></b> 증가합니다. 클라리사가 턴 시작 시 <b><color=#2A80D8>80%</color></b> 확률로 자신에게 <b><color=#DD982C>도약</color></b> 스택을 1개 부여합니다. 자신의 <b><color=#DD982C>도약</color></b> 스택의 중첩 횟수에 따라 적용 효과가 추가됩니다. 피격 후 자신의 <b><color=#DD982C>도약</color></b> 스택을 모두 제거합니다.\n도약 2중첩 : 타격 시 피해량이 15% 증가합니다.\n도약 3중첩 : 타격 시 명중률이 50% 증가합니다.\n도약 4중첩 : 타격 후 자신의 행동 게이지를 15% 증가시킵니다.\n도약 5중첩 : 타격 후 100% 확률로 적의 행동 게이지를 15% 감소시킵니다.",
                 "en-US": "Increases Clarissa's CRIT Rate by <b><color=#2A80D8>10%</color></b>. Grants Clarissa 1 stack of <b><color=#DD982C>Leap</color></b> with a <b><color=#2A80D8>80%</color></b> chance at the start of the turn. Removes all stacks of <b><color=#DD982C>Leap</color></b> after being attacked. Triggers the following effects based on the number of stacks of <b><color=#DD982C>Leap</color></b> on self.\n\n2 stacks: Deals 15% additional DMG on attack.\n3 stacks: Increases ACC by 50% on attack.\n4 stacks: Increases self Action Gauge by 15% on attack.\n5 stacks: Reduces the enemy's Action Gauge by 15% with a 100% chance on attack.",
-                "ja-JP": "クラリッサの会心率が<b><color=#2A80D8>10％</color></b>上がる。クラリッサのターン開始時、<b><color=#2A80D8>80％</color></b>で自身に<b><color=#DD982C>跳躍</color></b>スタックを1個付与する。自身の<b><color=#DD982C>跳躍</color></b>スタック回数によって適用効果が追加される。攻撃を受けた後、自身の<b><color=#DD982C>跳躍</color></b>スタックをすべて消去する。\n跳躍2スタック：攻撃時、ダメージが15％上がる。\n跳躍3スタック：攻撃時、命中率が50％上がる。\n跳躍4スタック：攻撃後、自身の行動ゲージを15％増やす。\n跳躍10スタック：攻撃後、100％で敵の行動ゲージを15％減らす。",
+                "ja-JP": "クラリッサの会心率が<b><color=#2A80D8>10％</color></b>上がる。クラリッサのターン開始時、<b><color=#2A80D8>80％</color></b>で自身に<b><color=#DD982C>跳躍</color></b>スタックを1個付与する。自身の<b><color=#DD982C>跳躍</color></b>スタック回数によって適用効果が追加される。攻撃を受けた後、自身の<b><color=#DD982C>跳躍</color></b>スタックをすべて消去する。\n跳躍2スタック：攻撃時、ダメージが15％上がる。\n跳躍3スタック：攻撃時、命中率が50％上がる。\n跳躍4スタック：攻撃後、自身の行動ゲージを15％増やす。\n跳躍5スタック：攻撃後、100％で敵の行動ゲージを15％減らす。",
                 "zh-TW": "克拉麗莎的暴擊率增加<b><color=#2A80D8>10%</color></b>。克拉麗莎在回合開始時，有<b><color=#2A80D8>80%</color></b>的機率賦予自身1層<b><color=#DD982C>躍進</color></b>。依自身<b><color=#DD982C>躍進</color></b>層數，額外套用效果。受到攻擊後，消耗自身所有<b><color=#DD982C>躍進</color></b>層數。\n躍進2層：攻擊時傷害量增加15%。\n躍進3層：攻擊時命中率增加50%。\n躍進4層：攻擊後使自身行動條增加15%。\n躍進5層：攻擊後有100%機率使敵人行動條減少15%。",
                 "zh-CN": "克拉丽莎的暴击率增加<b><color=#2A80D8>10%</color></b>。克拉丽莎在回合开始时，有<b><color=#2A80D8>80%</color></b>的几率赋予自身1层<b><color=#DD982C>跃进</color></b>。依自身<b><color=#DD982C>跃进</color></b>层数，额外套用效果。受到攻击后，消耗自身所有<b><color=#DD982C>跃进</color></b>层数。\n跃进2层：攻击时伤害量增加15%。\n跃进3层：攻击时命中率增加50%。\n跃进4层：攻击后使自身行动条增加15%。\n跃进5层：攻击后有100%几率使敌人行动条减少15%。"
               },
@@ -162047,7 +165205,7 @@
               "skill_desc": {
                 "ko-KR": "클라리사의 치명타 확률이 <b><color=#2A80D8>15%</color></b> 증가합니다. 클라리사가 턴 시작 시 <b><color=#2A80D8>100%</color></b> 확률로 자신에게 <b><color=#DD982C>도약</color></b> 스택을 1개 부여합니다. 자신의 <b><color=#DD982C>도약</color></b> 스택의 중첩 횟수에 따라 적용 효과가 추가됩니다. 피격 후 자신의 <b><color=#DD982C>도약</color></b> 스택을 모두 제거합니다.\n도약 2중첩 : 타격 시 피해량이 15% 증가합니다.\n도약 3중첩 : 타격 시 명중률이 50% 증가합니다.\n도약 4중첩 : 타격 후 자신의 행동 게이지를 15% 증가시킵니다.\n도약 5중첩 : 타격 후 100% 확률로 적의 행동 게이지를 15% 감소시킵니다.",
                 "en-US": "Increases Clarissa's CRIT Rate by <b><color=#2A80D8>15%</color></b>. Grants Clarissa 1 stack of <b><color=#DD982C>Leap</color></b> with a <b><color=#2A80D8>100%</color></b> chance at the start of the turn. Removes all stacks of <b><color=#DD982C>Leap</color></b> after being attacked. Triggers the following effects based on the number of stacks of <b><color=#DD982C>Leap</color></b> on self.\n\n2 stacks: Deals 15% additional DMG on attack.\n3 stacks: Increases ACC by 50% on attack.\n4 stacks: Increases self Action Gauge by 15% on attack.\n5 stacks: Reduces the enemy's Action Gauge by 15% with a 100% chance on attack.",
-                "ja-JP": "クラリッサの会心率が<b><color=#2A80D8>15％</color></b>上がる。クラリッサのターン開始時、<b><color=#2A80D8>100％</color></b>で自身に<b><color=#DD982C>跳躍</color></b>スタックを1個付与する。自身の<b><color=#DD982C>跳躍</color></b>スタック回数によって適用効果が追加される。攻撃を受けた後、自身の<b><color=#DD982C>跳躍</color></b>スタックをすべて消去する。\n跳躍2スタック：攻撃時、ダメージが15％上がる。\n跳躍3スタック：攻撃時、命中率が50％上がる。\n跳躍4スタック：攻撃後、自身の行動ゲージを15％増やす。\n跳躍15スタック：攻撃後、100％で敵の行動ゲージを15％減らす。",
+                "ja-JP": "クラリッサの会心率が<b><color=#2A80D8>15％</color></b>上がる。クラリッサのターン開始時、<b><color=#2A80D8>100％</color></b>で自身に<b><color=#DD982C>跳躍</color></b>スタックを1個付与する。自身の<b><color=#DD982C>跳躍</color></b>スタック回数によって適用効果が追加される。攻撃を受けた後、自身の<b><color=#DD982C>跳躍</color></b>スタックをすべて消去する。\n跳躍2スタック：攻撃時、ダメージが15％上がる。\n跳躍3スタック：攻撃時、命中率が50％上がる。\n跳躍4スタック：攻撃後、自身の行動ゲージを15％増やす。\n跳躍5スタック：攻撃後、100％で敵の行動ゲージを15％減らす。",
                 "zh-TW": "克拉麗莎的暴擊率增加<b><color=#2A80D8>15%</color></b>。克拉麗莎在回合開始時，有<b><color=#2A80D8>100%</color></b>機率賦予自身1層<b><color=#DD982C>躍進</color></b>。依自身<b><color=#DD982C>躍進</color></b>層數，額外套用效果。受到攻擊後，消耗自身所有<b><color=#DD982C>躍進</color></b>層數。\n躍進2層：攻擊時傷害量增加15%。\n躍進3層：攻擊時命中率增加50%。\n躍進4層：攻擊後使自身行動條增加15%。\n躍進5層：攻擊後有100%機率使敵人行動條減少15%。",
                 "zh-CN": "克拉丽莎的暴击率增加<b><color=#2A80D8>15%</color></b>。克拉丽莎在回合开始时，有<b><color=#2A80D8>100%</color></b>几率赋予自身1层<b><color=#DD982C>跃进</color></b>。依自身<b><color=#DD982C>跃进</color></b>层数，额外套用效果。受到攻击后，消耗自身所有<b><color=#DD982C>跃进</color></b>层数。\n跃进2层：攻击时伤害量增加15%。\n跃进3层：攻击时命中率增加50%。\n跃进4层：攻击后使自身行动条增加15%。\n跃进5层：攻击后有100%几率使敌人行动条减少15%。"
               },

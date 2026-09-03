@@ -9492,6 +9492,75 @@
         "frame": "#21366E",
         "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_BLUE.webp"
       },
+      "34005": {
+        "id": 34005,
+        "str_id": "POTEN_PASSIVE_34005",
+        "name": {
+          "ko-KR": "맑게 빚은 향기",
+          "en-US": "Distilled Fragrance",
+          "ja-JP": "清らに醸す香り",
+          "zh-TW": "清釀之香",
+          "zh-CN": "清酿之香"
+        },
+        "type": "특수 잠재력",
+        "unitId": 0,
+        "class": "어쌔신",
+        "desc": {
+          "ko-KR": "단일 공격으로 타격 시 피해량이 10% 증가하고 자신이 약화 효과 상태가 아니라면 피해량이 추가로 15% 증가합니다.",
+          "en-US": "Increases damage dealt by 10% when attacking with a single-target attack. If self has no debuffs, increases damage dealt by an additional 15%.",
+          "ja-JP": "単体攻撃で攻撃時、ダメージが10％上がる。自身が弱体化状態でない場合、ダメージがさらに15％上がる。",
+          "zh-TW": "以單一攻擊攻擊時，傷害量增加10%，若自身不為弱化效果狀態，則傷害量額外增加15%。",
+          "zh-CN": "以单一攻击攻击时，伤害量增加10%，若自身不为弱化效果状态，则伤害量额外增加15%。"
+        },
+        "img": "images/potentials/POTEN_ATTACK_BUFF.webp",
+        "levels": [
+          {
+            "level": 1,
+            "desc": {
+              "ko-KR": "단일 공격으로 타격 시 피해량이 10% 증가하고 자신이 약화 효과 상태가 아니라면 피해량이 추가로 15% 증가합니다.",
+              "en-US": "Increases damage dealt by 10% when attacking with a single-target attack. If self has no debuffs, increases damage dealt by an additional 15%.",
+              "ja-JP": "単体攻撃で攻撃時、ダメージが10％上がる。自身が弱体化状態でない場合、ダメージがさらに15％上がる。",
+              "zh-TW": "以單一攻擊攻擊時，傷害量增加10%，若自身不為弱化效果狀態，則傷害量額外增加15%。",
+              "zh-CN": "以单一攻击攻击时，伤害量增加10%，若自身不为弱化效果状态，则伤害量额外增加15%。"
+            },
+            "req_pp": 200,
+            "bp_check": true,
+            "stats": [],
+            "se_list": [
+              {
+                "id": 3400501,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1000,
+                "duration": 0,
+                "cooltime": 0,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null,
+                "addDamageStatType": null,
+                "addDamageRate": null
+              },
+              {
+                "id": 3400502,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1500,
+                "duration": 0,
+                "cooltime": 0,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null,
+                "addDamageStatType": null,
+                "addDamageRate": null
+              }
+            ]
+          }
+        ],
+        "frame": "#21366E",
+        "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_BLUE.webp"
+      },
       "35002": {
         "id": 35002,
         "str_id": "POTEN_PASSIVE_35002",
@@ -54631,6 +54700,336 @@
                           "ja-JP": "潜在力ポイント +10",
                           "zh-TW": "潛力點數 +10",
                           "zh-CN": "潜质点数 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7105801,
+      "name": {
+        "ko-KR": "귀로 없는 여정",
+        "en-US": "Journey of No Return",
+        "ja-JP": "帰路なき旅程",
+        "zh-TW": "無歸之旅",
+        "zh-CN": "无归之旅"
+      },
+      "char_name": {
+        "ko-KR": "아모라",
+        "en-US": "Amora",
+        "ja-JP": "アモラ",
+        "zh-TW": "阿莫拉",
+        "zh-CN": "阿莫拉"
+      },
+      "rarity": "SSR",
+      "image": "images/cards/ARCANA_STRANISEARL_ROSEBLADE_SSR_01.webp",
+      "events": [
+        {
+          "id": 710580101,
+          "name": {
+            "ko-KR": "마스터 셰프 라비스타",
+            "en-US": "Master Chef Lavistar",
+            "ja-JP": "マスターシェフ・ラビスター",
+            "zh-TW": "廚神當道拉維斯塔版",
+            "zh-CN": "厨神当道拉维斯塔版"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "향을 음미하며 마신다.",
+                "en-US": "Savor the aroma while drinking.",
+                "ja-JP": "香りを味わいながら飲む。",
+                "zh-TW": "細細品味香氣後喝下。",
+                "zh-CN": "细细品味香气后喝下。"
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_CONDITION",
+                        "min": 1,
+                        "max": 1,
+                        "text": {
+                          "ko-KR": "컨디션 +1",
+                          "en-US": "Condition +1",
+                          "ja-JP": "コンディション +1",
+                          "zh-TW": "狀態 +1",
+                          "zh-CN": "状态 +1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "체력 +8",
+                          "en-US": "Vitality +8",
+                          "ja-JP": "体力 +8",
+                          "zh-TW": "體力 +8",
+                          "zh-CN": "体力 +8"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            },
+            {
+              "name": {
+                "ko-KR": "벌컥벌컥 마신다.",
+                "en-US": "Gulp it down.",
+                "ja-JP": "一気に飲み干す。",
+                "zh-TW": "大口大口地喝下。",
+                "zh-CN": "大口大口地喝下。"
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 21006,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 21006,
+                          "name": {
+                            "ko-KR": "파괴의 솜씨",
+                            "en-US": "Skill of Destruction",
+                            "ja-JP": "破壊の腕前",
+                            "zh-TW": "破壞技巧",
+                            "zh-CN": "破坏技巧"
+                          },
+                          "img": "images/potentials/POTEN_2_RATE_CRITICAL_DAMAGE.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_2_RATE_CRITICAL_DAMAGE.webp",
+                        "text": {
+                          "ko-KR": "파괴의 솜씨 · 잠재력 할인율 1",
+                          "en-US": "Skill of Destruction · Potential Discount Rates 1",
+                          "ja-JP": "破壊の腕前 · 潜在力割引率 1",
+                          "zh-TW": "破壞技巧 · 潛力折扣率 1",
+                          "zh-CN": "破坏技巧 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "체력 +10",
+                          "en-US": "Vitality +10",
+                          "ja-JP": "体力 +10",
+                          "zh-TW": "體力 +10",
+                          "zh-CN": "体力 +10"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_POTEN_POINT",
+                        "min": 15,
+                        "max": 15,
+                        "text": {
+                          "ko-KR": "잠재력 포인트 +15",
+                          "en-US": "Potential Points +15",
+                          "ja-JP": "潜在力ポイント +15",
+                          "zh-TW": "潛力點數 +15",
+                          "zh-CN": "潜质点数 +15"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710580102,
+          "name": {
+            "ko-KR": "어떤 오후의 평화",
+            "en-US": "One Peaceful Afternoon",
+            "ja-JP": "とある午後の平穏",
+            "zh-TW": "某個午後的平靜",
+            "zh-CN": "某个午后的平静"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_STAMINA",
+                        "min": 5,
+                        "max": 5,
+                        "text": {
+                          "ko-KR": "스태미나 +5",
+                          "en-US": "Stamina +5",
+                          "ja-JP": "スタミナ +5",
+                          "zh-TW": "耐力 +5",
+                          "zh-CN": "耐力 +5"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "힘 +8",
+                          "en-US": "Strength +8",
+                          "ja-JP": "力 +8",
+                          "zh-TW": "力量 +8",
+                          "zh-CN": "力量 +8"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 15,
+                        "max": 15,
+                        "text": {
+                          "ko-KR": "체력 +15",
+                          "en-US": "Vitality +15",
+                          "ja-JP": "体力 +15",
+                          "zh-TW": "體力 +15",
+                          "zh-CN": "体力 +15"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710580103,
+          "name": {
+            "ko-KR": "백작님의 고뇌",
+            "en-US": "The Countess' Troubles",
+            "ja-JP": "伯爵の悩み",
+            "zh-TW": "伯爵的煩惱",
+            "zh-CN": "伯爵的烦恼"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 34005,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 34005,
+                          "name": {
+                            "ko-KR": "맑게 빚은 향기",
+                            "en-US": "Distilled Fragrance",
+                            "ja-JP": "清らに醸す香り",
+                            "zh-TW": "清釀之香",
+                            "zh-CN": "清酿之香"
+                          },
+                          "img": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                          "frame": "#21366E",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_BLUE.webp"
+                        },
+                        "icon": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                        "text": {
+                          "ko-KR": "맑게 빚은 향기",
+                          "en-US": "Distilled Fragrance",
+                          "ja-JP": "清らに醸す香り",
+                          "zh-TW": "清釀之香",
+                          "zh-CN": "清酿之香"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "힘 +8",
+                          "en-US": "Strength +8",
+                          "ja-JP": "力 +8",
+                          "zh-TW": "力量 +8",
+                          "zh-CN": "力量 +8"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 15,
+                        "max": 15,
+                        "text": {
+                          "ko-KR": "체력 +15",
+                          "en-US": "Vitality +15",
+                          "ja-JP": "体力 +15",
+                          "zh-TW": "體力 +15",
+                          "zh-CN": "体力 +15"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_FOCUS",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "집중 +10",
+                          "en-US": "Focus +10",
+                          "ja-JP": "集中 +10",
+                          "zh-TW": "專注 +10",
+                          "zh-CN": "专注 +10"
                         }
                       }
                     ]

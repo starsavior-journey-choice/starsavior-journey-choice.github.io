@@ -86497,6 +86497,114 @@
                 }
               ]
             ]
+          },
+          {
+            "id": 10201018,
+            "name": {
+              "ko-KR": "뒤틀린 감정 XⅧ",
+              "en-US": "Distorted Emotions XⅧ",
+              "ja-JP": "ひねくれた感情XⅧ",
+              "zh-TW": "扭曲的情感XⅧ",
+              "zh-CN": "扭曲的情感XⅧ"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 446525,
+            "level": 2865,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MOTIVATOR_HANDS_BOSS_EQUIP1_18",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 4000
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 2500
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 10201019,
+            "name": {
+              "ko-KR": "뒤틀린 감정 XⅨ",
+              "en-US": "Distorted Emotions XⅨ",
+              "ja-JP": "ひねくれた感情XⅨ",
+              "zh-TW": "扭曲的情感XⅨ",
+              "zh-CN": "扭曲的情感XⅨ"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 481865,
+            "level": 3093,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MOTIVATOR_HANDS_BOSS_EQUIP1_19",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 4000
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 2500
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 10201020,
+            "name": {
+              "ko-KR": "뒤틀린 감정 XX",
+              "en-US": "Distorted Emotions XX",
+              "ja-JP": "ひねくれた感情XX",
+              "zh-TW": "扭曲的情感XX",
+              "zh-CN": "扭曲的情感XX"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 517205,
+            "level": 3321,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MOTIVATOR_HANDS_BOSS_EQUIP1_20",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 4000
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 2500
+                    }
+                  ]
+                }
+              ]
+            ]
           }
         ]
       },
@@ -86935,6 +87043,114 @@
                 }
               ]
             ]
+          },
+          {
+            "id": 10202018,
+            "name": {
+              "ko-KR": "혹한의 습격 XⅧ",
+              "en-US": "Arctic Assault XⅧ",
+              "ja-JP": "極寒の襲来XⅧ",
+              "zh-TW": "酷寒襲擊XⅧ",
+              "zh-CN": "酷寒袭击XⅧ"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 446525,
+            "level": 2865,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_18",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 4000
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 10202019,
+            "name": {
+              "ko-KR": "혹한의 습격 XⅨ",
+              "en-US": "Arctic Assault XⅨ",
+              "ja-JP": "極寒の襲来XⅨ",
+              "zh-TW": "酷寒襲擊XⅨ",
+              "zh-CN": "酷寒袭击XⅨ"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 481865,
+            "level": 3093,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_19",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 4000
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 10202020,
+            "name": {
+              "ko-KR": "혹한의 습격 XX",
+              "en-US": "Arctic Assault XX",
+              "ja-JP": "極寒の襲来XX",
+              "zh-TW": "酷寒襲擊XX",
+              "zh-CN": "酷寒袭击XX"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 517205,
+            "level": 3321,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_20",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 4000
+                    }
+                  ]
+                }
+              ]
+            ]
           }
         ]
       },
@@ -87370,6 +87586,129 @@
                   "special_skill_available": true,
                   "hyper_skill_available": false,
                   "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 10203018,
+            "name": {
+              "ko-KR": "잊혀진 맹세 XⅧ",
+              "en-US": "Forgotten Oath XⅧ",
+              "ja-JP": "忘れ去られた誓いXⅧ",
+              "zh-TW": "被遺忘的誓言XⅧ",
+              "zh-CN": "被遗忘的誓言XⅧ"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 446525,
+            "level": 2865,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_PERSES_SWORD_GREEN_BOSS_EQUIP3_18",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 2000
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 2500
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 10203019,
+            "name": {
+              "ko-KR": "잊혀진 맹세 XⅨ",
+              "en-US": "Forgotten Oath XⅨ",
+              "ja-JP": "忘れ去られた誓いXⅨ",
+              "zh-TW": "被遺忘的誓言XⅨ",
+              "zh-CN": "被遗忘的誓言XⅨ"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 481865,
+            "level": 3093,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_PERSES_SWORD_GREEN_BOSS_EQUIP3_19",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 2000
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 2500
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 10203020,
+            "name": {
+              "ko-KR": "잊혀진 맹세 XX",
+              "en-US": "Forgotten Oath XX",
+              "ja-JP": "忘れ去られた誓いXX",
+              "zh-TW": "被遺忘的誓言XX",
+              "zh-CN": "被遗忘的誓言XX"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 517205,
+            "level": 3321,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_PERSES_SWORD_GREEN_BOSS_EQUIP3_20",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 2000
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 2500
+                    }
+                  ]
                 }
               ]
             ]
@@ -309134,6 +309473,418 @@
             ]
           }
         ]
+      },
+      {
+        "id": 30109,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "길드 방어전",
+          "en-US": "Guild Defense",
+          "ja-JP": "ギルド防衛戦",
+          "zh-TW": "公會防衛戰",
+          "zh-CN": "公会防卫战"
+        },
+        "battles": [
+          {
+            "id": 3010901,
+            "name": {
+              "ko-KR": "길드 방어전 1단계",
+              "en-US": "Guild Defense Stage 1",
+              "ja-JP": "ギルド防衛戦1ステージ",
+              "zh-TW": "公會防衛戰第1階段",
+              "zh-CN": "公会防卫战第1阶段"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 8300,
+            "level": 45,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_01",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_01",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_SHARK_CHAIN_BLUE_BOSS_GUILDRAID_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 5000
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 5000
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 3010902,
+            "name": {
+              "ko-KR": "길드 방어전 2단계",
+              "en-US": "Guild Defense Stage 2",
+              "ja-JP": "ギルド防衛戦2ステージ",
+              "zh-TW": "公會防衛戰第2階段",
+              "zh-CN": "公会防卫战第2阶段"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 21000,
+            "level": 120,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_02",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_02",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_SHARK_CHAIN_BLUE_BOSS_GUILDRAID_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 5000
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 5000
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 3010903,
+            "name": {
+              "ko-KR": "길드 방어전 3단계",
+              "en-US": "Guild Defense Stage 3",
+              "ja-JP": "ギルド防衛戦3ステージ",
+              "zh-TW": "公會防衛戰第3階段",
+              "zh-CN": "公会防卫战第3阶段"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 29500,
+            "level": 175,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_03",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_03",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_SHARK_CHAIN_BLUE_BOSS_GUILDRAID_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 5000
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 5000
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 3010904,
+            "name": {
+              "ko-KR": "길드 방어전 4단계",
+              "en-US": "Guild Defense Stage 4",
+              "ja-JP": "ギルド防衛戦4ステージ",
+              "zh-TW": "公會防衛戰第4階段",
+              "zh-CN": "公会防卫战第4阶段"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64500,
+            "level": 400,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_04",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_04",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_SHARK_CHAIN_BLUE_BOSS_GUILDRAID_04",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 5000
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 5000
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 3010905,
+            "name": {
+              "ko-KR": "길드 방어전 5단계",
+              "en-US": "Guild Defense Stage 5",
+              "ja-JP": "ギルド防衛戦5ステージ",
+              "zh-TW": "公會防衛戰第5階段",
+              "zh-CN": "公会防卫战第5阶段"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 105500,
+            "level": 665,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_05",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_05",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_SHARK_CHAIN_BLUE_BOSS_GUILDRAID_05",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 5000
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 5000
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 3010906,
+            "name": {
+              "ko-KR": "길드 방어전 6단계",
+              "en-US": "Guild Defense Stage 6",
+              "ja-JP": "ギルド防衛戦6ステージ",
+              "zh-TW": "公會防衛戰第6階段",
+              "zh-CN": "公会防卫战第6阶段"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 164800,
+            "level": 1047,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_06",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_06",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_SHARK_CHAIN_BLUE_BOSS_GUILDRAID_06",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 5000
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 5000
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 3010907,
+            "name": {
+              "ko-KR": "길드 방어전 EX스테이지",
+              "en-US": "Guild Defense EX Stage",
+              "ja-JP": "ギルド防衛戦 EXステージ",
+              "zh-TW": "公會防衛戰EX關卡",
+              "zh-CN": "公会防卫战EX关卡"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 200075,
+            "level": 1275,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_07",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_07",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_SHARK_CHAIN_BLUE_BOSS_GUILDRAID_07",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 5000
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 5000
+                    }
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
       }
     ]
   },
@@ -311480,6 +312231,1660 @@
                       "type": "spd",
                       "is_percent": false,
                       "value": -1000
+                    }
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "MAINSTORY": {
+    "type": "MAINSTORY",
+    "name": {
+      "ko-KR": "메인 스토리",
+      "en-US": "Main Story",
+      "ja-JP": "メインストーリー",
+      "zh-TW": "主線故事",
+      "zh-CN": "主线故事"
+    },
+    "contents_list": [
+      {
+        "id": 1000001,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "별빛의 끝에서",
+          "en-US": "At the End of Starlight",
+          "ja-JP": "星灯りの果て",
+          "zh-TW": "星光的終點",
+          "zh-CN": "星光的终点"
+        },
+        "battles": [
+          {
+            "id": 1001000001,
+            "name": {
+              "ko-KR": "0시를 향하여",
+              "en-US": "Toward Midnight",
+              "ja-JP": "0時に向かって",
+              "zh-TW": "向著0點",
+              "zh-CN": "向着0点"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_WATCHER_SHARP_BLACK_MAINSTORY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_STALKER_DEATHBONE_BLACK_MAINSTORY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_WATCHER_SHARP_BLACK_MAINSTORY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_USURPER_CHAIR_BLACK_BOSS_MAINSTORY_00",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001000002,
+            "name": {
+              "ko-KR": "어둠 속으로",
+              "en-US": "Into the Darkness",
+              "ja-JP": "闇の中へ",
+              "zh-TW": "深入黑暗",
+              "zh-CN": "深入黑暗"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_DEMORAIGIS_CORE_BLACK_BOSS_MAINSTORY_00",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001000003,
+            "name": {
+              "ko-KR": "별들의 무덤",
+              "en-US": "Grave of the Stars",
+              "ja-JP": "星々の墓",
+              "zh-TW": "眾星之墓",
+              "zh-CN": "众星之墓"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_LANIAKEA_RULER_BLACK_BOSS_MAINSTORY_00",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001000004,
+            "name": {
+              "ko-KR": "우로보로스",
+              "en-US": "Ouroboros",
+              "ja-JP": "ウロボロス",
+              "zh-TW": "銜尾蛇",
+              "zh-CN": "衔尾蛇"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          }
+        ]
+      },
+      {
+        "id": 1001001,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "라비스타",
+          "en-US": "Lavistar",
+          "ja-JP": "ラビスター",
+          "zh-TW": "拉維斯塔",
+          "zh-CN": "拉维斯塔"
+        },
+        "battles": [
+          {
+            "id": 1001001001,
+            "name": {
+              "ko-KR": "눈을 뜬 곳",
+              "en-US": "Where the Eyes Opened",
+              "ja-JP": "目を開けると",
+              "zh-TW": "睜開眼睛的地方",
+              "zh-CN": "睁开眼睛的地方"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001001002,
+            "name": {
+              "ko-KR": "캔들 스퀘어",
+              "en-US": "Candle Square",
+              "ja-JP": "キャンドル・スクエア",
+              "zh-TW": "燭光廣場",
+              "zh-CN": "烛光广场"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001001003,
+            "name": {
+              "ko-KR": "첫 전투",
+              "en-US": "First Battle",
+              "ja-JP": "初めての戦闘",
+              "zh-TW": "首次戰鬥",
+              "zh-CN": "首次战斗"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_01",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_TANKER_STONE_BLACK_MAINSTORY_01",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_01",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001001004,
+            "name": {
+              "ko-KR": "구조작전",
+              "en-US": "Rescue Operation",
+              "ja-JP": "救出作戦",
+              "zh-TW": "救援作戰",
+              "zh-CN": "救援作战"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_TANKER_STONE_BLACK_MAINSTORY_01",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_VOIDREAPER_SCYTHE_BLACK_BOSS_MAINSTORY_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_TANKER_STONE_BLACK_MAINSTORY_01",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001001005,
+            "name": {
+              "ko-KR": "우물",
+              "en-US": "The Well",
+              "ja-JP": "井戸",
+              "zh-TW": "深井",
+              "zh-CN": "深井"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_01",
+                  "is_boss": true,
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001001006,
+            "name": {
+              "ko-KR": "여정",
+              "en-US": "Journey",
+              "ja-JP": "救援の旅",
+              "zh-TW": "旅程",
+              "zh-CN": "旅程"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          }
+        ]
+      },
+      {
+        "id": 1002001,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "해피 스마일",
+          "en-US": "Happy Smile",
+          "ja-JP": "ハッピースマイル",
+          "zh-TW": "快樂微笑",
+          "zh-CN": "快乐微笑"
+        },
+        "battles": [
+          {
+            "id": 1001002001,
+            "name": {
+              "ko-KR": "새로운 날",
+              "en-US": "A New Day",
+              "ja-JP": "新しい日",
+              "zh-TW": "嶄新的日子",
+              "zh-CN": "崭新的日子"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001002002,
+            "name": {
+              "ko-KR": "보이저 구원단",
+              "en-US": "Voyager Savior Party",
+              "ja-JP": "ボイジャー救援団",
+              "zh-TW": "航行者救援團",
+              "zh-CN": "航行者救援团"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001002003,
+            "name": {
+              "ko-KR": "첫 의뢰",
+              "en-US": "First Quest",
+              "ja-JP": "初依頼",
+              "zh-TW": "首次委託",
+              "zh-CN": "首次委托"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001002004,
+            "name": {
+              "ko-KR": "사기꾼",
+              "en-US": "Con Artist",
+              "ja-JP": "詐欺師",
+              "zh-TW": "騙子",
+              "zh-CN": "骗子"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001002005,
+            "name": {
+              "ko-KR": "루나",
+              "en-US": "Luna",
+              "ja-JP": "ルナ",
+              "zh-TW": "露娜",
+              "zh-CN": "露娜"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001002006,
+            "name": {
+              "ko-KR": "도박 중독",
+              "en-US": "Gambling Addiction",
+              "ja-JP": "ギャンブル依存症",
+              "zh-TW": "賭博成癮",
+              "zh-CN": "赌博成瘾"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001002007,
+            "name": {
+              "ko-KR": "예언자의 싸움",
+              "en-US": "Battle of the Oracle",
+              "ja-JP": "予言者の戦い",
+              "zh-TW": "預言者的戰鬥",
+              "zh-CN": "预言者的战斗"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_S_VOYAGER_ORACLE_MAINSTORY_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001002008,
+            "name": {
+              "ko-KR": "별부스러기 요새",
+              "en-US": "Starshard Fortress",
+              "ja-JP": "星屑の要塞",
+              "zh-TW": "星塵要塞",
+              "zh-CN": "星尘要塞"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_RAIDER_CROSSBOW_BLUE_MAINSTORY_02",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_CRUNNADUN_AXE_BLACK_BOSS_MAINSTORY_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_RAIDER_DAGGER_GREEN_MAINSTORY_02",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001002009,
+            "name": {
+              "ko-KR": "인공생명체",
+              "en-US": "Artificial Lifeform",
+              "ja-JP": "人工生命体",
+              "zh-TW": "人工生命體",
+              "zh-CN": "人工生命体"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001002010,
+            "name": {
+              "ko-KR": "대면",
+              "en-US": "Encounter",
+              "ja-JP": "対面",
+              "zh-TW": "對峙",
+              "zh-CN": "对峙"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_HAPPY68_PEACE_BLACK_BOSS_MAINSTORY_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001002011,
+            "name": {
+              "ko-KR": "변이체",
+              "en-US": "Mutant",
+              "ja-JP": "変異体",
+              "zh-TW": "變異體",
+              "zh-CN": "变异体"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_HAPPY68_MAD_BLACK_BOSS_MAINSTORY_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": 1003001,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "모노리스 교단",
+          "en-US": "Monolith Order",
+          "ja-JP": "モノリス教団",
+          "zh-TW": "莫諾利斯教團",
+          "zh-CN": "莫诺利斯教团"
+        },
+        "battles": [
+          {
+            "id": 1001003001,
+            "name": {
+              "ko-KR": "대성물",
+              "en-US": "Grand Sacred Relic",
+              "ja-JP": "大聖遺物",
+              "zh-TW": "至高聖物",
+              "zh-CN": "至高圣物"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001003002,
+            "name": {
+              "ko-KR": "남자를 상대하는 법",
+              "en-US": "How to Handle a Man",
+              "ja-JP": "男性の扱い方",
+              "zh-TW": "對付男人的方法",
+              "zh-CN": "对付男人的方法"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001003003,
+            "name": {
+              "ko-KR": "차가운 도시 남자를 상대하는 법 1",
+              "en-US": "How to Handle a Cold City Man 1",
+              "ja-JP": "「都会の悪い男」の扱い方 1",
+              "zh-TW": "對付冷酷都市男的方法1",
+              "zh-CN": "对付冷酷都市男的方法1"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_STELLAR_THIEF_BOSS_MAINSTORY_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001003004,
+            "name": {
+              "ko-KR": "차가운 도시 남자를 상대하는 법 2",
+              "en-US": "How to Handle a Cold City Man 2",
+              "ja-JP": "「都会の悪い男」の扱い方 2",
+              "zh-TW": "對付冷酷都市男的方法2",
+              "zh-CN": "对付冷酷都市男的方法2"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_SAINTESS_DEMON_BOSS_MAINSTORY_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_SAINTESS_ELF_ELITE_MAINSTORY_03",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001003005,
+            "name": {
+              "ko-KR": "죄악의 결과",
+              "en-US": "The Consequences of Sin",
+              "ja-JP": "罪悪の結果",
+              "zh-TW": "罪惡的結果",
+              "zh-CN": "罪恶的结果"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001003006,
+            "name": {
+              "ko-KR": "모노리스 교단",
+              "en-US": "The Monolith Order",
+              "ja-JP": "モノリス教団",
+              "zh-TW": "莫諾利斯教團",
+              "zh-CN": "莫诺利斯教团"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001003007,
+            "name": {
+              "ko-KR": "검 속의 아이",
+              "en-US": "The Child in the Sword",
+              "ja-JP": "剣の中の子ども",
+              "zh-TW": "劍中之子",
+              "zh-CN": "剑中之子"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_DRONE_SPARROW_BLACK_MAINSTORY_03",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_DRONE_WOODPECKER_BLACK_MAINSTORY_03",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_DRONE_SPARROW_BLACK_MAINSTORY_03",
+                  "type": "NUAT_CHAOS",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_VOYAGER_STRANIS_BOSS_MAINSTORY_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": 1004001,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "비석의 이름",
+          "en-US": "The Name on the Gravestone",
+          "ja-JP": "墓石の名前",
+          "zh-TW": "碑石之名",
+          "zh-CN": "碑石之名"
+        },
+        "battles": [
+          {
+            "id": 1001004001,
+            "name": {
+              "ko-KR": "생의 감각",
+              "en-US": "Sense of Life",
+              "ja-JP": "生の感覚",
+              "zh-TW": "生命的感知",
+              "zh-CN": "生命的感知"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001004002,
+            "name": {
+              "ko-KR": "첫 평가전",
+              "en-US": "First Trial",
+              "ja-JP": "初めての試験",
+              "zh-TW": "首場評鑑戰",
+              "zh-CN": "首场评鉴战"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001004003,
+            "name": {
+              "ko-KR": "초보 조력자를 위한 기초 매뉴얼",
+              "en-US": "Basic Manual for Beginner Assistants",
+              "ja-JP": "新人助っ人のための基礎マニュアル",
+              "zh-TW": "新手幫手的基礎手冊",
+              "zh-CN": "新手帮手的基础手册"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001004004,
+            "name": {
+              "ko-KR": "포위당한 열차",
+              "en-US": "Train Under Siege",
+              "ja-JP": "包囲された列車",
+              "zh-TW": "被包圍的火車",
+              "zh-CN": "被包围的火车"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_MUGGING_CROWBAR_BLACK_MAINSTORY_04",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MUGGING_TORCH_BLACK_MAINSTORY_04",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_MUGGING_CROWBAR_BLACK_MAINSTORY_04",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001004005,
+            "name": {
+              "ko-KR": "아가논의 대유적",
+              "en-US": "Ancient Ruins of Aganon",
+              "ja-JP": "アガノンの大遺跡",
+              "zh-TW": "阿卡農的大遺跡",
+              "zh-CN": "阿卡农的大遗迹"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_CONSTRUCT_WRENCH_BOSS_MAINSTORY_04",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001004006,
+            "name": {
+              "ko-KR": "죽지 못하는 자들",
+              "en-US": "The Undying",
+              "ja-JP": "死を許されぬ者たち",
+              "zh-TW": "不死的存在們",
+              "zh-CN": "不死的存在们"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_PERSES_SWORD_GREEN_BOSS_MAINSTORY_04",
+                  "type": "NUAT_CHAOS",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001004007,
+            "name": {
+              "ko-KR": "도망자의 흔적",
+              "en-US": "Traces of the Fugitive",
+              "ja-JP": "逃亡者の痕跡",
+              "zh-TW": "逃亡者的痕跡",
+              "zh-CN": "逃亡者的痕迹"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001004008,
+            "name": {
+              "ko-KR": "의무의 주인",
+              "en-US": "The Keeper of Duty",
+              "ja-JP": "義務を負う者",
+              "zh-TW": "義務的主人",
+              "zh-CN": "义务的主人"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN2_MAINSTORY_04",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MAID_LANTERN_BOSS_MAINSTORY_04",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN2_MAINSTORY_04",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001004009,
+            "name": {
+              "ko-KR": "이 세계의 진실",
+              "en-US": "The Truth of This World",
+              "ja-JP": "この世の真実",
+              "zh-TW": "這個世界的真相",
+              "zh-CN": "这个世界的真相"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001004010,
+            "name": {
+              "ko-KR": "번지 점프",
+              "en-US": "Bungee Jump",
+              "ja-JP": "バンジージャンプ",
+              "zh-TW": "高空彈跳",
+              "zh-CN": "蹦极"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001004011,
+            "name": {
+              "ko-KR": "안대를 한 소녀",
+              "en-US": "Girl with Eyepatch",
+              "ja-JP": "眼帯の少女",
+              "zh-TW": "戴眼罩的少女",
+              "zh-CN": "戴眼罩的少女"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MOGULUS_CROWN_BLACK_BOSS_MAINSTORY_04",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001004012,
+            "name": {
+              "ko-KR": "첫 번째 비석",
+              "en-US": "The First Gravestone",
+              "ja-JP": "最初の墓石",
+              "zh-TW": "第一座碑石",
+              "zh-CN": "第一座碑石"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          }
+        ]
+      },
+      {
+        "id": 1005001,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "날개가 머무는 거리",
+          "en-US": "Lingering Wings on the Street",
+          "ja-JP": "翼のとどまる街",
+          "zh-TW": "羽翼停駐之街",
+          "zh-CN": "羽翼停驻之街"
+        },
+        "battles": [
+          {
+            "id": 1001005001,
+            "name": {
+              "ko-KR": "극장 예절",
+              "en-US": "Theater Etiquette",
+              "ja-JP": "劇場マナー",
+              "zh-TW": "劇場禮儀",
+              "zh-CN": "剧场礼仪"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001005002,
+            "name": {
+              "ko-KR": "망각의 방문자",
+              "en-US": "The Visitor from Oblivion",
+              "ja-JP": "忘れじの来訪者",
+              "zh-TW": "遺忘的訪客",
+              "zh-CN": "遗忘的访客"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001005003,
+            "name": {
+              "ko-KR": "모나스티르 기사단",
+              "en-US": "The Monastir Knights",
+              "ja-JP": "モナスティル騎士団",
+              "zh-TW": "莫納斯提爾騎士團",
+              "zh-CN": "莫纳斯提尔骑士团"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001005004,
+            "name": {
+              "ko-KR": "검은 날개",
+              "en-US": "Black Wings",
+              "ja-JP": "黒い翼",
+              "zh-TW": "黑色翅膀",
+              "zh-CN": "黑色翅膀"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_05",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_WIZARD_MARBLE_BLACK_MAINSTORY_05",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_05",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001005005,
+            "name": {
+              "ko-KR": "영업 중지",
+              "en-US": "Temporarily Closed",
+              "ja-JP": "営業中止",
+              "zh-TW": "暫停營業",
+              "zh-CN": "暂停营业"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001005006,
+            "name": {
+              "ko-KR": "등산, 좋아하세요?",
+              "en-US": "Do You Like Hiking?",
+              "ja-JP": "登山は、お好きですか？",
+              "zh-TW": "喜歡爬山嗎？",
+              "zh-CN": "喜欢爬山吗？"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_MONUMENT_OBELISK_BLACK_MAINSTORY_05",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MONUMENT_TOTEM_BLACK_BOSS_MAINSTORY_05",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_MONUMENT_OBELISK_BLACK_MAINSTORY_05",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001005007,
+            "name": {
+              "ko-KR": "전략적 제휴",
+              "en-US": "Strategic Alliance",
+              "ja-JP": "戦略的提携",
+              "zh-TW": "策略合作",
+              "zh-CN": "策略合作"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_TYRIA_BOSS_MAINSTORY_05",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001005008,
+            "name": {
+              "ko-KR": "늘 먹던 걸로 주세요",
+              "en-US": "I'll Have the Usual",
+              "ja-JP": "いつもので",
+              "zh-TW": "請給我跟平常一樣的",
+              "zh-CN": "请给我跟平常一样的"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001005009,
+            "name": {
+              "ko-KR": "결전 전야",
+              "en-US": "On the Eve of the Final Battle",
+              "ja-JP": "決戦前夜",
+              "zh-TW": "決戰前夕",
+              "zh-CN": "决战前夕"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001005010,
+            "name": {
+              "ko-KR": "집행자 섬멸 합동 작전",
+              "en-US": "Joint Operation: Executor Elimination",
+              "ja-JP": "執行者殲滅・合同作戦",
+              "zh-TW": "執行者殲滅聯合作戰",
+              "zh-CN": "执行者歼灭联合作战"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_05",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001005011,
+            "name": {
+              "ko-KR": "시가지에서",
+              "en-US": "In the City Streets",
+              "ja-JP": "街にて",
+              "zh-TW": "在市區",
+              "zh-CN": "在市区"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001005012,
+            "name": {
+              "ko-KR": "걸어온 길은 빛이 되어",
+              "en-US": "The Path We Walk Becomes Light",
+              "ja-JP": "歩みし道は光となり",
+              "zh-TW": "走過的路化作光芒",
+              "zh-CN": "走过的路化作光芒"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_05",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001005013,
+            "name": {
+              "ko-KR": "날개가 머무는 거리",
+              "en-US": "Lingering Wings on the Street",
+              "ja-JP": "翼のとどまる街",
+              "zh-TW": "羽翼停駐之街",
+              "zh-CN": "羽翼停驻之街"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          }
+        ]
+      },
+      {
+        "id": 1006001,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "부러지지 않은 검들의 광상곡",
+          "en-US": "Rhapsody of Unbroken Blades",
+          "ja-JP": "折れざる剣の狂想曲",
+          "zh-TW": "不屈之劍的狂想曲",
+          "zh-CN": "不屈之剑的狂想曲"
+        },
+        "battles": [
+          {
+            "id": 1001006001,
+            "name": {
+              "ko-KR": "출정",
+              "en-US": "Moving Out",
+              "ja-JP": "出征",
+              "zh-TW": "出征",
+              "zh-CN": "出征"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001006002,
+            "name": {
+              "ko-KR": "공허평가전",
+              "en-US": "Void Trial",
+              "ja-JP": "空虚試験",
+              "zh-TW": "虛空評鑑戰",
+              "zh-CN": "虚空评鉴战"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001006003,
+            "name": {
+              "ko-KR": "서부 탈환대",
+              "en-US": "Western Liberators",
+              "ja-JP": "西部奪還隊",
+              "zh-TW": "西部收復部隊",
+              "zh-CN": "西部收复部队"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 100,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_SPREADER_BONE_BLACK_MAINSTORY_06",
+                  "type": "NUAT_ORDER",
+                  "all_skill_available": true,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -3000
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_SPREADER_ELITEBONE_BLACK_ELITE_MAINSTORY_06",
+                  "type": "NUAT_CHAOS",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -3000
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_SPREADER_BONE_BLACK_MAINSTORY_06",
+                  "type": "NUAT_ORDER",
+                  "all_skill_available": true,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -3000
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001006004,
+            "name": {
+              "ko-KR": "손님 대접",
+              "en-US": "Guest of Honor",
+              "ja-JP": "おもてなし",
+              "zh-TW": "待客",
+              "zh-CN": "待客"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001006005,
+            "name": {
+              "ko-KR": "익숙한 감각",
+              "en-US": "A Familiar Feeling",
+              "ja-JP": "馴染んだ感覚",
+              "zh-TW": "熟悉的感覺",
+              "zh-CN": "熟悉的感觉"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 100,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_06",
+                  "type": "NUAT_ORDER",
+                  "all_skill_available": true,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -3000
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_TANKER_IRON_BLACK_ELITE_MAINSTORY_06",
+                  "type": "NUAT_CHAOS",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -3000
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_06",
+                  "type": "NUAT_ORDER",
+                  "all_skill_available": true,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -3000
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001006006,
+            "name": {
+              "ko-KR": "경력 있는 신입처럼",
+              "en-US": "Like a Seasoned Rookie",
+              "ja-JP": "経歴のある新入りのごとく",
+              "zh-TW": "有經驗的新人",
+              "zh-CN": "有经验的新人"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001006007,
+            "name": {
+              "ko-KR": "꿈의 잔향",
+              "en-US": "Echoes of a Dream",
+              "ja-JP": "夢の残響",
+              "zh-TW": "夢之殘渣",
+              "zh-CN": "梦之残渣"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001006008,
+            "name": {
+              "ko-KR": "가지 않은 길",
+              "en-US": "The Road Not Taken",
+              "ja-JP": "選ばなかった道",
+              "zh-TW": "未竟之路",
+              "zh-CN": "未竟之路"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001006009,
+            "name": {
+              "ko-KR": "그 안에 품고 있는 것",
+              "en-US": "What Lies Within",
+              "ja-JP": "その中に秘めたもの",
+              "zh-TW": "藏於其中之物",
+              "zh-CN": "藏于其中之物"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001006010,
+            "name": {
+              "ko-KR": "궁여지책",
+              "en-US": "Last Resort",
+              "ja-JP": "窮余の策",
+              "zh-TW": "權宜之計",
+              "zh-CN": "权宜之计"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 100,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_CONSIDER_WORM_BLACK_MAINSTORY_06",
+                  "type": "NUAT_ORDER",
+                  "all_skill_available": true,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -3000
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_CONSIDER_ELITEWORM_BLACK_ELITE_MAINSTORY_06",
+                  "type": "NUAT_CHAOS",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -3000
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_CONSIDER_WORM_BLACK_MAINSTORY_06",
+                  "type": "NUAT_ORDER",
+                  "all_skill_available": true,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -3000
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001006011,
+            "name": {
+              "ko-KR": "베네라",
+              "en-US": "Venera",
+              "ja-JP": "べネラ",
+              "zh-TW": "貝涅拉",
+              "zh-CN": "贝涅拉"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001006012,
+            "name": {
+              "ko-KR": "선택",
+              "en-US": "The Choice",
+              "ja-JP": "選択",
+              "zh-TW": "選擇",
+              "zh-CN": "选择"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001006013,
+            "name": {
+              "ko-KR": "부러지지 않은 검들의 광상곡",
+              "en-US": "Rhapsody of Unbroken Blades",
+              "ja-JP": "折れざる剣の狂想曲",
+              "zh-TW": "不屈之劍的狂想曲",
+              "zh-CN": "不屈之剑的狂想曲"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 100,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_MAINSTORY_06",
+                  "type": "NUAT_ORDER",
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -6000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -2000
+                    },
+                    {
+                      "is_percent": false,
+                      "value": -1
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_MAINSTORY_06",
+                  "type": "NUAT_SUN",
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -6000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -2000
+                    },
+                    {
+                      "is_percent": false,
+                      "value": -1
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_OLBERS_JOUST_BLACK_BOSS_MAINSTORY_06",
+                  "type": "NUAT_MOON",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "spd",
+                      "is_percent": false,
+                      "value": 35
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_MAINSTORY_06",
+                  "type": "NUAT_STAR",
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -6000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -2000
+                    },
+                    {
+                      "is_percent": false,
+                      "value": -1
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_MAINSTORY_06",
+                  "type": "NUAT_CHAOS",
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -6000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -2000
+                    },
+                    {
+                      "is_percent": false,
+                      "value": -1
                     }
                   ]
                 }

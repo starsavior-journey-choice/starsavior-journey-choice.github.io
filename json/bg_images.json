@@ -5760,6 +5760,96 @@
     }
   },
   {
+    "download": "ILLUST_BG_JOURNEY_STRANISEARL_ROSEBLADE_01.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_STRANISEARL_ROSEBLADE_01.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "아모라(스트라니스 백작가)",
+          "en-US": "Amora(House Stranis)",
+          "ja-JP": "アモラ(ストラニス伯爵家)",
+          "zh-TW": "阿莫拉(斯特拉尼斯伯爵家)",
+          "zh-CN": "阿莫拉(斯特拉尼斯伯爵家)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_STRANISEARL_ROSEBLADE_02.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_STRANISEARL_ROSEBLADE_02.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "아모라(스트라니스 백작가)",
+          "en-US": "Amora(House Stranis)",
+          "ja-JP": "アモラ(ストラニス伯爵家)",
+          "zh-TW": "阿莫拉(斯特拉尼斯伯爵家)",
+          "zh-CN": "阿莫拉(斯特拉尼斯伯爵家)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_STRANISEARL_ROSEBLADE_03.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_STRANISEARL_ROSEBLADE_03.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "아모라(스트라니스 백작가)",
+          "en-US": "Amora(House Stranis)",
+          "ja-JP": "アモラ(ストラニス伯爵家)",
+          "zh-TW": "阿莫拉(斯特拉尼斯伯爵家)",
+          "zh-CN": "阿莫拉(斯特拉尼斯伯爵家)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_JOURNEY_SUMMER_ORACLE_01.png",
     "image": "images/illust/ILLUST_BG_JOURNEY_SUMMER_ORACLE_01.webp",
     "tags": [
@@ -9420,6 +9510,26 @@
     }
   },
   {
+    "download": "ILLUST_BG_WEST_BLOODSTREET_DEEP_OFF.png",
+    "image": "images/illust/ILLUST_BG_WEST_BLOODSTREET_DEEP_OFF.webp",
+    "tags": [
+      {
+        "type": "ETC",
+        "name": {
+          "ko-KR": "기타",
+          "en-US": "ETC",
+          "ja-JP": "その他",
+          "zh-TW": "其他",
+          "zh-CN": "其他"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_WEST_FOREST.png",
     "image": "images/illust/ILLUST_BG_WEST_FOREST.webp",
     "tags": [
@@ -12062,6 +12172,36 @@
   {
     "download": "ILLUST_LOADING_SS_EVENT_EPISODE_6_01.png",
     "image": "images/illust/ILLUST_LOADING_SS_EVENT_EPISODE_6_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 948
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_SS_EVENT_EPISODE_7_01.png",
+    "image": "images/illust/ILLUST_LOADING_SS_EVENT_EPISODE_7_01.webp",
     "tags": [
       {
         "type": "LOADING",

@@ -6488,6 +6488,74 @@
     ]
   },
   {
+    "id": 34005,
+    "str_id": "POTEN_PASSIVE_34005",
+    "name": {
+      "ko-KR": "맑게 빚은 향기",
+      "en-US": "Distilled Fragrance",
+      "ja-JP": "清らに醸す香り",
+      "zh-TW": "清釀之香",
+      "zh-CN": "清酿之香"
+    },
+    "type": "특수 잠재력",
+    "unitId": 0,
+    "class": "어쌔신",
+    "desc": {
+      "ko-KR": "단일 공격으로 타격 시 피해량이 10% 증가하고 자신이 약화 효과 상태가 아니라면 피해량이 추가로 15% 증가합니다.",
+      "en-US": "Increases damage dealt by 10% when attacking with a single-target attack. If self has no debuffs, increases damage dealt by an additional 15%.",
+      "ja-JP": "単体攻撃で攻撃時、ダメージが10％上がる。自身が弱体化状態でない場合、ダメージがさらに15％上がる。",
+      "zh-TW": "以單一攻擊攻擊時，傷害量增加10%，若自身不為弱化效果狀態，則傷害量額外增加15%。",
+      "zh-CN": "以单一攻击攻击时，伤害量增加10%，若自身不为弱化效果状态，则伤害量额外增加15%。"
+    },
+    "img": "images/potentials/POTEN_ATTACK_BUFF.webp",
+    "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+    "levels": [
+      {
+        "level": 1,
+        "desc": {
+          "ko-KR": "단일 공격으로 타격 시 피해량이 10% 증가하고 자신이 약화 효과 상태가 아니라면 피해량이 추가로 15% 증가합니다.",
+          "en-US": "Increases damage dealt by 10% when attacking with a single-target attack. If self has no debuffs, increases damage dealt by an additional 15%.",
+          "ja-JP": "単体攻撃で攻撃時、ダメージが10％上がる。自身が弱体化状態でない場合、ダメージがさらに15％上がる。",
+          "zh-TW": "以單一攻擊攻擊時，傷害量增加10%，若自身不為弱化效果狀態，則傷害量額外增加15%。",
+          "zh-CN": "以单一攻击攻击时，伤害量增加10%，若自身不为弱化效果状态，则伤害量额外增加15%。"
+        },
+        "req_pp": 200,
+        "bp_check": true,
+        "stats": [],
+        "se_list": [
+          {
+            "id": 3400501,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+            "buff_value": 1000,
+            "duration": 0,
+            "cooltime": 0,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null,
+            "addDamageStatType": null,
+            "addDamageRate": null
+          },
+          {
+            "id": 3400502,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+            "buff_value": 1500,
+            "duration": 0,
+            "cooltime": 0,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null,
+            "addDamageStatType": null,
+            "addDamageRate": null
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": 35001,
     "str_id": "POTEN_PASSIVE_35001",
     "name": {
