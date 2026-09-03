@@ -50,6 +50,11 @@
   --unique:    #8a5fbf;
   --rare:      #3f6fb5;
 
+  /* 아이콘 테두리. 사이트는 흰 반투명(rgba(255,255,255,0.65))을 쓰는데 그건
+     어두운 배경 기준이다. 라이트 모드의 연한 초록/빨강 보상 상자 위에서는
+     흰 테두리가 보이지 않아, 밝은 쪽은 어두운 선으로 뒤집는다. */
+  --icon-border: rgba(0, 0, 0, 0.28);
+
   --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
@@ -69,7 +74,8 @@
     --header-bg:      rgba(15, 23, 42, 0.95);
     --text-main:      #f0f9ff;
 
-    --banner-bg:      #2a2a2a;
+    --icon-border:    rgba(255, 255, 255, 0.65);
+  --banner-bg:      #2a2a2a;
     --banner-active:  #4a90e2;
     --primary-color:  #7e86f8;
 
@@ -118,6 +124,7 @@
   --header-bg:      rgba(15, 23, 42, 0.95);
   --text-main:      #f0f9ff;
 
+  --icon-border:    rgba(255, 255, 255, 0.65);
   --banner-bg:      #2a2a2a;
   --banner-active:  #4a90e2;
   --primary-color:  #7e86f8;
@@ -453,8 +460,9 @@ input[type="search"]::placeholder { color: var(--text-sub); }
   border-radius: 3px;
   overflow: hidden;
   /* 사이트 규칙 그대로 —
-     .desc-row img:first-child { border: 1px solid rgba(255,255,255,0.65) } */
-  border: 1px solid rgba(255, 255, 255, 0.65);
+     .desc-row img:first-child { border: 1px solid rgba(255,255,255,0.65) }
+     라이트 모드에서는 안 보여서 토큰으로 뺐다. */
+  border: 1px solid var(--icon-border);
   /* 배경(이미지 또는 색)은 인라인 style 로 온다 — journey_choice.json 의
      frame_bg / frame 이다. url() 을 커스텀 프로퍼티에 담으면 이 파일 기준으로
      해석되어 /assets/images/... 를 찾으므로 여기서는 받지 않는다. */
@@ -508,14 +516,28 @@ input[type="search"]::placeholder { color: var(--text-sub); }
   display: flex; align-items: center; flex-wrap: wrap; gap: 3px;
   font-size: 0.85rem;
 }
-/* 사이트는 보상 줄의 첫 이미지에 테두리를 준다. 프레임이 없는 아이템 아이콘도 같게. */
-.reward-row > .icon:first-child,
-.option > .item-link .icon,
+/* 사이트는 보상 줄의 첫 이미지에 테두리를 준다. 프레임이 없는 아이콘도 같게.
+   버프·유물·부적 아이콘은 <button class="item-link"> **안에** 들어 있어서
+   `.reward-row > .icon` 의 직계 자식 조건에 걸려 못 잡았다. 그래서 잠재력
+   (프레임 있음)과 선택지 옵션만 테두리가 보이고 나머지는 맨 이미지였다.
+   프레임이 있는 것은 .icon-frame 이 한 겹 더 감싸므로 여기 안 걸린다 —
+   테두리가 두 번 그려지지 않는다. */
+.reward-row > .icon,
+.reward-row > .item-link > .icon,
+.option > .item-link > .icon,
+.variant-head > .item-link > .icon,
 .badge.cond .icon {
   box-sizing: border-box;
   width: 1.25em; height: 1.25em;
   border-radius: 3px;
-  border: 1px solid rgba(255, 255, 255, 0.65);
+  border: 1px solid var(--icon-border);
+}
+/* 상세 패널의 큰 아이콘. 크기는 .icon-lg(44px)를 유지해야 하므로
+   width/height 를 건드리지 않고 테두리만 준다. */
+.detail-head > .icon {
+  box-sizing: border-box;
+  border-radius: 6px;
+  border: 1px solid var(--icon-border);
 }
 
 .or { color: var(--text-sub); }
@@ -596,9 +618,24 @@ input[type="search"]::placeholder { color: var(--text-sub); }
   font-size: 0.8rem;
   display: flex; flex-direction: column; gap: 6px;
 }
-.detail-head { display: flex; align-items: flex-start; gap: 8px; }
+/* 좁은 화면에서 상세가 보상 상자 밖으로 삐져나오던 것 —
+   flex 자식은 기본 min-width:auto 라 내용보다 작아지지 못한다. 상세를 감싼
+   .reward-block 이 `flex: 1 1 140px` 로 줄어들려 해도 안쪽 이름/설명이
+   버티면서 밖으로 밀어냈다. 줄어들 수 있게 풀고 긴 단어는 끊는다. */
+.detail { min-width: 0; overflow-wrap: anywhere; }
+.detail-head { display: flex; align-items: flex-start; gap: 8px; min-width: 0; }
+.detail-head > div { min-width: 0; }
+.reward-group { min-width: 0; }
+.detail-name, .detail-desc { overflow-wrap: anywhere; }
 .detail-name { font-weight: 700; font-size: 0.9rem; }
-.detail-meta { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 3px; }
+/* 상세의 배지는 줄바꿈을 허용한다.
+   .badge 는 기본이 white-space: nowrap 이다 — "3월 초순", "이지" 처럼 짧은
+   것에는 맞지만, 여기 오는 "이로운 여정 상태 획득" 은 12자라 줄일 수도 없고
+   접을 수도 없어서 상자를 밀어냈다. 성공/실패가 둘 다 있을 때만 터진 이유는
+   그때 .reward-block 이 `flex: 1 1 140px` 로 반폭이 되기 때문이다.
+   문구에 공백이 있으니 normal 로 두면 단어 경계에서 자연히 접힌다. */
+.detail-meta { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 3px; min-width: 0; }
+.detail-meta > .badge { white-space: normal; min-width: 0; }
 .badge.rarity[data-r="IG_LEGENDARY"] { color: var(--legendary); border-color: var(--legendary); }
 .badge.rarity[data-r="IG_UNIQUE"]    { color: var(--unique);    border-color: var(--unique); }
 .badge.rarity[data-r="IG_RARE"]      { color: var(--rare);      border-color: var(--rare); }
