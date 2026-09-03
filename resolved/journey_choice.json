@@ -4895,7 +4895,7 @@
         "value": 200,
         "turn": 2,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp"
       },
       "101": {
         "id": 101,
@@ -4918,7 +4918,7 @@
         "value": 2000,
         "turn": 1,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_RECRUIT_DISCOUNT.webp"
       },
       "102": {
         "id": 102,
@@ -4941,7 +4941,7 @@
         "value": 3000,
         "turn": 1,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_RECRUIT_DISCOUNT.webp"
       },
       "110": {
         "id": 110,
@@ -4964,7 +4964,7 @@
         "value": 500,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp"
       },
       "111": {
         "id": 111,
@@ -4987,7 +4987,7 @@
         "value": 1000,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp"
       },
       "112": {
         "id": 112,
@@ -5010,7 +5010,7 @@
         "value": 1000,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_UP.webp"
       },
       "113": {
         "id": 113,
@@ -5033,7 +5033,7 @@
         "value": 1000,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ENDURANCE_TRAINING_UP.webp"
       },
       "114": {
         "id": 114,
@@ -5056,7 +5056,7 @@
         "value": 1000,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_FOCUS_TRAINING_UP.webp"
       },
       "115": {
         "id": 115,
@@ -5079,7 +5079,7 @@
         "value": 1000,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_PROTECT_TRAINING_UP.webp"
       },
       "120": {
         "id": 120,
@@ -5102,7 +5102,7 @@
         "value": 2000,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp"
       },
       "121": {
         "id": 121,
@@ -5125,7 +5125,7 @@
         "value": 1000,
         "turn": 4,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_HOLD.webp"
       },
       "122": {
         "id": 122,
@@ -5148,7 +5148,7 @@
         "value": 1000,
         "turn": 4,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_HOLD.webp"
       },
       "130": {
         "id": 130,
@@ -5171,7 +5171,7 @@
         "value": 1000,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp"
       },
       "140": {
         "id": 140,
@@ -5194,7 +5194,7 @@
         "value": 2000,
         "turn": 5,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_DOWN.webp"
       },
       "141": {
         "id": 141,
@@ -5217,7 +5217,7 @@
         "value": 1000,
         "turn": 5,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp"
       },
       "142": {
         "id": 142,
@@ -5240,7 +5240,7 @@
         "value": 1000,
         "turn": 5,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_DOWN.webp"
       },
       "150": {
         "id": 150,
@@ -5263,7 +5263,7 @@
         "value": 1000,
         "turn": 5,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp"
       },
       "151": {
         "id": 151,
@@ -5286,7 +5286,7 @@
         "value": 500,
         "turn": 5,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_DOWN.webp"
       },
       "160": {
         "id": 160,
@@ -5309,7 +5309,7 @@
         "value": 1000,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp"
       },
       "161": {
         "id": 161,
@@ -5332,7 +5332,7 @@
         "value": 1000,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_UP.webp"
       },
       "170": {
         "id": 170,
@@ -5355,7 +5355,7 @@
         "value": 1000,
         "turn": 3,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_DOWN.webp"
       },
       "171": {
         "id": 171,
@@ -5378,7 +5378,7 @@
         "value": 1000,
         "turn": 3,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp"
       },
       "180": {
         "id": 180,
@@ -5401,7 +5401,7 @@
         "value": 3000,
         "turn": 5,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp"
       },
       "190": {
         "id": 190,
@@ -5424,7 +5424,7 @@
         "value": 1000,
         "turn": 8,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRADE_DISCOUNT.webp"
       },
       "201": {
         "id": 201,
@@ -5447,7 +5447,7 @@
         "value": 0,
         "turn": 5,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_CONDITION_UP_HOLD.webp"
       },
       "211": {
         "id": 211,
@@ -5470,7 +5470,7 @@
         "value": 1000,
         "turn": 3,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp"
       },
       "221": {
         "id": 221,
@@ -5493,7 +5493,7 @@
         "value": 1000,
         "turn": 3,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp"
       },
       "302": {
         "id": 302,
@@ -5516,7 +5516,7 @@
         "value": 1000,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_FOCUS_TRAINING_UP.webp"
       },
       "311": {
         "id": 311,
@@ -5539,7 +5539,7 @@
         "value": 1000,
         "turn": 5,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_UP.webp"
       },
       "321": {
         "id": 321,
@@ -5562,7 +5562,7 @@
         "value": 2000,
         "turn": 3,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp"
       },
       "331": {
         "id": 331,
@@ -5585,7 +5585,7 @@
         "value": 1000,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp"
       },
       "341": {
         "id": 341,
@@ -5608,7 +5608,7 @@
         "value": 3000,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp"
       },
       "351": {
         "id": 351,
@@ -5631,7 +5631,7 @@
         "value": 3000,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp"
       },
       "361": {
         "id": 361,
@@ -5654,7 +5654,7 @@
         "value": 3000,
         "turn": 3,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp"
       },
       "10101": {
         "id": 10101,
@@ -5677,7 +5677,7 @@
         "value": 300,
         "turn": 5,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp"
       },
       "10301": {
         "id": 10301,
@@ -5700,7 +5700,7 @@
         "value": 2,
         "turn": 0,
         "isBuff": true,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp"
       },
       "215001": {
         "id": 215001,
@@ -5723,7 +5723,7 @@
         "value": 2000,
         "turn": 5,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp"
       },
       "216002": {
         "id": 216002,
@@ -5746,7 +5746,7 @@
         "value": 2000,
         "turn": 5,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_DOWN.webp"
       },
       "217003": {
         "id": 217003,
@@ -5769,7 +5769,7 @@
         "value": 2000,
         "turn": 5,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ENDURANCE_TRAINING_DOWN.webp"
       },
       "400011": {
         "id": 400011,
@@ -5792,7 +5792,7 @@
         "value": 1000,
         "turn": 1,
         "isBuff": false,
-        "img": null
+        "img": "images/journey_buffs/ICON_JOURNEY_BUFF_FOCUS_TRAINING_DOWN.webp"
       }
     },
     "RT_SE_POTEN": {
@@ -14209,7 +14209,7 @@
     "RT_STAT_POTEN": {
       "10002": {
         "id": 10002,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
         "str_id": "POTEN_STAT_POWER_EASY_2",
         "name": {
           "ko-KR": "힘 상승 Ⅱ",
@@ -14233,7 +14233,7 @@
       },
       "10003": {
         "id": 10003,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
         "str_id": "POTEN_STAT_POWER_EASY_3",
         "name": {
           "ko-KR": "힘 상승 Ⅲ",
@@ -14257,7 +14257,7 @@
       },
       "10005": {
         "id": 10005,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
         "str_id": "POTEN_STAT_HEALTH_EASY_2",
         "name": {
           "ko-KR": "체력 상승 Ⅱ",
@@ -14281,7 +14281,7 @@
       },
       "10006": {
         "id": 10006,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
         "str_id": "POTEN_STAT_HEALTH_EASY_3",
         "name": {
           "ko-KR": "체력 상승 Ⅲ",
@@ -14305,7 +14305,7 @@
       },
       "10008": {
         "id": 10008,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
         "str_id": "POTEN_STAT_ENDURANCE_EASY_2",
         "name": {
           "ko-KR": "인내 상승 Ⅱ",
@@ -14329,7 +14329,7 @@
       },
       "10009": {
         "id": 10009,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
         "str_id": "POTEN_STAT_ENDURANCE_EASY_3",
         "name": {
           "ko-KR": "인내 상승 Ⅲ",
@@ -14353,7 +14353,7 @@
       },
       "10011": {
         "id": 10011,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
         "str_id": "POTEN_STAT_FOCUS_EASY_2",
         "name": {
           "ko-KR": "집중 상승 Ⅱ",
@@ -14377,7 +14377,7 @@
       },
       "10012": {
         "id": 10012,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
         "str_id": "POTEN_STAT_FOCUS_EASY_3",
         "name": {
           "ko-KR": "집중 상승 Ⅲ",
@@ -14401,7 +14401,7 @@
       },
       "10014": {
         "id": 10014,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
         "str_id": "POTEN_STAT_PROTECT_EASY_2",
         "name": {
           "ko-KR": "보호 상승 Ⅱ",
@@ -14425,7 +14425,7 @@
       },
       "10015": {
         "id": 10015,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
         "str_id": "POTEN_STAT_PROTECT_EASY_3",
         "name": {
           "ko-KR": "보호 상승 Ⅲ",
@@ -14449,7 +14449,7 @@
       },
       "10016": {
         "id": 10016,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
         "str_id": "POTEN_STAT_POWER_NORMAL_1",
         "name": {
           "ko-KR": "힘 증폭Ⅰ",
@@ -14473,7 +14473,7 @@
       },
       "10017": {
         "id": 10017,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
         "str_id": "POTEN_STAT_POWER_NORMAL_2",
         "name": {
           "ko-KR": "힘 증폭 Ⅱ",
@@ -14497,7 +14497,7 @@
       },
       "10018": {
         "id": 10018,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
         "str_id": "POTEN_STAT_POWER_NORMAL_3",
         "name": {
           "ko-KR": "힘 증폭 Ⅲ",
@@ -14521,7 +14521,7 @@
       },
       "10019": {
         "id": 10019,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
         "str_id": "POTEN_STAT_HEALTH_NORMAL_1",
         "name": {
           "ko-KR": "체력 증폭Ⅰ",
@@ -14545,7 +14545,7 @@
       },
       "10020": {
         "id": 10020,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
         "str_id": "POTEN_STAT_HEALTH_NORMAL_2",
         "name": {
           "ko-KR": "체력 증폭 Ⅱ",
@@ -14569,7 +14569,7 @@
       },
       "10021": {
         "id": 10021,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
         "str_id": "POTEN_STAT_HEALTH_NORMAL_3",
         "name": {
           "ko-KR": "체력 증폭 Ⅲ",
@@ -14593,7 +14593,7 @@
       },
       "10022": {
         "id": 10022,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
         "str_id": "POTEN_STAT_ENDURANCE_NORMAL_1",
         "name": {
           "ko-KR": "인내 증폭Ⅰ",
@@ -14617,7 +14617,7 @@
       },
       "10023": {
         "id": 10023,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
         "str_id": "POTEN_STAT_ENDURANCE_NORMAL_2",
         "name": {
           "ko-KR": "인내 증폭 Ⅱ",
@@ -14641,7 +14641,7 @@
       },
       "10024": {
         "id": 10024,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
         "str_id": "POTEN_STAT_ENDURANCE_NORMAL_3",
         "name": {
           "ko-KR": "인내 증폭 Ⅲ",
@@ -14665,7 +14665,7 @@
       },
       "10025": {
         "id": 10025,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
         "str_id": "POTEN_STAT_FOCUS_NORMAL_1",
         "name": {
           "ko-KR": "집중 증폭Ⅰ",
@@ -14689,7 +14689,7 @@
       },
       "10026": {
         "id": 10026,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
         "str_id": "POTEN_STAT_FOCUS_NORMAL_2",
         "name": {
           "ko-KR": "집중 증폭 Ⅱ",
@@ -14713,7 +14713,7 @@
       },
       "10027": {
         "id": 10027,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
         "str_id": "POTEN_STAT_FOCUS_NORMAL_3",
         "name": {
           "ko-KR": "집중 증폭 Ⅲ",
@@ -14737,7 +14737,7 @@
       },
       "10028": {
         "id": 10028,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
         "str_id": "POTEN_STAT_PROTECT_NORMAL_1",
         "name": {
           "ko-KR": "보호 증폭Ⅰ",
@@ -14761,7 +14761,7 @@
       },
       "10029": {
         "id": 10029,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
         "str_id": "POTEN_STAT_PROTECT_NORMAL_2",
         "name": {
           "ko-KR": "보호 증폭 Ⅱ",
@@ -14785,7 +14785,7 @@
       },
       "10030": {
         "id": 10030,
-        "img": null,
+        "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
         "str_id": "POTEN_STAT_PROTECT_NORMAL_3",
         "name": {
           "ko-KR": "보호 증폭 Ⅲ",
@@ -14870,9 +14870,11 @@
                         "zh-TW": "一日打工生",
                         "zh-CN": "一日打工生"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_RECRUIT_DISCOUNT.webp",
                       "turn": 1,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_RECRUIT_DISCOUNT.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 일일 아르바이트생 1턴",
                       "en-US": "Gain a beneficial Journey status · Daily Part-Timer 1 Turn(s)",
@@ -14914,9 +14916,11 @@
                         "zh-TW": "一日打工生",
                         "zh-CN": "一日打工生"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_RECRUIT_DISCOUNT.webp",
                       "turn": 1,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_RECRUIT_DISCOUNT.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 일일 아르바이트생 1턴",
                       "en-US": "Gain a beneficial Journey status · Daily Part-Timer 1 Turn(s)",
@@ -14971,9 +14975,11 @@
                         "zh-TW": "一日打工生",
                         "zh-CN": "一日打工生"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_RECRUIT_DISCOUNT.webp",
                       "turn": 1,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_RECRUIT_DISCOUNT.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 일일 아르바이트생 1턴",
                       "en-US": "Gain a beneficial Journey status · Daily Part-Timer 1 Turn(s)",
@@ -15214,9 +15220,11 @@
                         "zh-TW": "潮流追隨者",
                         "zh-CN": "潮流追随者"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRADE_DISCOUNT.webp",
                       "turn": 8,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_TRADE_DISCOUNT.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 트렌드 팔로워 8턴",
                       "en-US": "Gain a beneficial Journey status · Trend Chaser 8 Turn(s)",
@@ -15337,9 +15345,11 @@
                         "zh-TW": "與莉賽特的回憶",
                         "zh-CN": "与莉赛特的回忆"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
                       "turn": 5,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 리세트와의 추억 5턴",
                       "en-US": "Gain a beneficial Journey status · Memories with Lisette 5 Turn(s)",
@@ -15440,9 +15450,11 @@
                         "zh-TW": "與莉賽特的回憶",
                         "zh-CN": "与莉赛特的回忆"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
                       "turn": 5,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 리세트와의 추억 5턴",
                       "en-US": "Gain a beneficial Journey status · Memories with Lisette 5 Turn(s)",
@@ -23565,9 +23577,11 @@
                         "zh-TW": "優質顧客",
                         "zh-CN": "优质顾客"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_RECRUIT_DISCOUNT.webp",
                       "turn": 1,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_RECRUIT_DISCOUNT.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 우수 고객 2턴",
                       "en-US": "Gain a beneficial Journey status · VIP Customer 2 Turn(s)",
@@ -23722,9 +23736,11 @@
                         "zh-TW": "優質顧客",
                         "zh-CN": "优质顾客"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_RECRUIT_DISCOUNT.webp",
                       "turn": 1,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_RECRUIT_DISCOUNT.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 우수 고객 2턴",
                       "en-US": "Gain a beneficial Journey status · VIP Customer 2 Turn(s)",
@@ -23879,9 +23895,11 @@
                         "zh-TW": "優質顧客",
                         "zh-CN": "优质顾客"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_RECRUIT_DISCOUNT.webp",
                       "turn": 1,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_RECRUIT_DISCOUNT.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 우수 고객 2턴",
                       "en-US": "Gain a beneficial Journey status · VIP Customer 2 Turn(s)",
@@ -24877,9 +24895,11 @@
                         "zh-TW": "黑歷史：弗洛拉",
                         "zh-CN": "黑历史：弗洛拉"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_HOLD.webp",
                       "turn": 4,
                       "isBuff": false
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_HOLD.webp",
                     "text": {
                       "ko-KR": "해로운 여정 상태 획득 · 흑역사 : 플로라 4턴",
                       "en-US": "Gain a harmful Journey status · Shameful Memories: Flora 4 Turn(s)",
@@ -25173,9 +25193,11 @@
                         "zh-TW": "黑歷史：卡萊德",
                         "zh-CN": "黑历史：卡莱德"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_HOLD.webp",
                       "turn": 4,
                       "isBuff": false
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_HOLD.webp",
                     "text": {
                       "ko-KR": "해로운 여정 상태 획득 · 흑역사 : 칼라이드 4턴",
                       "en-US": "Gain a harmful Journey status · Shameful Memories: Kalaid 4 Turn(s)",
@@ -26243,9 +26265,11 @@
                         "zh-TW": "傳說的救援者",
                         "zh-CN": "传说的救援者"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 전설의 구원자 3턴",
                       "en-US": "Gain a beneficial Journey status · Legendary Savior 3 Turn(s)",
@@ -26343,9 +26367,11 @@
                         "zh-TW": "傳說的救援者",
                         "zh-CN": "传说的救援者"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 전설의 구원자 3턴",
                       "en-US": "Gain a beneficial Journey status · Legendary Savior 3 Turn(s)",
@@ -26444,9 +26470,11 @@
                         "zh-TW": "傳說的救援者",
                         "zh-CN": "传说的救援者"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 전설의 구원자 3턴",
                       "en-US": "Gain a beneficial Journey status · Legendary Savior 3 Turn(s)",
@@ -34038,9 +34066,11 @@
                         "zh-TW": "爽快",
                         "zh-CN": "爽快"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 상쾌함 3턴",
                       "en-US": "Gain a beneficial Journey status · Freshness 3 Turn(s)",
@@ -35180,9 +35210,11 @@
                         "zh-TW": "魔力耗盡",
                         "zh-CN": "魔力耗尽"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_DOWN.webp",
                       "turn": 5,
                       "isBuff": false
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_DOWN.webp",
                     "text": {
                       "ko-KR": "해로운 여정 상태 획득 · 마력 탈진 5턴",
                       "en-US": "Gain a harmful Journey status · Mana Exhaustion 5 Turn(s)",
@@ -35352,9 +35384,11 @@
                         "zh-TW": "戈耳狄俄斯之劍",
                         "zh-CN": "戈耳狄俄斯之剑"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp",
                       "turn": 5,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 고르디우스의 검 5턴",
                       "en-US": "Gain a beneficial Journey status · Sword of Gordius 5 Turn(s)",
@@ -35595,9 +35629,11 @@
                         "zh-TW": "突發性低潮",
                         "zh-CN": "突发性低潮"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_DOWN.webp",
                       "turn": 5,
                       "isBuff": false
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_DOWN.webp",
                     "text": {
                       "ko-KR": "해로운 여정 상태 획득 · 급성 슬럼프 5턴",
                       "en-US": "Gain a harmful Journey status · Acute Slump 5 Turn(s)",
@@ -36543,9 +36579,11 @@
                         "zh-TW": "期限效應",
                         "zh-CN": "期限效应"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
                       "turn": 5,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 데드라인 효과 5턴",
                       "en-US": "Gain a beneficial Journey status · Deadline Effect 5 Turn(s)",
@@ -36614,9 +36652,11 @@
                         "zh-TW": "貪欲",
                         "zh-CN": "贪欲"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_DOWN.webp",
                       "turn": 5,
                       "isBuff": false
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_DOWN.webp",
                     "text": {
                       "ko-KR": "해로운 여정 상태 획득 · 과욕 5턴",
                       "en-US": "Gain a harmful Journey status · Overexertion 5 Turn(s)",
@@ -36815,9 +36855,11 @@
                         "zh-TW": "克服限制",
                         "zh-CN": "克服限制"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 제약을 이겨내고 3턴",
                       "en-US": "Gain a beneficial Journey status · Surpassing Limits 3 Turn(s)",
@@ -36899,9 +36941,11 @@
                         "zh-TW": "魯莽的挑戰",
                         "zh-CN": "鲁莽的挑战"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_UP.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 무모한 도전 3턴",
                       "en-US": "Gain a beneficial Journey status · Reckless Challenge 3 Turn(s)",
@@ -37488,9 +37532,11 @@
                         "zh-TW": "力量的養分",
                         "zh-CN": "力量的养分"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_DOWN.webp",
                       "turn": 3,
                       "isBuff": false
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_DOWN.webp",
                     "text": {
                       "ko-KR": "해로운 여정 상태 획득 · 힘의 자양분 3턴",
                       "en-US": "Gain a harmful Journey status · Strength Nourishment 3 Turn(s)",
@@ -37657,9 +37703,11 @@
                         "zh-TW": "體力的養分",
                         "zh-CN": "体力的养分"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp",
                       "turn": 3,
                       "isBuff": false
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp",
                     "text": {
                       "ko-KR": "해로운 여정 상태 획득 · 체력의 자양분 3턴",
                       "en-US": "Gain a harmful Journey status · Vitality Nourishment 3 Turn(s)",
@@ -39914,11 +39962,13 @@
                         "zh-TW": "力量提升Ⅱ",
                         "zh-CN": "力量提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                       "stat_type": "JST_POWER",
                       "stat_value": 15,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 힘 상승 Ⅱ (힘 15)",
                       "en-US": "Stat Potential · Strength Up Ⅱ (Strength 15)",
@@ -39942,11 +39992,13 @@
                         "zh-TW": "力量提升Ⅲ",
                         "zh-CN": "力量提升Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                       "stat_type": "JST_POWER",
                       "stat_value": 20,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 힘 상승 Ⅲ (힘 20)",
                       "en-US": "Stat Potential · Strength Up Ⅲ (Strength 20)",
@@ -39970,11 +40022,13 @@
                         "zh-TW": "體力提升Ⅱ",
                         "zh-CN": "体力提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                       "stat_type": "JST_HEALTH",
                       "stat_value": 15,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 체력 상승 Ⅱ (체력 15)",
                       "en-US": "Stat Potential · Vitality Up Ⅱ (Vitality 15)",
@@ -39998,11 +40052,13 @@
                         "zh-TW": "體力提升Ⅲ",
                         "zh-CN": "体力提升Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                       "stat_type": "JST_HEALTH",
                       "stat_value": 20,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 체력 상승 Ⅲ (체력 20)",
                       "en-US": "Stat Potential · Vitality Up Ⅲ (Vitality 20)",
@@ -40026,11 +40082,13 @@
                         "zh-TW": "韌性提升Ⅱ",
                         "zh-CN": "韧性提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                       "stat_type": "JST_ENDURANCE",
                       "stat_value": 15,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 인내 상승 Ⅱ (인내 15)",
                       "en-US": "Stat Potential · Endurance Up Ⅱ (Endurance 15)",
@@ -40054,11 +40112,13 @@
                         "zh-TW": "韌性提升Ⅲ",
                         "zh-CN": "韧性提升Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                       "stat_type": "JST_ENDURANCE",
                       "stat_value": 20,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 인내 상승 Ⅲ (인내 20)",
                       "en-US": "Stat Potential · Endurance Up Ⅲ (Endurance 20)",
@@ -40082,11 +40142,13 @@
                         "zh-TW": "專注提升Ⅱ",
                         "zh-CN": "专注提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                       "stat_type": "JST_FOCUS",
                       "stat_value": 25,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 집중 상승 Ⅱ (집중 25)",
                       "en-US": "Stat Potential · Focus Up Ⅱ (Focus 25)",
@@ -40110,11 +40172,13 @@
                         "zh-TW": "專注提升Ⅲ",
                         "zh-CN": "专注提升Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                       "stat_type": "JST_FOCUS",
                       "stat_value": 30,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 집중 상승 Ⅲ (집중 30)",
                       "en-US": "Stat Potential · Focus Up Ⅲ (Focus 30)",
@@ -40138,11 +40202,13 @@
                         "zh-TW": "保護提升Ⅱ",
                         "zh-CN": "保护提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                       "stat_type": "JST_PROTECT",
                       "stat_value": 25,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 보호 상승 Ⅱ (보호 25)",
                       "en-US": "Stat Potential · Protection Up Ⅱ (Protection 25)",
@@ -40166,11 +40232,13 @@
                         "zh-TW": "保護提升Ⅲ",
                         "zh-CN": "保护提升Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                       "stat_type": "JST_PROTECT",
                       "stat_value": 30,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 보호 상승 Ⅲ (보호 30)",
                       "en-US": "Stat Potential · Protection Up Ⅲ (Protection 30)",
@@ -40289,11 +40357,13 @@
                         "zh-TW": "力量提升Ⅱ",
                         "zh-CN": "力量提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                       "stat_type": "JST_POWER",
                       "stat_value": 15,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 힘 상승 Ⅱ (힘 15)",
                       "en-US": "Stat Potential · Strength Up Ⅱ (Strength 15)",
@@ -40317,11 +40387,13 @@
                         "zh-TW": "力量提升Ⅲ",
                         "zh-CN": "力量提升Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                       "stat_type": "JST_POWER",
                       "stat_value": 20,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 힘 상승 Ⅲ (힘 20)",
                       "en-US": "Stat Potential · Strength Up Ⅲ (Strength 20)",
@@ -40345,11 +40417,13 @@
                         "zh-TW": "體力提升Ⅱ",
                         "zh-CN": "体力提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                       "stat_type": "JST_HEALTH",
                       "stat_value": 15,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 체력 상승 Ⅱ (체력 15)",
                       "en-US": "Stat Potential · Vitality Up Ⅱ (Vitality 15)",
@@ -40373,11 +40447,13 @@
                         "zh-TW": "體力提升Ⅲ",
                         "zh-CN": "体力提升Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                       "stat_type": "JST_HEALTH",
                       "stat_value": 20,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 체력 상승 Ⅲ (체력 20)",
                       "en-US": "Stat Potential · Vitality Up Ⅲ (Vitality 20)",
@@ -40401,11 +40477,13 @@
                         "zh-TW": "韌性提升Ⅱ",
                         "zh-CN": "韧性提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                       "stat_type": "JST_ENDURANCE",
                       "stat_value": 15,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 인내 상승 Ⅱ (인내 15)",
                       "en-US": "Stat Potential · Endurance Up Ⅱ (Endurance 15)",
@@ -40429,11 +40507,13 @@
                         "zh-TW": "韌性提升Ⅲ",
                         "zh-CN": "韧性提升Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                       "stat_type": "JST_ENDURANCE",
                       "stat_value": 20,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 인내 상승 Ⅲ (인내 20)",
                       "en-US": "Stat Potential · Endurance Up Ⅲ (Endurance 20)",
@@ -40457,11 +40537,13 @@
                         "zh-TW": "專注提升Ⅱ",
                         "zh-CN": "专注提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                       "stat_type": "JST_FOCUS",
                       "stat_value": 25,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 집중 상승 Ⅱ (집중 25)",
                       "en-US": "Stat Potential · Focus Up Ⅱ (Focus 25)",
@@ -40485,11 +40567,13 @@
                         "zh-TW": "專注提升Ⅲ",
                         "zh-CN": "专注提升Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                       "stat_type": "JST_FOCUS",
                       "stat_value": 30,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 집중 상승 Ⅲ (집중 30)",
                       "en-US": "Stat Potential · Focus Up Ⅲ (Focus 30)",
@@ -40513,11 +40597,13 @@
                         "zh-TW": "保護提升Ⅱ",
                         "zh-CN": "保护提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                       "stat_type": "JST_PROTECT",
                       "stat_value": 25,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 보호 상승 Ⅱ (보호 25)",
                       "en-US": "Stat Potential · Protection Up Ⅱ (Protection 25)",
@@ -40541,11 +40627,13 @@
                         "zh-TW": "保護提升Ⅲ",
                         "zh-CN": "保护提升Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                       "stat_type": "JST_PROTECT",
                       "stat_value": 30,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 보호 상승 Ⅲ (보호 30)",
                       "en-US": "Stat Potential · Protection Up Ⅲ (Protection 30)",
@@ -40648,11 +40736,13 @@
                         "zh-TW": "力量提升Ⅱ",
                         "zh-CN": "力量提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                       "stat_type": "JST_POWER",
                       "stat_value": 15,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 힘 상승 Ⅱ (힘 15)",
                       "en-US": "Stat Potential · Strength Up Ⅱ (Strength 15)",
@@ -40676,11 +40766,13 @@
                         "zh-TW": "體力提升Ⅱ",
                         "zh-CN": "体力提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                       "stat_type": "JST_HEALTH",
                       "stat_value": 15,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 체력 상승 Ⅱ (체력 15)",
                       "en-US": "Stat Potential · Vitality Up Ⅱ (Vitality 15)",
@@ -40704,11 +40796,13 @@
                         "zh-TW": "韌性提升Ⅱ",
                         "zh-CN": "韧性提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                       "stat_type": "JST_ENDURANCE",
                       "stat_value": 15,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 인내 상승 Ⅱ (인내 15)",
                       "en-US": "Stat Potential · Endurance Up Ⅱ (Endurance 15)",
@@ -40732,11 +40826,13 @@
                         "zh-TW": "專注提升Ⅱ",
                         "zh-CN": "专注提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                       "stat_type": "JST_FOCUS",
                       "stat_value": 25,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 집중 상승 Ⅱ (집중 25)",
                       "en-US": "Stat Potential · Focus Up Ⅱ (Focus 25)",
@@ -40760,11 +40856,13 @@
                         "zh-TW": "保護提升Ⅱ",
                         "zh-CN": "保护提升Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                       "stat_type": "JST_PROTECT",
                       "stat_value": 25,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 보호 상승 Ⅱ (보호 25)",
                       "en-US": "Stat Potential · Protection Up Ⅱ (Protection 25)",
@@ -40829,11 +40927,13 @@
                         "zh-TW": "力量增幅Ⅰ",
                         "zh-CN": "力量增幅Ⅰ"
                       },
+                      "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                       "stat_type": "JST_POWER",
                       "stat_value": 25,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 힘 증폭Ⅰ (힘 25)",
                       "en-US": "Stat Potential · Strength Boost I (Strength 25)",
@@ -40857,11 +40957,13 @@
                         "zh-TW": "力量增幅Ⅱ",
                         "zh-CN": "力量增幅Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                       "stat_type": "JST_POWER",
                       "stat_value": 30,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 힘 증폭 Ⅱ (힘 30)",
                       "en-US": "Stat Potential · Strength Boost Ⅱ (Strength 30)",
@@ -40885,11 +40987,13 @@
                         "zh-TW": "體力增幅Ⅰ",
                         "zh-CN": "体力增幅Ⅰ"
                       },
+                      "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                       "stat_type": "JST_HEALTH",
                       "stat_value": 25,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 체력 증폭Ⅰ (체력 25)",
                       "en-US": "Stat Potential · Vitality Boost I (Vitality 25)",
@@ -40913,11 +41017,13 @@
                         "zh-TW": "體力增幅Ⅱ",
                         "zh-CN": "体力增幅Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                       "stat_type": "JST_HEALTH",
                       "stat_value": 30,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 체력 증폭 Ⅱ (체력 30)",
                       "en-US": "Stat Potential · Vitality Boost Ⅱ (Vitality 30)",
@@ -40941,11 +41047,13 @@
                         "zh-TW": "韌性增幅Ⅰ",
                         "zh-CN": "韧性增幅Ⅰ"
                       },
+                      "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                       "stat_type": "JST_ENDURANCE",
                       "stat_value": 25,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 인내 증폭Ⅰ (인내 25)",
                       "en-US": "Stat Potential · Endurance Boost I (Endurance 25)",
@@ -40969,11 +41077,13 @@
                         "zh-TW": "韌性增幅Ⅱ",
                         "zh-CN": "韧性增幅Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                       "stat_type": "JST_ENDURANCE",
                       "stat_value": 30,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 인내 증폭 Ⅱ (인내 30)",
                       "en-US": "Stat Potential · Endurance Boost Ⅱ (Endurance 30)",
@@ -40997,11 +41107,13 @@
                         "zh-TW": "專注增幅Ⅰ",
                         "zh-CN": "专注增幅Ⅰ"
                       },
+                      "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                       "stat_type": "JST_FOCUS",
                       "stat_value": 40,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 집중 증폭Ⅰ (집중 40)",
                       "en-US": "Stat Potential · Focus Boost I (Focus 40)",
@@ -41025,11 +41137,13 @@
                         "zh-TW": "專注增幅Ⅱ",
                         "zh-CN": "专注增幅Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                       "stat_type": "JST_FOCUS",
                       "stat_value": 45,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 집중 증폭 Ⅱ (집중 45)",
                       "en-US": "Stat Potential · Focus Boost Ⅱ (Focus 45)",
@@ -41053,11 +41167,13 @@
                         "zh-TW": "保護增幅Ⅰ",
                         "zh-CN": "保护增幅Ⅰ"
                       },
+                      "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                       "stat_type": "JST_PROTECT",
                       "stat_value": 40,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 보호 증폭Ⅰ (보호 40)",
                       "en-US": "Stat Potential · Protection Boost I (Protection 40)",
@@ -41081,11 +41197,13 @@
                         "zh-TW": "保護增幅Ⅱ",
                         "zh-CN": "保护增幅Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                       "stat_type": "JST_PROTECT",
                       "stat_value": 45,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 보호 증폭 Ⅱ (보호 45)",
                       "en-US": "Stat Potential · Protection Boost Ⅱ (Protection 45)",
@@ -41151,11 +41269,13 @@
                         "zh-TW": "力量增幅Ⅰ",
                         "zh-CN": "力量增幅Ⅰ"
                       },
+                      "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                       "stat_type": "JST_POWER",
                       "stat_value": 25,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 힘 증폭Ⅰ (힘 25)",
                       "en-US": "Stat Potential · Strength Boost I (Strength 25)",
@@ -41179,11 +41299,13 @@
                         "zh-TW": "力量增幅Ⅱ",
                         "zh-CN": "力量增幅Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                       "stat_type": "JST_POWER",
                       "stat_value": 30,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 힘 증폭 Ⅱ (힘 30)",
                       "en-US": "Stat Potential · Strength Boost Ⅱ (Strength 30)",
@@ -41207,11 +41329,13 @@
                         "zh-TW": "力量增幅Ⅲ",
                         "zh-CN": "力量增幅Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                       "stat_type": "JST_POWER",
                       "stat_value": 35,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 힘 증폭 Ⅲ (힘 35)",
                       "en-US": "Stat Potential · Strength Boost Ⅲ (Strength 35)",
@@ -41235,11 +41359,13 @@
                         "zh-TW": "體力增幅Ⅰ",
                         "zh-CN": "体力增幅Ⅰ"
                       },
+                      "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                       "stat_type": "JST_HEALTH",
                       "stat_value": 25,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 체력 증폭Ⅰ (체력 25)",
                       "en-US": "Stat Potential · Vitality Boost I (Vitality 25)",
@@ -41263,11 +41389,13 @@
                         "zh-TW": "體力增幅Ⅱ",
                         "zh-CN": "体力增幅Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                       "stat_type": "JST_HEALTH",
                       "stat_value": 30,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 체력 증폭 Ⅱ (체력 30)",
                       "en-US": "Stat Potential · Vitality Boost Ⅱ (Vitality 30)",
@@ -41291,11 +41419,13 @@
                         "zh-TW": "體力增幅Ⅲ",
                         "zh-CN": "体力增幅Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                       "stat_type": "JST_HEALTH",
                       "stat_value": 35,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 체력 증폭 Ⅲ (체력 35)",
                       "en-US": "Stat Potential · Vitality Boost Ⅲ (Vitality 35)",
@@ -41319,11 +41449,13 @@
                         "zh-TW": "韌性增幅Ⅰ",
                         "zh-CN": "韧性增幅Ⅰ"
                       },
+                      "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                       "stat_type": "JST_ENDURANCE",
                       "stat_value": 25,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 인내 증폭Ⅰ (인내 25)",
                       "en-US": "Stat Potential · Endurance Boost I (Endurance 25)",
@@ -41347,11 +41479,13 @@
                         "zh-TW": "韌性增幅Ⅱ",
                         "zh-CN": "韧性增幅Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                       "stat_type": "JST_ENDURANCE",
                       "stat_value": 30,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 인내 증폭 Ⅱ (인내 30)",
                       "en-US": "Stat Potential · Endurance Boost Ⅱ (Endurance 30)",
@@ -41375,11 +41509,13 @@
                         "zh-TW": "韌性增幅Ⅲ",
                         "zh-CN": "韧性增幅Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                       "stat_type": "JST_ENDURANCE",
                       "stat_value": 35,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 인내 증폭 Ⅲ (인내 35)",
                       "en-US": "Stat Potential · Endurance Boost Ⅲ (Endurance 35)",
@@ -41403,11 +41539,13 @@
                         "zh-TW": "專注增幅Ⅰ",
                         "zh-CN": "专注增幅Ⅰ"
                       },
+                      "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                       "stat_type": "JST_FOCUS",
                       "stat_value": 40,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 집중 증폭Ⅰ (집중 40)",
                       "en-US": "Stat Potential · Focus Boost I (Focus 40)",
@@ -41431,11 +41569,13 @@
                         "zh-TW": "專注增幅Ⅱ",
                         "zh-CN": "专注增幅Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                       "stat_type": "JST_FOCUS",
                       "stat_value": 45,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 집중 증폭 Ⅱ (집중 45)",
                       "en-US": "Stat Potential · Focus Boost Ⅱ (Focus 45)",
@@ -41459,11 +41599,13 @@
                         "zh-TW": "專注增幅Ⅲ",
                         "zh-CN": "专注增幅Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                       "stat_type": "JST_FOCUS",
                       "stat_value": 50,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 집중 증폭 Ⅲ (집중 50)",
                       "en-US": "Stat Potential · Focus Boost Ⅲ (Focus 50)",
@@ -41487,11 +41629,13 @@
                         "zh-TW": "保護增幅Ⅰ",
                         "zh-CN": "保护增幅Ⅰ"
                       },
+                      "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                       "stat_type": "JST_PROTECT",
                       "stat_value": 40,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 보호 증폭Ⅰ (보호 40)",
                       "en-US": "Stat Potential · Protection Boost I (Protection 40)",
@@ -41515,11 +41659,13 @@
                         "zh-TW": "保護增幅Ⅱ",
                         "zh-CN": "保护增幅Ⅱ"
                       },
+                      "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                       "stat_type": "JST_PROTECT",
                       "stat_value": 45,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 보호 증폭 Ⅱ (보호 45)",
                       "en-US": "Stat Potential · Protection Boost Ⅱ (Protection 45)",
@@ -41543,11 +41689,13 @@
                         "zh-TW": "保護增幅Ⅲ",
                         "zh-CN": "保护增幅Ⅲ"
                       },
+                      "img": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                       "stat_type": "JST_PROTECT",
                       "stat_value": 50,
                       "frame": "#DEA93F",
                       "frame_bg": "images/potentials/UI_POTENTIAL_BG_BLESS_HEXAGON.webp"
                     },
+                    "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
                       "ko-KR": "스탯 잠재력 · 보호 증폭 Ⅲ (보호 50)",
                       "en-US": "Stat Potential · Protection Boost Ⅲ (Protection 50)",
@@ -42056,9 +42204,11 @@
                         "zh-TW": "聰明的旅程團員",
                         "zh-CN": "聪明的旅程团员"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp",
                       "turn": 5,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 총명한 여정 단원 5턴",
                       "en-US": "Gain a beneficial Journey status · Brilliant Journey Member 5 Turn(s)",
@@ -42222,9 +42372,11 @@
                         "zh-TW": "脫力",
                         "zh-CN": "脱力"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp",
                       "turn": 5,
                       "isBuff": false
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp",
                     "text": {
                       "ko-KR": "해로운 여정 상태 획득 · 탈력 5턴",
                       "en-US": "Gain a harmful Journey status · Exhaustion 5 Turn(s)",
@@ -42248,9 +42400,11 @@
                         "zh-TW": "疲勞感",
                         "zh-CN": "疲劳感"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_DOWN.webp",
                       "turn": 5,
                       "isBuff": false
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_DOWN.webp",
                     "text": {
                       "ko-KR": "해로운 여정 상태 획득 · 피로감 5턴",
                       "en-US": "Gain a harmful Journey status · Fatigue 5 Turn(s)",
@@ -42274,9 +42428,11 @@
                         "zh-TW": "半夢半醒",
                         "zh-CN": "半梦半醒"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ENDURANCE_TRAINING_DOWN.webp",
                       "turn": 5,
                       "isBuff": false
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_ENDURANCE_TRAINING_DOWN.webp",
                     "text": {
                       "ko-KR": "해로운 여정 상태 획득 · 비몽사몽 5턴",
                       "en-US": "Gain a harmful Journey status · Drowsiness 5 Turn(s)",
@@ -42414,9 +42570,11 @@
                         "zh-TW": "訓練嫻熟：覺醒",
                         "zh-CN": "训练娴熟：觉醒"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 훈련 능숙 : 각성 3턴",
                       "en-US": "Gain a beneficial Journey status · Training Proficiency: Awakening 3 Turn(s)",
@@ -42440,9 +42598,11 @@
                         "zh-TW": "訓練嫻熟：力量",
                         "zh-CN": "训练娴熟：力量"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 훈련 능숙 : 힘 3턴",
                       "en-US": "Gain a beneficial Journey status · Training Proficiency: Strength 3 Turn(s)",
@@ -42466,9 +42626,11 @@
                         "zh-TW": "訓練嫻熟：體力",
                         "zh-CN": "训练娴熟：体力"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_UP.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 훈련 능숙 : 체력 3턴",
                       "en-US": "Gain a beneficial Journey status · Training Proficiency: Vitality 3 Turn(s)",
@@ -42492,9 +42654,11 @@
                         "zh-TW": "訓練嫻熟：韌性",
                         "zh-CN": "训练娴熟：韧性"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ENDURANCE_TRAINING_UP.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_ENDURANCE_TRAINING_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 훈련 능숙 : 인내 3턴",
                       "en-US": "Gain a beneficial Journey status · Training Proficiency: Endurance 3 Turn(s)",
@@ -42518,9 +42682,11 @@
                         "zh-TW": "訓練嫻熟：專注",
                         "zh-CN": "训练娴熟：专注"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_FOCUS_TRAINING_UP.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_FOCUS_TRAINING_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 훈련 능숙 : 집중 3턴",
                       "en-US": "Gain a beneficial Journey status · Training Proficiency: Focus 3 Turn(s)",
@@ -42544,9 +42710,11 @@
                         "zh-TW": "訓練嫻熟：保護",
                         "zh-CN": "训练娴熟：保护"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_PROTECT_TRAINING_UP.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_PROTECT_TRAINING_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 훈련 능숙 : 보호 3턴",
                       "en-US": "Gain a beneficial Journey status · Training Proficiency: Protection 3 Turn(s)",
@@ -42768,9 +42936,11 @@
                         "zh-TW": "訓練嫻熟：覺醒",
                         "zh-CN": "训练娴熟：觉醒"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 훈련 능숙 : 각성 3턴",
                       "en-US": "Gain a beneficial Journey status · Training Proficiency: Awakening 3 Turn(s)",
@@ -42794,9 +42964,11 @@
                         "zh-TW": "訓練嫻熟：力量",
                         "zh-CN": "训练娴熟：力量"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 훈련 능숙 : 힘 3턴",
                       "en-US": "Gain a beneficial Journey status · Training Proficiency: Strength 3 Turn(s)",
@@ -42820,9 +42992,11 @@
                         "zh-TW": "訓練嫻熟：體力",
                         "zh-CN": "训练娴熟：体力"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_UP.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 훈련 능숙 : 체력 3턴",
                       "en-US": "Gain a beneficial Journey status · Training Proficiency: Vitality 3 Turn(s)",
@@ -42846,9 +43020,11 @@
                         "zh-TW": "訓練嫻熟：韌性",
                         "zh-CN": "训练娴熟：韧性"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ENDURANCE_TRAINING_UP.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_ENDURANCE_TRAINING_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 훈련 능숙 : 인내 3턴",
                       "en-US": "Gain a beneficial Journey status · Training Proficiency: Endurance 3 Turn(s)",
@@ -42872,9 +43048,11 @@
                         "zh-TW": "訓練嫻熟：專注",
                         "zh-CN": "训练娴熟：专注"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_FOCUS_TRAINING_UP.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_FOCUS_TRAINING_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 훈련 능숙 : 집중 3턴",
                       "en-US": "Gain a beneficial Journey status · Training Proficiency: Focus 3 Turn(s)",
@@ -42898,9 +43076,11 @@
                         "zh-TW": "訓練嫻熟：保護",
                         "zh-CN": "训练娴熟：保护"
                       },
+                      "img": "images/journey_buffs/ICON_JOURNEY_BUFF_PROTECT_TRAINING_UP.webp",
                       "turn": 3,
                       "isBuff": true
                     },
+                    "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_PROTECT_TRAINING_UP.webp",
                     "text": {
                       "ko-KR": "이로운 여정 상태 획득 · 훈련 능숙 : 보호 3턴",
                       "en-US": "Gain a beneficial Journey status · Training Proficiency: Protection 3 Turn(s)",
@@ -43151,9 +43331,11 @@
                             "zh-TW": "生存大師",
                             "zh-CN": "生存大师"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
                           "turn": 3,
                           "isBuff": true
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
                         "text": {
                           "ko-KR": "이로운 여정 상태 획득 · 생존왕 3턴",
                           "en-US": "Gain a beneficial Journey status · King of Survival 3 Turn(s)",
@@ -44772,9 +44954,11 @@
                             "zh-TW": "自信心",
                             "zh-CN": "自信心"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
                           "turn": 2,
                           "isBuff": true
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
                         "text": {
                           "ko-KR": "이로운 여정 상태 획득 · 자신감 2턴",
                           "en-US": "Gain a beneficial Journey status · Confidence 2 Turn(s)",
@@ -45446,9 +45630,11 @@
                             "zh-TW": "共鳴能力",
                             "zh-CN": "共鸣能力"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
                           "turn": 0,
                           "isBuff": true
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
                         "text": {
                           "ko-KR": "이로운 여정 상태 획득 · 공감 능력",
                           "en-US": "Gain a beneficial Journey status · Empathy",
@@ -47129,9 +47315,11 @@
                             "zh-TW": "過勞",
                             "zh-CN": "过劳"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_CONDITION_UP_HOLD.webp",
                           "turn": 5,
                           "isBuff": false
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_CONDITION_UP_HOLD.webp",
                         "text": {
                           "ko-KR": "해로운 여정 상태 획득 · 번 아웃 5턴",
                           "en-US": "Gain a harmful Journey status · Burnout 5 Turn(s)",
@@ -47501,9 +47689,11 @@
                             "zh-TW": "責任感",
                             "zh-CN": "责任感"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp",
                           "turn": 3,
                           "isBuff": true
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp",
                         "text": {
                           "ko-KR": "이로운 여정 상태 획득 · 책임감 3턴",
                           "en-US": "Gain a beneficial Journey status · Responsibility 3 Turn(s)",
@@ -49412,9 +49602,11 @@
                             "zh-TW": "糖分亢奮",
                             "zh-CN": "糖分亢奋"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
                           "turn": 3,
                           "isBuff": true
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
                         "text": {
                           "ko-KR": "이로운 여정 상태 획득 · 슈거 하이 3턴",
                           "en-US": "Gain a beneficial Journey status · Sugar Rush 3 Turn(s)",
@@ -50325,9 +50517,11 @@
                             "zh-TW": "肌肉拉傷",
                             "zh-CN": "肌肉拉伤"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp",
                           "turn": 3,
                           "isBuff": false
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp",
                         "text": {
                           "ko-KR": "해로운 여정 상태 획득 · 근육 부상 3턴",
                           "en-US": "Gain a harmful Journey status · Muscle Injury 3 Turn(s)",
@@ -50458,9 +50652,11 @@
                             "zh-TW": "暴食",
                             "zh-CN": "暴食"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp",
                           "turn": 3,
                           "isBuff": false
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp",
                         "text": {
                           "ko-KR": "해로운 여정 상태 획득 · 과식 3턴",
                           "en-US": "Gain a harmful Journey status · Overeating 3 Turn(s)",
@@ -52385,9 +52581,11 @@
                             "zh-TW": "眼光",
                             "zh-CN": "眼光"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_FOCUS_TRAINING_UP.webp",
                           "turn": 3,
                           "isBuff": true
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_FOCUS_TRAINING_UP.webp",
                         "text": {
                           "ko-KR": "이로운 여정 상태 획득 · 눈썰미 3턴",
                           "en-US": "Gain a beneficial Journey status · Keen Eye 3 Turn(s)",
@@ -53070,9 +53268,11 @@
                             "zh-TW": "健康餐",
                             "zh-CN": "健康餐"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_UP.webp",
                           "turn": 5,
                           "isBuff": true
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_HEALTH_TRAINING_UP.webp",
                         "text": {
                           "ko-KR": "이로운 여정 상태 획득 · 영양식 5턴",
                           "en-US": "Gain a beneficial Journey status · Nutritious Meal 5 Turn(s)",
@@ -53337,9 +53537,11 @@
                             "zh-TW": "共鳴能力",
                             "zh-CN": "共鸣能力"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
                           "turn": 0,
                           "isBuff": true
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
                         "text": {
                           "ko-KR": "이로운 여정 상태 획득 · 공감 능력",
                           "en-US": "Gain a beneficial Journey status · Empathy",
@@ -54287,9 +54489,11 @@
                             "zh-TW": "傾家蕩產",
                             "zh-CN": "倾家荡产"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp",
                           "turn": 3,
                           "isBuff": false
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_DOWN.webp",
                         "text": {
                           "ko-KR": "해로운 여정 상태 획득 · 탕진 3턴",
                           "en-US": "Gain a harmful Journey status · All-In 3 Turn(s)",
@@ -55855,9 +56059,11 @@
                             "zh-TW": "作戰方針",
                             "zh-CN": "作战方针"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp",
                           "turn": 3,
                           "isBuff": true
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_TRAINING_SUCCESS_UP.webp",
                         "text": {
                           "ko-KR": "이로운 여정 상태 획득 · 작전 방침 3턴",
                           "en-US": "Gain a beneficial Journey status · Operation Policy 3 Turn(s)",
@@ -56989,9 +57195,11 @@
                             "zh-TW": "後設認知",
                             "zh-CN": "后设认知"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_FOCUS_TRAINING_DOWN.webp",
                           "turn": 1,
                           "isBuff": false
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_FOCUS_TRAINING_DOWN.webp",
                         "text": {
                           "ko-KR": "해로운 여정 상태 획득 · 메타 인지 5턴",
                           "en-US": "Gain a harmful Journey status · Metacognition 5 Turn(s)",
@@ -58252,9 +58460,11 @@
                             "zh-TW": "共鳴能力",
                             "zh-CN": "共鸣能力"
                           },
+                          "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
                           "turn": 0,
                           "isBuff": true
                         },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
                         "text": {
                           "ko-KR": "이로운 여정 상태 획득 · 공감 능력",
                           "en-US": "Gain a beneficial Journey status · Empathy",

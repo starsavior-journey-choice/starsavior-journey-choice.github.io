@@ -503,7 +503,7 @@
       "zh-CN": "杂务女仆"
     },
     "img": "UFS_NKM_UNIT_MON_MAID_SUN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_MAID_SUN.webp",
     "attr": "NUAT_SUN",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_SLASH",
@@ -311113,7 +311113,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -311252,7 +311252,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -311402,7 +311402,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -314460,7 +314460,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -314599,7 +314599,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -314738,7 +314738,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -314877,7 +314877,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -315016,7 +315016,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -315155,7 +315155,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -315294,7 +315294,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -315433,7 +315433,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -315572,7 +315572,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -315711,7 +315711,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -315850,7 +315850,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -315989,7 +315989,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -316128,7 +316128,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -316267,7 +316267,7 @@
       "zh-CN": "赌场保镳"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_FIGHTER_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -319556,7 +319556,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -319706,7 +319706,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -319856,7 +319856,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -320006,7 +320006,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -320156,7 +320156,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -320306,7 +320306,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -320456,7 +320456,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -320606,7 +320606,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -320756,7 +320756,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -320906,7 +320906,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -321056,7 +321056,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -321206,7 +321206,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -321356,7 +321356,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -321506,7 +321506,7 @@
       "zh-CN": "赌场中间人"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_PISTOL_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -324575,7 +324575,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -324714,7 +324714,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -324853,7 +324853,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -324992,7 +324992,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -325131,7 +325131,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -325270,7 +325270,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -325409,7 +325409,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_YELLOW.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_YELLOW.webp",
     "attr": "NUAT_ORDER",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -325548,7 +325548,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -325687,7 +325687,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -325826,7 +325826,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -325965,7 +325965,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -326104,7 +326104,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -326243,7 +326243,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -326382,7 +326382,7 @@
       "zh-CN": "赌场保全"
     },
     "img": "UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_CASINO_SHOTGUN_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -399419,7 +399419,7 @@
       "zh-CN": "怨恨盟盟主"
     },
     "img": "UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -400077,7 +400077,7 @@
       "zh-CN": "霏"
     },
     "img": "UFS_NKM_UNIT_S_INDEPENDENT_VAGABOND.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_S_INDEPENDENT_VAGABOND.webp",
     "attr": "NUAT_MOON",
     "class": "NURT_ASSASSIN",
     "atk_type": "UAT_SLASH",
@@ -403575,7 +403575,7 @@
       "zh-CN": "怨恨盟盟主"
     },
     "img": "UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -403990,7 +403990,7 @@
       "zh-CN": "怨恨盟盟主"
     },
     "img": "UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -404405,7 +404405,7 @@
       "zh-CN": "怨恨盟盟主"
     },
     "img": "UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -404820,7 +404820,7 @@
       "zh-CN": "怨恨盟盟主"
     },
     "img": "UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -405235,7 +405235,7 @@
       "zh-CN": "怨恨盟盟主"
     },
     "img": "UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -405650,7 +405650,7 @@
       "zh-CN": "怨恨盟盟主"
     },
     "img": "UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -406065,7 +406065,7 @@
       "zh-CN": "怨恨盟盟主"
     },
     "img": "UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_MARTIALIST_ELITESTAFF_BLACK.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_STRIKER",
     "atk_type": "UAT_IMPACT",
@@ -423798,7 +423798,7 @@
       "zh-CN": "古代种暗杀兵"
     },
     "img": "UFS_NKM_UNIT_MON_VOIDER_DAGGER_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_VOIDER_DAGGER_GREEN.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_ASSASSIN",
     "atk_type": "UAT_SLASH",
@@ -424235,7 +424235,7 @@
       "zh-CN": "古代种暗杀兵"
     },
     "img": "UFS_NKM_UNIT_MON_VOIDER_DAGGER_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_VOIDER_DAGGER_GREEN.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_ASSASSIN",
     "atk_type": "UAT_SLASH",
@@ -424672,7 +424672,7 @@
       "zh-CN": "古代种暗杀兵"
     },
     "img": "UFS_NKM_UNIT_MON_VOIDER_DAGGER_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_VOIDER_DAGGER_GREEN.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_ASSASSIN",
     "atk_type": "UAT_SLASH",
@@ -425109,7 +425109,7 @@
       "zh-CN": "古代种暗杀兵"
     },
     "img": "UFS_NKM_UNIT_MON_VOIDER_DAGGER_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_VOIDER_DAGGER_GREEN.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_ASSASSIN",
     "atk_type": "UAT_SLASH",
@@ -425546,7 +425546,7 @@
       "zh-CN": "古代种暗杀兵"
     },
     "img": "UFS_NKM_UNIT_MON_VOIDER_DAGGER_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_VOIDER_DAGGER_GREEN.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_ASSASSIN",
     "atk_type": "UAT_SLASH",
@@ -425983,7 +425983,7 @@
       "zh-CN": "古代种暗杀兵"
     },
     "img": "UFS_NKM_UNIT_MON_VOIDER_DAGGER_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_VOIDER_DAGGER_GREEN.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_ASSASSIN",
     "atk_type": "UAT_SLASH",
@@ -426420,7 +426420,7 @@
       "zh-CN": "古代种暗杀兵"
     },
     "img": "UFS_NKM_UNIT_MON_VOIDER_DAGGER_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_VOIDER_DAGGER_GREEN.webp",
     "attr": "NUAT_CHAOS",
     "class": "NURT_ASSASSIN",
     "atk_type": "UAT_SLASH",
@@ -433752,7 +433752,7 @@
       "zh-CN": "佩特拉"
     },
     "img": "UFS_NKM_UNIT_S_CONSTRUCT_BOMB.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_S_CONSTRUCT_BOMB.webp",
     "attr": "NUAT_SUN",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -434095,7 +434095,7 @@
       "zh-CN": "霏"
     },
     "img": "UFS_NKM_UNIT_S_INDEPENDENT_VAGABOND.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_S_INDEPENDENT_VAGABOND.webp",
     "attr": "NUAT_MOON",
     "class": "NURT_ASSASSIN",
     "atk_type": "UAT_SLASH",
@@ -434460,7 +434460,7 @@
       "zh-CN": "绮拉"
     },
     "img": "UFS_NKM_UNIT_S_MUTANT_MASK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_S_MUTANT_MASK.webp",
     "attr": "NUAT_SUN",
     "class": "NURT_ASSASSIN",
     "atk_type": "UAT_SPIRIT",
@@ -447987,7 +447987,7 @@
       "zh-CN": "资深海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -448137,7 +448137,7 @@
       "zh-CN": "老练的海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -448867,7 +448867,7 @@
       "zh-CN": "资深海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -449017,7 +449017,7 @@
       "zh-CN": "资深海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -449167,7 +449167,7 @@
       "zh-CN": "资深海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -449317,7 +449317,7 @@
       "zh-CN": "资深海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -449467,7 +449467,7 @@
       "zh-CN": "资深海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -449617,7 +449617,7 @@
       "zh-CN": "资深海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -449767,7 +449767,7 @@
       "zh-CN": "资深海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_SWORD_RED.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_IMPACT",
@@ -449917,7 +449917,7 @@
       "zh-CN": "老练的海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -450067,7 +450067,7 @@
       "zh-CN": "老练的海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -450217,7 +450217,7 @@
       "zh-CN": "老练的海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -450367,7 +450367,7 @@
       "zh-CN": "老练的海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -450517,7 +450517,7 @@
       "zh-CN": "老练的海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -450667,7 +450667,7 @@
       "zh-CN": "老练的海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -450817,7 +450817,7 @@
       "zh-CN": "老练的海贼团员"
     },
     "img": "UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_MON_PIRATE_MUSKET_GREEN.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_RANGER",
     "atk_type": "UAT_IMPACT",
@@ -479364,7 +479364,7 @@
       "zh-CN": "艾黛"
     },
     "img": "UFS_NKM_UNIT_S_SKIN_FLOWER_GAUNTLET_VARIANT_BLACK.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_S_SKIN_FLOWER_GAUNTLET_VARIANT_BLACK.webp",
     "attr": "NUAT_STAR",
     "class": "NURT_DEFENDER",
     "atk_type": "UAT_SLASH",
@@ -479668,7 +479668,7 @@
       "zh-CN": "克莉丝特"
     },
     "img": "UFS_NKM_UNIT_S_INCOGNITA_LANDGRAVE.webp",
-    "image": null,
+    "image": "images/monsters/UFS_NKM_UNIT_S_INCOGNITA_LANDGRAVE.webp",
     "attr": "NUAT_SUN",
     "class": "NURT_RANGER",
     "atk_type": "UAT_ELEMENT",
