@@ -8,6 +8,7 @@
       "zh-TW": "作戰",
       "zh-CN": "作战"
     },
+    "image": "images/battles/I_CM_BG_DAILY.webp",
     "contents_list": [
       {
         "id": 11001,
@@ -19,6 +20,7 @@
           "zh-TW": "SECTOR 1",
           "zh-CN": "SECTOR 1"
         },
+        "image": null,
         "battles": [
           {
             "id": 11001001,
@@ -349,6 +351,7 @@
           "zh-TW": "SECTOR 2",
           "zh-CN": "SECTOR 2"
         },
+        "image": null,
         "battles": [
           {
             "id": 11002001,
@@ -1096,6 +1099,7 @@
           "zh-TW": "SECTOR 3",
           "zh-CN": "SECTOR 3"
         },
+        "image": null,
         "battles": [
           {
             "id": 11003001,
@@ -1814,6 +1818,7 @@
           "zh-TW": "SECTOR 4",
           "zh-CN": "SECTOR 4"
         },
+        "image": null,
         "battles": [
           {
             "id": 11004001,
@@ -2763,6 +2768,7 @@
           "zh-TW": "SECTOR 5",
           "zh-CN": "SECTOR 5"
         },
+        "image": null,
         "battles": [
           {
             "id": 11005002,
@@ -4030,6 +4036,7 @@
           "zh-TW": "SECTOR 6",
           "zh-CN": "SECTOR 6"
         },
+        "image": null,
         "battles": [
           {
             "id": 11006001,
@@ -5368,6 +5375,7 @@
           "zh-TW": "SECTOR 7",
           "zh-CN": "SECTOR 7"
         },
+        "image": null,
         "battles": [
           {
             "id": 11007001,
@@ -6934,6 +6942,7 @@
           "zh-TW": "SECTOR 8",
           "zh-CN": "SECTOR 8"
         },
+        "image": null,
         "battles": [
           {
             "id": 11008001,
@@ -8639,6 +8648,7 @@
           "zh-TW": "SECTOR 9",
           "zh-CN": "SECTOR 9"
         },
+        "image": null,
         "battles": [
           {
             "id": 11009001,
@@ -10367,6 +10377,7 @@
           "zh-TW": "SECTOR 10",
           "zh-CN": "SECTOR 10"
         },
+        "image": null,
         "battles": [
           {
             "id": 11010001,
@@ -11839,6 +11850,7 @@
           "zh-TW": "SECTOR 11",
           "zh-CN": "SECTOR 11"
         },
+        "image": null,
         "battles": [
           {
             "id": 11011001,
@@ -13406,6 +13418,7 @@
           "zh-TW": "SECTOR 12",
           "zh-CN": "SECTOR 12"
         },
+        "image": null,
         "battles": [
           {
             "id": 11012001,
@@ -15316,6 +15329,7 @@
           "zh-TW": "SECTOR 13",
           "zh-CN": "SECTOR 13"
         },
+        "image": null,
         "battles": [
           {
             "id": 11013001,
@@ -17162,6 +17176,7 @@
           "zh-TW": "SECTOR 14",
           "zh-CN": "SECTOR 14"
         },
+        "image": null,
         "battles": [
           {
             "id": 11014001,
@@ -19014,6 +19029,7 @@
           "zh-TW": "SECTOR 15",
           "zh-CN": "SECTOR 15"
         },
+        "image": null,
         "battles": [
           {
             "id": 11015001,
@@ -20866,6 +20882,7 @@
           "zh-TW": "SECTOR 16",
           "zh-CN": "SECTOR 16"
         },
+        "image": null,
         "battles": [
           {
             "id": 11016001,
@@ -22712,6 +22729,7 @@
           "zh-TW": "SECTOR 17",
           "zh-CN": "SECTOR 17"
         },
+        "image": null,
         "battles": [
           {
             "id": 11017001,
@@ -24558,6 +24576,7 @@
           "zh-TW": "SECTOR 18",
           "zh-CN": "SECTOR 18"
         },
+        "image": null,
         "battles": [
           {
             "id": 11018001,
@@ -26404,6 +26423,7 @@
           "zh-TW": "SECTOR 19",
           "zh-CN": "SECTOR 19"
         },
+        "image": null,
         "battles": [
           {
             "id": 11019001,
@@ -28250,6 +28270,7 @@
           "zh-TW": "SECTOR 20",
           "zh-CN": "SECTOR 20"
         },
+        "image": null,
         "battles": [
           {
             "id": 11020001,
@@ -30096,6 +30117,7 @@
           "zh-TW": "SECTOR 21",
           "zh-CN": "SECTOR 21"
         },
+        "image": null,
         "battles": [
           {
             "id": 11021001,
@@ -31962,6 +31984,7 @@
           "zh-TW": "SECTOR 22",
           "zh-CN": "SECTOR 22"
         },
+        "image": null,
         "battles": [
           {
             "id": 11022001,
@@ -33818,6 +33841,7 @@
           "zh-TW": "SECTOR 23",
           "zh-CN": "SECTOR 23"
         },
+        "image": null,
         "battles": [
           {
             "id": 11023001,
@@ -35670,6 +35694,7 @@
           "zh-TW": "SECTOR 24",
           "zh-CN": "SECTOR 24"
         },
+        "image": null,
         "battles": [
           {
             "id": 11024001,
@@ -37516,6 +37541,7 @@
           "zh-TW": "SECTOR 25",
           "zh-CN": "SECTOR 25"
         },
+        "image": null,
         "battles": [
           {
             "id": 11025001,
@@ -39761,6 +39787,7 @@
           "zh-TW": "SECTOR 26",
           "zh-CN": "SECTOR 26"
         },
+        "image": null,
         "battles": [
           {
             "id": 11026001,
@@ -42006,6 +42033,7 @@
           "zh-TW": "SECTOR 27",
           "zh-CN": "SECTOR 27"
         },
+        "image": null,
         "battles": [
           {
             "id": 11027001,
@@ -44251,6 +44279,7 @@
           "zh-TW": "SECTOR 28",
           "zh-CN": "SECTOR 28"
         },
+        "image": null,
         "battles": [
           {
             "id": 11028001,
@@ -46496,6 +46525,7 @@
           "zh-TW": "SECTOR 29",
           "zh-CN": "SECTOR 29"
         },
+        "image": null,
         "battles": [
           {
             "id": 11029001,
@@ -48741,6 +48771,7 @@
           "zh-TW": "SECTOR 30",
           "zh-CN": "SECTOR 30"
         },
+        "image": null,
         "battles": [
           {
             "id": 11030001,
@@ -50986,6 +51017,7 @@
           "zh-TW": "SECTOR 31",
           "zh-CN": "SECTOR 31"
         },
+        "image": null,
         "battles": [
           {
             "id": 11031001,
@@ -52838,6 +52870,7 @@
           "zh-TW": "SECTOR 32",
           "zh-CN": "SECTOR 32"
         },
+        "image": null,
         "battles": [
           {
             "id": 11032001,
@@ -54695,6 +54728,7 @@
           "zh-TW": "SECTOR 33",
           "zh-CN": "SECTOR 33"
         },
+        "image": null,
         "battles": [
           {
             "id": 11033001,
@@ -56547,6 +56581,7 @@
           "zh-TW": "SECTOR 34",
           "zh-CN": "SECTOR 34"
         },
+        "image": null,
         "battles": [
           {
             "id": 11034001,
@@ -58399,6 +58434,7 @@
           "zh-TW": "SECTOR 35",
           "zh-CN": "SECTOR 35"
         },
+        "image": null,
         "battles": [
           {
             "id": 11035001,
@@ -60251,6 +60287,7 @@
           "zh-TW": "SECTOR 36",
           "zh-CN": "SECTOR 36"
         },
+        "image": null,
         "battles": [
           {
             "id": 11036001,
@@ -61976,6 +62013,7 @@
           "zh-TW": "SECTOR 37",
           "zh-CN": "SECTOR 37"
         },
+        "image": null,
         "battles": [
           {
             "id": 11037001,
@@ -63701,6 +63739,7 @@
           "zh-TW": "SECTOR 38",
           "zh-CN": "SECTOR 38"
         },
+        "image": null,
         "battles": [
           {
             "id": 11038001,
@@ -65426,6 +65465,7 @@
           "zh-TW": "SECTOR 39",
           "zh-CN": "SECTOR 39"
         },
+        "image": null,
         "battles": [
           {
             "id": 11039001,
@@ -67151,6 +67191,7 @@
           "zh-TW": "SECTOR 40",
           "zh-CN": "SECTOR 40"
         },
+        "image": null,
         "battles": [
           {
             "id": 11040001,
@@ -68876,6 +68917,7 @@
           "zh-TW": "SECTOR 1",
           "zh-CN": "SECTOR 1"
         },
+        "image": null,
         "battles": [
           {
             "id": 12001001,
@@ -69333,6 +69375,7 @@
           "zh-TW": "SECTOR 2",
           "zh-CN": "SECTOR 2"
         },
+        "image": null,
         "battles": [
           {
             "id": 12002001,
@@ -69790,6 +69833,7 @@
           "zh-TW": "SECTOR 3",
           "zh-CN": "SECTOR 3"
         },
+        "image": null,
         "battles": [
           {
             "id": 12003001,
@@ -70247,6 +70291,7 @@
           "zh-TW": "SECTOR 4",
           "zh-CN": "SECTOR 4"
         },
+        "image": null,
         "battles": [
           {
             "id": 12004001,
@@ -70704,6 +70749,7 @@
           "zh-TW": "SECTOR 5",
           "zh-CN": "SECTOR 5"
         },
+        "image": null,
         "battles": [
           {
             "id": 12005001,
@@ -71161,6 +71207,7 @@
           "zh-TW": "SECTOR 6",
           "zh-CN": "SECTOR 6"
         },
+        "image": null,
         "battles": [
           {
             "id": 12006001,
@@ -71618,6 +71665,7 @@
           "zh-TW": "SECTOR 7",
           "zh-CN": "SECTOR 7"
         },
+        "image": null,
         "battles": [
           {
             "id": 12007001,
@@ -72095,6 +72143,7 @@
           "zh-TW": "SECTOR 8",
           "zh-CN": "SECTOR 8"
         },
+        "image": null,
         "battles": [
           {
             "id": 12008001,
@@ -72572,6 +72621,7 @@
           "zh-TW": "SECTOR 9",
           "zh-CN": "SECTOR 9"
         },
+        "image": null,
         "battles": [
           {
             "id": 12009001,
@@ -73049,6 +73099,7 @@
           "zh-TW": "SECTOR 10",
           "zh-CN": "SECTOR 10"
         },
+        "image": null,
         "battles": [
           {
             "id": 12010001,
@@ -73526,6 +73577,7 @@
           "zh-TW": "SECTOR 11",
           "zh-CN": "SECTOR 11"
         },
+        "image": null,
         "battles": [
           {
             "id": 12011001,
@@ -73961,6 +74013,7 @@
           "zh-TW": "SECTOR 12",
           "zh-CN": "SECTOR 12"
         },
+        "image": null,
         "battles": [
           {
             "id": 12012001,
@@ -74380,6 +74433,7 @@
           "zh-TW": "SECTOR 13",
           "zh-CN": "SECTOR 13"
         },
+        "image": null,
         "battles": [
           {
             "id": 12013001,
@@ -74815,6 +74869,7 @@
           "zh-TW": "SECTOR 14",
           "zh-CN": "SECTOR 14"
         },
+        "image": null,
         "battles": [
           {
             "id": 12014001,
@@ -75234,6 +75289,7 @@
           "zh-TW": "SECTOR 15",
           "zh-CN": "SECTOR 15"
         },
+        "image": null,
         "battles": [
           {
             "id": 12015001,
@@ -75659,6 +75715,7 @@
           "zh-TW": "SECTOR 16",
           "zh-CN": "SECTOR 16"
         },
+        "image": null,
         "battles": [
           {
             "id": 12016001,
@@ -76072,6 +76129,7 @@
           "zh-TW": "SECTOR 17",
           "zh-CN": "SECTOR 17"
         },
+        "image": null,
         "battles": [
           {
             "id": 12017001,
@@ -76491,6 +76549,7 @@
           "zh-TW": "SECTOR 18",
           "zh-CN": "SECTOR 18"
         },
+        "image": null,
         "battles": [
           {
             "id": 12018001,
@@ -76910,6 +76969,7 @@
           "zh-TW": "SECTOR 19",
           "zh-CN": "SECTOR 19"
         },
+        "image": null,
         "battles": [
           {
             "id": 12019001,
@@ -77329,6 +77389,7 @@
           "zh-TW": "SECTOR 20",
           "zh-CN": "SECTOR 20"
         },
+        "image": null,
         "battles": [
           {
             "id": 12020001,
@@ -77748,6 +77809,7 @@
           "zh-TW": "SECTOR 21",
           "zh-CN": "SECTOR 21"
         },
+        "image": null,
         "battles": [
           {
             "id": 12021001,
@@ -78161,6 +78223,7 @@
           "zh-TW": "SECTOR 22",
           "zh-CN": "SECTOR 22"
         },
+        "image": null,
         "battles": [
           {
             "id": 12022001,
@@ -78574,6 +78637,7 @@
           "zh-TW": "SECTOR 23",
           "zh-CN": "SECTOR 23"
         },
+        "image": null,
         "battles": [
           {
             "id": 12023001,
@@ -78987,6 +79051,7 @@
           "zh-TW": "SECTOR 24",
           "zh-CN": "SECTOR 24"
         },
+        "image": null,
         "battles": [
           {
             "id": 12024001,
@@ -79400,6 +79465,7 @@
           "zh-TW": "SECTOR 25",
           "zh-CN": "SECTOR 25"
         },
+        "image": null,
         "battles": [
           {
             "id": 12025001,
@@ -79813,6 +79879,7 @@
           "zh-TW": "SECTOR 26",
           "zh-CN": "SECTOR 26"
         },
+        "image": null,
         "battles": [
           {
             "id": 12026001,
@@ -80226,6 +80293,7 @@
           "zh-TW": "SECTOR 27",
           "zh-CN": "SECTOR 27"
         },
+        "image": null,
         "battles": [
           {
             "id": 12027001,
@@ -80639,6 +80707,7 @@
           "zh-TW": "SECTOR 28",
           "zh-CN": "SECTOR 28"
         },
+        "image": null,
         "battles": [
           {
             "id": 12028001,
@@ -81052,6 +81121,7 @@
           "zh-TW": "SECTOR 29",
           "zh-CN": "SECTOR 29"
         },
+        "image": null,
         "battles": [
           {
             "id": 12029001,
@@ -81465,6 +81535,7 @@
           "zh-TW": "SECTOR 30",
           "zh-CN": "SECTOR 30"
         },
+        "image": null,
         "battles": [
           {
             "id": 12030001,
@@ -81879,6 +81950,7 @@
       "zh-TW": "探索委託",
       "zh-CN": "探索委托"
     },
+    "image": "images/battles/I_CM_BG_DAILY.webp",
     "contents_list": [
       {
         "id": 10101,
@@ -81890,6 +81962,7 @@
           "zh-TW": "城市巡邏",
           "zh-CN": "城市巡逻"
         },
+        "image": "images/battles/UI_REGULAR_QUEST_ICON_01.webp",
         "battles": [
           {
             "id": 10101001,
@@ -83310,6 +83383,7 @@
           "zh-TW": "據點調查",
           "zh-CN": "据点调查"
         },
+        "image": "images/battles/UI_REGULAR_QUEST_ICON_02.webp",
         "battles": [
           {
             "id": 10102001,
@@ -84640,6 +84714,7 @@
           "zh-TW": "遺跡探索",
           "zh-CN": "遗迹探索"
         },
+        "image": "images/battles/UI_REGULAR_QUEST_ICON_03.webp",
         "battles": [
           {
             "id": 10103001,
@@ -86061,6 +86136,7 @@
       "zh-TW": "討伐委託",
       "zh-CN": "讨伐委托"
     },
+    "image": "images/battles/I_CM_BG_EXPLORE.webp",
     "contents_list": [
       {
         "id": 10201,
@@ -86072,6 +86148,7 @@
           "zh-TW": "扭曲的情感",
           "zh-CN": "扭曲的情感"
         },
+        "image": "images/battles/UI_SPECIAL_RAID_ICON_01.webp",
         "battles": [
           {
             "id": 10201001,
@@ -86618,6 +86695,7 @@
           "zh-TW": "酷寒襲擊",
           "zh-CN": "酷寒袭击"
         },
+        "image": "images/battles/UI_SPECIAL_RAID_ICON_02.webp",
         "battles": [
           {
             "id": 10202001,
@@ -87164,6 +87242,7 @@
           "zh-TW": "被遺忘的誓言",
           "zh-CN": "被遗忘的誓言"
         },
+        "image": "images/battles/UI_SPECIAL_RAID_ICON_03.webp",
         "battles": [
           {
             "id": 10203001,
@@ -87726,6 +87805,7 @@
       "zh-TW": "星際迴廊",
       "zh-CN": "星际回廊"
     },
+    "image": "images/battles/I_CM_BG_CLOISTER.webp",
     "contents_list": [
       {
         "id": 10301,
@@ -87737,6 +87817,7 @@
           "zh-TW": "無限迴廊",
           "zh-CN": "无限回廊"
         },
+        "image": "images/battles/URA_NORMAL.webp",
         "battles": [
           {
             "id": 10301001,
@@ -147070,6 +147151,7 @@
           "zh-TW": "太陽迴廊",
           "zh-CN": "太阳回廊"
         },
+        "image": "images/battles/URA_SUN.webp",
         "battles": [
           {
             "id": 10302001,
@@ -197010,6 +197092,7 @@
           "zh-TW": "月亮迴廊",
           "zh-CN": "月亮回廊"
         },
+        "image": "images/battles/URA_MOON.webp",
         "battles": [
           {
             "id": 10303001,
@@ -246950,6 +247033,7 @@
           "zh-TW": "星辰迴廊",
           "zh-CN": "星辰回廊"
         },
+        "image": "images/battles/URA_STAR.webp",
         "battles": [
           {
             "id": 10304001,
@@ -296891,6 +296975,7 @@
       "zh-TW": "帕萊斯立方",
       "zh-CN": "帕莱斯立方"
     },
+    "image": "images/battles/I_CM_BG_CUBE.webp",
     "contents_list": [
       {
         "id": 10401,
@@ -296902,6 +296987,7 @@
           "zh-TW": "奧米嘉立方",
           "zh-CN": "奥米嘉立方"
         },
+        "image": "images/battles/UI_CUBE_BATTLE_CATEGORY_ICON_01.webp",
         "battles": [
           {
             "id": 10401001,
@@ -298044,6 +298130,7 @@
       "zh-TW": "星穹傳送門",
       "zh-CN": "星穹传送门"
     },
+    "image": "images/battles/I_CM_BG_GATE.webp",
     "contents_list": [
       {
         "id": 10503,
@@ -298055,6 +298142,7 @@
           "zh-TW": "德摩萊吉斯：α",
           "zh-CN": "德摩莱吉斯：α"
         },
+        "image": null,
         "battles": [
           {
             "id": 1050301,
@@ -298230,6 +298318,7 @@
           "zh-TW": "德摩萊吉斯：β",
           "zh-CN": "德摩莱吉斯：β"
         },
+        "image": null,
         "battles": [
           {
             "id": 1050401,
@@ -298405,6 +298494,7 @@
           "zh-TW": "德摩萊吉斯：α",
           "zh-CN": "德摩莱吉斯：α"
         },
+        "image": null,
         "battles": [
           {
             "id": 1050501,
@@ -298580,6 +298670,7 @@
           "zh-TW": "德摩萊吉斯：β",
           "zh-CN": "德摩莱吉斯：β"
         },
+        "image": null,
         "battles": [
           {
             "id": 1050601,
@@ -298755,6 +298846,7 @@
           "zh-TW": "德摩萊吉斯：β",
           "zh-CN": "德摩莱吉斯：β"
         },
+        "image": null,
         "battles": [
           {
             "id": 1050701,
@@ -298930,6 +299022,7 @@
           "zh-TW": "不死王莫古魯斯",
           "zh-CN": "不死王莫古鲁斯"
         },
+        "image": null,
         "battles": [
           {
             "id": 1050801,
@@ -299105,6 +299198,7 @@
           "zh-TW": "德摩萊吉斯：α",
           "zh-CN": "德摩莱吉斯：α"
         },
+        "image": null,
         "battles": [
           {
             "id": 1050901,
@@ -299280,6 +299374,7 @@
           "zh-TW": "雙頭犬",
           "zh-CN": "双头犬"
         },
+        "image": null,
         "battles": [
           {
             "id": 1051001,
@@ -299455,6 +299550,7 @@
           "zh-TW": "不死王莫古魯斯",
           "zh-CN": "不死王莫古鲁斯"
         },
+        "image": null,
         "battles": [
           {
             "id": 1051101,
@@ -299630,6 +299726,7 @@
           "zh-TW": "德摩萊吉斯：α",
           "zh-CN": "德摩莱吉斯：α"
         },
+        "image": null,
         "battles": [
           {
             "id": 1051201,
@@ -299805,6 +299902,7 @@
           "zh-TW": "雙頭犬",
           "zh-CN": "双头犬"
         },
+        "image": null,
         "battles": [
           {
             "id": 1051301,
@@ -299980,6 +300078,7 @@
           "zh-TW": "德摩萊吉斯：β",
           "zh-CN": "德摩莱吉斯：β"
         },
+        "image": null,
         "battles": [
           {
             "id": 1051401,
@@ -300155,6 +300254,7 @@
           "zh-TW": "不死王莫古魯斯",
           "zh-CN": "不死王莫古鲁斯"
         },
+        "image": null,
         "battles": [
           {
             "id": 1051501,
@@ -300330,6 +300430,7 @@
           "zh-TW": "德摩萊吉斯：β",
           "zh-CN": "德摩莱吉斯：β"
         },
+        "image": null,
         "battles": [
           {
             "id": 1051601,
@@ -300505,6 +300606,7 @@
           "zh-TW": "希爾德",
           "zh-CN": "希尔德"
         },
+        "image": null,
         "battles": [
           {
             "id": 1051701,
@@ -300680,6 +300782,7 @@
           "zh-TW": "羅莎莉亞",
           "zh-CN": "罗莎莉亚"
         },
+        "image": null,
         "battles": [
           {
             "id": 1051801,
@@ -300855,6 +300958,7 @@
           "zh-TW": "德摩萊吉斯：α",
           "zh-CN": "德摩莱吉斯：α"
         },
+        "image": null,
         "battles": [
           {
             "id": 1051901,
@@ -301030,6 +301134,7 @@
           "zh-TW": "德摩萊吉斯：β",
           "zh-CN": "德摩莱吉斯：β"
         },
+        "image": null,
         "battles": [
           {
             "id": 1052001,
@@ -301205,6 +301310,7 @@
           "zh-TW": "不死王莫古魯斯",
           "zh-CN": "不死王莫古鲁斯"
         },
+        "image": null,
         "battles": [
           {
             "id": 1052101,
@@ -301380,6 +301486,7 @@
           "zh-TW": "雙頭犬",
           "zh-CN": "双头犬"
         },
+        "image": null,
         "battles": [
           {
             "id": 1052201,
@@ -301555,6 +301662,7 @@
           "zh-TW": "德摩萊吉斯：β",
           "zh-CN": "德摩莱吉斯：β"
         },
+        "image": null,
         "battles": [
           {
             "id": 1052301,
@@ -301730,6 +301838,7 @@
           "zh-TW": "雙頭犬",
           "zh-CN": "双头犬"
         },
+        "image": null,
         "battles": [
           {
             "id": 1052401,
@@ -301905,6 +302014,7 @@
           "zh-TW": "吉萊",
           "zh-CN": "吉莱"
         },
+        "image": null,
         "battles": [
           {
             "id": 1052501,
@@ -302080,6 +302190,7 @@
           "zh-TW": "緹莉雅",
           "zh-CN": "缇莉雅"
         },
+        "image": null,
         "battles": [
           {
             "id": 1052601,
@@ -302255,6 +302366,7 @@
           "zh-TW": "德摩萊吉斯：α",
           "zh-CN": "德摩莱吉斯：α"
         },
+        "image": null,
         "battles": [
           {
             "id": 1052701,
@@ -302430,6 +302542,7 @@
           "zh-TW": "雙頭犬",
           "zh-CN": "双头犬"
         },
+        "image": null,
         "battles": [
           {
             "id": 1052801,
@@ -302605,6 +302718,7 @@
           "zh-TW": "德摩萊吉斯：β",
           "zh-CN": "德摩莱吉斯：β"
         },
+        "image": null,
         "battles": [
           {
             "id": 1052901,
@@ -302780,6 +302894,7 @@
           "zh-TW": "不死王莫古魯斯",
           "zh-CN": "不死王莫古鲁斯"
         },
+        "image": null,
         "battles": [
           {
             "id": 1053001,
@@ -302955,6 +303070,7 @@
           "zh-TW": "乖離的象徵",
           "zh-CN": "乖离的象征"
         },
+        "image": null,
         "battles": [
           {
             "id": 1053101,
@@ -303130,6 +303246,7 @@
           "zh-TW": "吉萊",
           "zh-CN": "吉莱"
         },
+        "image": null,
         "battles": [
           {
             "id": 1053201,
@@ -303305,6 +303422,7 @@
           "zh-TW": "歐貝洛斯",
           "zh-CN": "欧贝洛斯"
         },
+        "image": null,
         "battles": [
           {
             "id": 1053301,
@@ -303552,6 +303670,7 @@
           "zh-TW": "緹莉雅",
           "zh-CN": "缇莉雅"
         },
+        "image": null,
         "battles": [
           {
             "id": 1053401,
@@ -303727,6 +303846,7 @@
           "zh-TW": "德摩萊吉斯：α",
           "zh-CN": "德摩莱吉斯：α"
         },
+        "image": null,
         "battles": [
           {
             "id": 1053501,
@@ -303902,6 +304022,7 @@
           "zh-TW": "德摩萊吉斯：β",
           "zh-CN": "德摩莱吉斯：β"
         },
+        "image": null,
         "battles": [
           {
             "id": 1053601,
@@ -304077,6 +304198,7 @@
           "zh-TW": "乖離的象徵",
           "zh-CN": "乖离的象征"
         },
+        "image": null,
         "battles": [
           {
             "id": 1053701,
@@ -304252,6 +304374,7 @@
           "zh-TW": "雙頭犬",
           "zh-CN": "双头犬"
         },
+        "image": null,
         "battles": [
           {
             "id": 1053801,
@@ -304427,6 +304550,7 @@
           "zh-TW": "吉萊",
           "zh-CN": "吉莱"
         },
+        "image": null,
         "battles": [
           {
             "id": 1053901,
@@ -304602,6 +304726,7 @@
           "zh-TW": "德摩萊吉斯：α",
           "zh-CN": "德摩莱吉斯：α"
         },
+        "image": null,
         "battles": [
           {
             "id": 1054001,
@@ -304777,6 +304902,7 @@
           "zh-TW": "不死王莫古魯斯",
           "zh-CN": "不死王莫古鲁斯"
         },
+        "image": null,
         "battles": [
           {
             "id": 1054101,
@@ -304952,6 +305078,7 @@
           "zh-TW": "緹莉雅",
           "zh-CN": "缇莉雅"
         },
+        "image": null,
         "battles": [
           {
             "id": 1054201,
@@ -305128,6 +305255,7 @@
       "zh-TW": "公會防衛戰",
       "zh-CN": "公会防卫战"
     },
+    "image": "images/battles/I_CM_BG_GATE.webp",
     "contents_list": [
       {
         "id": 30101,
@@ -305139,6 +305267,7 @@
           "zh-TW": "公會防衛戰",
           "zh-CN": "公会防卫战"
         },
+        "image": null,
         "battles": [
           {
             "id": 3010101,
@@ -305584,6 +305713,7 @@
           "zh-TW": "公會防衛戰",
           "zh-CN": "公会防卫战"
         },
+        "image": null,
         "battles": [
           {
             "id": 3010201,
@@ -306029,6 +306159,7 @@
           "zh-TW": "公會防衛戰",
           "zh-CN": "公会防卫战"
         },
+        "image": null,
         "battles": [
           {
             "id": 3010301,
@@ -306588,6 +306719,7 @@
           "zh-TW": "公會防衛戰",
           "zh-CN": "公会防卫战"
         },
+        "image": null,
         "battles": [
           {
             "id": 3010401,
@@ -307033,6 +307165,7 @@
           "zh-TW": "公會防衛戰",
           "zh-CN": "公会防卫战"
         },
+        "image": null,
         "battles": [
           {
             "id": 3010501,
@@ -307400,6 +307533,7 @@
           "zh-TW": "公會防衛戰",
           "zh-CN": "公会防卫战"
         },
+        "image": null,
         "battles": [
           {
             "id": 3010601,
@@ -307785,6 +307919,7 @@
           "zh-TW": "公會防衛戰",
           "zh-CN": "公会防卫战"
         },
+        "image": null,
         "battles": [
           {
             "id": 3010701,
@@ -308764,6 +308899,7 @@
           "zh-TW": "公會防衛戰",
           "zh-CN": "公会防卫战"
         },
+        "image": null,
         "battles": [
           {
             "id": 3010801,
@@ -309484,6 +309620,7 @@
           "zh-TW": "公會防衛戰",
           "zh-CN": "公会防卫战"
         },
+        "image": null,
         "battles": [
           {
             "id": 3010901,
@@ -309897,6 +310034,7 @@
       "zh-TW": "限時據點",
       "zh-CN": "限时据点"
     },
+    "image": "images/battles/I_CM_BG_FLASH_POINT.webp",
     "contents_list": [
       {
         "id": 99101,
@@ -309908,6 +310046,7 @@
           "zh-TW": "經理格雷戈里",
           "zh-CN": "经理格雷戈里"
         },
+        "image": null,
         "battles": [
           {
             "id": 9910101,
@@ -310152,6 +310291,7 @@
           "zh-TW": "卡本龐克可汗",
           "zh-CN": "卡本庞克可汗"
         },
+        "image": null,
         "battles": [
           {
             "id": 9910201,
@@ -310379,6 +310519,7 @@
           "zh-TW": "虛空涅槃者",
           "zh-CN": "虚空涅盘者"
         },
+        "image": null,
         "battles": [
           {
             "id": 9910301,
@@ -310649,6 +310790,7 @@
           "zh-TW": "族長克倫納敦",
           "zh-CN": "族长克伦纳敦"
         },
+        "image": null,
         "battles": [
           {
             "id": 9910401,
@@ -310954,6 +311096,7 @@
           "zh-TW": "虛空抹殺者",
           "zh-CN": "虚空抹杀者"
         },
+        "image": null,
         "battles": [
           {
             "id": 9910501,
@@ -311133,6 +311276,7 @@
           "zh-TW": "現成快樂68號",
           "zh-CN": "现成快乐68号"
         },
+        "image": null,
         "battles": [
           {
             "id": 9910601,
@@ -311312,6 +311456,7 @@
           "zh-TW": "虛空屠殺者",
           "zh-CN": "虚空屠杀者"
         },
+        "image": null,
         "battles": [
           {
             "id": 9910701,
@@ -311526,6 +311671,7 @@
           "zh-TW": "虛空蔑視者",
           "zh-CN": "虚空蔑视者"
         },
+        "image": null,
         "battles": [
           {
             "id": 9910801,
@@ -311735,6 +311881,7 @@
           "zh-TW": "虛空流亡者",
           "zh-CN": "虚空流亡者"
         },
+        "image": null,
         "battles": [
           {
             "id": 9910901,
@@ -311939,6 +312086,7 @@
           "zh-TW": "雷塔爾吉亞的魔術師",
           "zh-CN": "雷塔尔吉亚的魔术师"
         },
+        "image": null,
         "battles": [
           {
             "id": 9911001,
@@ -312250,6 +312398,7 @@
       "zh-TW": "主線故事",
       "zh-CN": "主线故事"
     },
+    "image": "images/battles/I_CM_BG_DAILY.webp",
     "contents_list": [
       {
         "id": 1000001,
@@ -312261,6 +312410,7 @@
           "zh-TW": "星光的終點",
           "zh-CN": "星光的终点"
         },
+        "image": null,
         "battles": [
           {
             "id": 1001000001,
@@ -312395,6 +312545,7 @@
           "zh-TW": "拉維斯塔",
           "zh-CN": "拉维斯塔"
         },
+        "image": null,
         "battles": [
           {
             "id": 1001001001,
@@ -312546,6 +312697,7 @@
           "zh-TW": "快樂微笑",
           "zh-CN": "快乐微笑"
         },
+        "image": null,
         "battles": [
           {
             "id": 1001002001,
@@ -312769,6 +312921,7 @@
           "zh-TW": "莫諾利斯教團",
           "zh-CN": "莫诺利斯教团"
         },
+        "image": null,
         "battles": [
           {
             "id": 1001003001,
@@ -312943,6 +313096,7 @@
           "zh-TW": "碑石之名",
           "zh-CN": "碑石之名"
         },
+        "image": null,
         "battles": [
           {
             "id": 1001004001,
@@ -313205,6 +313359,7 @@
           "zh-TW": "羽翼停駐之街",
           "zh-CN": "羽翼停驻之街"
         },
+        "image": null,
         "battles": [
           {
             "id": 1001005001,
@@ -313477,6 +313632,7 @@
           "zh-TW": "不屈之劍的狂想曲",
           "zh-CN": "不屈之剑的狂想曲"
         },
+        "image": null,
         "battles": [
           {
             "id": 1001006001,

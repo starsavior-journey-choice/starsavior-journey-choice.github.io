@@ -22,7 +22,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_ATTACK_INCREASE.webp"
   },
   {
     "id": 1002,
@@ -47,7 +48,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_ATTACK_AMPLIFICATION.webp"
   },
   {
     "id": 1003,
@@ -72,7 +74,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DEFENSE_INCREASE.webp"
   },
   {
     "id": 1004,
@@ -97,7 +100,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DEFENSE_AMPLIFICATION.webp"
   },
   {
     "id": 1005,
@@ -122,7 +126,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_SPEED_INCREASE.webp"
   },
   {
     "id": 1006,
@@ -147,7 +152,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CRITICAL_CHANCE_INCREASE.webp"
   },
   {
     "id": 1007,
@@ -172,7 +178,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CRITICAL_CHANCE_AMPLIFICATION.webp"
   },
   {
     "id": 1008,
@@ -197,7 +204,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CRITICAL_DAMAGE_INCREASE.webp"
   },
   {
     "id": 1009,
@@ -222,7 +230,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CRITICAL_DAMAGE_AMPLIFICATION.webp"
   },
   {
     "id": 1010,
@@ -247,7 +256,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EFFECT_HIT_INCREASE.webp"
   },
   {
     "id": 1011,
@@ -272,7 +282,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EFFECT_HIT_AMPLIFICATION.webp"
   },
   {
     "id": 1012,
@@ -297,7 +308,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EFFECT_EVADE_INCREASE.webp"
   },
   {
     "id": 1013,
@@ -322,7 +334,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EFFECT_EVADE_AMPLIFICATION.webp"
   },
   {
     "id": 1014,
@@ -347,7 +360,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_GUARD.webp"
   },
   {
     "id": 1015,
@@ -372,7 +386,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_GUARD_CAN_NOT_DISPEL.webp"
   },
   {
     "id": 1016,
@@ -397,7 +412,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_SKILL_ATTACK_INCREASE.webp"
   },
   {
     "id": 1017,
@@ -422,7 +438,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_SKILL_SPECIAL_INCREASE.webp"
   },
   {
     "id": 1018,
@@ -447,7 +464,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_SKILL_HYPER_INCREASE.webp"
   },
   {
     "id": 1019,
@@ -472,7 +490,8 @@
         "is_percent": true,
         "value": 8000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_RATE_DAMAGE_UP.webp"
   },
   {
     "id": 1020,
@@ -497,7 +516,8 @@
         "is_percent": true,
         "value": 8000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_RATE_DAMAGE_REDUCE.webp"
   },
   {
     "id": 1021,
@@ -522,7 +542,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_RATE_DAMAGE_REDUCE.webp"
   },
   {
     "id": 1022,
@@ -547,7 +568,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_RATE_DAMAGE_REDUCE.webp"
   },
   {
     "id": 1023,
@@ -572,7 +594,8 @@
         "is_percent": true,
         "value": 2500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_REVENGE_ATTACK.webp"
   },
   {
     "id": 1024,
@@ -597,7 +620,8 @@
         "is_percent": true,
         "value": 2500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CROSS_ATTACK.webp"
   },
   {
     "id": 1025,
@@ -622,7 +646,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_REVENGE_ATTACK.webp"
   },
   {
     "id": 1026,
@@ -647,7 +672,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CROSS_ATTACK.webp"
   },
   {
     "id": 1027,
@@ -672,7 +698,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_HEAL_RECEIVE_INCREASE.webp"
   },
   {
     "id": 1028,
@@ -697,7 +724,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_HEAL_RECEIVE_AMPLIFICATION.webp"
   },
   {
     "id": 1029,
@@ -722,7 +750,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EVADE_INCREASE.webp"
   },
   {
     "id": 1030,
@@ -747,7 +776,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EVADE_INCREASE.webp"
   },
   {
     "id": 1031,
@@ -772,7 +802,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_VAMPIRISM.webp"
   },
   {
     "id": 1032,
@@ -791,7 +822,8 @@
       "zh-TW": "在持續回合期間不套用所有弱化效果及部分減少、延長、縮短效果。可用解除強化效果來解除。",
       "zh-CN": "在持续回合期间不套用所有弱化效果及部分减少、延长、缩短效果。可用解除强化效果来解除。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DEBUFFBAN.webp"
   },
   {
     "id": 1033,
@@ -810,7 +842,8 @@
       "zh-TW": "在持續回合期間不套用所有弱化效果及部分減少、延長、縮短效果。無法透過解除強化效果來解除。",
       "zh-CN": "在持续回合期间不套用所有弱化效果及部分减少、延长、缩短效果。无法通过解除强化效果来解除。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DEBUFFBAN_CAN_NOT_DISPEL.webp"
   },
   {
     "id": 1034,
@@ -829,7 +862,8 @@
       "zh-TW": "有其他我軍時，無法被選為攻擊目標。攻擊時無視敵人的主動防禦發生。",
       "zh-CN": "有其他我军时，无法被选为攻击目标。攻击时无视敌人的主动防御发生。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_HIDE.webp"
   },
   {
     "id": 1035,
@@ -848,7 +882,8 @@
       "zh-TW": "可攻擊隱身狀態的角色。",
       "zh-CN": "可攻击隐身状态的角色。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_HIDEDETECT.webp"
   },
   {
     "id": 1036,
@@ -867,7 +902,8 @@
       "zh-TW": "在持續回合期間不會進入戰鬥不能狀態。",
       "zh-CN": "在持续回合期间不会进入战斗不能状态。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_IMMORTAL.webp"
   },
   {
     "id": 1037,
@@ -886,7 +922,8 @@
       "zh-TW": "在持續回合期間不受傷害。",
       "zh-CN": "在持续回合期间不受伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_INVINCIBLE.webp"
   },
   {
     "id": 1038,
@@ -905,7 +942,8 @@
       "zh-TW": "受到傷害時，代替生命力吸收固定數值的傷害。",
       "zh-CN": "受到伤害时，代替生命力吸收固定数值的伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_BARRIER.webp"
   },
   {
     "id": 1039,
@@ -924,7 +962,8 @@
       "zh-TW": "受到傷害時，代替生命力吸收固定數值的傷害。",
       "zh-CN": "受到伤害时，代替生命力吸收固定数值的伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_BARRIER_CAN_NOT_DISPEL.webp"
   },
   {
     "id": 1040,
@@ -943,7 +982,8 @@
       "zh-TW": "受到傷害時，代替生命力吸收固定數值的傷害。",
       "zh-CN": "受到伤害时，代替生命力吸收固定数值的伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_BARRIER.webp"
   },
   {
     "id": 1041,
@@ -962,7 +1002,8 @@
       "zh-TW": "有關技能的傷害變為無效，但來自弱化效果的傷害不受此影響。",
       "zh-CN": "有关技能的伤害变为无效，但来自弱化效果的伤害不受此影响。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_SKILL_NULLIFIER.webp"
   },
   {
     "id": 1042,
@@ -981,7 +1022,8 @@
       "zh-TW": "回合開始時，恢復最大生命力的15%。",
       "zh-CN": "回合开始时，恢复最大生命力的15%。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_CONTINUOUS_HEAL.webp"
   },
   {
     "id": 1043,
@@ -1000,7 +1042,8 @@
       "zh-TW": "回合開始時，恢復最大生命力的15%。",
       "zh-CN": "回合开始时，恢复最大生命力的15%。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_CONTINUOUS_HEAL_CAN_NOT_DISPEL.webp"
   },
   {
     "id": 1044,
@@ -1019,7 +1062,8 @@
       "zh-TW": "回合開始時，恢復攻擊力的80%。",
       "zh-CN": "回合开始时，恢复攻击力的80%。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_CONTINUOUS_HEAL.webp"
   },
   {
     "id": 1045,
@@ -1038,7 +1082,8 @@
       "zh-TW": "受到傷害時，使目前生命力不會低於最大生命力的一定比例或固定數值以下。",
       "zh-CN": "受到伤害时，使目前生命力不会低于最大生命力的一定比例或固定数值以下。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1046,
@@ -1057,7 +1102,8 @@
       "zh-TW": "不會陷入挑釁狀態。",
       "zh-CN": "不会陷入挑衅状态。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_IMMUNE_AGGRO.webp"
   },
   {
     "id": 1047,
@@ -1076,7 +1122,8 @@
       "zh-TW": "不會陷入暈眩狀態。",
       "zh-CN": "不会陷入晕眩状态。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_IMMUNE_STUN.webp"
   },
   {
     "id": 1048,
@@ -1095,7 +1142,8 @@
       "zh-TW": "不會陷入睡眠狀態。",
       "zh-CN": "不会陷入睡眠状态。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_IMMUNE_SLEEP.webp"
   },
   {
     "id": 1049,
@@ -1114,7 +1162,8 @@
       "zh-TW": "不會陷入沉默狀態。",
       "zh-CN": "不会陷入沉默状态。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_IMMUNE_SILENCE.webp"
   },
   {
     "id": 1050,
@@ -1144,7 +1193,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_BADGE.webp"
   },
   {
     "id": 1051,
@@ -1168,7 +1218,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1052,
@@ -1192,7 +1243,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1053,
@@ -1216,7 +1268,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1054,
@@ -1240,7 +1293,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1056,
@@ -1270,7 +1324,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CRUSH.webp"
   },
   {
     "id": 1057,
@@ -1289,7 +1344,8 @@
       "zh-TW": "攻擊時必定命中，並無視敵人的主動防禦發生。",
       "zh-CN": "攻击时必定命中，并无视敌人的主动防御发生。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_SURE_HIT.webp"
   },
   {
     "id": 1058,
@@ -1308,7 +1364,8 @@
       "zh-TW": "不會受到強韌度傷害。",
       "zh-CN": "不会受到强韧度伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_SUPERARMOR_DAMAGE_BAN.webp"
   },
   {
     "id": 1059,
@@ -1327,7 +1384,8 @@
       "zh-TW": "不會受到強韌度傷害。每當有人回合結束時，回合數將扣減。",
       "zh-CN": "不会受到强韧度伤害。每当有人回合结束时，回合数将扣减。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_SUPERARMOR_DAMAGE_BAN.webp"
   },
   {
     "id": 1060,
@@ -1346,7 +1404,8 @@
       "zh-TW": "受到傷害時，代替生命力吸收固定數值的傷害。",
       "zh-CN": "受到伤害时，代替生命力吸收固定数值的伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_BARRIER_CAN_NOT_DISPEL.webp"
   },
   {
     "id": 1501,
@@ -1371,7 +1430,8 @@
         "is_percent": true,
         "value": -3000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_ATTACK_DECREASE.webp"
   },
   {
     "id": 1502,
@@ -1396,7 +1456,8 @@
         "is_percent": true,
         "value": -5000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_ATTACK_ABBREVIATE.webp"
   },
   {
     "id": 1503,
@@ -1421,7 +1482,8 @@
         "is_percent": true,
         "value": -3000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_DEFENSE_DECREASE.webp"
   },
   {
     "id": 1504,
@@ -1446,7 +1508,8 @@
         "is_percent": true,
         "value": -5000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_DEFENSE_ABBREVIATE.webp"
   },
   {
     "id": 1505,
@@ -1471,7 +1534,8 @@
         "is_percent": true,
         "value": -2000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_SPEED_DECREASE.webp"
   },
   {
     "id": 1506,
@@ -1496,7 +1560,8 @@
         "is_percent": true,
         "value": -3000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_EFFECT_EVADE_DECREASE.webp"
   },
   {
     "id": 1507,
@@ -1521,7 +1586,8 @@
         "is_percent": true,
         "value": -5000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_EFFECT_EVADE_ABBREVIATE.webp"
   },
   {
     "id": 1508,
@@ -1546,7 +1612,8 @@
         "is_percent": true,
         "value": -3000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_RATE_HIT_DECREASE.webp"
   },
   {
     "id": 1509,
@@ -1571,7 +1638,8 @@
         "is_percent": true,
         "value": -5000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_HEAL_RECEIVE_DECREASE.webp"
   },
   {
     "id": 1510,
@@ -1596,7 +1664,8 @@
         "is_percent": true,
         "value": -5000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_HEAL_RECEIVE_ABBREVIATE.webp"
   },
   {
     "id": 1511,
@@ -1621,7 +1690,8 @@
         "is_percent": true,
         "value": -5000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_EVADE_DECREASE.webp"
   },
   {
     "id": 1512,
@@ -1646,7 +1716,8 @@
         "is_percent": true,
         "value": -5000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_EVADE_DECREASE.webp"
   },
   {
     "id": 1513,
@@ -1671,7 +1742,8 @@
         "is_percent": true,
         "value": -100000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_HEALBAN.webp"
   },
   {
     "id": 1514,
@@ -1696,7 +1768,8 @@
         "is_percent": true,
         "value": -2000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_CHAIN.webp"
   },
   {
     "id": 1515,
@@ -1715,7 +1788,8 @@
       "zh-TW": "回合開始時，對挑釁的施展者強制使用普攻。",
       "zh-CN": "回合开始时，对挑衅的施展者强制使用普攻。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_AGGRO.webp"
   },
   {
     "id": 1516,
@@ -1734,7 +1808,8 @@
       "zh-TW": "在持續回合期間無法行動。",
       "zh-CN": "在持续回合期间无法行动。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_STUN.webp"
   },
   {
     "id": 1517,
@@ -1753,7 +1828,8 @@
       "zh-TW": "在持續回合期間進入無法行動狀態，受到攻擊時解除狀態。",
       "zh-CN": "在持续回合期间进入无法行动状态，受到攻击时解除状态。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_SLEEP.webp"
   },
   {
     "id": 1518,
@@ -1772,7 +1848,8 @@
       "zh-TW": "在持續回合期間無法使用具有冷卻時間的主動技能。",
       "zh-CN": "在持续回合期间无法使用具有冷却时间的主动技能。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_SILENCE.webp"
   },
   {
     "id": 1519,
@@ -1791,7 +1868,8 @@
       "zh-TW": "在持續回合期間無法發動普通被動技能。",
       "zh-CN": "在持续回合期间无法发动普通被动技能。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_EXHAUSTION.webp"
   },
   {
     "id": 1520,
@@ -1810,7 +1888,8 @@
       "zh-TW": "在持續回合期間無法發動觸發技能。",
       "zh-CN": "在持续回合期间无法发动触发技能。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_PARALYSIS.webp"
   },
   {
     "id": 1521,
@@ -1829,7 +1908,8 @@
       "zh-TW": "在持續回合期間不套用所有強化效果。可用解除弱化效果來解除。",
       "zh-CN": "在持续回合期间不套用所有强化效果。可用解除弱化效果来解除。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_BUFFBAN.webp"
   },
   {
     "id": 1522,
@@ -1848,7 +1928,8 @@
       "zh-TW": "回合開始時，依施展者的攻擊力比例承受燃燒傷害。",
       "zh-CN": "回合开始时，依施展者的攻击力比例承受燃烧伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_BURN.webp"
   },
   {
     "id": 1523,
@@ -1867,7 +1948,8 @@
       "zh-TW": "回合開始時，依施展者的攻擊力比例承受大量失血傷害。",
       "zh-CN": "回合开始时，依施展者的攻击力比例承受大量失血伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_BLEEDING.webp"
   },
   {
     "id": 1524,
@@ -1886,7 +1968,8 @@
       "zh-TW": "回合開始時，依施展者的最大生命力比例承受中毒傷害。",
       "zh-CN": "回合开始时，依施展者的最大生命力比例承受中毒伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_POISON.webp"
   },
   {
     "id": 1525,
@@ -1911,7 +1994,8 @@
         "is_percent": true,
         "value": -300
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_FREEZING.webp"
   },
   {
     "id": 1530,
@@ -1935,7 +2019,8 @@
         "is_percent": true,
         "value": -5000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_ISOLATION.webp"
   },
   {
     "id": 2001,
@@ -1954,7 +2039,8 @@
       "zh-TW": "解除弱化效果。",
       "zh-CN": "解除弱化效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2002,
@@ -1973,7 +2059,8 @@
       "zh-TW": "行動條增加。",
       "zh-CN": "行动条增加。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2003,
@@ -1992,7 +2079,8 @@
       "zh-TW": "新星原力增加。",
       "zh-CN": "新星原力增加。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2004,
@@ -2011,7 +2099,8 @@
       "zh-TW": "具有冷卻時間的所有技能，其冷卻時間縮短。",
       "zh-CN": "具有冷却时间的所有技能，其冷却时间缩短。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2005,
@@ -2030,7 +2119,8 @@
       "zh-TW": "具有冷卻時間的必殺技，其冷卻時間縮短。",
       "zh-CN": "具有冷却时间的必杀技，其冷却时间缩短。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2006,
@@ -2049,7 +2139,8 @@
       "zh-TW": "具有冷卻時間的特殊技，其冷卻時間縮短。",
       "zh-CN": "具有冷却时间的特殊技，其冷却时间缩短。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2007,
@@ -2068,7 +2159,8 @@
       "zh-TW": "具有冷卻時間的必殺技，其冷卻時間重置。",
       "zh-CN": "具有冷却时间的必杀技，其冷却时间重置。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2008,
@@ -2087,7 +2179,8 @@
       "zh-TW": "具有冷卻時間的特殊技，其冷卻時間重置。",
       "zh-CN": "具有冷却时间的特殊技，其冷却时间重置。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2009,
@@ -2106,7 +2199,8 @@
       "zh-TW": "可再行動一次。",
       "zh-CN": "可再行动一次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2010,
@@ -2125,7 +2219,8 @@
       "zh-TW": "可復活戰鬥不能狀態的我軍。",
       "zh-CN": "可复活战斗不能状态的我军。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2011,
@@ -2144,7 +2239,8 @@
       "zh-TW": "延長強化效果的回合數。",
       "zh-CN": "延长强化效果的回合数。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2012,
@@ -2163,7 +2259,8 @@
       "zh-TW": "縮減弱化效果的回合數。",
       "zh-CN": "缩减弱化效果的回合数。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2013,
@@ -2182,7 +2279,8 @@
       "zh-TW": "發動特定技能。",
       "zh-CN": "发动特定技能。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2014,
@@ -2201,7 +2299,8 @@
       "zh-TW": "恢復生命力。",
       "zh-CN": "恢复生命力。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2015,
@@ -2220,7 +2319,8 @@
       "zh-TW": "恢復強韌度。",
       "zh-CN": "恢复强韧度。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2016,
@@ -2239,7 +2339,8 @@
       "zh-TW": "召喚指定角色。",
       "zh-CN": "召唤指定角色。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2017,
@@ -2258,7 +2359,8 @@
       "zh-TW": "解除特定增益。",
       "zh-CN": "解除特定增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2020,
@@ -2277,7 +2379,8 @@
       "zh-TW": "命中時觸發暴擊。",
       "zh-CN": "命中时触发暴击。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2021,
@@ -2296,7 +2399,8 @@
       "zh-TW": "觸發強制迴避。",
       "zh-CN": "触发强制回避。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2022,
@@ -2315,7 +2419,8 @@
       "zh-TW": "觸發強制命中。",
       "zh-CN": "触发强制命中。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2023,
@@ -2334,7 +2439,8 @@
       "zh-TW": "替換技能。",
       "zh-CN": "替换技能。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2024,
@@ -2353,7 +2459,8 @@
       "zh-TW": "具有冷卻時間的所有技能冷卻時間重置。",
       "zh-CN": "具有冷却时间的所有技能冷却时间重置。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2025,
@@ -2372,7 +2479,8 @@
       "zh-TW": "可在下一回合行動。",
       "zh-CN": "可在下一回合行动。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2027,
@@ -2391,7 +2499,8 @@
       "zh-TW": "命中時不會觸發暴擊。",
       "zh-CN": "命中时不会触发暴击。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2501,
@@ -2410,7 +2519,8 @@
       "zh-TW": "解除強化效果。",
       "zh-CN": "解除强化效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2502,
@@ -2429,7 +2539,8 @@
       "zh-TW": "行動條減少。",
       "zh-CN": "行动条减少。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2503,
@@ -2448,7 +2559,8 @@
       "zh-TW": "新星原力減少。",
       "zh-CN": "新星原力减少。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2504,
@@ -2467,7 +2579,8 @@
       "zh-TW": "具有冷卻時間的所有技能，其冷卻時間增加。",
       "zh-CN": "具有冷却时间的所有技能，其冷却时间增加。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2505,
@@ -2486,7 +2599,8 @@
       "zh-TW": "具有冷卻時間的必殺技，其冷卻時間增加。",
       "zh-CN": "具有冷却时间的必杀技，其冷却时间增加。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2506,
@@ -2505,7 +2619,8 @@
       "zh-TW": "具有冷卻時間的特殊技，其冷卻時間增加。",
       "zh-CN": "具有冷却时间的特殊技，其冷却时间增加。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2507,
@@ -2524,7 +2639,8 @@
       "zh-TW": "縮減強化效果的回合數。",
       "zh-CN": "缩减强化效果的回合数。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2508,
@@ -2543,7 +2659,8 @@
       "zh-TW": "延長弱化效果的回合數。",
       "zh-CN": "延长弱化效果的回合数。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2509,
@@ -2562,7 +2679,8 @@
       "zh-TW": "造成額外固定傷害。",
       "zh-CN": "造成额外固定伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2510,
@@ -2581,7 +2699,8 @@
       "zh-TW": "造成特殊傷害（雷電）。",
       "zh-CN": "造成特殊伤害（雷电）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2511,
@@ -2600,7 +2719,8 @@
       "zh-TW": "造成特殊傷害（爆炸）。",
       "zh-CN": "造成特殊伤害（爆炸）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2512,
@@ -2619,7 +2739,8 @@
       "zh-TW": "造成特殊傷害（刀刃）。",
       "zh-CN": "造成特殊伤害（刀刃）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2513,
@@ -2638,7 +2759,8 @@
       "zh-TW": "造成特殊傷害（冰爆）。",
       "zh-CN": "造成特殊伤害（冰爆）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2514,
@@ -2657,7 +2779,8 @@
       "zh-TW": "造成特殊傷害（雷電）。",
       "zh-CN": "造成特殊伤害（雷电）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2515,
@@ -2676,7 +2799,8 @@
       "zh-TW": "造成特殊傷害（雷電）。",
       "zh-CN": "造成特殊伤害（雷电）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2516,
@@ -2695,7 +2819,8 @@
       "zh-TW": "造成特殊傷害（雷電）。",
       "zh-CN": "造成特殊伤害（雷电）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2517,
@@ -2714,7 +2839,8 @@
       "zh-TW": "造成特殊傷害（雷電）。",
       "zh-CN": "造成特殊伤害（雷电）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2518,
@@ -2733,7 +2859,8 @@
       "zh-TW": "進行行動條重置。",
       "zh-CN": "进行行动条重置。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2519,
@@ -2752,7 +2879,8 @@
       "zh-TW": "進行行動條重置。",
       "zh-CN": "进行行动条重置。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2520,
@@ -2771,7 +2899,8 @@
       "zh-TW": "造成額外固定傷害。",
       "zh-CN": "造成额外固定伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2521,
@@ -2796,7 +2925,8 @@
         "is_percent": true,
         "value": -1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2522,
@@ -2815,7 +2945,8 @@
       "zh-TW": "行動條減少。",
       "zh-CN": "行动条减少。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 3001,
@@ -2840,7 +2971,8 @@
         "is_percent": true,
         "value": -1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 3002,
@@ -2865,7 +2997,8 @@
         "is_percent": true,
         "value": -1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 3003,
@@ -2890,7 +3023,8 @@
         "is_percent": true,
         "value": -1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 3004,
@@ -2915,7 +3049,8 @@
         "is_percent": true,
         "value": -1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 3005,
@@ -2934,7 +3069,8 @@
       "zh-TW": "進行行動條重置。",
       "zh-CN": "进行行动条重置。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 3006,
@@ -2953,7 +3089,8 @@
       "zh-TW": "在持續回合期間無法發動觸發技能。",
       "zh-CN": "在持续回合期间无法发动触发技能。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 3501,
@@ -2978,7 +3115,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 4001,
@@ -3008,7 +3146,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_ORBITAL_ARRAY_OMEGA.webp"
   },
   {
     "id": 4101,
@@ -3027,7 +3166,8 @@
       "zh-TW": "在持續回合期間不套用所有弱化效果及部分減少、延長、縮短效果。可用解除強化效果來解除。",
       "zh-CN": "在持续回合期间不套用所有弱化效果及部分减少、延长、缩短效果。可用解除强化效果来解除。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 4102,
@@ -3046,7 +3186,8 @@
       "zh-TW": "在持續回合期間不套用所有弱化效果及部分減少、延長、縮短效果。可用解除強化效果來解除。",
       "zh-CN": "在持续回合期间不套用所有弱化效果及部分减少、延长、缩短效果。可用解除强化效果来解除。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 4501,
@@ -3071,7 +3212,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 4502,
@@ -3096,7 +3238,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 4503,
@@ -3121,7 +3264,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 4504,
@@ -3146,7 +3290,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 4505,
@@ -3171,7 +3316,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5001,
@@ -3196,7 +3342,8 @@
         "is_percent": true,
         "value": -1000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_CONDITION_WORST.webp"
   },
   {
     "id": 5002,
@@ -3221,7 +3368,8 @@
         "is_percent": true,
         "value": -500
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_CONDITION_BAD.webp"
   },
   {
     "id": 5003,
@@ -3246,7 +3394,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CONDITION_GOOD.webp"
   },
   {
     "id": 5004,
@@ -3271,7 +3420,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CONDITION_BEST.webp"
   },
   {
     "id": 5011,
@@ -3296,7 +3446,8 @@
         "is_percent": true,
         "value": -2000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_CONDITION_WORST.webp"
   },
   {
     "id": 5012,
@@ -3321,7 +3472,8 @@
         "is_percent": true,
         "value": -1000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_CONDITION_BAD.webp"
   },
   {
     "id": 5013,
@@ -3346,7 +3498,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CONDITION_GOOD.webp"
   },
   {
     "id": 5014,
@@ -3371,7 +3524,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CONDITION_GOOD.webp"
   },
   {
     "id": 5015,
@@ -3396,7 +3550,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CONDITION_BEST.webp"
   },
   {
     "id": 5101,
@@ -3426,7 +3581,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_JOURNEY_RETRY_01.webp"
   },
   {
     "id": 5102,
@@ -3456,7 +3612,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_JOURNEY_RETRY_02.webp"
   },
   {
     "id": 5103,
@@ -3486,7 +3643,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_JOURNEY_RETRY_03.webp"
   },
   {
     "id": 5501,
@@ -3511,7 +3669,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5502,
@@ -3536,7 +3695,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5503,
@@ -3561,7 +3721,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5504,
@@ -3586,7 +3747,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5505,
@@ -3611,7 +3773,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5506,
@@ -3636,7 +3799,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5507,
@@ -3666,7 +3830,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5508,
@@ -3691,7 +3856,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5509,
@@ -3716,7 +3882,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5510,
@@ -3741,7 +3908,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5511,
@@ -3766,7 +3934,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5512,
@@ -3791,7 +3960,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5513,
@@ -3816,7 +3986,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5514,
@@ -3841,7 +4012,8 @@
         "is_percent": true,
         "value": -1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5515,
@@ -3866,7 +4038,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5516,
@@ -3891,7 +4064,8 @@
         "is_percent": true,
         "value": -1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5517,
@@ -3916,7 +4090,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5518,
@@ -3946,7 +4121,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5519,
@@ -3971,7 +4147,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5520,
@@ -3996,7 +4173,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5521,
@@ -4021,7 +4199,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 5522,
@@ -4046,7 +4225,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 6001,
@@ -4076,7 +4256,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_JOURNEY_SNIPEAIM.webp"
   },
   {
     "id": 6002,
@@ -4095,7 +4276,8 @@
       "zh-TW": "每使用3次普攻後，觸發精密瞄準。",
       "zh-CN": "每使用3次普攻后，触发精密瞄准。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 6003,
@@ -4120,7 +4302,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_SPEED_INCREASE.webp"
   },
   {
     "id": 6004,
@@ -4145,7 +4328,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 6005,
@@ -4164,7 +4348,8 @@
       "zh-TW": "造成特殊傷害（花瓣）。",
       "zh-CN": "造成特殊伤害（花瓣）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 6006,
@@ -4183,7 +4368,8 @@
       "zh-TW": "造成特殊傷害（花瓣）。",
       "zh-CN": "造成特殊伤害（花瓣）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 6007,
@@ -4202,7 +4388,8 @@
       "zh-TW": "造成特殊傷害（花瓣）。",
       "zh-CN": "造成特殊伤害（花瓣）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 6008,
@@ -4221,7 +4408,8 @@
       "zh-TW": "造成特殊傷害（花瓣）。",
       "zh-CN": "造成特殊伤害（花瓣）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 6009,
@@ -4240,7 +4428,8 @@
       "zh-TW": "造成特殊傷害（花瓣）。",
       "zh-CN": "造成特殊伤害（花瓣）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 6010,
@@ -4259,7 +4448,8 @@
       "zh-TW": "普攻死亡檢查用增益。",
       "zh-CN": "普攻死亡检查用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 6501,
@@ -4284,7 +4474,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 6502,
@@ -4309,7 +4500,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 6503,
@@ -4334,7 +4526,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 7001,
@@ -4359,7 +4552,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 7002,
@@ -4384,7 +4578,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 7003,
@@ -4403,7 +4598,8 @@
       "zh-TW": "使用普攻後，對該敵人造成依自身最大生命力比例的特殊傷害。",
       "zh-CN": "使用普攻后，对该敌人造成依自身最大生命力比例的特殊伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_RATE_DAMAGE_UP.webp"
   },
   {
     "id": 7004,
@@ -4422,7 +4618,8 @@
       "zh-TW": "受到救援者的普攻時，自身的強韌度減少。",
       "zh-CN": "受到救援者的普攻时，自身的强韧度减少。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_EXHAUSTION.webp"
   },
   {
     "id": 7005,
@@ -4441,7 +4638,8 @@
       "zh-TW": "受到傷害時，使目前生命力不會低於最大生命力的一定比例或固定數值以下。",
       "zh-CN": "受到伤害时，使目前生命力不会低于最大生命力的一定比例或固定数值以下。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 7006,
@@ -4460,7 +4658,8 @@
       "zh-TW": "受到攻擊達3次時，對全體敵人造成與自身攻擊力成比例的特殊傷害。",
       "zh-CN": "受到攻击达3次时，对全体敌人造成与自身攻击力成比例的特殊伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 7007,
@@ -4485,7 +4684,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 7008,
@@ -4510,7 +4710,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 7009,
@@ -4535,7 +4736,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 7010,
@@ -4554,7 +4756,8 @@
       "zh-TW": "造成特殊傷害（爆炸）。",
       "zh-CN": "造成特殊伤害（爆炸）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 7011,
@@ -4573,7 +4776,8 @@
       "zh-TW": "造成特殊傷害（爆炸）。",
       "zh-CN": "造成特殊伤害（爆炸）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 7012,
@@ -4592,7 +4796,8 @@
       "zh-TW": "造成特殊傷害（爆炸）。",
       "zh-CN": "造成特殊伤害（爆炸）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 7014,
@@ -4611,7 +4816,8 @@
       "zh-TW": "",
       "zh-CN": ""
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 7015,
@@ -4630,7 +4836,8 @@
       "zh-TW": "受到傷害時，使目前生命力不會低於最大生命力的一定比例或固定數值以下。",
       "zh-CN": "受到伤害时，使目前生命力不会低于最大生命力的一定比例或固定数值以下。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 7016,
@@ -4655,7 +4862,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8001,
@@ -4680,7 +4888,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8002,
@@ -4705,7 +4914,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8003,
@@ -4730,7 +4940,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8004,
@@ -4755,7 +4966,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8005,
@@ -4780,7 +4992,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8006,
@@ -4805,7 +5018,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8007,
@@ -4830,7 +5044,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8008,
@@ -4855,7 +5070,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8009,
@@ -4880,7 +5096,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8010,
@@ -4905,7 +5122,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8011,
@@ -4930,7 +5148,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8012,
@@ -4955,7 +5174,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8013,
@@ -4980,7 +5200,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8014,
@@ -5005,7 +5226,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8015,
@@ -5030,7 +5252,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8016,
@@ -5055,7 +5278,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8017,
@@ -5080,7 +5304,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8018,
@@ -5105,7 +5330,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8019,
@@ -5130,7 +5356,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8020,
@@ -5155,7 +5382,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8021,
@@ -5180,7 +5408,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8022,
@@ -5205,7 +5434,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8023,
@@ -5230,7 +5460,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8024,
@@ -5255,7 +5486,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8025,
@@ -5280,7 +5512,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8026,
@@ -5305,7 +5538,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8027,
@@ -5330,7 +5564,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8028,
@@ -5355,7 +5590,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8029,
@@ -5380,7 +5616,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8030,
@@ -5405,7 +5642,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8031,
@@ -5430,7 +5668,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8032,
@@ -5455,7 +5694,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8033,
@@ -5480,7 +5720,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8034,
@@ -5505,7 +5746,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8035,
@@ -5530,7 +5772,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8036,
@@ -5555,7 +5798,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8037,
@@ -5580,7 +5824,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8038,
@@ -5605,7 +5850,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8039,
@@ -5630,7 +5876,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8040,
@@ -5655,7 +5902,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8041,
@@ -5680,7 +5928,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8042,
@@ -5705,7 +5954,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8043,
@@ -5730,7 +5980,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8044,
@@ -5755,7 +6006,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8045,
@@ -5780,7 +6032,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8046,
@@ -5805,7 +6058,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8047,
@@ -5830,7 +6084,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8048,
@@ -5855,7 +6110,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8049,
@@ -5880,7 +6136,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8050,
@@ -5905,7 +6162,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8051,
@@ -5930,7 +6188,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8052,
@@ -5955,7 +6214,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8053,
@@ -5980,7 +6240,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8054,
@@ -6005,7 +6266,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8055,
@@ -6030,7 +6292,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8056,
@@ -6055,7 +6318,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8057,
@@ -6080,7 +6344,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8058,
@@ -6105,7 +6370,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8059,
@@ -6130,7 +6396,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8060,
@@ -6155,7 +6422,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8061,
@@ -6180,7 +6448,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8062,
@@ -6205,7 +6474,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8063,
@@ -6230,7 +6500,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8064,
@@ -6255,7 +6526,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8065,
@@ -6280,7 +6552,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8066,
@@ -6305,7 +6578,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8067,
@@ -6330,7 +6604,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8068,
@@ -6355,7 +6630,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8501,
@@ -6380,7 +6656,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8502,
@@ -6405,7 +6682,8 @@
         "is_percent": true,
         "value": -200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8503,
@@ -6430,7 +6708,8 @@
         "is_percent": true,
         "value": -200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8504,
@@ -6455,7 +6734,8 @@
         "is_percent": true,
         "value": -300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8505,
@@ -6480,7 +6760,8 @@
         "is_percent": true,
         "value": -400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8601,
@@ -6505,7 +6786,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8602,
@@ -6530,7 +6812,8 @@
         "is_percent": true,
         "value": -500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 8603,
@@ -6555,7 +6838,8 @@
         "is_percent": false,
         "value": 5
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9001,
@@ -6580,7 +6864,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9002,
@@ -6605,7 +6890,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9003,
@@ -6630,7 +6916,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9004,
@@ -6655,7 +6942,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9005,
@@ -6680,7 +6968,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9006,
@@ -6705,7 +6994,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9007,
@@ -6730,7 +7020,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9008,
@@ -6755,7 +7046,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9009,
@@ -6780,7 +7072,8 @@
         "is_percent": false,
         "value": 10
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9010,
@@ -6805,7 +7098,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9011,
@@ -6830,7 +7124,8 @@
         "is_percent": false,
         "value": 3
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9012,
@@ -6855,7 +7150,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9013,
@@ -6874,7 +7170,8 @@
       "zh-TW": "受到自身為挑釁狀態的敵人攻擊後，有25%機率觸發反擊。",
       "zh-CN": "受到自身为挑衅状态的敌人攻击后，有25%机率触发反击。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9014,
@@ -6899,7 +7196,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9015,
@@ -6924,7 +7222,8 @@
         "is_percent": false,
         "value": 5
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9016,
@@ -6949,7 +7248,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9017,
@@ -6974,7 +7274,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9018,
@@ -6999,7 +7300,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9019,
@@ -7024,7 +7326,8 @@
         "is_percent": true,
         "value": 800
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9020,
@@ -7049,7 +7352,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9021,
@@ -7068,7 +7372,8 @@
       "zh-TW": "使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
       "zh-CN": "使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9022,
@@ -7093,7 +7398,8 @@
         "is_percent": true,
         "value": 2500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9023,
@@ -7112,7 +7418,8 @@
       "zh-TW": "受到單一攻擊時，若自身不為弱化效果狀態，則有50%的機率對攻擊者造成與自身最大生命力成比例的連鎖傷害。",
       "zh-CN": "受到单一攻击时，若自身不为弱化效果状态，则有50%的机率对攻击者造成与自身最大生命力成比例的连锁伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9024,
@@ -7137,7 +7444,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9025,
@@ -7162,7 +7470,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CELESTIAL_ART_STRATEGY.webp"
   },
   {
     "id": 9026,
@@ -7181,7 +7490,8 @@
       "zh-TW": "我有預感，完美的機會即將到來。最多可疊加5次。",
       "zh-CN": "我有预感，完美的机会即将到来。最多可叠加5次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_TIME_IS_NOW.webp"
   },
   {
     "id": 9027,
@@ -7200,7 +7510,8 @@
       "zh-TW": "造成特殊傷害（流星）。",
       "zh-CN": "造成特殊伤害（流星）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9028,
@@ -7219,7 +7530,8 @@
       "zh-TW": "造成特殊傷害（流星）。",
       "zh-CN": "造成特殊伤害（流星）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9029,
@@ -7238,7 +7550,8 @@
       "zh-TW": "造成特殊傷害（流星）。",
       "zh-CN": "造成特殊伤害（流星）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9030,
@@ -7257,7 +7570,8 @@
       "zh-TW": "造成特殊傷害（流星）。",
       "zh-CN": "造成特殊伤害（流星）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9031,
@@ -7276,7 +7590,8 @@
       "zh-TW": "造成特殊傷害（流星）。",
       "zh-CN": "造成特殊伤害（流星）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9501,
@@ -7301,7 +7616,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9502,
@@ -7326,7 +7642,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9503,
@@ -7351,7 +7668,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9504,
@@ -7376,7 +7694,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9505,
@@ -7401,7 +7720,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9506,
@@ -7426,7 +7746,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9507,
@@ -7451,7 +7772,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10001,
@@ -7476,7 +7798,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_BOOST_IGNITION.webp"
   },
   {
     "id": 10002,
@@ -7501,7 +7824,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_BOOST_COOLING.webp"
   },
   {
     "id": 10003,
@@ -7526,7 +7850,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_BOOST_ADVANCE.webp"
   },
   {
     "id": 10004,
@@ -7551,7 +7876,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_BOOST_FERMENT.webp"
   },
   {
     "id": 10005,
@@ -7576,7 +7902,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_BOOST_INSIGHT.webp"
   },
   {
     "id": 10011,
@@ -7601,7 +7928,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10021,
@@ -7626,7 +7954,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_SMILE_MATRIX.webp"
   },
   {
     "id": 10031,
@@ -7651,7 +7980,8 @@
         "is_percent": true,
         "value": -2000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_CHAIN.webp"
   },
   {
     "id": 10051,
@@ -7681,7 +8011,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_FISSURED_LIGHT.webp"
   },
   {
     "id": 10052,
@@ -7700,7 +8031,8 @@
       "zh-TW": "受到傷害時，使目前生命力不會低於最大生命力的一定比例或固定數值以下。",
       "zh-CN": "受到伤害时，使目前生命力不会低于最大生命力的一定比例或固定数值以下。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10081,
@@ -7725,7 +8057,8 @@
         "is_percent": true,
         "value": 600
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10091,
@@ -7750,7 +8083,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_MAID_TWOHANDER.webp"
   },
   {
     "id": 10101,
@@ -7775,7 +8109,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10111,
@@ -7805,7 +8140,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_MONASTIR_RULES.webp"
   },
   {
     "id": 10141,
@@ -7835,7 +8171,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_LUCID_DREAM_LIGHT.webp"
   },
   {
     "id": 10161,
@@ -7865,7 +8202,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EASTERN_SWORDMASTERD_1.webp"
   },
   {
     "id": 10171,
@@ -7895,7 +8233,8 @@
         "is_percent": true,
         "value": 2500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_VENGEANCE.webp"
   },
   {
     "id": 10172,
@@ -7914,7 +8253,8 @@
       "zh-TW": "造成連鎖傷害。",
       "zh-CN": "造成连锁伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10173,
@@ -7933,7 +8273,8 @@
       "zh-TW": "造成連鎖傷害。",
       "zh-CN": "造成连锁伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10174,
@@ -7952,7 +8293,8 @@
       "zh-TW": "造成連鎖傷害。",
       "zh-CN": "造成连锁伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10175,
@@ -7971,7 +8313,8 @@
       "zh-TW": "造成連鎖傷害。",
       "zh-CN": "造成连锁伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10176,
@@ -7990,7 +8333,8 @@
       "zh-TW": "造成連鎖傷害。",
       "zh-CN": "造成连锁伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10181,
@@ -8015,7 +8359,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10191,
@@ -8040,7 +8385,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10231,
@@ -8065,7 +8411,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10241,
@@ -8095,7 +8442,8 @@
         "is_percent": true,
         "value": 2500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_HOLY_BLESS.webp"
   },
   {
     "id": 10242,
@@ -8114,7 +8462,8 @@
       "zh-TW": "判定復活角色用的虛擬增益。",
       "zh-CN": "判定复活角色用的虚拟增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10251,
@@ -8133,7 +8482,8 @@
       "zh-TW": "逐漸暴露於致命危險中。最多可疊加3次。與命中、效果抗性、免疫效果無關，必定觸發。施展者死亡時解除。",
       "zh-CN": "逐渐暴露于致命危险中。最多可叠加3次。与命中、效果抗性、免疫效果无关，必定触发。施展者死亡时解除。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_TRAGEDY_THORN_1.webp"
   },
   {
     "id": 10252,
@@ -8152,7 +8502,8 @@
       "zh-TW": "逐漸暴露於致命危險中。最多可疊加3次。與命中、效果抗性、免疫效果無關，必定觸發。施展者死亡時解除。",
       "zh-CN": "逐渐暴露于致命危险中。最多可叠加3次。与命中、效果抗性、免疫效果无关，必定触发。施展者死亡时解除。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_TRAGEDY_THORN_2.webp"
   },
   {
     "id": 10253,
@@ -8171,7 +8522,8 @@
       "zh-TW": "逐漸暴露於致命危險中。最多可疊加3次。與命中、效果抗性、免疫效果無關，必定觸發。施展者死亡時解除。",
       "zh-CN": "逐渐暴露于致命危险中。最多可叠加3次。与命中、效果抗性、免疫效果无关，必定触发。施展者死亡时解除。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_TRAGEDY_THORN_3.webp"
   },
   {
     "id": 10254,
@@ -8190,7 +8542,8 @@
       "zh-TW": "逐漸暴露於致命危險中。最多可疊加3次。與命中、效果抗性、免疫效果無關，必定觸發。施展者死亡時解除。",
       "zh-CN": "逐渐暴露于致命危险中。最多可叠加3次。与命中、效果抗性、免疫效果无关，必定触发。施展者死亡时解除。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_TRAGEDY_THORN.webp"
   },
   {
     "id": 10255,
@@ -8209,7 +8562,8 @@
       "zh-TW": "緹莉雅檢查用增益。",
       "zh-CN": "缇莉雅检查用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10261,
@@ -8234,7 +8588,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10271,
@@ -8259,7 +8614,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10291,
@@ -8284,7 +8640,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10301,
@@ -8303,7 +8660,8 @@
       "zh-TW": "受到攻擊時，效果抗性增加{0}%。最多可疊加3次。",
       "zh-CN": "受到攻击时，效果抗性增加{0}%。最多可叠加3次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10311,
@@ -8328,7 +8686,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_POWER_UP_STAR.webp"
   },
   {
     "id": 10312,
@@ -8347,7 +8706,8 @@
       "zh-TW": "奧米嘉計數增益。",
       "zh-CN": "奥米嘉计数增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10321,
@@ -8372,7 +8732,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_BUNNY_KNIGHT_1.webp"
   },
   {
     "id": 10331,
@@ -8397,7 +8758,8 @@
         "is_percent": true,
         "value": 2500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_WEST_BEAMSWORD.webp"
   },
   {
     "id": 10332,
@@ -8416,7 +8778,8 @@
       "zh-TW": "計算命中的目標數量。",
       "zh-CN": "计算命中的目标数量。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10338,
@@ -8435,7 +8798,8 @@
       "zh-TW": "計算命中的目標數量。",
       "zh-CN": "计算命中的目标数量。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10341,
@@ -8465,7 +8829,8 @@
         "is_percent": true,
         "value": -1000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_WEST_ROD.webp"
   },
   {
     "id": 10342,
@@ -8490,7 +8855,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10411,
@@ -8515,7 +8881,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10412,
@@ -8540,7 +8907,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_OVERRUN_MODE.webp"
   },
   {
     "id": 10413,
@@ -8559,7 +8927,8 @@
       "zh-TW": "點火疊加檢查用增益。",
       "zh-CN": "点火叠加检查用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10421,
@@ -8584,7 +8953,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10431,
@@ -8609,7 +8979,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_NORMAL_BALL.webp"
   },
   {
     "id": 10432,
@@ -8634,7 +9005,8 @@
         "is_percent": true,
         "value": 700
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_SEVEN_BALL.webp"
   },
   {
     "id": 10433,
@@ -8659,7 +9031,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10434,
@@ -8684,7 +9057,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10435,
@@ -8709,7 +9083,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10436,
@@ -8728,7 +9103,8 @@
       "zh-TW": "絲卡蕾七號球計數用等級增益。",
       "zh-CN": "丝卡蕾七号球计数用等级增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10437,
@@ -8747,7 +9123,8 @@
       "zh-TW": "絲卡蕾七號球計數用等級增益。",
       "zh-CN": "丝卡蕾七号球计数用等级增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10441,
@@ -8777,7 +9154,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_JACKPOT_BLOOM.webp"
   },
   {
     "id": 10442,
@@ -8802,7 +9180,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10443,
@@ -8827,7 +9206,8 @@
         "is_percent": true,
         "value": 600
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10444,
@@ -8846,7 +9226,8 @@
       "zh-TW": "特殊技強制檢查用增益。",
       "zh-CN": "特殊技强制检查用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10451,
@@ -8871,7 +9252,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_WATERPROOF_SUNSCREEN.webp"
   },
   {
     "id": 10452,
@@ -8890,7 +9272,8 @@
       "zh-TW": "點火確認用增益。",
       "zh-CN": "点火确认用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10461,
@@ -8909,7 +9292,8 @@
       "zh-TW": "微笑點燃煙火。最多可疊加3次。",
       "zh-CN": "微笑点燃烟火。最多可叠加3次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_SPARKLER.webp"
   },
   {
     "id": 10462,
@@ -8928,7 +9312,8 @@
       "zh-TW": "微笑指定為玩水目標。",
       "zh-CN": "微笑指定为玩水目标。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_WATER_BOMB.webp"
   },
   {
     "id": 10463,
@@ -8947,7 +9332,8 @@
       "zh-TW": "未賦予水炸彈檢查用虛擬增益。",
       "zh-CN": "未赋予水炸弹检查用虚拟增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10464,
@@ -8966,7 +9352,8 @@
       "zh-TW": "解除水炸彈檢查用虛擬增益。",
       "zh-CN": "解除水炸弹检查用虚拟增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10484,
@@ -8991,7 +9378,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10491,
@@ -9016,7 +9404,8 @@
         "is_percent": true,
         "value": -1000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_TWISTED_DREAMY.webp"
   },
   {
     "id": 10511,
@@ -9041,7 +9430,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DEMOLITION_MODE.webp"
   },
   {
     "id": 10521,
@@ -9066,7 +9456,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_MR_RABBIT_INVESTIGATION_START.webp"
   },
   {
     "id": 10531,
@@ -9085,7 +9476,8 @@
       "zh-TW": "點火疊加檢查用增益。",
       "zh-CN": "点火叠加检查用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10541,
@@ -9115,7 +9507,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_STARLIGHT_WISH.webp"
   },
   {
     "id": 10542,
@@ -9140,7 +9533,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10543,
@@ -9165,7 +9559,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10544,
@@ -9190,7 +9585,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10551,
@@ -9215,7 +9611,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_PLEDGE_OF_LOVE.webp"
   },
   {
     "id": 10552,
@@ -9234,7 +9631,8 @@
       "zh-TW": "普攻檢查用增益。",
       "zh-CN": "普攻检查用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10561,
@@ -9253,7 +9651,8 @@
       "zh-TW": "特殊技計數增益。",
       "zh-CN": "特殊技计数增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10562,
@@ -9272,7 +9671,8 @@
       "zh-TW": "必殺技計數減益。",
       "zh-CN": "必杀技计数减益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10563,
@@ -9297,7 +9697,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10564,
@@ -9316,7 +9717,8 @@
       "zh-TW": "被動計數增益。",
       "zh-CN": "被动计数增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10571,
@@ -9341,7 +9743,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_HIGH_ROLLER.webp"
   },
   {
     "id": 10572,
@@ -9360,7 +9763,8 @@
       "zh-TW": "兔女郎芙蕾動畫變更用增益。",
       "zh-CN": "兔女郎芙蕾动画变更用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10573,
@@ -9379,7 +9783,8 @@
       "zh-TW": "兔女郎芙蕾計數增益。",
       "zh-CN": "兔女郎芙蕾计数增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10581,
@@ -9409,7 +9814,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_NOCTURNAL_FLOWER.webp"
   },
   {
     "id": 10582,
@@ -9428,7 +9834,8 @@
       "zh-TW": "普攻檢查用增益",
       "zh-CN": "普攻检查用增益"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 15011,
@@ -9453,7 +9860,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 15061,
@@ -9478,7 +9886,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 16021,
@@ -9497,7 +9906,8 @@
       "zh-TW": "點火疊加檢查用增益。",
       "zh-CN": "点火叠加检查用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 16061,
@@ -9516,7 +9926,8 @@
       "zh-TW": "瑪爾希撿起破損螺帽。最多可疊加3次。",
       "zh-CN": "玛尔希捡起破损螺帽。最多可叠加3次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_BROKEN_NUT.webp"
   },
   {
     "id": 16062,
@@ -9546,7 +9957,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_HEXA_NUT.webp"
   },
   {
     "id": 16081,
@@ -9571,7 +9983,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 16091,
@@ -9596,7 +10009,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 16092,
@@ -9615,7 +10029,8 @@
       "zh-TW": "攻擊時無視敵人的主動防禦發生。",
       "zh-CN": "攻击时无视敌人的主动防御发生。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 16101,
@@ -9640,7 +10055,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 16102,
@@ -9670,7 +10086,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_SNIP_SNIP.webp"
   },
   {
     "id": 16111,
@@ -9689,7 +10106,8 @@
       "zh-TW": "躍進疊加檢查用增益。",
       "zh-CN": "跃进叠加检查用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 16112,
@@ -9708,7 +10126,8 @@
       "zh-TW": "躍進疊加檢查用增益。",
       "zh-CN": "跃进叠加检查用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 30011,
@@ -9733,7 +10152,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_VALKYRIE.webp"
   },
   {
     "id": 30021,
@@ -9758,7 +10178,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 30031,
@@ -9788,7 +10209,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_THRONE.webp"
   },
   {
     "id": 30032,
@@ -9807,7 +10229,8 @@
       "zh-TW": "根據自身業火疊加層數強化君王審判。最多可疊加3次。",
       "zh-CN": "根据自身业火叠加层数强化君王审判。最多可叠加3次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_FIAME.webp"
   },
   {
     "id": 30033,
@@ -9832,7 +10255,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 30034,
@@ -9857,7 +10281,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EASTERN_SWORDMASTERD_1.webp"
   },
   {
     "id": 30035,
@@ -9882,7 +10307,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EASTERN_SWORDMASTERD_2.webp"
   },
   {
     "id": 30036,
@@ -9901,7 +10327,8 @@
       "zh-TW": "凌我軍增益目標判定用。",
       "zh-CN": "凌我军增益目标判定用。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 100001,
@@ -9926,7 +10353,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 100002,
@@ -9951,7 +10379,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 100003,
@@ -9976,7 +10405,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 100004,
@@ -9995,7 +10425,8 @@
       "zh-TW": "受到傷害時，使目前生命力不會低於最大生命力的一定比例或固定數值以下。",
       "zh-CN": "受到伤害时，使目前生命力不会低于最大生命力的一定比例或固定数值以下。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 100011,
@@ -10020,7 +10451,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 100021,
@@ -10045,7 +10477,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 100031,
@@ -10070,7 +10503,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 100041,
@@ -10095,7 +10529,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DOLL_BOMBER_1.webp"
   },
   {
     "id": 100051,
@@ -10125,7 +10560,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_REVENGE_ATTACK.webp"
   },
   {
     "id": 100061,
@@ -10150,7 +10586,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 100071,
@@ -10175,7 +10612,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 100081,
@@ -10200,7 +10638,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 100091,
@@ -10225,7 +10664,8 @@
         "is_percent": true,
         "value": -100
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_ARCHON_SPEAR_1.webp"
   },
   {
     "id": 100092,
@@ -10250,7 +10690,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_VOW.webp"
   },
   {
     "id": 200011,
@@ -10275,7 +10716,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200021,
@@ -10300,7 +10742,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200031,
@@ -10325,7 +10768,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200041,
@@ -10350,7 +10794,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200051,
@@ -10375,7 +10820,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200061,
@@ -10400,7 +10846,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200062,
@@ -10425,7 +10872,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200071,
@@ -10450,7 +10898,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200072,
@@ -10475,7 +10924,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200081,
@@ -10500,7 +10950,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200091,
@@ -10525,7 +10976,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200101,
@@ -10550,7 +11002,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200111,
@@ -10575,7 +11028,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200121,
@@ -10600,7 +11054,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200131,
@@ -10625,7 +11080,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200141,
@@ -10655,7 +11111,8 @@
         "is_percent": true,
         "value": 800
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200151,
@@ -10685,7 +11142,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200171,
@@ -10715,7 +11173,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200181,
@@ -10740,7 +11199,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 200192,
@@ -10765,7 +11225,8 @@
         "is_percent": true,
         "value": -1500
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_MOGULUS_CROWN_1.webp"
   },
   {
     "id": 300011,
@@ -10784,7 +11245,8 @@
       "zh-TW": "受到傷害時，使目前生命力不會低於最大生命力的一定比例或固定數值以下。",
       "zh-CN": "受到伤害时，使目前生命力不会低于最大生命力的一定比例或固定数值以下。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300021,
@@ -10809,7 +11271,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300031,
@@ -10834,7 +11297,8 @@
         "is_percent": true,
         "value": 600
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300041,
@@ -10859,7 +11323,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300042,
@@ -10878,7 +11343,8 @@
       "zh-TW": "受到傷害時，使目前生命力不會低於最大生命力的一定比例或固定數值以下。",
       "zh-CN": "受到伤害时，使目前生命力不会低于最大生命力的一定比例或固定数值以下。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300051,
@@ -10908,7 +11374,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300061,
@@ -10933,7 +11400,8 @@
         "is_percent": true,
         "value": -1000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_DEMORAIGIS_CORE_1.webp"
   },
   {
     "id": 300062,
@@ -10963,7 +11431,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300063,
@@ -10982,7 +11451,8 @@
       "zh-TW": "受到攻擊達5次時，發動特殊技。",
       "zh-CN": "受到攻击达5次时，发动特殊技。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300064,
@@ -11007,7 +11477,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300071,
@@ -11032,7 +11503,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300081,
@@ -11062,7 +11534,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_VETERAN_BARON_1.webp"
   },
   {
     "id": 300082,
@@ -11092,7 +11565,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_VETERAN_BARON_2.webp"
   },
   {
     "id": 300091,
@@ -11122,7 +11596,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_BODYGUARD_HANDS_1.webp"
   },
   {
     "id": 300092,
@@ -11147,7 +11622,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300093,
@@ -11172,7 +11648,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300101,
@@ -11202,7 +11679,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_VETERAN_GUN_1.webp"
   },
   {
     "id": 300111,
@@ -11232,7 +11710,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_VETERAN_SHIELD_1.webp"
   },
   {
     "id": 300112,
@@ -11257,7 +11736,8 @@
         "is_percent": true,
         "value": 600
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300121,
@@ -11282,7 +11762,8 @@
         "is_percent": true,
         "value": 600
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300131,
@@ -11307,7 +11788,8 @@
         "is_percent": true,
         "value": 600
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300141,
@@ -11332,7 +11814,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300151,
@@ -11357,7 +11840,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300161,
@@ -11382,7 +11866,8 @@
         "is_percent": true,
         "value": -1000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_MOGULUS_CROWN_1.webp"
   },
   {
     "id": 300162,
@@ -11407,7 +11892,8 @@
         "is_percent": true,
         "value": -2000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_MOGULUS_CROWN_1.webp"
   },
   {
     "id": 300163,
@@ -11432,7 +11918,8 @@
         "is_percent": true,
         "value": -3000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_MOGULUS_CROWN_1.webp"
   },
   {
     "id": 300164,
@@ -11457,7 +11944,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_WRONG_WILL.webp"
   },
   {
     "id": 300165,
@@ -11482,7 +11970,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300171,
@@ -11507,7 +11996,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300172,
@@ -11526,7 +12016,8 @@
       "zh-TW": "受到傷害時，使目前生命力不會低於最大生命力的一定比例或固定數值以下。",
       "zh-CN": "受到伤害时，使目前生命力不会低于最大生命力的一定比例或固定数值以下。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300181,
@@ -11551,7 +12042,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300191,
@@ -11576,7 +12068,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300201,
@@ -11595,7 +12088,8 @@
       "zh-TW": "虛空懲罰者會優先攻擊該角色。",
       "zh-CN": "虚空惩罚者会优先攻击该角色。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_WITNESS_COFFIN_1.webp"
   },
   {
     "id": 300211,
@@ -11625,7 +12119,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_WENDIGO_SNOW_2.webp"
   },
   {
     "id": 300212,
@@ -11644,7 +12139,8 @@
       "zh-TW": "受到攻擊達5次時，必殺技冷卻時間縮短1回合。",
       "zh-CN": "受到攻击达5次时，必杀技冷却时间缩短1回合。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300221,
@@ -11669,7 +12165,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_MOTIVATOR_HANDS_1.webp"
   },
   {
     "id": 300222,
@@ -11694,7 +12191,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_MOTIVATOR_HANDS_2.webp"
   },
   {
     "id": 300231,
@@ -11719,7 +12217,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_PERSES_SWORD_1.webp"
   },
   {
     "id": 300232,
@@ -11744,7 +12243,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300233,
@@ -11769,7 +12269,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300241,
@@ -11794,7 +12295,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300251,
@@ -11819,7 +12321,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300261,
@@ -11844,7 +12347,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300271,
@@ -11869,7 +12373,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300281,
@@ -11894,7 +12399,8 @@
         "is_percent": true,
         "value": 600
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300291,
@@ -11919,7 +12425,8 @@
         "is_percent": true,
         "value": 600
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300301,
@@ -11944,7 +12451,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300311,
@@ -11969,7 +12477,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300321,
@@ -11994,7 +12503,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300331,
@@ -12019,7 +12529,8 @@
         "is_percent": true,
         "value": -300
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_DEFENSE_DECREASE.webp"
   },
   {
     "id": 300332,
@@ -12044,7 +12555,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_ATTACK_INCREASE.webp"
   },
   {
     "id": 300341,
@@ -12063,7 +12575,8 @@
       "zh-TW": "受到傷害時，代替生命力吸收固定數值的傷害。會受到護盾與相關效果的影響。",
       "zh-CN": "受到伤害时，代替生命力吸收固定数值的伤害。会受到护盾与相关效果的影响。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_BARRIER_CAN_NOT_DISPEL.webp"
   },
   {
     "id": 300342,
@@ -12088,7 +12601,8 @@
         "is_percent": true,
         "value": 600
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300351,
@@ -12113,7 +12627,8 @@
         "is_percent": true,
         "value": -1500
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_BELLWETHER_MANE_1.webp"
   },
   {
     "id": 300352,
@@ -12143,7 +12658,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300361,
@@ -12168,7 +12684,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300371,
@@ -12198,7 +12715,8 @@
         "is_percent": true,
         "value": -500
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_COHESION_FLOWER_1.webp"
   },
   {
     "id": 300372,
@@ -12223,7 +12741,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300381,
@@ -12253,7 +12772,8 @@
         "is_percent": true,
         "value": -300
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_USURPER_CHAIR_1.webp"
   },
   {
     "id": 300382,
@@ -12278,7 +12798,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300383,
@@ -12303,7 +12824,8 @@
         "is_percent": true,
         "value": 8000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300391,
@@ -12333,7 +12855,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_PUNISHER_HANDS_1.webp"
   },
   {
     "id": 300392,
@@ -12358,7 +12881,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300401,
@@ -12388,7 +12912,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_PILGRIM_ALIEN_1.webp"
   },
   {
     "id": 300402,
@@ -12413,7 +12938,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_PILGRIM_ALIEN_2.webp"
   },
   {
     "id": 300403,
@@ -12438,7 +12964,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_PILGRIM_ALIEN_3.webp"
   },
   {
     "id": 300411,
@@ -12457,7 +12984,8 @@
       "zh-TW": "受到攻擊達9次時，發動特殊技。",
       "zh-CN": "受到攻击达9次时，发动特殊技。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300412,
@@ -12487,7 +13015,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_TUNER_CROWN_1.webp"
   },
   {
     "id": 300413,
@@ -12512,7 +13041,8 @@
         "is_percent": true,
         "value": -10000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_TUNER_CROWN_2.webp"
   },
   {
     "id": 300414,
@@ -12531,7 +13061,8 @@
       "zh-TW": "重置行動條，不受免疫相關效果的影響。",
       "zh-CN": "重置行动条，不受免疫相关效果的影响。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300415,
@@ -12550,7 +13081,8 @@
       "zh-TW": "解除強化效果。不受免疫與相關效果的影響。",
       "zh-CN": "解除强化效果。不受免疫与相关效果的影响。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300421,
@@ -12580,7 +13112,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EXCEED_EYES_1.webp"
   },
   {
     "id": 300422,
@@ -12610,7 +13143,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EXCEED_EYES_2.webp"
   },
   {
     "id": 300423,
@@ -12640,7 +13174,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EXCEED_EYES_3.webp"
   },
   {
     "id": 300424,
@@ -12659,7 +13194,8 @@
       "zh-TW": "造成特殊傷害（藍色宇宙爆炸）。",
       "zh-CN": "造成特殊伤害（蓝色宇宙爆炸）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300425,
@@ -12678,7 +13214,8 @@
       "zh-TW": "造成特殊傷害（藍色宇宙爆炸）。",
       "zh-CN": "造成特殊伤害（蓝色宇宙爆炸）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300426,
@@ -12697,7 +13234,8 @@
       "zh-TW": "造成特殊傷害（藍色宇宙爆炸）。",
       "zh-CN": "造成特殊伤害（蓝色宇宙爆炸）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300427,
@@ -12716,7 +13254,8 @@
       "zh-TW": "造成特殊傷害（藍色宇宙爆炸）。",
       "zh-CN": "造成特殊伤害（蓝色宇宙爆炸）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300431,
@@ -12735,7 +13274,8 @@
       "zh-TW": "使用技能時，對虛空孢子狀態的敵人造成的傷害量增加15%。",
       "zh-CN": "使用技能时，对虚空孢子状态的敌人造成的伤害量增加15%。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300432,
@@ -12765,7 +13305,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300441,
@@ -12795,7 +13336,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300451,
@@ -12814,7 +13356,8 @@
       "zh-TW": "特殊傷害（赤色宇宙爆炸）",
       "zh-CN": "特殊伤害（赤色宇宙爆炸）"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300452,
@@ -12833,7 +13376,8 @@
       "zh-TW": "特殊傷害（赤色宇宙爆炸）",
       "zh-CN": "特殊伤害（赤色宇宙爆炸）"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300453,
@@ -12852,7 +13396,8 @@
       "zh-TW": "特殊傷害（赤色宇宙爆炸）",
       "zh-CN": "特殊伤害（赤色宇宙爆炸）"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300454,
@@ -12871,7 +13416,8 @@
       "zh-TW": "特殊傷害（赤色宇宙爆炸）",
       "zh-CN": "特殊伤害（赤色宇宙爆炸）"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300461,
@@ -12901,7 +13447,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300471,
@@ -12926,7 +13473,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300481,
@@ -12951,7 +13499,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300491,
@@ -12976,7 +13525,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300501,
@@ -13001,7 +13551,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300511,
@@ -13026,7 +13577,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300512,
@@ -13051,7 +13603,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300521,
@@ -13076,7 +13629,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300532,
@@ -13101,7 +13655,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300541,
@@ -13126,7 +13681,8 @@
         "is_percent": true,
         "value": 600
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300551,
@@ -13156,7 +13712,8 @@
         "is_percent": true,
         "value": 600
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300561,
@@ -13186,7 +13743,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_WEST_BEAMSWORD.webp"
   },
   {
     "id": 300571,
@@ -13211,7 +13769,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300581,
@@ -13241,7 +13800,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300591,
@@ -13266,7 +13826,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300601,
@@ -13296,7 +13857,8 @@
         "is_percent": true,
         "value": -500
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_HAPPY68_MAD_1.webp"
   },
   {
     "id": 300602,
@@ -13321,7 +13883,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300611,
@@ -13351,7 +13914,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_HAPPY68_PEACE_1.webp"
   },
   {
     "id": 300612,
@@ -13376,7 +13940,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300622,
@@ -13406,7 +13971,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300631,
@@ -13431,7 +13997,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300632,
@@ -13461,7 +14028,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300641,
@@ -13486,7 +14054,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_OMEGA_CARD.webp"
   },
   {
     "id": 300651,
@@ -13516,7 +14085,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_SUPER_OMEGA_CARD.webp"
   },
   {
     "id": 300661,
@@ -13546,7 +14116,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_INFINITY_TABERNACLE.webp"
   },
   {
     "id": 300662,
@@ -13576,7 +14147,8 @@
         "is_percent": true,
         "value": 200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300663,
@@ -13601,7 +14173,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300671,
@@ -13620,7 +14193,8 @@
       "zh-TW": "卡本龐克可汗的機械手臂開始加速。最多可疊加5次。",
       "zh-CN": "卡本庞克可汗的机械手臂开始加速。最多可叠加5次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_OVER_CLOCK.webp"
   },
   {
     "id": 300672,
@@ -13639,7 +14213,8 @@
       "zh-TW": "卡本龐克可汗的機械手臂開始過熱。最多可疊加5次。",
       "zh-CN": "卡本庞克可汗的机械手臂开始过热。最多可叠加5次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_OVER_HEAT.webp"
   },
   {
     "id": 300673,
@@ -13664,7 +14239,8 @@
         "is_percent": true,
         "value": -1500
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_STUN.webp"
   },
   {
     "id": 300681,
@@ -13694,7 +14270,8 @@
         "is_percent": true,
         "value": -1000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_DAWN_EYE.webp"
   },
   {
     "id": 300691,
@@ -13719,7 +14296,8 @@
         "is_percent": true,
         "value": -3000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_IMPOSED_DUTY.webp"
   },
   {
     "id": 300692,
@@ -13744,7 +14322,8 @@
         "is_percent": true,
         "value": -5000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_EXPOSED_SCALE.webp"
   },
   {
     "id": 300693,
@@ -13763,7 +14342,8 @@
       "zh-TW": "受到4次攻擊後，使自身行動條增加30%。",
       "zh-CN": "受到4次攻击后，使自身行动条增加30%。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300694,
@@ -13788,7 +14368,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300695,
@@ -13813,7 +14394,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_IRONBLOOD_SCALE.webp"
   },
   {
     "id": 300701,
@@ -13832,7 +14414,8 @@
       "zh-TW": "受到非強化效果狀態的敵人攻擊達5次後，特殊技冷卻時間縮短1回合。",
       "zh-CN": "受到非强化效果状态的敌人攻击达5次后，特殊技冷却时间缩短1回合。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300702,
@@ -13851,7 +14434,8 @@
       "zh-TW": "行動條減少。",
       "zh-CN": "行动条减少。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300696,
@@ -13870,7 +14454,8 @@
       "zh-TW": "延長弱化效果的回合數。",
       "zh-CN": "延长弱化效果的回合数。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300697,
@@ -13900,7 +14485,8 @@
         "is_percent": true,
         "value": -5000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_EXPOSED_SCALE.webp"
   },
   {
     "id": 300711,
@@ -13919,7 +14505,8 @@
       "zh-TW": "優先攻擊最大生命力最高的敵人。",
       "zh-CN": "优先攻击最大生命力最高的敌人。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_MAGICIAN_HYPNOSIS_RABBIT.webp"
   },
   {
     "id": 300712,
@@ -13938,7 +14525,8 @@
       "zh-TW": "優先攻擊攻擊力最高的敵人。",
       "zh-CN": "优先攻击攻击力最高的敌人。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_MAGICIAN_HYPNOSIS_PIGEON.webp"
   },
   {
     "id": 300713,
@@ -13957,7 +14545,8 @@
       "zh-TW": "優先攻擊行動條最高的敵人。",
       "zh-CN": "优先攻击行动条最高的敌人。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_MAGICIAN_HYPNOSIS_BOMB.webp"
   },
   {
     "id": 300714,
@@ -13982,7 +14571,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_MAGICIAN_HYPNOSIS_SUPPORTERS.webp"
   },
   {
     "id": 300715,
@@ -14007,7 +14597,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300716,
@@ -14026,7 +14617,8 @@
       "zh-TW": "在持續回合期間無法行動。",
       "zh-CN": "在持续回合期间无法行动。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_STUN_CANNOTDISPEL.webp"
   },
   {
     "id": 300717,
@@ -14045,7 +14637,8 @@
       "zh-TW": "피격 시 행동 게이지 증가 효과 체크용 버프입니다.",
       "zh-CN": "피격 시 행동 게이지 증가 효과 체크용 버프입니다."
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300721,
@@ -14075,7 +14668,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_TUNER_CROWN_1.webp"
   },
   {
     "id": 300722,
@@ -14100,7 +14694,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300731,
@@ -14119,7 +14714,8 @@
       "zh-TW": "希爾德進入交戰準備狀態。最多可疊加3次。在最大層數時受到攻擊則會解除。",
       "zh-CN": "希尔德进入交战准备状态。最多可叠加3次。在最大层数时受到攻击则会解除。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_COUNTERSIDE_HILDE_DEFENSIVE_STANCE_STACK.webp"
   },
   {
     "id": 300732,
@@ -14144,7 +14740,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_COUNTERSIDE_HILDE_DEFENSIVE_STANCE.webp"
   },
   {
     "id": 300733,
@@ -14169,7 +14766,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300741,
@@ -14194,7 +14792,8 @@
         "is_percent": true,
         "value": 1500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_COUNTERSIDE_ROSARIA_BLACK_FLAME.webp"
   },
   {
     "id": 300742,
@@ -14219,7 +14818,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300743,
@@ -14244,7 +14844,8 @@
         "is_percent": true,
         "value": -50000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300744,
@@ -14269,7 +14870,8 @@
         "is_percent": true,
         "value": -50000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300751,
@@ -14294,7 +14896,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300761,
@@ -14313,7 +14916,8 @@
       "zh-TW": "受到傷害時，使目前生命力不會低於最大生命力的一定比例或固定數值以下。",
       "zh-CN": "受到伤害时，使目前生命力不会低于最大生命力的一定比例或固定数值以下。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300745,
@@ -14332,7 +14936,8 @@
       "zh-TW": "觸發增益",
       "zh-CN": "触发增益"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300771,
@@ -14351,7 +14956,8 @@
       "zh-TW": "普攻鎖定目標用減益效果。",
       "zh-CN": "普攻锁定目标用减益效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300772,
@@ -14370,7 +14976,8 @@
       "zh-TW": "特殊技鎖定目標用減益效果。",
       "zh-CN": "特殊技锁定目标用减益效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300773,
@@ -14395,7 +15002,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_GUARD_CAN_NOT_DISPEL.webp"
   },
   {
     "id": 300774,
@@ -14414,7 +15022,8 @@
       "zh-TW": "天態勢計數用增益效果。",
       "zh-CN": "天态势计数用增益效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300775,
@@ -14433,7 +15042,8 @@
       "zh-TW": "天必殺技強化1用增益效果。",
       "zh-CN": "天必杀技强化1用增益效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300776,
@@ -14452,7 +15062,8 @@
       "zh-TW": "天必殺技強化2用增益效果。",
       "zh-CN": "天必杀技强化2用增益效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300781,
@@ -14471,7 +15082,8 @@
       "zh-TW": "不受強韌度傷害，在持續回合期間不套用所有弱化效果及部分減少、延長、縮短效果。速度固定為0。",
       "zh-CN": "不受强韧度伤害，在持续回合期间不套用所有弱化效果及部分减少、延长、缩短效果。速度固定为0。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DEBUFFBAN.webp"
   },
   {
     "id": 300782,
@@ -14490,7 +15102,8 @@
       "zh-TW": "仙態勢計數用增益效果。",
       "zh-CN": "仙态势计数用增益效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300791,
@@ -14509,7 +15122,8 @@
       "zh-TW": "天與仙開始互相連結。",
       "zh-CN": "天与仙开始互相链接。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_WHITEDRAGON_BOSS_1.webp"
   },
   {
     "id": 300792,
@@ -14528,7 +15142,8 @@
       "zh-TW": "受到單一攻擊後，自身獲得斷絕（無法解除）並解除效果。",
       "zh-CN": "受到单一攻击后，自身获得断绝（无法解除）并解除效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_WHITEDRAGON_BOSS_2.webp"
   },
   {
     "id": 300793,
@@ -14547,7 +15162,8 @@
       "zh-TW": "受到全體攻擊後，自身獲得斷絕（無法解除）並解除效果。",
       "zh-CN": "受到全体攻击后，自身获得断绝（无法解除）并解除效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_WHITEDRAGON_BOSS_3.webp"
   },
   {
     "id": 300794,
@@ -14566,7 +15182,8 @@
       "zh-TW": "受到攻擊後，若斷絕（無法解除）為最大層數，則會與連結（無法解除）一同解除。最多可疊加3次。",
       "zh-CN": "受到攻击后，若断绝（无法解除）为最大层数，则会与链接（无法解除）一同解除。最多可叠加3次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_WHITEDRAGON_BOSS_1.webp"
   },
   {
     "id": 300795,
@@ -14585,7 +15202,8 @@
       "zh-TW": "造成特殊傷害（刀刃）。",
       "zh-CN": "造成特殊伤害（刀刃）。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300801,
@@ -14610,7 +15228,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_VOIDER_DAGGER_TREASURE.webp"
   },
   {
     "id": 300802,
@@ -14635,7 +15254,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300811,
@@ -14660,7 +15280,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300821,
@@ -14685,7 +15306,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_PILGRIM_ALIEN_RED_1.webp"
   },
   {
     "id": 300822,
@@ -14710,7 +15332,8 @@
         "is_percent": true,
         "value": 2000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_PILGRIM_ALIEN_RED_2.webp"
   },
   {
     "id": 300823,
@@ -14735,7 +15358,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300824,
@@ -14754,7 +15378,8 @@
       "zh-TW": "受到2次攻擊計數用增益。",
       "zh-CN": "受到2次攻击计数用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300825,
@@ -14773,7 +15398,8 @@
       "zh-TW": "受到2次攻擊禁止計數用增益。",
       "zh-CN": "受到2次攻击禁止计数用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300831,
@@ -14792,7 +15418,8 @@
       "zh-TW": "虛空蔑視者會優先攻擊該角色。",
       "zh-CN": "虚空蔑视者会优先攻击该角色。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_WITNESS_COFFIN_1.webp"
   },
   {
     "id": 300841,
@@ -14817,7 +15444,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_GUARD_CAN_NOT_DISPEL.webp"
   },
   {
     "id": 300851,
@@ -14842,7 +15470,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300852,
@@ -14867,7 +15496,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300853,
@@ -14892,7 +15522,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300861,
@@ -14917,7 +15548,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300703,
@@ -14942,7 +15574,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300871,
@@ -14967,7 +15600,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_BRIDE_RACE.webp"
   },
   {
     "id": 300872,
@@ -14992,7 +15626,8 @@
         "is_percent": true,
         "value": -10000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_BRIDESMAID.webp"
   },
   {
     "id": 300873,
@@ -15011,7 +15646,8 @@
       "zh-TW": "護盾計數用增益效果。",
       "zh-CN": "护盾计数用增益效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300874,
@@ -15036,7 +15672,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_BOUQUET.webp"
   },
   {
     "id": 300875,
@@ -15055,7 +15692,8 @@
       "zh-TW": "5次攻擊計數用增益。",
       "zh-CN": "5次攻击计数用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300876,
@@ -15074,7 +15712,8 @@
       "zh-TW": "新娘競爭確認用增益。",
       "zh-CN": "新娘竞争确认用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300877,
@@ -15093,7 +15732,8 @@
       "zh-TW": "新娘競爭計數用增益。",
       "zh-CN": "新娘竞争计数用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300878,
@@ -15112,7 +15752,8 @@
       "zh-TW": "BFB動畫變更用增益。",
       "zh-CN": "BFB动画变更用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300879,
@@ -15131,7 +15772,8 @@
       "zh-TW": "不收強韌度傷害，攻擊力減少70%，速度減少20%。受到傷害時，將不會扣除生命力，而是改為吸收固定數值的傷害。 會受到與護盾相關效果的影響。且攻擊力降低70%、速度降低20%。",
       "zh-CN": "不收强韧度伤害，攻击力减少70%，速度减少20%。受到伤害时，将不会扣除生命力，而是改为吸收固定数值的伤害。 会受到与护盾相关效果的影响。且攻击力降低70%、速度降低20%。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_BARRIER_CAN_NOT_DISPEL.webp"
   },
   {
     "id": 300880,
@@ -15161,7 +15803,8 @@
         "is_percent": true,
         "value": -7000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300881,
@@ -15180,7 +15823,8 @@
       "zh-TW": "緹莉雅的時間軸正在發生偏移。最多可疊加3次。",
       "zh-CN": "缇莉雅的时间轴正在发生偏移。最多可叠加3次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_TIME_MISALIGNED_NEEDLE.webp"
   },
   {
     "id": 300882,
@@ -15210,7 +15854,8 @@
         "is_percent": true,
         "value": -10000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_TIME_PARADOX.webp"
   },
   {
     "id": 300883,
@@ -15240,7 +15885,8 @@
         "is_percent": true,
         "value": -10000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_TIME_PARADOX.webp"
   },
   {
     "id": 300884,
@@ -15265,7 +15911,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300885,
@@ -15284,7 +15931,8 @@
       "zh-TW": "觸發增益",
       "zh-CN": "触发增益"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300891,
@@ -15303,7 +15951,8 @@
       "zh-TW": "效果抗性固定為0。",
       "zh-CN": "效果抗性固定为0。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_CYCLE_DAY.webp"
   },
   {
     "id": 300892,
@@ -15328,7 +15977,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CYCLE_NIGHT.webp"
   },
   {
     "id": 300893,
@@ -15353,7 +16003,8 @@
         "is_percent": true,
         "value": -3000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_CYCLE_PRECEPT.webp"
   },
   {
     "id": 300894,
@@ -15378,7 +16029,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300895,
@@ -15397,7 +16049,8 @@
       "zh-TW": "確認週期用增益。",
       "zh-CN": "确认周期用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300901,
@@ -15427,7 +16080,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300902,
@@ -15446,7 +16100,8 @@
       "zh-TW": "逐漸暴露於致命危險中。最多可疊加3次。與命中、效果抗性、免疫效果無關，必定觸發。",
       "zh-CN": "逐渐暴露于致命危险中。最多可叠加3次。与命中、效果抗性、免疫效果无关，必定触发。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_TRAGEDY_THORN.webp"
   },
   {
     "id": 300911,
@@ -15465,7 +16120,8 @@
       "zh-TW": "最多可疊加3次。",
       "zh-CN": "最多可叠加3次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300921,
@@ -15490,7 +16146,8 @@
         "is_percent": true,
         "value": -2000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_HAPPY68_MAD_1.webp"
   },
   {
     "id": 300922,
@@ -15515,7 +16172,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300931,
@@ -15534,7 +16192,8 @@
       "zh-TW": "深海暴君開始偷懶。最多可疊加3次。",
       "zh-CN": "深海暴君开始偷懒。最多可叠加3次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_SLACK_OFF.webp"
   },
   {
     "id": 300932,
@@ -15564,7 +16223,8 @@
         "is_percent": true,
         "value": -3000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_INDOLENCE.webp"
   },
   {
     "id": 300933,
@@ -15583,7 +16243,8 @@
       "zh-TW": "回合開始時，依施展者的攻擊力比例承受傷害。不受命中、效果抗性、免疫效果影響。",
       "zh-CN": "回合开始时，依施展者的攻击力比例承受伤害。不受命中、效果抗性、免疫效果影响。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_SHARP_TOOTH.webp"
   },
   {
     "id": 300934,
@@ -15602,7 +16263,8 @@
       "zh-TW": "深海暴君緩慢移動。最多可疊加4次。",
       "zh-CN": "深海暴君缓慢移动。最多可叠加4次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_SLOW_MOVEMENT.webp"
   },
   {
     "id": 300935,
@@ -15621,7 +16283,8 @@
       "zh-TW": "速度固定為0。",
       "zh-CN": "速度固定为0。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300941,
@@ -15651,7 +16314,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CHOSEN.webp"
   },
   {
     "id": 300942,
@@ -15670,7 +16334,8 @@
       "zh-TW": "英雄們的終端紛紛響起。最多可疊加4次。",
       "zh-CN": "英雄们的终端纷纷响起。最多可叠加4次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_HERO_SOUL.webp"
   },
   {
     "id": 300943,
@@ -15689,7 +16354,8 @@
       "zh-TW": "觸發增益",
       "zh-CN": "触发增益"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300944,
@@ -15719,7 +16385,8 @@
         "is_percent": true,
         "value": -10000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_SOUL_BREAK.webp"
   },
   {
     "id": 300945,
@@ -15744,7 +16411,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300946,
@@ -15769,7 +16437,8 @@
         "is_percent": true,
         "value": -100000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300947,
@@ -15788,7 +16457,8 @@
       "zh-TW": "觸發增益",
       "zh-CN": "触发增益"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300950,
@@ -15818,7 +16488,8 @@
         "is_percent": true,
         "value": -5000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_TIME_DILATION.webp"
   },
   {
     "id": 300951,
@@ -15837,7 +16508,8 @@
       "zh-TW": "乖離之力逐漸累積。最多可疊加3次。",
       "zh-CN": "乖离之力逐渐累积。最多可叠加3次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_RESIDUAL_MEMORY_1.webp"
   },
   {
     "id": 300952,
@@ -15856,7 +16528,8 @@
       "zh-TW": "乖離之力逐漸累積。最多可疊加3次。",
       "zh-CN": "乖离之力逐渐累积。最多可叠加3次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_RESIDUAL_MEMORY_2.webp"
   },
   {
     "id": 300953,
@@ -15875,7 +16548,8 @@
       "zh-TW": "乖離之力逐漸累積。最多可疊加3次。",
       "zh-CN": "乖离之力逐渐累积。最多可叠加3次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_RESIDUAL_MEMORY_3.webp"
   },
   {
     "id": 300954,
@@ -15894,7 +16568,8 @@
       "zh-TW": "不會受到強韌度傷害。最多可疊加7次。",
       "zh-CN": "不会受到强韧度伤害。最多可叠加7次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_AFTERGLOW_OF_FAVORITISM.webp"
   },
   {
     "id": 300955,
@@ -15924,7 +16599,8 @@
         "is_percent": true,
         "value": -12000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_CRACK_IN_MEMORY.webp"
   },
   {
     "id": 300956,
@@ -15949,7 +16625,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300957,
@@ -15968,7 +16645,8 @@
       "zh-TW": "心象裂痕觸發時使用的檢查用增益。",
       "zh-CN": "心象裂痕触发时使用的检查用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300958,
@@ -15987,7 +16665,8 @@
       "zh-TW": "殘存乖離增益替換檢查用增益。",
       "zh-CN": "残存乖离增益替换检查用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300959,
@@ -16006,7 +16685,8 @@
       "zh-TW": "觸發技能觸發檢查用增益。",
       "zh-CN": "触发技能触发检查用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300960,
@@ -16031,7 +16711,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 300961,
@@ -16056,7 +16737,8 @@
         "is_percent": true,
         "value": -2000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_SHADOW_CURSE.webp"
   },
   {
     "id": 300971,
@@ -16081,7 +16763,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_MAID_BLOCKING.webp"
   },
   {
     "id": 300981,
@@ -16106,7 +16789,8 @@
         "is_percent": true,
         "value": -1000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_CHECK_TARGET.webp"
   },
   {
     "id": 300991,
@@ -16131,7 +16815,8 @@
         "is_percent": true,
         "value": -100000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_NEUTRALIZATION.webp"
   },
   {
     "id": 300992,
@@ -16150,7 +16835,8 @@
       "zh-TW": "確認週期用增益。",
       "zh-CN": "确认周期用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 301001,
@@ -16175,7 +16861,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_STRIKE_SWORD.webp"
   },
   {
     "id": 301002,
@@ -16200,7 +16887,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_REVERSE_SWORD.webp"
   },
   {
     "id": 301011,
@@ -16225,7 +16913,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CLOUD_DRAGON.webp"
   },
   {
     "id": 301012,
@@ -16250,7 +16939,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_WIND_TIGER.webp"
   },
   {
     "id": 301013,
@@ -16269,7 +16959,8 @@
       "zh-TW": "確認週期用增益。",
       "zh-CN": "确认周期用增益。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 301021,
@@ -16288,7 +16979,8 @@
       "zh-TW": "不會受到強韌度傷害。最多可疊加6次。",
       "zh-CN": "不会受到强韧度伤害。最多可叠加6次。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_AFTERGLOW_OF_FAVORITISM.webp"
   },
   {
     "id": 301031,
@@ -16307,7 +16999,8 @@
       "zh-TW": "受到傷害時，使目前生命力不會低於最大生命力的一定比例或固定數值以下。",
       "zh-CN": "受到伤害时，使目前生命力不会低于最大生命力的一定比例或固定数值以下。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 301041,
@@ -16337,7 +17030,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_WILL_OF_KNIGHT.webp"
   },
   {
     "id": 301042,
@@ -16362,7 +17056,8 @@
         "is_percent": true,
         "value": -1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 301043,
@@ -16387,7 +17082,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 301051,
@@ -16412,7 +17108,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 301084,
@@ -16437,7 +17134,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1000101,
@@ -16456,7 +17154,8 @@
       "zh-TW": "受到攻擊達4次時，發動普攻。",
       "zh-CN": "受到攻击达4次时，发动普攻。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1000102,
@@ -16486,7 +17185,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1000103,
@@ -16511,7 +17211,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1000104,
@@ -16536,7 +17237,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1000105,
@@ -16561,7 +17263,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1000106,
@@ -16586,7 +17289,8 @@
         "is_percent": true,
         "value": 400
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1000108,
@@ -16611,7 +17315,8 @@
         "is_percent": true,
         "value": 500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1100111,
@@ -16636,7 +17341,8 @@
         "is_percent": true,
         "value": 600
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1100121,
@@ -16661,7 +17367,8 @@
         "is_percent": true,
         "value": 600
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1100112,
@@ -16686,7 +17393,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1100122,
@@ -16711,7 +17419,8 @@
         "is_percent": true,
         "value": 1000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2000001,
@@ -16741,7 +17450,8 @@
         "is_percent": true,
         "value": 300
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2000002,
@@ -16771,7 +17481,8 @@
         "is_percent": true,
         "value": 700
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2000003,
@@ -16801,7 +17512,8 @@
         "is_percent": true,
         "value": 1200
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2000004,
@@ -16831,7 +17543,8 @@
         "is_percent": true,
         "value": 1800
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 2000005,
@@ -16861,7 +17574,8 @@
         "is_percent": true,
         "value": 2500
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50001,
@@ -16886,7 +17600,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50002,
@@ -16911,7 +17626,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50003,
@@ -16936,7 +17652,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50004,
@@ -16961,7 +17678,8 @@
         "is_percent": true,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50005,
@@ -16986,7 +17704,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50006,
@@ -17011,7 +17730,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50007,
@@ -17036,7 +17756,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50008,
@@ -17061,7 +17782,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50009,
@@ -17086,7 +17808,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50010,
@@ -17111,7 +17834,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50011,
@@ -17136,7 +17860,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50012,
@@ -17161,7 +17886,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50013,
@@ -17186,7 +17912,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50014,
@@ -17211,7 +17938,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50015,
@@ -17236,7 +17964,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50016,
@@ -17261,7 +17990,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50017,
@@ -17286,7 +18016,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50018,
@@ -17311,7 +18042,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50019,
@@ -17336,7 +18068,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50020,
@@ -17361,7 +18094,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50021,
@@ -17386,7 +18120,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50022,
@@ -17411,7 +18146,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50023,
@@ -17436,7 +18172,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50024,
@@ -17461,7 +18198,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50025,
@@ -17486,7 +18224,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50026,
@@ -17511,7 +18250,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50027,
@@ -17536,7 +18276,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50028,
@@ -17561,7 +18302,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50029,
@@ -17586,7 +18328,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50030,
@@ -17611,7 +18354,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50031,
@@ -17636,7 +18380,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50032,
@@ -17661,7 +18406,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50033,
@@ -17686,7 +18432,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50034,
@@ -17711,7 +18458,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50035,
@@ -17736,7 +18484,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50036,
@@ -17760,7 +18509,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50037,
@@ -17785,7 +18535,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50038,
@@ -17810,7 +18561,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50039,
@@ -17835,7 +18587,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50040,
@@ -17860,7 +18613,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50041,
@@ -17885,7 +18639,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50042,
@@ -17910,7 +18665,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50043,
@@ -17935,7 +18691,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50044,
@@ -17960,7 +18717,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50045,
@@ -17985,7 +18743,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50046,
@@ -18010,7 +18769,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50047,
@@ -18035,7 +18795,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50048,
@@ -18060,7 +18821,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50049,
@@ -18085,7 +18847,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50050,
@@ -18110,7 +18873,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50051,
@@ -18135,7 +18899,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50052,
@@ -18160,7 +18925,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50053,
@@ -18185,7 +18951,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50054,
@@ -18210,7 +18977,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50055,
@@ -18235,7 +19003,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50056,
@@ -18260,7 +19029,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50057,
@@ -18285,7 +19055,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50058,
@@ -18310,7 +19081,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50059,
@@ -18335,7 +19107,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50060,
@@ -18360,7 +19133,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50061,
@@ -18385,7 +19159,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50062,
@@ -18410,7 +19185,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50063,
@@ -18435,7 +19211,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50064,
@@ -18460,7 +19237,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50065,
@@ -18485,7 +19263,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50066,
@@ -18510,7 +19289,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50067,
@@ -18535,7 +19315,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50068,
@@ -18560,7 +19341,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50069,
@@ -18585,7 +19367,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50070,
@@ -18610,7 +19393,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50071,
@@ -18635,7 +19419,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50101,
@@ -18660,7 +19445,8 @@
         "is_percent": false,
         "value": 10
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50102,
@@ -18685,7 +19471,8 @@
         "is_percent": false,
         "value": 10
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50103,
@@ -18710,7 +19497,8 @@
         "is_percent": false,
         "value": 10
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50104,
@@ -18735,7 +19523,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50105,
@@ -18760,7 +19549,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50106,
@@ -18785,7 +19575,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50107,
@@ -18810,7 +19601,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50108,
@@ -18835,7 +19627,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50109,
@@ -18860,7 +19653,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50110,
@@ -18885,7 +19679,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50111,
@@ -18910,7 +19705,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50112,
@@ -18935,7 +19731,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50113,
@@ -18960,7 +19757,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50114,
@@ -18985,7 +19783,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50115,
@@ -19010,7 +19809,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50116,
@@ -19035,7 +19835,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50117,
@@ -19060,7 +19861,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50118,
@@ -19085,7 +19887,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50119,
@@ -19110,7 +19913,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 50120,
@@ -19135,7 +19939,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51001,
@@ -19160,7 +19965,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51002,
@@ -19185,7 +19991,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51003,
@@ -19210,7 +20017,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51004,
@@ -19235,7 +20043,8 @@
         "is_percent": true,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51005,
@@ -19260,7 +20069,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51006,
@@ -19285,7 +20095,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51007,
@@ -19310,7 +20121,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51008,
@@ -19335,7 +20147,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51009,
@@ -19360,7 +20173,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51010,
@@ -19385,7 +20199,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51011,
@@ -19410,7 +20225,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51012,
@@ -19435,7 +20251,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51013,
@@ -19460,7 +20277,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51014,
@@ -19485,7 +20303,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51032,
@@ -19510,7 +20329,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51033,
@@ -19535,7 +20355,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51049,
@@ -19560,7 +20381,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51050,
@@ -19585,7 +20407,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51054,
@@ -19610,7 +20433,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51057,
@@ -19635,7 +20459,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51104,
@@ -19660,7 +20485,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51105,
@@ -19685,7 +20511,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51106,
@@ -19710,7 +20537,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51107,
@@ -19735,7 +20563,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51108,
@@ -19760,7 +20589,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51109,
@@ -19785,7 +20615,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 51110,
@@ -19810,7 +20641,8 @@
         "is_percent": true,
         "value": -100000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 52001,
@@ -19829,7 +20661,8 @@
       "zh-TW": "獨立戰鬥不能動畫的觸發增益，供特殊用途使用。",
       "zh-CN": "独立战斗不能动画的触发增益，供特殊用途使用。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999901,
@@ -19854,7 +20687,8 @@
         "is_percent": true,
         "value": -10000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_WEST_ROD.webp"
   },
   {
     "id": 9999902,
@@ -19879,7 +20713,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CRITICAL_CHANCE_INCREASE.webp"
   },
   {
     "id": 9999903,
@@ -19904,7 +20739,8 @@
         "is_percent": true,
         "value": -10000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_CRITICAL_CHANCE_DECREASE.webp"
   },
   {
     "id": 9999904,
@@ -19929,7 +20765,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EVADE_INCREASE.webp"
   },
   {
     "id": 9999905,
@@ -19954,7 +20791,8 @@
         "is_percent": true,
         "value": -10000
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_EVADE_DECREASE.webp"
   },
   {
     "id": 9999906,
@@ -19973,7 +20811,8 @@
       "zh-TW": "測試用的首領傷害增加能力值增益效果。",
       "zh-CN": "测试用的首领伤害增加能力值增益效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999907,
@@ -19992,7 +20831,8 @@
       "zh-TW": "測試用的突擊者傷害增加能力值增益效果。",
       "zh-CN": "测试用的突击者伤害增加能力值增益效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999908,
@@ -20011,7 +20851,8 @@
       "zh-TW": "測試用的突擊者傷害減少能力值增益效果。",
       "zh-CN": "测试用的突击者伤害减少能力值增益效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999909,
@@ -20036,7 +20877,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_ATTACK_INCREASE.webp"
   },
   {
     "id": 9999910,
@@ -20055,7 +20897,8 @@
       "zh-TW": "測試用的太陽屬性傷害減少能力值增益效果。",
       "zh-CN": "测试用的太阳属性伤害减少能力值增益效果。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999911,
@@ -20074,7 +20917,8 @@
       "zh-TW": "在持續回合期間無法行動。復活時仍舊維持。",
       "zh-CN": "在持续回合期间无法行动。复活时仍旧维持。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_STUN.webp"
   },
   {
     "id": 9999912,
@@ -20099,7 +20943,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EFFECT_HIT_INCREASE.webp"
   },
   {
     "id": 9999913,
@@ -20124,7 +20969,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_EFFECT_EVADE_INCREASE.webp"
   },
   {
     "id": 9999914,
@@ -20143,7 +20989,8 @@
       "zh-TW": "造成施展者生命力10倍的傷害。",
       "zh-CN": "造成施展者生命力10倍的伤害。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999915,
@@ -20168,7 +21015,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_BARRIER.webp"
   },
   {
     "id": 9999916,
@@ -20187,7 +21035,8 @@
       "zh-TW": "最大生命力減少15%。",
       "zh-CN": "最大生命力减少15%。"
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/DEBUFF_CHAIN.webp"
   },
   {
     "id": 9999917,
@@ -20212,7 +21061,8 @@
         "is_percent": true,
         "value": -3500
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_CHAIN.webp"
   },
   {
     "id": 9999918,
@@ -20237,7 +21087,8 @@
         "is_percent": true,
         "value": -2500
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_CHAIN.webp"
   },
   {
     "id": 9999919,
@@ -20262,7 +21113,8 @@
         "is_percent": true,
         "value": -100
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_CHAIN.webp"
   },
   {
     "id": 9999920,
@@ -20287,7 +21139,8 @@
         "is_percent": true,
         "value": -3500
       }
-    ]
+    ],
+    "image": "images/buffs/DEBUFF_CHAIN.webp"
   },
   {
     "id": 9999921,
@@ -20312,7 +21165,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999922,
@@ -20337,7 +21191,8 @@
         "is_percent": true,
         "value": 100
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999923,
@@ -20362,7 +21217,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999924,
@@ -20387,7 +21243,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999925,
@@ -20412,7 +21269,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999926,
@@ -20437,7 +21295,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999927,
@@ -20462,7 +21321,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999928,
@@ -20487,7 +21347,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999929,
@@ -20512,7 +21373,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999930,
@@ -20537,7 +21399,8 @@
         "is_percent": false,
         "value": 1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999931,
@@ -20562,7 +21425,8 @@
         "is_percent": false,
         "value": -1
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999932,
@@ -20587,7 +21451,8 @@
         "is_percent": true,
         "value": -5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999933,
@@ -20612,7 +21477,8 @@
         "is_percent": true,
         "value": 10000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999936,
@@ -20637,7 +21503,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_ATTACK_INCREASE.webp"
   },
   {
     "id": 9999937,
@@ -20662,7 +21529,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_ATTACK_INCREASE.webp"
   },
   {
     "id": 9999938,
@@ -20687,7 +21555,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_ATTACK_INCREASE.webp"
   },
   {
     "id": 9999939,
@@ -20712,7 +21581,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_ATTACK_INCREASE.webp"
   },
   {
     "id": 9999940,
@@ -20737,7 +21607,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_ATTACK_INCREASE.webp"
   },
   {
     "id": 9999941,
@@ -20762,7 +21633,8 @@
         "is_percent": true,
         "value": 3000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_ATTACK_INCREASE.webp"
   },
   {
     "id": 9999942,
@@ -20786,7 +21658,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999943,
@@ -20810,7 +21683,8 @@
         "is_percent": true,
         "value": -5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999944,
@@ -20834,7 +21708,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999945,
@@ -20858,7 +21733,8 @@
         "is_percent": true,
         "value": -5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999946,
@@ -20877,7 +21753,8 @@
       "zh-TW": "특정 버프의 지속 턴을 증가시키는 테스트 버프입니다.",
       "zh-CN": "특정 버프의 지속 턴을 증가시키는 테스트 버프입니다."
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999947,
@@ -20896,7 +21773,8 @@
       "zh-TW": "특정 버프의 지속 턴을 감소시키는 테스트 버프입니다.",
       "zh-CN": "특정 버프의 지속 턴을 감소시키는 테스트 버프입니다."
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999948,
@@ -20915,7 +21793,8 @@
       "zh-TW": "특정 디버프의 지속 턴을 증가시키는 테스트 버프입니다.",
       "zh-CN": "특정 디버프의 지속 턴을 증가시키는 테스트 버프입니다."
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999949,
@@ -20934,7 +21813,8 @@
       "zh-TW": "특정 디버프의 지속 턴을 감소시키는 테스트 버프입니다.",
       "zh-CN": "특정 디버프의 지속 턴을 감소시키는 테스트 버프입니다."
     },
-    "stats": []
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 9999956,
@@ -20959,7 +21839,8 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_REVENGE_ATTACK.webp"
   },
   {
     "id": 9999957,
@@ -20984,6 +21865,7 @@
         "is_percent": true,
         "value": 5000
       }
-    ]
+    ],
+    "image": "images/buffs/BUFF_CROSS_ATTACK.webp"
   }
 ]
