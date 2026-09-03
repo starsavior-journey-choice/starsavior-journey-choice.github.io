@@ -1,20 +1,13 @@
-# Cloudflare Workers 정적 자산 업로드에서 제외할 것 (.gitignore 문법).
+# 정적 자산 업로드에서 제외할 것 (.gitignore 문법).
 #
-# 왜 필요한가. Workers 는 "자산 디렉터리" 안의 모든 파일을 올리려 하고,
-# 이 저장소는 루트가 곧 사이트라 자산 디렉터리가 저장소 루트다. 그래서
-# .git/objects/pack/*.pack (177 MiB) 까지 업로드 대상이 되어 파일당 25 MiB
-# 한도에 걸려 배포가 실패했다:
-#
-#   ✘ [ERROR] Asset too large.
-#     We found a file .../.git/objects/pack/pack-...pack with a size of 177 MiB.
-#
-# GitHub Pages 는 .git 을 알아서 빼기 때문에 이 파일 없이도 됐다.
+# .git — 호스트가 자산 디렉터리의 모든 파일을 올리려 하고, 이 저장소는
+# 루트가 곧 사이트다. 그래서 .git/objects/pack/*.pack (177 MiB) 이
+# 파일당 25 MiB 한도에 걸려 배포가 실패한 적이 있다. GitHub Pages 는
+# .git 을 알아서 빼지만 Cloudflare Workers 는 그렇지 않다.
 .git
 .gitignore
 .assetsignore
 
-# 배포 과정이 만드는 작업 흔적. git 에는 안 들어가지만 로컬 배포 후
-# 남아 있을 수 있어 같이 막는다.
 .deploy-cache.json
 .deploy-purge.txt
 .DS_Store

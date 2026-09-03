@@ -46,3 +46,52 @@ Discord `e_n_t_r_y`
 프로젝트에 사용된 모든 자산, 데이터, 이미지 및 텍스트의 소유권은 STUDIOBSIDE 에 있습니다.
 
 © STUDIOBSIDE Co. Ltd All Rights Reserved.
+
+## 큰 파일은 조각으로 나뉘어 있습니다
+
+`monsters.json` 은 정적 호스팅의 파일당 한도(25 MiB)를 넘어서 조각으로 올립니다.
+
+```
+json/monsters.part01.json    조각 (각 20 MiB 이하)
+json/monsters.part02.json
+json/monsters.index.json     {"parts": [...], "records": 3727}
+```
+
+조각은 각자 유효한 JSON 배열이라 그대로 열어도 됩니다. 원본과 똑같이 쓰려면
+순서대로 이어 붙이면 됩니다 — 합친 결과는 나누기 전과 완전히 동일합니다.
+
+**jq**
+
+```bash
+jq -s 'add' monsters.part*.json > monsters.json
+```
+
+**파이썬 — 내려받은 파일**
+
+```bash
+python3 -c "
+import json, glob
+out = []
+for f in sorted(glob.glob('monsters.part*.json')):
+    out += json.load(open(f, encoding='utf-8'))
+json.dump(out, open('monsters.json','w',encoding='utf-8'), ensure_ascii=False, indent=2)
+print(len(out), '레코드')"
+```
+
+**파이썬 — 사이트에서 바로**
+
+```bash
+python3 -c "
+import json, urllib.request
+B = 'https://<사이트주소>/json/'
+idx = json.load(urllib.request.urlopen(B + 'monsters.index.json'))
+out = []
+for p in idx['parts']:
+    out += json.load(urllib.request.urlopen(B + p))
+assert len(out) == idx['records']
+json.dump(out, open('monsters.json','w',encoding='utf-8'), ensure_ascii=False, indent=2)
+print(len(out), '레코드')"
+```
+
+조각 수는 데이터가 늘면 자동으로 늘어납니다. 개수를 가정하지 말고
+`monsters.index.json` 의 `parts` 를 읽으세요.
