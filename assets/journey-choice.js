@@ -434,6 +434,23 @@ function render() {
 }
 
 /* data-i18n 이 붙은 요소를 현재 언어로 채운다. */
+/* 배포 시각. build-info.json 이 없으면(로컬 개발) 아무것도 보이지 않는다.
+   값은 UTC ISO 로 싣고 보는 사람의 시간대로 그린다 — 서버 시간대를 강요하지 않는다. */
+let BUILT_AT = null;
+
+function paintBuilt() {
+  const el = document.getElementById("built");
+  if (!el) return;
+  if (!BUILT_AT) { el.hidden = true; return; }
+  const d = new Date(BUILT_AT);
+  if (Number.isNaN(d.getTime())) { el.hidden = true; return; }
+  el.textContent = `${t("foot_built")} ${d.toLocaleString(LANG, {
+    year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit",
+  })}`;
+  el.hidden = false;
+}
+
 function paintChrome() {
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     el.textContent = t(el.dataset.i18n);
@@ -524,6 +541,12 @@ function buildControls() {
   });
 }
 
+/* 배포 시각은 있으면 좋은 값이라, 실패해도 페이지를 막지 않는다. */
+fetch("build-info.json", { cache: "no-cache" })
+  .then((r) => (r.ok ? r.json() : null))
+  .then((info) => { BUILT_AT = info && info.built_at; paintBuilt(); })
+  .catch(() => { /* 로컬 개발이거나 아직 배포 전 */ });
+
 fetch(DATA_URL)
   .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
   .then((doc) => {
@@ -547,6 +570,7 @@ fetch(DATA_URL)
          않아 브라우저가 글리프 변형(한자 자형)을 아무 쪽으로 고른다. */
       document.documentElement.lang = LANG;
       paintChrome();        // 화면 문구까지 같이 바뀌어야 한다
+      paintBuilt();         // 라벨과 날짜 형식이 LANG 에 달려 있다
       render();
     });
   })

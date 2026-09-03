@@ -80,6 +80,11 @@ try {
          우리 도메인이 아니라 Cloudflare 가 캐시하지 않으므로 배포와 무관하게
          숫자가 올라간다. 서비스가 죽으면 onerror 가 배지를 지운다(깨진
          이미지가 남지 않는다). -->
+    <!-- 배포 시각. build-info.json 을 배포 스크립트가 쓰고 JS 가 채운다.
+         HTML 에 직접 박지 않는 이유: 이 파일은 소스이자 배포본이라, 매 배포에
+         타임스탬프만 다른 diff 가 생겨 손으로 고친 내용과 섞인다. -->
+    <p class="foot-built" id="built" hidden></p>
+
     <p class="foot-links">
       <span class="foot-contact"><span data-i18n="foot_contact"></span>
         Discord <code>e_n_t_r_y</code></span>
