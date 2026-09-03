@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "need_parts": 4,
+    "img": "ICON_SET_4P_TURN_SPD.webp",
+    "image": "images/equipments/ICON_SET_4P_TURN_SPD.webp",
+    "name": {
+      "ko-KR": "속도 세트",
+      "en-US": "Speed Set",
+      "ja-JP": "速度セット",
+      "zh-TW": "速度套裝",
+      "zh-CN": "速度套服"
+    },
+    "stats": [
+      {
+        "type": "spd",
+        "is_percent": false,
+        "value": 15
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "need_parts": 2,
+    "img": "ICON_SET_2P_DEF_RATE.webp",
+    "image": "images/equipments/ICON_SET_2P_DEF_RATE.webp",
+    "name": {
+      "ko-KR": "방어 세트",
+      "en-US": "Defense Set",
+      "ja-JP": "防御セット",
+      "zh-TW": "防禦套裝",
+      "zh-CN": "防御套服"
+    },
+    "stats": [
+      {
+        "type": "def",
+        "is_percent": true,
+        "value": 1500
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "need_parts": 2,
+    "img": "ICON_SET_2P_EFFECT_RATE.webp",
+    "image": "images/equipments/ICON_SET_2P_EFFECT_RATE.webp",
+    "name": {
+      "ko-KR": "적중 세트",
+      "en-US": "Hit Set",
+      "ja-JP": "的中セット",
+      "zh-TW": "命中套裝",
+      "zh-CN": "命中套服"
+    },
+    "stats": [
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "value": 2000
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "need_parts": 2,
+    "img": "ICON_SET_2P_EFFECT_EVADE.webp",
+    "image": "images/equipments/ICON_SET_2P_EFFECT_EVADE.webp",
+    "name": {
+      "ko-KR": "저항 세트",
+      "en-US": "Resistance Set",
+      "ja-JP": "抵抗セット",
+      "zh-TW": "抗性套裝",
+      "zh-CN": "抗性套服"
+    },
+    "stats": [
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "value": 2000
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "need_parts": 4,
+    "img": "ICON_SET_4P_ATK_RATE.webp",
+    "image": "images/equipments/ICON_SET_4P_ATK_RATE.webp",
+    "name": {
+      "ko-KR": "공격 세트",
+      "en-US": "Attack Set",
+      "ja-JP": "攻撃セット",
+      "zh-TW": "攻擊套裝",
+      "zh-CN": "攻击套服"
+    },
+    "stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "value": 2000
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "need_parts": 4,
+    "img": "ICON_SET_2P_CRI_RATE.webp",
+    "image": "images/equipments/ICON_SET_2P_CRI_RATE.webp",
+    "name": {
+      "ko-KR": "통찰 세트",
+      "en-US": "Insight Set",
+      "ja-JP": "洞察セット",
+      "zh-TW": "洞察套裝",
+      "zh-CN": "洞察套服"
+    },
+    "stats": [
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "value": 3000
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "need_parts": 2,
+    "img": "ICON_SET_2P_ATK_RATE_EFFECT_EVADE.webp",
+    "image": "images/equipments/ICON_SET_2P_ATK_RATE_EFFECT_EVADE.webp",
+    "name": {
+      "ko-KR": "투지 세트",
+      "en-US": "Valor Set",
+      "ja-JP": "闘志セット",
+      "zh-TW": "鬥志套裝",
+      "zh-CN": "斗志套服"
+    },
+    "stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "value": 500
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "value": 500
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "need_parts": 4,
+    "img": "ICON_SET_2P_CRI_RATE_EFFECT_RATE.webp",
+    "image": "images/equipments/ICON_SET_2P_CRI_RATE_EFFECT_RATE.webp",
+    "name": {
+      "ko-KR": "정밀 세트",
+      "en-US": "Precision Set",
+      "ja-JP": "精密セット",
+      "zh-TW": "精密套裝",
+      "zh-CN": "精密套服"
+    },
+    "stats": [
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "value": 1500
+      },
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "value": 2000
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "need_parts": 4,
+    "img": "ICON_SET_4P_HP_RATE.webp",
+    "image": "images/equipments/ICON_SET_4P_HP_RATE.webp",
+    "name": {
+      "ko-KR": "생명 세트",
+      "en-US": "Health Set",
+      "ja-JP": "体力セット",
+      "zh-TW": "生命套裝",
+      "zh-CN": "生命套服"
+    },
+    "stats": [
+      {
+        "type": "hp",
+        "is_percent": true,
+        "value": 3000
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "need_parts": 4,
+    "img": "ICON_SET_4P_CRI_DMG.webp",
+    "image": "images/equipments/ICON_SET_4P_CRI_DMG.webp",
+    "name": {
+      "ko-KR": "파괴 세트",
+      "en-US": "Destruction Set",
+      "ja-JP": "破壊セット",
+      "zh-TW": "破壞套裝",
+      "zh-CN": "破坏套服"
+    },
+    "stats": [
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "value": 4000
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "need_parts": 2,
+    "img": "ICON_SET_4P_HP_RATE_EFFECT_EVADE.webp",
+    "image": "images/equipments/ICON_SET_4P_HP_RATE_EFFECT_EVADE.webp",
+    "name": {
+      "ko-KR": "장벽 세트",
+      "en-US": "Barrier Set",
+      "ja-JP": "防壁セット",
+      "zh-TW": "屏障套裝",
+      "zh-CN": "屏障套服"
+    },
+    "stats": [
+      {
+        "type": "hp",
+        "is_percent": true,
+        "value": 1000
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "value": 500
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "need_parts": 4,
+    "img": "ICON_SET_4P_CRI_DMG_EFFECT_RATE.webp",
+    "image": "images/equipments/ICON_SET_4P_CRI_DMG_EFFECT_RATE.webp",
+    "name": {
+      "ko-KR": "섬멸 세트",
+      "en-US": "Annihilation Set",
+      "ja-JP": "殲滅セット",
+      "zh-TW": "殲滅套裝",
+      "zh-CN": "歼灭套服"
+    },
+    "stats": [
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "value": 2000
+      },
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "value": 2000
+      }
+    ]
+  }
+]

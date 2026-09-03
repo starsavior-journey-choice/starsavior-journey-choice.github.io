@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>여정 선택지</title>
+<link rel="stylesheet" href="assets/theme.css?v=22">
+<script>
+/* 저장된 테마를 첫 페인트 전에 적용한다(모듈은 defer 라 한 프레임 늦다). */
+try {
+  var m = localStorage.getItem("ss-theme");
+  if (m === "light" || m === "dark") document.documentElement.setAttribute("data-theme", m);
+} catch (e) { /* 접근이 막힌 브라우저 — 시스템 설정으로 간다 */ }
+</script>
+</head>
+<body>
+
+<div class="journey-container">
+  <!-- 화면 문구는 assets/i18n.js 가 채운다. 언어를 바꾸면 여기까지 다시 그려진다.
+       data-i18n 이 붙은 요소는 textContent 를, data-i18n-html 은 innerHTML 을 받는다.
+       난이도 목록은 하드코딩하지 않는다 — 데이터에 실린 5개국어 라벨로 만든다. -->
+  <div class="page-head">
+    <h1 class="page-title"><span data-i18n="title">여정 선택지</span><small><span
+      id="stat-events">–</span><span data-i18n="stat_events">개 이벤트</span> · <span
+      id="stat-variants">–</span><span data-i18n="stat_variants">개 경우</span></small></h1>
+    <span class="spacer"></span>
+    <button type="button" class="theme-toggle" id="theme">◐</button>
+  </div>
+
+  <div class="search-box-wrapper">
+    <input type="search" id="q" autocomplete="off">
+    <select id="difficulty"></select>
+    <select id="lang" data-i18n-label="language">
+      <option value="ko-KR">한국어</option>
+      <option value="en-US">English</option>
+      <option value="ja-JP">日本語</option>
+      <option value="zh-TW">繁體</option>
+      <option value="zh-CN">简体</option>
+    </select>
+  </div>
+
+  <div class="tabs" id="tabs"></div>
+
+  <div class="legends">
+    <div class="legend success"><div class="box"></div><span data-i18n="legend_success">성공 보상</span></div>
+    <div class="legend fail"><div class="box"></div><span data-i18n="legend_fail">실패 보상</span></div>
+    <span class="spacer"></span>
+    <button type="button" class="help-toggle" id="help-toggle" data-i18n="help_toggle"
+            aria-expanded="false" aria-controls="help">? 표기 설명</button>
+  </div>
+
+  <!-- 한 줄에 몰아 넣었더니 읽기 어려웠다. 한 번 보고 닫는 내용이라
+       버튼으로 접어 두고, 패널 아무 곳이나 누르면 닫힌다. -->
+  <div class="detail help-panel" id="help" role="note" hidden>
+    <div class="help-row"><span class="or">or</span>
+      <span data-i18n-html="help_or_same"></span></div>
+    <div class="help-row"><span class="or">— or —</span>
+      <span data-i18n-html="help_or_split"></span></div>
+    <div class="help-row"><span class="help-key underline" data-i18n="help_underline_k"></span>
+      <span data-i18n-html="help_underline"></span></div>
+    <div class="help-row"><span class="help-key" data-i18n="help_cond_k"></span>
+      <span data-i18n-html="help_cond"></span></div>
+    <div class="help-row"><span class="help-key" data-i18n="difficulty"></span>
+      <span data-i18n-html="help_diff"></span></div>
+    <p class="help-close" data-i18n="help_close"></p>
+  </div>
+
+  <div id="out" class="journey-info-wrapper"><p class="status" data-i18n="loading">불러오는 중…</p></div>
+
+  <footer class="site-footer">
+    <p data-i18n="foot_fan"></p>
+    <p data-i18n="foot_own"></p>
+    <p>&copy; STUDIOBSIDE Co. Ltd All Rights Reserved.</p>
+
+    <!-- 제보 창구와 방문 수. 저작권 표기 아래에 둔다.
+         링크는 **공개** 저장소로 보낸다. 소스 저장소는 private 이라
+         방문자에게는 404 다. 카운터 키(hits.sh 뒤의 문자열)는 그대로 둔다 —
+         바꾸면 지금까지 센 숫자가 0 부터 다시 시작한다.
+         방문 수는 hits.sh 를 쓴다 — 가입이 없고 대상 키가 그냥 문자열이다.
+         우리 도메인이 아니라 Cloudflare 가 캐시하지 않으므로 배포와 무관하게
+         숫자가 올라간다. 서비스가 죽으면 onerror 가 배지를 지운다(깨진
+         이미지가 남지 않는다). -->
+    <p class="foot-links">
+      <span class="foot-contact"><span data-i18n="foot_contact"></span>
+        Discord <code>e_n_t_r_y</code></span>
+      <a href="https://github.com/starsavior-journey-choice/starsavior-db" data-i18n-label="foot_hits"
+         target="_blank" rel="noopener noreferrer">
+        <img class="foot-hits" alt="" loading="lazy" onerror="this.remove()"
+             src="https://hits.sh/github.com/starsavior-journey-choice/starsavior-journey-choice-clone-starsavior-database.svg?style=flat-square&amp;label=hits&amp;color=555555"></a>
+    </p>
+  </footer>
+</div>
+
+<script type="module" src="assets/journey-choice.js?v=22"></script>
+</body>
+</html>
