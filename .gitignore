@@ -1,6 +1,8 @@
 # 공개 사이트에 올리지 않는 것.
-# README.md 는 이 폴더의 개발 메모라 사이트에 낼 이유가 없다.
-README.md
+#
+# README.md 는 무시하지 않는다. web/ 은 서브모듈이라 이 저장소가 안 들고 있으면
+# 소스 저장소도 안 들고 있어서, 지우면 되살릴 곳이 없다(실제로 한 번 날렸다).
+# /README.md 로 접근은 되지만 링크가 없는 정적 파일이라 해가 없다.
 .deploy-cache.json
 .deploy-purge.txt
 .DS_Store
