@@ -305243,6 +305243,606 @@
             ]
           }
         ]
+      },
+      {
+        "id": 10543,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "데모라이기스 : 베타",
+          "en-US": "Demoraigis: Beta",
+          "ja-JP": "デモライギス：ベータ",
+          "zh-TW": "德摩萊吉斯：β",
+          "zh-CN": "德摩莱吉斯：β"
+        },
+        "image": null,
+        "battles": [
+          {
+            "id": 1054301,
+            "name": {
+              "ko-KR": "데모라이기스 : 베타",
+              "en-US": "Demoraigis: Beta",
+              "ja-JP": "デモライギス：ベータ",
+              "zh-TW": "德摩萊吉斯：β",
+              "zh-CN": "德摩莱吉斯：β"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 33450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_DEMORAIGIS_CORE_DARK_BOSS_COSMO_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8062,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_REDUCE",
+                    "value": 1500
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "order"
+                }
+              },
+              {
+                "id": 8058,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_SPECIAL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "assassin"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1054302,
+            "name": {
+              "ko-KR": "데모라이기스 : 베타",
+              "en-US": "Demoraigis: Beta",
+              "ja-JP": "デモライギス：ベータ",
+              "zh-TW": "德摩萊吉斯：β",
+              "zh-CN": "德摩莱吉斯：β"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 48950,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_DEMORAIGIS_CORE_DARK_BOSS_COSMO_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "NORMAL",
+            "buffs": [
+              {
+                "id": 8062,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_REDUCE",
+                    "value": 1500
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "order"
+                }
+              },
+              {
+                "id": 8058,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_SPECIAL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "assassin"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1054303,
+            "name": {
+              "ko-KR": "데모라이기스 : 베타",
+              "en-US": "Demoraigis: Beta",
+              "ja-JP": "デモライギス：ベータ",
+              "zh-TW": "德摩萊吉斯：β",
+              "zh-CN": "德摩莱吉斯：β"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_DEMORAIGIS_CORE_DARK_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "HARD",
+            "buffs": [
+              {
+                "id": 8062,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_REDUCE",
+                    "value": 1500
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "order"
+                }
+              },
+              {
+                "id": 8058,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_SPECIAL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "assassin"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 10544,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "올베로스",
+          "en-US": "Olberos",
+          "ja-JP": "オルべロス",
+          "zh-TW": "歐貝洛斯",
+          "zh-CN": "欧贝洛斯"
+        },
+        "image": null,
+        "battles": [
+          {
+            "id": 1054401,
+            "name": {
+              "ko-KR": "올베로스",
+              "en-US": "Olberos",
+              "ja-JP": "オルべロス",
+              "zh-TW": "歐貝洛斯",
+              "zh-CN": "欧贝洛斯"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 33450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_01",
+                  "type": "NUAT_ORDER",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_01",
+                  "type": "NUAT_SUN",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_OLBERS_JOUST_BLACK_BOSS_COSMO_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_01",
+                  "type": "NUAT_STAR",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_01",
+                  "type": "NUAT_CHAOS",
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8064,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_HP",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "sun"
+                }
+              },
+              {
+                "id": 8060,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ALL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "caster"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1054402,
+            "name": {
+              "ko-KR": "올베로스",
+              "en-US": "Olberos",
+              "ja-JP": "オルべロス",
+              "zh-TW": "歐貝洛斯",
+              "zh-CN": "欧贝洛斯"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 48950,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_02",
+                  "type": "NUAT_ORDER",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_02",
+                  "type": "NUAT_SUN",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_OLBERS_JOUST_BLACK_BOSS_COSMO_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_02",
+                  "type": "NUAT_STAR",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_02",
+                  "type": "NUAT_CHAOS",
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "NORMAL",
+            "buffs": [
+              {
+                "id": 8064,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_HP",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "sun"
+                }
+              },
+              {
+                "id": 8060,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ALL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "caster"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1054403,
+            "name": {
+              "ko-KR": "올베로스",
+              "en-US": "Olberos",
+              "ja-JP": "オルべロス",
+              "zh-TW": "歐貝洛斯",
+              "zh-CN": "欧贝洛斯"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_03",
+                  "type": "NUAT_ORDER",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_03",
+                  "type": "NUAT_SUN",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_OLBERS_JOUST_BLACK_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_03",
+                  "type": "NUAT_STAR",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_03",
+                  "type": "NUAT_CHAOS",
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "HARD",
+            "buffs": [
+              {
+                "id": 8064,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_HP",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "sun"
+                }
+              },
+              {
+                "id": 8060,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ALL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "caster"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 10545,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "오르트로스",
+          "en-US": "Orthros",
+          "ja-JP": "オルトロス",
+          "zh-TW": "雙頭犬",
+          "zh-CN": "双头犬"
+        },
+        "image": null,
+        "battles": [
+          {
+            "id": 1054501,
+            "name": {
+              "ko-KR": "오르트로스",
+              "en-US": "Orthros",
+              "ja-JP": "オルトロス",
+              "zh-TW": "雙頭犬",
+              "zh-CN": "双头犬"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 33450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_HATCHLING_GUARD_BLACK_BOSS_COSMO_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8057,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_ATK",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "moon"
+                }
+              },
+              {
+                "id": 8065,
+                "stats": [
+                  {
+                    "type": "NST_RATE_HEAL_GIVE",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "supporter"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1054502,
+            "name": {
+              "ko-KR": "오르트로스",
+              "en-US": "Orthros",
+              "ja-JP": "オルトロス",
+              "zh-TW": "雙頭犬",
+              "zh-CN": "双头犬"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 48950,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_HATCHLING_GUARD_BLACK_BOSS_COSMO_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "NORMAL",
+            "buffs": [
+              {
+                "id": 8057,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_ATK",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "moon"
+                }
+              },
+              {
+                "id": 8065,
+                "stats": [
+                  {
+                    "type": "NST_RATE_HEAL_GIVE",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "supporter"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1054503,
+            "name": {
+              "ko-KR": "오르트로스",
+              "en-US": "Orthros",
+              "ja-JP": "オルトロス",
+              "zh-TW": "雙頭犬",
+              "zh-CN": "双头犬"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_HATCHLING_GUARD_BLACK_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "HARD",
+            "buffs": [
+              {
+                "id": 8057,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_ATK",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "moon"
+                }
+              },
+              {
+                "id": 8065,
+                "stats": [
+                  {
+                    "type": "NST_RATE_HEAL_GIVE",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "supporter"
+                }
+              }
+            ]
+          }
+        ]
       }
     ]
   },

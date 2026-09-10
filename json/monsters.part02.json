@@ -28771,18 +28771,18 @@
     "atk_type": "UAT_ELEMENT",
     "is_boss": false,
     "base_stat": {
-      "atk": 540,
-      "hp": 5120,
-      "def": 265,
-      "spd": 130,
+      "atk": 880,
+      "hp": 5920,
+      "def": 345,
+      "spd": 170,
       "crit_rate": 1500,
       "crit_dmg": 3000,
-      "eff_rate": 14000,
-      "eff_resist": 4000,
+      "eff_rate": 16000,
+      "eff_resist": 6000,
       "def_eff_rate": 0,
       "def_eff_resist": 0,
       "acc": 10000,
-      "super_armor": 8
+      "super_armor": 10
     },
     "stat_per_level": {
       "atk": 9,
@@ -29010,23 +29010,23 @@
     "atk_type": "UAT_ELEMENT",
     "is_boss": false,
     "base_stat": {
-      "atk": 540,
-      "hp": 5120,
-      "def": 265,
-      "spd": 130,
+      "atk": 1100,
+      "hp": 15120,
+      "def": 3120,
+      "spd": 200,
       "crit_rate": 1500,
       "crit_dmg": 3000,
-      "eff_rate": 14000,
-      "eff_resist": 4000,
+      "eff_rate": 17000,
+      "eff_resist": 7000,
       "def_eff_rate": 0,
       "def_eff_resist": 0,
       "acc": 10000,
-      "super_armor": 8
+      "super_armor": 12
     },
     "stat_per_level": {
       "atk": 9,
       "hp": 45,
-      "def": 3
+      "def": 0
     },
     "skills": [
       {
@@ -29488,18 +29488,18 @@
     "atk_type": "UAT_ELEMENT",
     "is_boss": false,
     "base_stat": {
-      "atk": 540,
-      "hp": 5120,
-      "def": 265,
-      "spd": 130,
+      "atk": 880,
+      "hp": 5920,
+      "def": 345,
+      "spd": 170,
       "crit_rate": 1500,
       "crit_dmg": 3000,
-      "eff_rate": 14000,
-      "eff_resist": 4000,
+      "eff_rate": 16000,
+      "eff_resist": 6000,
       "def_eff_rate": 0,
       "def_eff_resist": 0,
       "acc": 10000,
-      "super_armor": 8
+      "super_armor": 10
     },
     "stat_per_level": {
       "atk": 9,
@@ -29727,23 +29727,23 @@
     "atk_type": "UAT_ELEMENT",
     "is_boss": false,
     "base_stat": {
-      "atk": 540,
-      "hp": 5120,
-      "def": 265,
-      "spd": 130,
+      "atk": 1100,
+      "hp": 15120,
+      "def": 3120,
+      "spd": 200,
       "crit_rate": 1500,
       "crit_dmg": 3000,
-      "eff_rate": 14000,
-      "eff_resist": 4000,
+      "eff_rate": 17000,
+      "eff_resist": 7000,
       "def_eff_rate": 0,
       "def_eff_resist": 0,
       "acc": 10000,
-      "super_armor": 8
+      "super_armor": 12
     },
     "stat_per_level": {
       "atk": 9,
       "hp": 45,
-      "def": 3
+      "def": 0
     },
     "skills": [
       {
