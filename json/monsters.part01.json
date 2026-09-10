@@ -70834,11 +70834,11 @@
           "zh-CN": "反击之剑"
         },
         "desc": {
-          "ko-KR": "기본기에 피격 후 적이 약화 효과 상태이면 <b><color=#DD982C>기사단 제식 검술</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Knights Standard Swordsmanship</color></b> after being attacked by a Basic Skill if the enemy has a debuff. Prioritizes attacking the attacker. This effect can trigger while Toughness is broken.",
-          "ja-JP": "基本スキルを受けた後、敵が弱体化状態であれば、<b><color=#DD982C>騎士団の制式剣術</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>騎士團制式劍術</color></b>。優先攻擊攻擊者。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到普攻攻击后，若敌人为弱化效果状态，则对敌人发动<b><color=#DD982C>骑士团制式剑术</color></b>。优先攻击攻击者。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "기본기에 피격 후 적이 약화 효과 상태이면 <b><color=#DD982C>기사단 제식 검술</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Knights Standard Swordsmanship</color></b> after being attacked by a Basic Skill if the enemy has a debuff. Prioritizes attacking the attacker.",
+          "ja-JP": "基本スキルの攻撃を受けた後、敵が弱体化状態の場合、<b><color=#DD982C>騎士団の制式剣術</color></b>を発動する。攻撃者を優先的に攻撃する。",
+          "zh-TW": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>騎士團制式劍術</color></b>。優先攻擊攻擊者。",
+          "zh-CN": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>騎士團制式劍術</color></b>。優先攻擊攻擊者。"
         },
         "type": 0,
         "cooltime": 0,
@@ -78516,11 +78516,11 @@
           "zh-CN": "反击之剑"
         },
         "desc": {
-          "ko-KR": "기본기에 피격 후 적이 약화 효과 상태이면 <b><color=#DD982C>기사단 제식 검술</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Knights Standard Swordsmanship</color></b> after being attacked by a Basic Skill if the enemy has a debuff. Prioritizes attacking the attacker. This effect can trigger while Toughness is broken.",
-          "ja-JP": "基本スキルを受けた後、敵が弱体化状態であれば、<b><color=#DD982C>騎士団の制式剣術</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>騎士團制式劍術</color></b>。優先攻擊攻擊者。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到普攻攻击后，若敌人为弱化效果状态，则对敌人发动<b><color=#DD982C>骑士团制式剑术</color></b>。优先攻击攻击者。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "기본기에 피격 후 적이 약화 효과 상태이면 <b><color=#DD982C>기사단 제식 검술</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Knights Standard Swordsmanship</color></b> after being attacked by a Basic Skill if the enemy has a debuff. Prioritizes attacking the attacker.",
+          "ja-JP": "基本スキルの攻撃を受けた後、敵が弱体化状態の場合、<b><color=#DD982C>騎士団の制式剣術</color></b>を発動する。攻撃者を優先的に攻撃する。",
+          "zh-TW": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>騎士團制式劍術</color></b>。優先攻擊攻擊者。",
+          "zh-CN": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>騎士團制式劍術</color></b>。優先攻擊攻擊者。"
         },
         "type": 0,
         "cooltime": 0,
@@ -85004,11 +85004,11 @@
           "zh-CN": "反击之剑"
         },
         "desc": {
-          "ko-KR": "기본기에 피격 후 적이 약화 효과 상태이면 <b><color=#DD982C>기사단 제식 검술</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Knights Standard Swordsmanship</color></b> after being attacked by a Basic Skill if the enemy has a debuff. Prioritizes attacking the attacker. This effect can trigger while Toughness is broken.",
-          "ja-JP": "基本スキルを受けた後、敵が弱体化状態であれば、<b><color=#DD982C>騎士団の制式剣術</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>騎士團制式劍術</color></b>。優先攻擊攻擊者。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到普攻攻击后，若敌人为弱化效果状态，则对敌人发动<b><color=#DD982C>骑士团制式剑术</color></b>。优先攻击攻击者。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "기본기에 피격 후 적이 약화 효과 상태이면 <b><color=#DD982C>기사단 제식 검술</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Knights Standard Swordsmanship</color></b> after being attacked by a Basic Skill if the enemy has a debuff. Prioritizes attacking the attacker.",
+          "ja-JP": "基本スキルの攻撃を受けた後、敵が弱体化状態の場合、<b><color=#DD982C>騎士団の制式剣術</color></b>を発動する。攻撃者を優先的に攻撃する。",
+          "zh-TW": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>騎士團制式劍術</color></b>。優先攻擊攻擊者。",
+          "zh-CN": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>騎士團制式劍術</color></b>。優先攻擊攻擊者。"
         },
         "type": 0,
         "cooltime": 0,
@@ -86034,11 +86034,11 @@
           "zh-CN": "战场剑术"
         },
         "desc": {
-          "ko-KR": "기본기에 피격 후 적이 약화 효과 상태이면 적에게 <b><color=#DD982C>검은 칼날</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 2턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Dark Blade</color></b> after being attacked by a Basic Skill if the enemy has a debuff. Prioritizes attacking the attacker. Occurs once every 2 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "基本スキルを受けた後、敵が弱体化状態であれば、敵に対して<b><color=#DD982C>黒い刃</color></b>を発動する。攻撃者を優先的に攻撃する。2ターンに1回のみ発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>漆黑刀刃</color></b>。優先攻擊攻擊者。每2回合僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到普攻攻击后，若敌人为弱化效果状态，则对敌人发动<b><color=#DD982C>漆黑刀刃</color></b>。优先攻击攻击者。每2回合仅触发1次。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "기본기에 피격 후 적이 약화 효과 상태이면 적에게 <b><color=#DD982C>검은 칼날</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 2턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Dark Blade</color></b> after being attacked by a Basic Skill if the enemy has a debuff. Prioritizes attacking the attacker. Occurs once every 2 turns.",
+          "ja-JP": "基本スキルの攻撃を受けた後、敵が弱体化状態の場合、敵に<b><color=#DD982C>黒い刃</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は2ターンに1回のみ発動する。",
+          "zh-TW": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>漆黑刀刃</color></b>。優先攻擊攻擊者。每2回合僅觸發1次",
+          "zh-CN": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>漆黑刀刃</color></b>。優先攻擊攻擊者。每2回合僅觸發1次"
         },
         "type": 0,
         "cooltime": 0,
@@ -86388,11 +86388,11 @@
           "zh-CN": "战场剑术"
         },
         "desc": {
-          "ko-KR": "기본기에 피격 후 적이 약화 효과 상태이면 적에게 <b><color=#DD982C>검은 칼날</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 2턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Dark Blade</color></b> after being attacked by a Basic Skill if the enemy has a debuff. Prioritizes attacking the attacker. Occurs once every 2 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "基本スキルを受けた後、敵が弱体化状態であれば、敵に対して<b><color=#DD982C>黒い刃</color></b>を発動する。攻撃者を優先的に攻撃する。2ターンに1回のみ発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>漆黑刀刃</color></b>。優先攻擊攻擊者。每2回合僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到普攻攻击后，若敌人为弱化效果状态，则对敌人发动<b><color=#DD982C>漆黑刀刃</color></b>。优先攻击攻击者。每2回合仅触发1次。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "기본기에 피격 후 적이 약화 효과 상태이면 적에게 <b><color=#DD982C>검은 칼날</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 2턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Dark Blade</color></b> after being attacked by a Basic Skill if the enemy has a debuff. Prioritizes attacking the attacker. Occurs once every 2 turns.",
+          "ja-JP": "基本スキルの攻撃を受けた後、敵が弱体化状態の場合、敵に<b><color=#DD982C>黒い刃</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は2ターンに1回のみ発動する。",
+          "zh-TW": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>漆黑刀刃</color></b>。優先攻擊攻擊者。每2回合僅觸發1次",
+          "zh-CN": "受到普攻攻擊後，若敵人為弱化效果狀態，則對敵人發動<b><color=#DD982C>漆黑刀刃</color></b>。優先攻擊攻擊者。每2回合僅觸發1次"
         },
         "type": 0,
         "cooltime": 0,
@@ -155604,11 +155604,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -155743,11 +155743,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -155882,11 +155882,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -156021,11 +156021,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -156160,11 +156160,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -156299,11 +156299,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -156438,11 +156438,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -156577,11 +156577,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -156716,11 +156716,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -163926,11 +163926,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -177689,11 +177689,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -177900,11 +177900,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -178111,11 +178111,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -178322,11 +178322,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -178533,11 +178533,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -178744,11 +178744,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -178955,11 +178955,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -179166,11 +179166,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -179377,11 +179377,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -188250,11 +188250,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -196041,11 +196041,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -198629,11 +198629,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -201511,11 +201511,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -204882,11 +204882,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -207242,11 +207242,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -210868,11 +210868,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -211129,11 +211129,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -230085,11 +230085,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -230224,11 +230224,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -230363,11 +230363,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -230502,11 +230502,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -230641,11 +230641,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -230780,11 +230780,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -230919,11 +230919,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -231058,11 +231058,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -231197,11 +231197,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -238407,11 +238407,11 @@
           "zh-CN": "扭曲视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。3ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>疯狂振翅</color></b>。优先攻击攻击者。此效果每3回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>광기의 날갯짓</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Mad Wingbeats</color></b> after being attacked by an attack that targets all. Prioritizes attacking the attacker. Occurs once every 3 turns.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>狂気の羽ばたき</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は3ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>瘋狂振翅</color></b>。優先攻擊攻擊者。此效果每3回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -271146,11 +271146,11 @@
           "zh-CN": "篡夺的残渣"
         },
         "desc": {
-          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けた後、自身のHPが50%以下であれば、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击后，若自身生命力低于50%，发动<b><color=#DD982C>宇宙之幕</color></b>。此效果在战斗中仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle.",
+          "ja-JP": "攻撃を受けた後、自身のHPが50%以下の場合、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生する。",
+          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。",
+          "zh-CN": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -274585,11 +274585,11 @@
           "zh-CN": "篡夺的残渣"
         },
         "desc": {
-          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けた後、自身のHPが50%以下であれば、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击后，若自身生命力低于50%，发动<b><color=#DD982C>宇宙之幕</color></b>。此效果在战斗中仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle.",
+          "ja-JP": "攻撃を受けた後、自身のHPが50%以下の場合、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生する。",
+          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。",
+          "zh-CN": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -275845,11 +275845,11 @@
           "zh-CN": "绝望旋律"
         },
         "desc": {
-          "ko-KR": "9회 피격 후 <b><color=#DD982C>고통의 선율</color></b>을 발동합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Melody of Agony</color></b> after being attacked 9 times. This effect can trigger while Toughness is broken.",
-          "ja-JP": "9回攻撃を受けた後、<b><color=#DD982C>苦痛の旋律</color></b>を発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到9次攻擊後，發動<b><color=#DD982C>痛苦旋律</color></b>。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到9次攻击后，发动<b><color=#DD982C>痛苦旋律</color></b>。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "9회 피격 후 <b><color=#DD982C>고통의 선율</color></b>을 발동합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Melody of Agony</color></b> after being attacked 9 times.",
+          "ja-JP": "攻撃を9回受けた後、<b><color=#DD982C>苦痛の旋律</color></b>を発動する。",
+          "zh-TW": "受到9次攻擊後，發動<b><color=#DD982C>痛苦旋律</color></b>。",
+          "zh-CN": "受到9次攻擊後，發動<b><color=#DD982C>痛苦旋律</color></b>。"
         },
         "type": 0,
         "cooltime": 0,
@@ -276425,11 +276425,11 @@
           "zh-CN": "刀刃般的羽翼"
         },
         "desc": {
-          "ko-KR": "피격 시 달 속성이 아닌 대상에게 받는 피해량이 30% 감소합니다. 3회 피격 후 <b><color=#DD982C>비틀린 찬미</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Takes 30% reduced damage from non-Moon Attribute targets when attacked. Triggers <b><color=#DD982C>Twisted Praise</color></b> after being attacked 3 times. Prioritizes attacking the attacker. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けると、月属性以外の対象から被ダメージが30%減少する。3回攻撃を受けた後、<b><color=#DD982C>歪んだ賛美</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊時，對非月亮屬性的目標所受傷害量減少30%。受到3次攻擊後，發動<b><color=#DD982C>扭曲讚美</color></b>。優先攻擊攻擊者。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击时，对非月亮属性的目标所受伤害量减少30%。受到3次攻击后，发动<b><color=#DD982C>扭曲赞美</color></b>。优先攻击攻击者。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 시 달 속성이 아닌 대상에게 받는 피해량이 30% 감소합니다. 3회 피격 후 <b><color=#DD982C>비틀린 찬미</color></b>를 발동합니다. 타격자를 우선적으로 공격합니다.",
+          "en-US": "Takes 30% reduced damage from non-Moon Attribute targets when attacked. Triggers <b><color=#DD982C>Twisted Praise</color></b> after being attacked 3 times. Prioritizes attacking the attacker.",
+          "ja-JP": "攻撃を受けた時、月属性でない対象から受けるダメージが30％下がる。攻撃を3回受けた後、<b><color=#DD982C>歪んだ賛美</color></b>を発動する。攻撃者を優先的に攻撃する。",
+          "zh-TW": "受到攻擊時，對非月亮屬性的目標所受傷害量減少30%。受到3次攻擊後，發動<b><color=#DD982C>扭曲讚美</color></b>。優先攻擊攻擊者。",
+          "zh-CN": "受到攻擊時，對非月亮屬性的目標所受傷害量減少30%。受到3次攻擊後，發動<b><color=#DD982C>扭曲讚美</color></b>。優先攻擊攻擊者。"
         },
         "type": 0,
         "cooltime": 0,
@@ -277636,11 +277636,11 @@
           "zh-CN": "篡夺的残渣"
         },
         "desc": {
-          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けた後、自身のHPが50%以下であれば、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击后，若自身生命力低于50%，发动<b><color=#DD982C>宇宙之幕</color></b>。此效果在战斗中仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle.",
+          "ja-JP": "攻撃を受けた後、自身のHPが50%以下の場合、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生する。",
+          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。",
+          "zh-CN": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -278588,11 +278588,11 @@
           "zh-CN": "超越极限"
         },
         "desc": {
-          "ko-KR": "<b><color=#DD982C>데스 레이</color></b> 사용 후 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시킵니다. <b><color=#DD982C>보호막</color></b>은 자신의 최대 생명력에 비례해 증가합니다.",
-          "en-US": "Grants self <b><color=#DD982C>Barrier</color></b> for 2 turns after using <b><color=#DD982C>Death Ray</color></b>. <b><color=#DD982C>Barrier</color></b> is proportional to self Max HP.",
-          "ja-JP": "<b><color=#DD982C>デスレイ</color></b>使用後、自身に2ターン<b><color=#DD982C>バリア</color></b>を発生させる。<b><color=#DD982C>バリア</color></b>は自身の最大HPに比例して上がる。",
-          "zh-TW": "使用<b><color=#DD982C>死亡射線</color></b>後，為自身施加2回合的<b><color=#DD982C>護盾</color></b>。<b><color=#DD982C>護盾</color></b>會依自身最大生命值比例提升。",
-          "zh-CN": "使用<b><color=#DD982C>死亡射线</color></b>后，为自身施加2回合的<b><color=#DD982C>护盾</color></b>。<b><color=#DD982C>护盾</color></b>会依自身最大生命值比例提升。"
+          "ko-KR": "<b><color=#DD982C>데스 레이</color></b> 사용 후 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시킵니다. 보호막은 자신의 최대 생명력에 비례해 증가합니다.",
+          "en-US": "<b><color=#DD982C>데스 레이</color></b> 사용 후 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시킵니다. 보호막은 자신의 최대 생명력에 비례해 증가합니다.",
+          "ja-JP": "<b><color=#DD982C>데스 레이</color></b> 사용 후 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시킵니다. 보호막은 자신의 최대 생명력에 비례해 증가합니다.",
+          "zh-TW": "<b><color=#DD982C>데스 레이</color></b> 사용 후 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시킵니다. 보호막은 자신의 최대 생명력에 비례해 증가합니다.",
+          "zh-CN": "<b><color=#DD982C>데스 레이</color></b> 사용 후 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시킵니다. 보호막은 자신의 최대 생명력에 비례해 증가합니다."
         },
         "type": 0,
         "cooltime": 0,
@@ -279146,11 +279146,11 @@
           "zh-CN": "刀刃般的羽翼"
         },
         "desc": {
-          "ko-KR": "피격 시 달 속성이 아닌 대상에게 받는 피해량이 30% 감소합니다. 3회 피격 후 <b><color=#DD982C>비틀린 찬미</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Takes 30% reduced damage from non-Moon Attribute targets when attacked. Triggers <b><color=#DD982C>Twisted Praise</color></b> after being attacked 3 times. Prioritizes attacking the attacker. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けると、月属性以外の対象から被ダメージが30%減少する。3回攻撃を受けた後、<b><color=#DD982C>歪んだ賛美</color></b>を発動する。攻撃者を優先的に攻撃する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊時，對非月亮屬性的目標所受傷害量減少30%。受到3次攻擊後，發動<b><color=#DD982C>扭曲讚美</color></b>。優先攻擊攻擊者。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击时，对非月亮属性的目标所受伤害量减少30%。受到3次攻击后，发动<b><color=#DD982C>扭曲赞美</color></b>。优先攻击攻击者。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 시 달 속성이 아닌 대상에게 받는 피해량이 30% 감소합니다. 3회 피격 후 <b><color=#DD982C>비틀린 찬미</color></b>를 발동합니다. 타격자를 우선적으로 공격합니다.",
+          "en-US": "Takes 30% reduced damage from non-Moon Attribute targets when attacked. Triggers <b><color=#DD982C>Twisted Praise</color></b> after being attacked 3 times. Prioritizes attacking the attacker.",
+          "ja-JP": "攻撃を受けた時、月属性でない対象から受けるダメージが30％下がる。攻撃を3回受けた後、<b><color=#DD982C>歪んだ賛美</color></b>を発動する。攻撃者を優先的に攻撃する。",
+          "zh-TW": "受到攻擊時，對非月亮屬性的目標所受傷害量減少30%。受到3次攻擊後，發動<b><color=#DD982C>扭曲讚美</color></b>。優先攻擊攻擊者。",
+          "zh-CN": "受到攻擊時，對非月亮屬性的目標所受傷害量減少30%。受到3次攻擊後，發動<b><color=#DD982C>扭曲讚美</color></b>。優先攻擊攻擊者。"
         },
         "type": 0,
         "cooltime": 0,
@@ -280522,11 +280522,11 @@
           "zh-CN": "绝望旋律"
         },
         "desc": {
-          "ko-KR": "9회 피격 후 <b><color=#DD982C>고통의 선율</color></b>을 발동합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Melody of Agony</color></b> after being attacked 9 times. This effect can trigger while Toughness is broken.",
-          "ja-JP": "9回攻撃を受けた後、<b><color=#DD982C>苦痛の旋律</color></b>を発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到9次攻擊後，發動<b><color=#DD982C>痛苦旋律</color></b>。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到9次攻击后，发动<b><color=#DD982C>痛苦旋律</color></b>。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "9회 피격 후 <b><color=#DD982C>고통의 선율</color></b>을 발동합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Melody of Agony</color></b> after being attacked 9 times.",
+          "ja-JP": "攻撃を9回受けた後、<b><color=#DD982C>苦痛の旋律</color></b>を発動する。",
+          "zh-TW": "受到9次攻擊後，發動<b><color=#DD982C>痛苦旋律</color></b>。",
+          "zh-CN": "受到9次攻擊後，發動<b><color=#DD982C>痛苦旋律</color></b>。"
         },
         "type": 0,
         "cooltime": 0,
@@ -281324,11 +281324,11 @@
           "zh-CN": "篡夺的残渣"
         },
         "desc": {
-          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けた後、自身のHPが50%以下であれば、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击后，若自身生命力低于50%，发动<b><color=#DD982C>宇宙之幕</color></b>。此效果在战斗中仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle.",
+          "ja-JP": "攻撃を受けた後、自身のHPが50%以下の場合、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生する。",
+          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。",
+          "zh-CN": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -281982,11 +281982,11 @@
           "zh-CN": "永眠之瞳"
         },
         "desc": {
-          "ko-KR": "전체 공격에 3회 피격 후 <b><color=#DD982C>드리운 영면</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Looming Eternal Rest</color></b> after being attacked by attacks that target all 3 times. Prioritizes the attacker.",
-          "ja-JP": "全体攻撃で攻撃を3回受けた後、<b><color=#DD982C>迫る永眠</color></b>を発動する。攻撃者を優先的に攻撃する。",
-          "zh-TW": "受到3次全體攻擊後，發動<b><color=#DD982C>垂落永眠</color></b>。優先攻擊攻擊者。",
-          "zh-CN": "受到3次全体攻击后，发动<b><color=#DD982C>垂落永眠</color></b>。优先攻击攻击者。"
+          "ko-KR": "전체 공격에 3회 피격 후 <b><color=#DD982C>드리운 영면</color></b>을 발동합니다. 해당 효과는 타격자를 우선적으로 공격하고 강인도 격파 상태에서는 발생하지 않습니다.",
+          "en-US": "Triggers <b><color=#DD982C>Looming Eternal Rest</color></b> after being attacked by attacks that target all 3 times. Prioritizes attacking the attacker. Does not trigger when Toughness is broken.",
+          "ja-JP": "全体攻撃を3回受けた後、<b><color=#DD982C>迫る永眠</color></b>を発動する。この効果は攻撃者を優先的に攻撃し、強靭度ブレイク状態では発生しない。",
+          "zh-TW": "受到3次全體攻擊後，發動<b><color=#DD982C>垂落永眠</color></b>。該效果優先攻擊攻擊者，且在強韌度擊破狀態下不會發動。",
+          "zh-CN": "受到3次全體攻擊後，發動<b><color=#DD982C>垂落永眠</color></b>。該效果優先攻擊攻擊者，且在強韌度擊破狀態下不會發動。"
         },
         "type": 0,
         "cooltime": 0,
@@ -284232,11 +284232,11 @@
           "zh-CN": "绝望旋律"
         },
         "desc": {
-          "ko-KR": "9회 피격 후 <b><color=#DD982C>고통의 선율</color></b>을 발동합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Melody of Agony</color></b> after being attacked 9 times. This effect can trigger while Toughness is broken.",
-          "ja-JP": "9回攻撃を受けた後、<b><color=#DD982C>苦痛の旋律</color></b>を発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到9次攻擊後，發動<b><color=#DD982C>痛苦旋律</color></b>。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到9次攻击后，发动<b><color=#DD982C>痛苦旋律</color></b>。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "9회 피격 후 <b><color=#DD982C>고통의 선율</color></b>을 발동합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Melody of Agony</color></b> after being attacked 9 times.",
+          "ja-JP": "攻撃を9回受けた後、<b><color=#DD982C>苦痛の旋律</color></b>を発動する。",
+          "zh-TW": "受到9次攻擊後，發動<b><color=#DD982C>痛苦旋律</color></b>。",
+          "zh-CN": "受到9次攻擊後，發動<b><color=#DD982C>痛苦旋律</color></b>。"
         },
         "type": 0,
         "cooltime": 0,
@@ -285034,11 +285034,11 @@
           "zh-CN": "篡夺的残渣"
         },
         "desc": {
-          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けた後、自身のHPが50%以下であれば、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击后，若自身生命力低于50%，发动<b><color=#DD982C>宇宙之幕</color></b>。此效果在战斗中仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle.",
+          "ja-JP": "攻撃を受けた後、自身のHPが50%以下の場合、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生する。",
+          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。",
+          "zh-CN": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -285692,11 +285692,11 @@
           "zh-CN": "永眠之瞳"
         },
         "desc": {
-          "ko-KR": "전체 공격에 3회 피격 후 <b><color=#DD982C>드리운 영면</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Looming Eternal Rest</color></b> after being attacked by attacks that target all 3 times. Prioritizes the attacker.",
-          "ja-JP": "全体攻撃で攻撃を3回受けた後、<b><color=#DD982C>迫る永眠</color></b>を発動する。攻撃者を優先的に攻撃する。",
-          "zh-TW": "受到3次全體攻擊後，發動<b><color=#DD982C>垂落永眠</color></b>。優先攻擊攻擊者。",
-          "zh-CN": "受到3次全体攻击后，发动<b><color=#DD982C>垂落永眠</color></b>。优先攻击攻击者。"
+          "ko-KR": "전체 공격에 3회 피격 후 <b><color=#DD982C>드리운 영면</color></b>을 발동합니다. 해당 효과는 타격자를 우선적으로 공격하고 강인도 격파 상태에서는 발생하지 않습니다.",
+          "en-US": "Triggers <b><color=#DD982C>Looming Eternal Rest</color></b> after being attacked by attacks that target all 3 times. Prioritizes attacking the attacker. Does not trigger when Toughness is broken.",
+          "ja-JP": "全体攻撃を3回受けた後、<b><color=#DD982C>迫る永眠</color></b>を発動する。この効果は攻撃者を優先的に攻撃し、強靭度ブレイク状態では発生しない。",
+          "zh-TW": "受到3次全體攻擊後，發動<b><color=#DD982C>垂落永眠</color></b>。該效果優先攻擊攻擊者，且在強韌度擊破狀態下不會發動。",
+          "zh-CN": "受到3次全體攻擊後，發動<b><color=#DD982C>垂落永眠</color></b>。該效果優先攻擊攻擊者，且在強韌度擊破狀態下不會發動。"
         },
         "type": 0,
         "cooltime": 0,
@@ -286427,11 +286427,11 @@
           "zh-CN": "篡夺的残渣"
         },
         "desc": {
-          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けた後、自身のHPが50%以下であれば、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击后，若自身生命力低于50%，发动<b><color=#DD982C>宇宙之幕</color></b>。此效果在战斗中仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle.",
+          "ja-JP": "攻撃を受けた後、自身のHPが50%以下の場合、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生する。",
+          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。",
+          "zh-CN": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -288882,11 +288882,11 @@
           "zh-CN": "篡夺的残渣"
         },
         "desc": {
-          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けた後、自身のHPが50%以下であれば、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击后，若自身生命力低于50%，发动<b><color=#DD982C>宇宙之幕</color></b>。此效果在战斗中仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle.",
+          "ja-JP": "攻撃を受けた後、自身のHPが50%以下の場合、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生する。",
+          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。",
+          "zh-CN": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -291529,8 +291529,8 @@
           "ko-KR": "피격 후 적이 약화 효과 상태이면 <b><color=#DD982C>영혼 갈취</color></b>의 쿨타임을 1턴 감소시킵니다.",
           "en-US": "Reduces the cooldown of <b><color=#DD982C>Soul Snatching</color></b> by 1 turn after being attacked if the enemy has a debuff.",
           "ja-JP": "攻撃を受けた後、敵が弱体化状態の場合、<b><color=#DD982C>魂の強奪</color></b>のクールタイムを1ターン減らす。",
-          "zh-TW": "受到攻擊後，若敵人為弱化效果狀態，<b><color=#DD982C>靈魂榨取</color></b>的冷卻時間縮短1回合。",
-          "zh-CN": "受到攻击后，若敌人为弱化效果状态，<b><color=#DD982C>灵魂榨取</color></b>的冷却时间缩短1回合。"
+          "zh-TW": "受到攻擊後，若敵人為弱化效果狀態，<b><color=#DD982C>靈魂掠奪</color></b>的冷卻時間縮短1回合。",
+          "zh-CN": "受到攻击后，若敌人为弱化效果状态，<b><color=#DD982C>灵魂掠夺</color></b>的冷却时间缩短1回合。"
         },
         "type": 0,
         "cooltime": 0,
@@ -293274,11 +293274,11 @@
           "zh-CN": "篡夺的残渣"
         },
         "desc": {
-          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けた後、自身のHPが50%以下であれば、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击后，若自身生命力低于50%，发动<b><color=#DD982C>宇宙之幕</color></b>。此效果在战斗中仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle.",
+          "ja-JP": "攻撃を受けた後、自身のHPが50%以下の場合、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生する。",
+          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。",
+          "zh-CN": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -294684,11 +294684,11 @@
           "zh-CN": "绝望旋律"
         },
         "desc": {
-          "ko-KR": "9회 피격 후 <b><color=#DD982C>고통의 선율</color></b>을 발동합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Melody of Agony</color></b> after being attacked 9 times. This effect can trigger while Toughness is broken.",
-          "ja-JP": "9回攻撃を受けた後、<b><color=#DD982C>苦痛の旋律</color></b>を発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到9次攻擊後，發動<b><color=#DD982C>痛苦旋律</color></b>。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到9次攻击后，发动<b><color=#DD982C>痛苦旋律</color></b>。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "9회 피격 후 <b><color=#DD982C>고통의 선율</color></b>을 발동합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Melody of Agony</color></b> after being attacked 9 times.",
+          "ja-JP": "攻撃を9回受けた後、<b><color=#DD982C>苦痛の旋律</color></b>を発動する。",
+          "zh-TW": "受到9次攻擊後，發動<b><color=#DD982C>痛苦旋律</color></b>。",
+          "zh-CN": "受到9次攻擊後，發動<b><color=#DD982C>痛苦旋律</color></b>。"
         },
         "type": 0,
         "cooltime": 0,
@@ -295325,11 +295325,11 @@
           "zh-CN": "永眠之瞳"
         },
         "desc": {
-          "ko-KR": "전체 공격에 3회 피격 후 <b><color=#DD982C>드리운 영면</color></b>을 발동합니다. 타격자를 우선적으로 공격합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Looming Eternal Rest</color></b> after being attacked by attacks that target all 3 times. Prioritizes the attacker.",
-          "ja-JP": "全体攻撃で攻撃を3回受けた後、<b><color=#DD982C>迫る永眠</color></b>を発動する。攻撃者を優先的に攻撃する。",
-          "zh-TW": "受到3次全體攻擊後，發動<b><color=#DD982C>垂落永眠</color></b>。優先攻擊攻擊者。",
-          "zh-CN": "受到3次全体攻击后，发动<b><color=#DD982C>垂落永眠</color></b>。优先攻击攻击者。"
+          "ko-KR": "전체 공격에 3회 피격 후 <b><color=#DD982C>드리운 영면</color></b>을 발동합니다. 해당 효과는 타격자를 우선적으로 공격하고 강인도 격파 상태에서는 발생하지 않습니다.",
+          "en-US": "Triggers <b><color=#DD982C>Looming Eternal Rest</color></b> after being attacked by attacks that target all 3 times. Prioritizes attacking the attacker. Does not trigger when Toughness is broken.",
+          "ja-JP": "全体攻撃を3回受けた後、<b><color=#DD982C>迫る永眠</color></b>を発動する。この効果は攻撃者を優先的に攻撃し、強靭度ブレイク状態では発生しない。",
+          "zh-TW": "受到3次全體攻擊後，發動<b><color=#DD982C>垂落永眠</color></b>。該效果優先攻擊攻擊者，且在強韌度擊破狀態下不會發動。",
+          "zh-CN": "受到3次全體攻擊後，發動<b><color=#DD982C>垂落永眠</color></b>。該效果優先攻擊攻擊者，且在強韌度擊破狀態下不會發動。"
         },
         "type": 0,
         "cooltime": 0,
@@ -296998,8 +296998,8 @@
           "ko-KR": "피격 후 적이 약화 효과 상태이면 <b><color=#DD982C>영혼 갈취</color></b>의 쿨타임을 1턴 감소시킵니다.",
           "en-US": "Reduces the cooldown of <b><color=#DD982C>Soul Snatching</color></b> by 1 turn after being attacked if the enemy has a debuff.",
           "ja-JP": "攻撃を受けた後、敵が弱体化状態の場合、<b><color=#DD982C>魂の強奪</color></b>のクールタイムを1ターン減らす。",
-          "zh-TW": "受到攻擊後，若敵人為弱化效果狀態，<b><color=#DD982C>靈魂榨取</color></b>的冷卻時間縮短1回合。",
-          "zh-CN": "受到攻击后，若敌人为弱化效果状态，<b><color=#DD982C>灵魂榨取</color></b>的冷却时间缩短1回合。"
+          "zh-TW": "受到攻擊後，若敵人為弱化效果狀態，<b><color=#DD982C>靈魂掠奪</color></b>的冷卻時間縮短1回合。",
+          "zh-CN": "受到攻击后，若敌人为弱化效果状态，<b><color=#DD982C>灵魂掠夺</color></b>的冷却时间缩短1回合。"
         },
         "type": 0,
         "cooltime": 0,
@@ -298743,11 +298743,11 @@
           "zh-CN": "篡夺的残渣"
         },
         "desc": {
-          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けた後、自身のHPが50%以下であれば、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击后，若自身生命力低于50%，发动<b><color=#DD982C>宇宙之幕</color></b>。此效果在战斗中仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle.",
+          "ja-JP": "攻撃を受けた後、自身のHPが50%以下の場合、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生する。",
+          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。",
+          "zh-CN": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -303107,11 +303107,11 @@
           "zh-CN": "篡夺的残渣"
         },
         "desc": {
-          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けた後、自身のHPが50%以下であれば、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击后，若自身生命力低于50%，发动<b><color=#DD982C>宇宙之幕</color></b>。此效果在战斗中仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 후 자신의 생명력이 50% 이하이면 <b><color=#DD982C>우주의 장막</color></b>을 발동합니다. 해당 효과는 전투 중 1회만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Cosmic Veil</color></b> if self HP is 50% or below after being attacked. Occurs once per battle.",
+          "ja-JP": "攻撃を受けた後、自身のHPが50%以下の場合、<b><color=#DD982C>宇宙の幕</color></b>を発動する。この効果は戦闘中1回のみ発生する。",
+          "zh-TW": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。",
+          "zh-CN": "受到攻擊後，若自身生命力低於50%，發動<b><color=#DD982C>宇宙之幕</color></b>。此效果在戰鬥中僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -303489,11 +303489,11 @@
           "zh-CN": "紧逼的黑暗之幕"
         },
         "desc": {
-          "ko-KR": "5회 피격 후 <b><color=#DD982C>갈라진 광명</color></b>을 발동합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+          "ko-KR": "5회 피격 후 <b><color=#DD982C>갈라진 광명</color></b>을 발동합니다.",
           "en-US": "Triggers <b><color=#DD982C>Fractured Radiance</color></b> after being attacked 5 times.",
-          "ja-JP": "5回攻撃を受けた後、<b><color=#DD982C>裂けゆく光明</color></b>を発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到5次攻擊後，發動<b><color=#DD982C>龜裂光明</color></b>。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到5次攻击后，发动<b><color=#DD982C>龟裂光明</color></b>。此效果在强韧度击破状态下也会触发。"
+          "ja-JP": "攻撃を5回受けた後、<b><color=#DD982C>裂けゆく光明</color></b>を発動する。",
+          "zh-TW": "受到5次攻擊後，發動<b><color=#DD982C>龜裂光明</color></b>。",
+          "zh-CN": "受到5次攻擊後，發動<b><color=#DD982C>龜裂光明</color></b>。"
         },
         "type": 0,
         "cooltime": 0,
@@ -307001,11 +307001,11 @@
           "zh-CN": "铁锤与铁砧"
         },
         "desc": {
-          "ko-KR": "연소 상태인 적에게 피격 후 적에게 <b><color=#DD982C>너트 돌리기</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생하며 자신을 가장 최근에 타격한 적을 우선 공격하고 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wrench Swing</color></b> on the enemy after being attacked by an enemy affected by Burn. Occurs once per turn. Prioritizes the most recent attacker. This effect can trigger while Toughness is broken.",
-          "ja-JP": "燃焼状態の敵に攻撃を受けた後、敵に<b><color=#DD982C>ナット回し</color></b>を発動する。1ターンに1回のみ発生し、自身を最も最近攻撃した攻撃者を優先攻撃し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到燃燒狀態的敵人攻擊後，對敵人發動<b><color=#DD982C>轉動螺帽</color></b>。該效果每回合僅觸發1次，優先攻擊最近一次攻擊自身的敵人，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到燃烧状态的敌人攻击后，对敌人发动<b><color=#DD982C>转动螺帽</color></b>。该效果每回合仅触发1次，优先攻击最近一次攻击自身的敌人，且在强韧度击破状态下也会触发。"
+          "ko-KR": "연소 상태인 적에게 피격 후 적에게 <b><color=#DD982C>너트 돌리기</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생하며 자신을 가장 최근에 타격한 적을 우선 공격합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wrench Swing</color></b> on the enemy after being attacked by an enemy affected by Burn. Occurs once per turn. Prioritizes attacking the most recent attacker.",
+          "ja-JP": "燃焼状態の敵の攻撃を受けた後、敵に<b><color=#DD982C>ナット回し</color></b>を発動する。この効果は1ターンに1回のみ発生する。自身を最後に攻撃した敵を優先攻撃する。",
+          "zh-TW": "受到燃燒狀態的敵人攻擊後，對敵人發動<b><color=#DD982C>轉動螺帽</color></b>。該效果每回合僅觸發1次，優先攻擊最近一次攻擊自身的敵人。",
+          "zh-CN": "受到燃燒狀態的敵人攻擊後，對敵人發動<b><color=#DD982C>轉動螺帽</color></b>。該效果每回合僅觸發1次，優先攻擊最近一次攻擊自身的敵人。"
         },
         "type": 0,
         "cooltime": 0,
@@ -311435,11 +311435,11 @@
           "zh-CN": "紧逼的黑暗之幕"
         },
         "desc": {
-          "ko-KR": "5회 피격 후 <b><color=#DD982C>갈라진 광명</color></b>을 발동합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+          "ko-KR": "5회 피격 후 <b><color=#DD982C>갈라진 광명</color></b>을 발동합니다.",
           "en-US": "Triggers <b><color=#DD982C>Fractured Radiance</color></b> after being attacked 5 times.",
-          "ja-JP": "5回攻撃を受けた後、<b><color=#DD982C>裂けゆく光明</color></b>を発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到5次攻擊後，發動<b><color=#DD982C>龜裂光明</color></b>。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到5次攻击后，发动<b><color=#DD982C>龟裂光明</color></b>。此效果在强韧度击破状态下也会触发。"
+          "ja-JP": "攻撃を5回受けた後、<b><color=#DD982C>裂けゆく光明</color></b>を発動する。",
+          "zh-TW": "受到5次攻擊後，發動<b><color=#DD982C>龜裂光明</color></b>。",
+          "zh-CN": "受到5次攻擊後，發動<b><color=#DD982C>龜裂光明</color></b>。"
         },
         "type": 0,
         "cooltime": 0,
@@ -334642,11 +334642,11 @@
           "zh-CN": "绝望视线"
         },
         "desc": {
-          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "全体攻撃で攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到全体攻击后，发动<b><color=#DD982C>灾厄振翅</color></b>。使自身行动条增加20%。优先攻击攻击者。此效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "전체 공격에 피격 후 <b><color=#DD982C>재앙의 날갯짓</color></b>을 발동합니다. 자신의 행동 게이지를 20% 증가시킵니다. 타격자를 우선적으로 공격합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Triggers <b><color=#DD982C>Wings of Calamity</color></b> after being attacked by an attack that targets all. Increases self Action Gauge by 20%. Prioritizes attacking the attacker. Occurs once per turn.",
+          "ja-JP": "全体攻撃を受けた後、<b><color=#DD982C>災いの羽ばたき</color></b>を発動する。自身の行動ゲージを20%増やす。攻撃者を優先的に攻撃する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。",
+          "zh-CN": "受到全體攻擊後，發動<b><color=#DD982C>災厄振翅</color></b>。使自身行動條增加20%。優先攻擊攻擊者。此效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -361233,11 +361233,11 @@
           "zh-CN": "送葬的祈祷"
         },
         "desc": {
-          "ko-KR": "피격 시 자신이 <b><color=#DD982C>불사</color></b> 상태이면 자신의 약화 효과를 모두 해제하고 무작위 적에게 <b><color=#DD982C>인도하는 어스름</color></b>을 발동합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Removes all debuffs from self and triggers <b><color=#DD982C>Guiding Twilight</color></b> on a random enemy if self has <b><color=#DD982C>Immortality</color></b> when attacked. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けると、自身が<b><color=#DD982C>不死身</color></b>状態であれば、自身の弱体化を全て解除し、ランダムな敵に<b><color=#DD982C>導きの暁闇</color></b>を発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击时，若自身为<b><color=#DD982C>不死</color></b>状态，则解除自身的所有弱化效果，并对随机敌人发动<b><color=#DD982C>引领的暮色</color></b>。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 시 자신이 <b><color=#DD982C>불사</color></b> 상태이면 자신의 약화 효과를 모두 해제하고 무작위 적에게 <b><color=#DD982C>인도하는 어스름</color></b>을 발동합니다.",
+          "en-US": "Removes all debuffs from self and triggers <b><color=#DD982C>Guiding Twilight</color></b> on a random enemy if self has <b><color=#DD982C>Immortality</color></b> when attacked.",
+          "ja-JP": "攻撃を受けた時、自身が<b><color=#DD982C>不死身</color></b>状態の場合、自身の弱体化を全て解除し、敵のいずれかに<b><color=#DD982C>導きの暁闇</color></b>を発動する。",
+          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>",
+          "zh-CN": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>"
         },
         "type": 0,
         "cooltime": 0,
@@ -361703,11 +361703,11 @@
           "zh-CN": "送葬的祈祷"
         },
         "desc": {
-          "ko-KR": "피격 시 자신이 <b><color=#DD982C>불사</color></b> 상태이면 자신의 약화 효과를 모두 해제하고 무작위 적에게 <b><color=#DD982C>인도하는 어스름</color></b>을 발동합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Removes all debuffs from self and triggers <b><color=#DD982C>Guiding Twilight</color></b> on a random enemy if self has <b><color=#DD982C>Immortality</color></b> when attacked. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けると、自身が<b><color=#DD982C>不死身</color></b>状態であれば、自身の弱体化を全て解除し、ランダムな敵に<b><color=#DD982C>導きの暁闇</color></b>を発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击时，若自身为<b><color=#DD982C>不死</color></b>状态，则解除自身的所有弱化效果，并对随机敌人发动<b><color=#DD982C>引领的暮色</color></b>。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 시 자신이 <b><color=#DD982C>불사</color></b> 상태이면 자신의 약화 효과를 모두 해제하고 무작위 적에게 <b><color=#DD982C>인도하는 어스름</color></b>을 발동합니다.",
+          "en-US": "Removes all debuffs from self and triggers <b><color=#DD982C>Guiding Twilight</color></b> on a random enemy if self has <b><color=#DD982C>Immortality</color></b> when attacked.",
+          "ja-JP": "攻撃を受けた時、自身が<b><color=#DD982C>不死身</color></b>状態の場合、自身の弱体化を全て解除し、敵のいずれかに<b><color=#DD982C>導きの暁闇</color></b>を発動する。",
+          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>",
+          "zh-CN": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>"
         },
         "type": 0,
         "cooltime": 0,
@@ -362173,11 +362173,11 @@
           "zh-CN": "送葬的祈祷"
         },
         "desc": {
-          "ko-KR": "피격 시 자신이 <b><color=#DD982C>불사</color></b> 상태이면 자신의 약화 효과를 모두 해제하고 무작위 적에게 <b><color=#DD982C>인도하는 어스름</color></b>을 발동합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Removes all debuffs from self and triggers <b><color=#DD982C>Guiding Twilight</color></b> on a random enemy if self has <b><color=#DD982C>Immortality</color></b> when attacked. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けると、自身が<b><color=#DD982C>不死身</color></b>状態であれば、自身の弱体化を全て解除し、ランダムな敵に<b><color=#DD982C>導きの暁闇</color></b>を発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击时，若自身为<b><color=#DD982C>不死</color></b>状态，则解除自身的所有弱化效果，并对随机敌人发动<b><color=#DD982C>引领的暮色</color></b>。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 시 자신이 <b><color=#DD982C>불사</color></b> 상태이면 자신의 약화 효과를 모두 해제하고 무작위 적에게 <b><color=#DD982C>인도하는 어스름</color></b>을 발동합니다.",
+          "en-US": "Removes all debuffs from self and triggers <b><color=#DD982C>Guiding Twilight</color></b> on a random enemy if self has <b><color=#DD982C>Immortality</color></b> when attacked.",
+          "ja-JP": "攻撃を受けた時、自身が<b><color=#DD982C>不死身</color></b>状態の場合、自身の弱体化を全て解除し、敵のいずれかに<b><color=#DD982C>導きの暁闇</color></b>を発動する。",
+          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>",
+          "zh-CN": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>"
         },
         "type": 0,
         "cooltime": 0,
@@ -362643,11 +362643,11 @@
           "zh-CN": "送葬的祈祷"
         },
         "desc": {
-          "ko-KR": "피격 시 자신이 <b><color=#DD982C>불사</color></b> 상태이면 자신의 약화 효과를 모두 해제하고 무작위 적에게 <b><color=#DD982C>인도하는 어스름</color></b>을 발동합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Removes all debuffs from self and triggers <b><color=#DD982C>Guiding Twilight</color></b> on a random enemy if self has <b><color=#DD982C>Immortality</color></b> when attacked. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けると、自身が<b><color=#DD982C>不死身</color></b>状態であれば、自身の弱体化を全て解除し、ランダムな敵に<b><color=#DD982C>導きの暁闇</color></b>を発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击时，若自身为<b><color=#DD982C>不死</color></b>状态，则解除自身的所有弱化效果，并对随机敌人发动<b><color=#DD982C>引领的暮色</color></b>。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 시 자신이 <b><color=#DD982C>불사</color></b> 상태이면 자신의 약화 효과를 모두 해제하고 무작위 적에게 <b><color=#DD982C>인도하는 어스름</color></b>을 발동합니다.",
+          "en-US": "Removes all debuffs from self and triggers <b><color=#DD982C>Guiding Twilight</color></b> on a random enemy if self has <b><color=#DD982C>Immortality</color></b> when attacked.",
+          "ja-JP": "攻撃を受けた時、自身が<b><color=#DD982C>不死身</color></b>状態の場合、自身の弱体化を全て解除し、敵のいずれかに<b><color=#DD982C>導きの暁闇</color></b>を発動する。",
+          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>",
+          "zh-CN": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>"
         },
         "type": 0,
         "cooltime": 0,
@@ -363113,11 +363113,11 @@
           "zh-CN": "送葬的祈祷"
         },
         "desc": {
-          "ko-KR": "피격 시 자신이 <b><color=#DD982C>불사</color></b> 상태이면 자신의 약화 효과를 모두 해제하고 무작위 적에게 <b><color=#DD982C>인도하는 어스름</color></b>을 발동합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Removes all debuffs from self and triggers <b><color=#DD982C>Guiding Twilight</color></b> on a random enemy if self has <b><color=#DD982C>Immortality</color></b> when attacked. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けると、自身が<b><color=#DD982C>不死身</color></b>状態であれば、自身の弱体化を全て解除し、ランダムな敵に<b><color=#DD982C>導きの暁闇</color></b>を発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击时，若自身为<b><color=#DD982C>不死</color></b>状态，则解除自身的所有弱化效果，并对随机敌人发动<b><color=#DD982C>引领的暮色</color></b>。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 시 자신이 <b><color=#DD982C>불사</color></b> 상태이면 자신의 약화 효과를 모두 해제하고 무작위 적에게 <b><color=#DD982C>인도하는 어스름</color></b>을 발동합니다.",
+          "en-US": "Removes all debuffs from self and triggers <b><color=#DD982C>Guiding Twilight</color></b> on a random enemy if self has <b><color=#DD982C>Immortality</color></b> when attacked.",
+          "ja-JP": "攻撃を受けた時、自身が<b><color=#DD982C>不死身</color></b>状態の場合、自身の弱体化を全て解除し、敵のいずれかに<b><color=#DD982C>導きの暁闇</color></b>を発動する。",
+          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>",
+          "zh-CN": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>"
         },
         "type": 0,
         "cooltime": 0,
@@ -363583,11 +363583,11 @@
           "zh-CN": "送葬的祈祷"
         },
         "desc": {
-          "ko-KR": "피격 시 자신이 <b><color=#DD982C>불사</color></b> 상태이면 자신의 약화 효과를 모두 해제하고 무작위 적에게 <b><color=#DD982C>인도하는 어스름</color></b>을 발동합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Removes all debuffs from self and triggers <b><color=#DD982C>Guiding Twilight</color></b> on a random enemy if self has <b><color=#DD982C>Immortality</color></b> when attacked. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けると、自身が<b><color=#DD982C>不死身</color></b>状態であれば、自身の弱体化を全て解除し、ランダムな敵に<b><color=#DD982C>導きの暁闇</color></b>を発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击时，若自身为<b><color=#DD982C>不死</color></b>状态，则解除自身的所有弱化效果，并对随机敌人发动<b><color=#DD982C>引领的暮色</color></b>。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 시 자신이 <b><color=#DD982C>불사</color></b> 상태이면 자신의 약화 효과를 모두 해제하고 무작위 적에게 <b><color=#DD982C>인도하는 어스름</color></b>을 발동합니다.",
+          "en-US": "Removes all debuffs from self and triggers <b><color=#DD982C>Guiding Twilight</color></b> on a random enemy if self has <b><color=#DD982C>Immortality</color></b> when attacked.",
+          "ja-JP": "攻撃を受けた時、自身が<b><color=#DD982C>不死身</color></b>状態の場合、自身の弱体化を全て解除し、敵のいずれかに<b><color=#DD982C>導きの暁闇</color></b>を発動する。",
+          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>",
+          "zh-CN": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>"
         },
         "type": 0,
         "cooltime": 0,
@@ -364053,11 +364053,11 @@
           "zh-CN": "送葬的祈祷"
         },
         "desc": {
-          "ko-KR": "피격 시 자신이 <b><color=#DD982C>불사</color></b> 상태이면 자신의 약화 효과를 모두 해제하고 무작위 적에게 <b><color=#DD982C>인도하는 어스름</color></b>을 발동합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Removes all debuffs from self and triggers <b><color=#DD982C>Guiding Twilight</color></b> on a random enemy if self has <b><color=#DD982C>Immortality</color></b> when attacked. This effect can trigger while Toughness is broken.",
-          "ja-JP": "攻撃を受けると、自身が<b><color=#DD982C>不死身</color></b>状態であれば、自身の弱体化を全て解除し、ランダムな敵に<b><color=#DD982C>導きの暁闇</color></b>を発動する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到攻击时，若自身为<b><color=#DD982C>不死</color></b>状态，则解除自身的所有弱化效果，并对随机敌人发动<b><color=#DD982C>引领的暮色</color></b>。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "피격 시 자신이 <b><color=#DD982C>불사</color></b> 상태이면 자신의 약화 효과를 모두 해제하고 무작위 적에게 <b><color=#DD982C>인도하는 어스름</color></b>을 발동합니다.",
+          "en-US": "Removes all debuffs from self and triggers <b><color=#DD982C>Guiding Twilight</color></b> on a random enemy if self has <b><color=#DD982C>Immortality</color></b> when attacked.",
+          "ja-JP": "攻撃を受けた時、自身が<b><color=#DD982C>不死身</color></b>状態の場合、自身の弱体化を全て解除し、敵のいずれかに<b><color=#DD982C>導きの暁闇</color></b>を発動する。",
+          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>",
+          "zh-CN": "受到攻擊時，若自身為<b><color=#DD982C>不死</color></b>狀態，則解除自身的所有弱化效果，並對隨機敵人發動<b><color=#DD982C>引領的暮色</color></b>"
         },
         "type": 0,
         "cooltime": 0,
@@ -386893,11 +386893,11 @@
           "zh-CN": "虚空协奏曲"
         },
         "desc": {
-          "ko-KR": "자신을 제외한 아군이 타격 후 자신에게 <b><color=#DD982C>악상(해제불가)</color></b>을 발생시키고 <b><color=#DD982C>불협의 악구</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Grants self <b><color=#DD982C>Motif (Undispellable)</color></b> after an ally (excluding self) attacks, then triggers <b><color=#DD982C>Dissonant Phrase</color></b>. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "自身を除く味方が攻撃後、自身に<b><color=#DD982C>楽想(解除不可)</color></b>を発生させ<b><color=#DD982C>不協の楽句</color></b>を発動する。この効果は1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "除自身外的我军攻击后，自身获得<b><color=#DD982C>乐思（无法解除）</color></b>，并发动<b><color=#DD982C>不协和乐句</color></b>。该效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "자신을 제외한 아군이 타격 후 자신에게 <b><color=#DD982C>악상(해제불가)</color></b>을 발생시키고 <b><color=#DD982C>불협의 악구</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Grants self <b><color=#DD982C>Motif (Undispellable)</color></b> after an ally (excluding self) attacks, then triggers <b><color=#DD982C>Dissonant Phrase</color></b>. Occurs once per turn.",
+          "ja-JP": "自身を除く味方のいずれかが攻撃後、自身に<b><color=#DD982C>楽想(解除不可)</color></b>を付与し、<b><color=#DD982C>不協の楽句</color></b>を発動する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次。",
+          "zh-CN": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -387451,11 +387451,11 @@
           "zh-CN": "虚空协奏曲"
         },
         "desc": {
-          "ko-KR": "자신을 제외한 아군이 타격 후 자신에게 <b><color=#DD982C>악상(해제불가)</color></b>을 발생시키고 <b><color=#DD982C>불협의 악구</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Grants self <b><color=#DD982C>Motif (Undispellable)</color></b> after an ally (excluding self) attacks, then triggers <b><color=#DD982C>Dissonant Phrase</color></b>. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "自身を除く味方が攻撃後、自身に<b><color=#DD982C>楽想(解除不可)</color></b>を発生させ<b><color=#DD982C>不協の楽句</color></b>を発動する。この効果は1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "除自身外的我军攻击后，自身获得<b><color=#DD982C>乐思（无法解除）</color></b>，并发动<b><color=#DD982C>不协和乐句</color></b>。该效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "자신을 제외한 아군이 타격 후 자신에게 <b><color=#DD982C>악상(해제불가)</color></b>을 발생시키고 <b><color=#DD982C>불협의 악구</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Grants self <b><color=#DD982C>Motif (Undispellable)</color></b> after an ally (excluding self) attacks, then triggers <b><color=#DD982C>Dissonant Phrase</color></b>. Occurs once per turn.",
+          "ja-JP": "自身を除く味方のいずれかが攻撃後、自身に<b><color=#DD982C>楽想(解除不可)</color></b>を付与し、<b><color=#DD982C>不協の楽句</color></b>を発動する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次。",
+          "zh-CN": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -388009,11 +388009,11 @@
           "zh-CN": "虚空协奏曲"
         },
         "desc": {
-          "ko-KR": "자신을 제외한 아군이 타격 후 자신에게 <b><color=#DD982C>악상(해제불가)</color></b>을 발생시키고 <b><color=#DD982C>불협의 악구</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Grants self <b><color=#DD982C>Motif (Undispellable)</color></b> after an ally (excluding self) attacks, then triggers <b><color=#DD982C>Dissonant Phrase</color></b>. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "自身を除く味方が攻撃後、自身に<b><color=#DD982C>楽想(解除不可)</color></b>を発生させ<b><color=#DD982C>不協の楽句</color></b>を発動する。この効果は1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "除自身外的我军攻击后，自身获得<b><color=#DD982C>乐思（无法解除）</color></b>，并发动<b><color=#DD982C>不协和乐句</color></b>。该效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "자신을 제외한 아군이 타격 후 자신에게 <b><color=#DD982C>악상(해제불가)</color></b>을 발생시키고 <b><color=#DD982C>불협의 악구</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Grants self <b><color=#DD982C>Motif (Undispellable)</color></b> after an ally (excluding self) attacks, then triggers <b><color=#DD982C>Dissonant Phrase</color></b>. Occurs once per turn.",
+          "ja-JP": "自身を除く味方のいずれかが攻撃後、自身に<b><color=#DD982C>楽想(解除不可)</color></b>を付与し、<b><color=#DD982C>不協の楽句</color></b>を発動する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次。",
+          "zh-CN": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -388567,11 +388567,11 @@
           "zh-CN": "虚空协奏曲"
         },
         "desc": {
-          "ko-KR": "자신을 제외한 아군이 타격 후 자신에게 <b><color=#DD982C>악상(해제불가)</color></b>을 발생시키고 <b><color=#DD982C>불협의 악구</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Grants self <b><color=#DD982C>Motif (Undispellable)</color></b> after an ally (excluding self) attacks, then triggers <b><color=#DD982C>Dissonant Phrase</color></b>. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "自身を除く味方が攻撃後、自身に<b><color=#DD982C>楽想(解除不可)</color></b>を発生させ<b><color=#DD982C>不協の楽句</color></b>を発動する。この効果は1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "除自身外的我军攻击后，自身获得<b><color=#DD982C>乐思（无法解除）</color></b>，并发动<b><color=#DD982C>不协和乐句</color></b>。该效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "자신을 제외한 아군이 타격 후 자신에게 <b><color=#DD982C>악상(해제불가)</color></b>을 발생시키고 <b><color=#DD982C>불협의 악구</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Grants self <b><color=#DD982C>Motif (Undispellable)</color></b> after an ally (excluding self) attacks, then triggers <b><color=#DD982C>Dissonant Phrase</color></b>. Occurs once per turn.",
+          "ja-JP": "自身を除く味方のいずれかが攻撃後、自身に<b><color=#DD982C>楽想(解除不可)</color></b>を付与し、<b><color=#DD982C>不協の楽句</color></b>を発動する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次。",
+          "zh-CN": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -389125,11 +389125,11 @@
           "zh-CN": "虚空协奏曲"
         },
         "desc": {
-          "ko-KR": "자신을 제외한 아군이 타격 후 자신에게 <b><color=#DD982C>악상(해제불가)</color></b>을 발생시키고 <b><color=#DD982C>불협의 악구</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Grants self <b><color=#DD982C>Motif (Undispellable)</color></b> after an ally (excluding self) attacks, then triggers <b><color=#DD982C>Dissonant Phrase</color></b>. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "自身を除く味方が攻撃後、自身に<b><color=#DD982C>楽想(解除不可)</color></b>を発生させ<b><color=#DD982C>不協の楽句</color></b>を発動する。この効果は1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "除自身外的我军攻击后，自身获得<b><color=#DD982C>乐思（无法解除）</color></b>，并发动<b><color=#DD982C>不协和乐句</color></b>。该效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "자신을 제외한 아군이 타격 후 자신에게 <b><color=#DD982C>악상(해제불가)</color></b>을 발생시키고 <b><color=#DD982C>불협의 악구</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Grants self <b><color=#DD982C>Motif (Undispellable)</color></b> after an ally (excluding self) attacks, then triggers <b><color=#DD982C>Dissonant Phrase</color></b>. Occurs once per turn.",
+          "ja-JP": "自身を除く味方のいずれかが攻撃後、自身に<b><color=#DD982C>楽想(解除不可)</color></b>を付与し、<b><color=#DD982C>不協の楽句</color></b>を発動する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次。",
+          "zh-CN": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -389683,11 +389683,11 @@
           "zh-CN": "虚空协奏曲"
         },
         "desc": {
-          "ko-KR": "자신을 제외한 아군이 타격 후 자신에게 <b><color=#DD982C>악상(해제불가)</color></b>을 발생시키고 <b><color=#DD982C>불협의 악구</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Grants self <b><color=#DD982C>Motif (Undispellable)</color></b> after an ally (excluding self) attacks, then triggers <b><color=#DD982C>Dissonant Phrase</color></b>. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "自身を除く味方が攻撃後、自身に<b><color=#DD982C>楽想(解除不可)</color></b>を発生させ<b><color=#DD982C>不協の楽句</color></b>を発動する。この効果は1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "除自身外的我军攻击后，自身获得<b><color=#DD982C>乐思（无法解除）</color></b>，并发动<b><color=#DD982C>不协和乐句</color></b>。该效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "자신을 제외한 아군이 타격 후 자신에게 <b><color=#DD982C>악상(해제불가)</color></b>을 발생시키고 <b><color=#DD982C>불협의 악구</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Grants self <b><color=#DD982C>Motif (Undispellable)</color></b> after an ally (excluding self) attacks, then triggers <b><color=#DD982C>Dissonant Phrase</color></b>. Occurs once per turn.",
+          "ja-JP": "自身を除く味方のいずれかが攻撃後、自身に<b><color=#DD982C>楽想(解除不可)</color></b>を付与し、<b><color=#DD982C>不協の楽句</color></b>を発動する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次。",
+          "zh-CN": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -390241,11 +390241,11 @@
           "zh-CN": "虚空协奏曲"
         },
         "desc": {
-          "ko-KR": "자신을 제외한 아군이 타격 후 자신에게 <b><color=#DD982C>악상(해제불가)</color></b>을 발생시키고 <b><color=#DD982C>불협의 악구</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Grants self <b><color=#DD982C>Motif (Undispellable)</color></b> after an ally (excluding self) attacks, then triggers <b><color=#DD982C>Dissonant Phrase</color></b>. Occurs once per turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "自身を除く味方が攻撃後、自身に<b><color=#DD982C>楽想(解除不可)</color></b>を発生させ<b><color=#DD982C>不協の楽句</color></b>を発動する。この効果は1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "除自身外的我军攻击后，自身获得<b><color=#DD982C>乐思（无法解除）</color></b>，并发动<b><color=#DD982C>不协和乐句</color></b>。该效果每回合仅触发1次，且在强韧度击破状态下也会触发。"
+          "ko-KR": "자신을 제외한 아군이 타격 후 자신에게 <b><color=#DD982C>악상(해제불가)</color></b>을 발생시키고 <b><color=#DD982C>불협의 악구</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Grants self <b><color=#DD982C>Motif (Undispellable)</color></b> after an ally (excluding self) attacks, then triggers <b><color=#DD982C>Dissonant Phrase</color></b>. Occurs once per turn.",
+          "ja-JP": "自身を除く味方のいずれかが攻撃後、自身に<b><color=#DD982C>楽想(解除不可)</color></b>を付与し、<b><color=#DD982C>不協の楽句</color></b>を発動する。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次。",
+          "zh-CN": "除自身外的我軍攻擊後，自身獲得<b><color=#DD982C>樂思（無法解除）</color></b>，並發動<b><color=#DD982C>不協和樂句</color></b>。該效果每回合僅觸發1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -473482,167 +473482,6 @@
       "hp": 11340,
       "def": 2000,
       "spd": 145,
-      "crit_rate": 1000,
-      "crit_dmg": 1500,
-      "eff_rate": 16000,
-      "eff_resist": 6000,
-      "def_eff_rate": 0,
-      "def_eff_resist": 0,
-      "acc": 10000,
-      "super_armor": 4
-    },
-    "stat_per_level": {
-      "atk": 5,
-      "hp": 19,
-      "def": 0
-    },
-    "skills": [
-      {
-        "id": 2100071,
-        "name": {
-          "ko-KR": "돌격",
-          "en-US": "Charge",
-          "ja-JP": "突撃",
-          "zh-TW": "突擊",
-          "zh-CN": "突击"
-        },
-        "desc": {
-          "ko-KR": "올베로스의 명령에 따라 적을 공격합니다. 자신이 강인도 격파 상태이면 공격력이 0으로 고정되며 스킬 사용 후 사망합니다.",
-          "en-US": "Attacks the enemy per Olberos's orders. If self Toughness is broken, ATK is fixed at 0, then falls in battle after using the skill.",
-          "ja-JP": "オルべロスに命令に従って敵を攻撃する。自身が強靭度ブレイク状態の場合、攻撃力が0に固定され、スキル使用後、戦闘不能になる。",
-          "zh-TW": "依照歐貝洛斯的命令攻擊敵人。若自身處於強韌度擊破狀態，則攻擊力固定為0，並於使用技能後死亡。",
-          "zh-CN": "依照欧贝洛斯的命令攻击敌人。若自身处于强韧度击破状态，则攻击力固定为0，并于使用技能后死亡。"
-        },
-        "type": 1,
-        "cooltime": 0,
-        "break": 0,
-        "img": "SKILL_COMMON_CLAW_ATTACK.webp",
-        "image": "images/skills/SKILL_COMMON_CLAW_ATTACK.webp",
-        "factors": {
-          "damage_factor": {
-            "atk_factor": 9500,
-            "hp_factor": 0,
-            "def_factor": 0,
-            "spd_factor": 0
-          },
-          "heal_factor": {
-            "atk_factor": 0,
-            "hp_factor": 0,
-            "def_factor": 0,
-            "spd_factor": 0
-          }
-        },
-        "stats": null,
-        "se_list": [
-          {
-            "id": 210007101,
-            "target": "NSETT_SELF",
-            "buff_str_id": "BI_TEST_SE_DAMAGE_HP_100000",
-            "buff_value": 0,
-            "buff_active_rate": 10000,
-            "healStatType": null,
-            "healRate": null,
-            "barrierStatType": null,
-            "barrierRate": null
-          }
-        ]
-      },
-      {
-        "id": 2100074,
-        "name": {
-          "ko-KR": "고대의 원령",
-          "en-US": "Ancient Wraith",
-          "ja-JP": "古代の怨霊",
-          "zh-TW": "古代怨靈",
-          "zh-CN": "古代怨灵"
-        },
-        "desc": {
-          "ko-KR": "속도가 0으로 고정됩니다. 자신의 강인도 격파 시 올베로스에게 <b><color=#DD982C>영웅의 혼(해제불가)</color></b>을 발생시킵니다. 최대 4회 중첩됩니다. 사망 시에는 발생하지 않습니다.",
-          "en-US": "SPD is fixed at 0. Inflicts <b><color=#DD982C>Souls of the Heroes (Undispellable)</color></b> on Olberos if self Toughness is broken (stacks up to 4 times). This effect does not trigger when defeated.",
-          "ja-JP": "速度が0に固定される。自身の強靭度がブレイク状態になった場合、オルべロスに<b><color=#DD982C>英雄の魂(解除不可)</color></b>を付与する。この効果は最大4回までスタックできる。戦闘不能になった場合は付与しない。",
-          "zh-TW": "速度固定為0。自身強韌度被擊破時對歐貝洛斯發動<b><color=#DD982C>英雄之魂（無法解除）</color></b>。最多可疊加4次。死亡時將不會發動。",
-          "zh-CN": "速度固定为0。自身强韧度被击破时对欧贝洛斯发动<b><color=#DD982C>英雄之魂（无法解除）</color></b>。最多可叠加4次。死亡时将不会发动。"
-        },
-        "type": 0,
-        "cooltime": 0,
-        "break": 0,
-        "img": "SKILL_COMMON_EFFECT_PASSIVE.webp",
-        "image": "images/skills/SKILL_COMMON_EFFECT_PASSIVE.webp",
-        "factors": {
-          "damage_factor": {
-            "atk_factor": 0,
-            "hp_factor": 0,
-            "def_factor": 0,
-            "spd_factor": 0
-          },
-          "heal_factor": {
-            "atk_factor": 0,
-            "hp_factor": 0,
-            "def_factor": 0,
-            "spd_factor": 0
-          }
-        },
-        "stats": null,
-        "se_list": [
-          {
-            "id": 210007401,
-            "target": "NSETT_AUTO_ALLY_ONE",
-            "buff_str_id": "BI_OLBERS_JOUST_BOSS_COSMO_2",
-            "buff_value": 0,
-            "buff_active_rate": 10000,
-            "healStatType": null,
-            "healRate": null,
-            "barrierStatType": null,
-            "barrierRate": null
-          },
-          {
-            "id": 210007402,
-            "target": "NSETT_SELF",
-            "buff_str_id": "BI_OLBERS_JOUST_BOSS_COSMO_6",
-            "buff_value": 0,
-            "buff_active_rate": 10000,
-            "healStatType": null,
-            "healRate": null,
-            "barrierStatType": null,
-            "barrierRate": null
-          },
-          {
-            "id": 210007403,
-            "target": "NSETT_SELF",
-            "buff_str_id": "BI_STAT_NST_NV_RATE_TURN_SPEED_DECREASE_INFINITE",
-            "buff_value": 0,
-            "buff_active_rate": 10000,
-            "healStatType": null,
-            "healRate": null,
-            "barrierStatType": null,
-            "barrierRate": null
-          }
-        ]
-      }
-    ],
-    "immune_list": []
-  },
-  {
-    "id": 65335,
-    "str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_07",
-    "name": {
-      "ko-KR": "올베로스의 하수인",
-      "en-US": "Olberos Minion",
-      "ja-JP": "オルべロスの手先",
-      "zh-TW": "歐貝洛斯的手下",
-      "zh-CN": "欧贝洛斯的手下"
-    },
-    "img": "UFS_NKM_UNIT_MON_SHADOW_FORCE_PURPLE.webp",
-    "image": "images/monsters/UFS_NKM_UNIT_MON_SHADOW_FORCE_PURPLE.webp",
-    "attr": "NUAT_CHAOS",
-    "class": "NURT_ASSASSIN",
-    "atk_type": "UAT_VOID",
-    "is_boss": false,
-    "base_stat": {
-      "atk": 180,
-      "hp": 12340,
-      "def": 2000,
-      "spd": 150,
       "crit_rate": 1000,
       "crit_dmg": 1500,
       "eff_rate": 16000,

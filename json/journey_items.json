@@ -6676,11 +6676,11 @@
     "charm_info": {
       "se_list": [
         {
-          "ko-KR": "피격 후 자신이 강화 효과 상태이면 적에게 <b><color=#DD982C>저항을 멈추세요!</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생하며 자신을 가장 최근에 타격한 적을 우선 공격하고 강인도 격파 상태에서도 발생합니다. 타격 후 적에게 100% 확률로 자신의 <b><color=#DD982C>최대 생명력</color></b>에 비례한 연쇄 피해를 발생시킵니다.",
-          "en-US": "Inflicts the enemy with <b><color=#DD982C>Please Stop Resisting!</color></b> if self has a buff after being attacked. This effect occurs one per turn. Prioritizes attacking the most recent attacker. This effect can trigger while Toughness is broken. Deals Chain DMG proportional to self <b><color=#DD982C>Max HP</color></b> to the enemy with a 100% chance after attacking.",
-          "ja-JP": "攻撃を受けた後、自身が強化状態であれば、敵に<b><color=#DD982C>抵抗を止めなさい！</color></b>を発動する。1ターンに1回のみ発生し、自身を最も最近攻撃した攻撃者を優先攻撃し、強靭度ブレイク状態でも発生する。攻撃後、敵に100％で自身の<b><color=#DD982C>最大HP</color></b>に比例した連鎖ダメージを発生させる。",
+          "ko-KR": "피격 후 자신이 강화 효과 상태이면 적에게 <b><color=#DD982C>저항을 멈추세요!</color></b>를 발동합니다. 해당 효과는 1턴에 1번만 발생하며 자신을 가장 최근에 타격한 적을 우선 공격합니다. 타격 후 적에게 100% 확률로 자신의 <b><color=#DD982C>최대 생명력</color></b>에 비례한 연쇄 피해를 발생시킵니다.",
+          "en-US": "Inflicts the enemy with <b><color=#DD982C>Please Stop Resisting!</color></b> if self has a buff after being attacked. This effect occurs once per turn. Prioritizes attacking the most recent attacker. Deals Chain DMG proportional to self <b><color=#DD982C>Max HP</color></b> to the enemy with a 100% chance after attacking.",
+          "ja-JP": "攻撃を受けた後、自身が強化状態の場合、敵に<b><color=#DD982C>抵抗を止めなさい！</color></b>を発動する。この効果は1ターンに1回のみ発生し、自身を最後に攻撃した敵を優先攻撃する。攻撃後、敵に100％の確率で自身の<b><color=#DD982C>最大HP</color></b>に比例した連鎖ダメージを与える。",
           "zh-TW": "受到攻擊後，若敵人為強化效果狀態，則對敵人發動<b><color=#DD982C>請停止抵抗！</color></b>。該效果每回合僅觸發1次，且優先攻擊最近一次對自身造成傷害的攻擊者，此效果在強韌度擊破狀態下也會觸發。攻擊後有有100%機率對敵人造成與自身<b><color=#DD982C>最大生命力</color></b>成比例的連鎖傷害。",
-          "zh-CN": "受到攻击后，若敌人为强化效果状态，则对敌人发动<b><color=#DD982C>请停止抵抗！</color></b>。该效果每回合仅触发1次，且优先攻击最近一次对自身造成伤害的攻击者，此效果在强韧度击破状态下也会触发。攻击后有有100%几率对敌人造成与自身<b><color=#DD982C>最大生命力</color></b>成比例的连锁伤害。"
+          "zh-CN": "受到攻擊後，若敵人為強化效果狀態，則對敵人發動<b><color=#DD982C>請停止抵抗！</color></b>。該效果每回合僅觸發1次，且優先攻擊最近一次對自身造成傷害的攻擊者，此效果在強韌度擊破狀態下也會觸發。攻擊後有有100%機率對敵人造成與自身<b><color=#DD982C>最大生命力</color></b>成比例的連鎖傷害。"
         }
       ],
       "pp": 12,
@@ -8695,11 +8695,11 @@
     "charm_info": {
       "se_list": [
         {
-          "ko-KR": "특수기 타격 후 적에게 특수기를 발동합니다. 해당 효과는 1턴에 1번만 발생하며 자신이 가장 최근에 타격한 적을 우선 공격하고 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Uses a Special Skill on an enemy after attacking with a Special Skill. Occurs once per turn. Prioritizes attacking the most recently attacked enemy. This effect can trigger while Toughness is broken.",
-          "ja-JP": "特殊スキルの攻撃後、敵に特殊スキルを発動する。この効果は1ターンに1回のみ発生し、自身を最も最近攻撃した攻撃者を優先攻撃し、強靭度ブレイク状態でも発生する。",
-          "zh-TW": "受到燃特殊技攻擊後，對敵人發動特殊技。該效果每回合僅觸發1次，優先攻擊最近一次攻擊自身的敵人，且在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "受到燃特殊技攻击后，对敌人发动特殊技。该效果每回合仅触发1次，优先攻击最近一次攻击自身的敌人，且在强韧度击破状态下也会触发。"
+          "ko-KR": "특수기 타격 후 적에게 특수기를 발동합니다. 해당 효과는 1턴에 1번만 발생하며 자신이 가장 최근에 타격한 적을 우선 공격합니다.",
+          "en-US": "Uses a Special Skill on an enemy after attacking with a Special Skill. Occurs once per turn. Prioritizes attacking the most recently attacked enemy.",
+          "ja-JP": "特殊スキルの攻撃後、敵に特殊スキルを発動する。この効果は1ターンに1回のみ発生し、自身を最後に攻撃した敵を優先攻撃する。",
+          "zh-TW": "受到特殊技攻擊後，對敵人發動特殊技。該效果每回合僅觸發1次，優先攻擊自身最近一次攻擊的敵人。",
+          "zh-CN": "受到特殊技攻擊後，對敵人發動特殊技。該效果每回合僅觸發1次，優先攻擊自身最近一次攻擊的敵人。"
         }
       ],
       "pp": 8,

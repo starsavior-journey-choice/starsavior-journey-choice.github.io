@@ -132498,11 +132498,11 @@
             {
               "level": 1,
               "skill_desc": {
-                "ko-KR": "베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>20%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-                "en-US": "Grants self <b><color=#DD982C>Barrier</color></b> for 2 turns and removes all stacks of <b><color=#DD982C>Leap</color></b> if Leap is at max stacks after being attacked. Inflicts <b><color=#2A80D8>Repel</color></b> on a random enemy with a <b><color=#DD982C>20%</color></b> chance after being attacked by an attack that targets all. Additional trigger occurs once per turn. This effect can trigger while Toughness is broken.",
-                "ja-JP": "ベスタが攻撃を受けた後、自身の跳躍が最大スタックであれば、自身に2ターン<b><color=#DD982C>バリア</color></b>を発生させ、<b><color=#DD982C>跳躍</color></b>スタックをすべて消去する。全体攻撃を受けた後、<b><color=#2A80D8>20％</color></b>でランダムな敵に<b><color=#DD982C>撃退</color></b>を発動する。追加発動効果は1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
+                "ko-KR": "베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>20%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생합니다.",
+                "en-US": "베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>20%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생합니다.",
+                "ja-JP": "베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>20%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생합니다.",
                 "zh-TW": "薇絲塔受到攻擊後，若自身的躍進為最大層數，對自身產生2回合<b><color=#DD982C>護盾</color></b>，並消耗所有<b><color=#DD982C>躍進</color></b>層數。受到全體攻擊後，有<b><color=#2A80D8>20%</color></b>機率對隨機敵人發動<b><color=#DD982C>擊退</color></b>。額外發動效果每回合僅觸發1次。",
-                "zh-CN": "薇丝塔受到攻击后，若自身的跃进为最大层数，对自身产生2回合<b><color=#DD982C>护盾</color></b>，并消耗所有<b><color=#DD982C>跃进</color></b>层数。受到全体攻击后，有<b><color=#2A80D8>20%</color></b>几率对随机敌人发动<b><color=#DD982C>击退</color></b>。额外发动效果每回合仅触发1次。"
+                "zh-CN": "薇絲塔受到攻擊後，若自身的躍進為最大層數，對自身產生2回合<b><color=#DD982C>護盾</color></b>，並消耗所有<b><color=#DD982C>躍進</color></b>層數。受到全體攻擊後，有<b><color=#2A80D8>20%</color></b>機率對隨機敵人發動<b><color=#DD982C>擊退</color></b>。額外發動效果每回合僅觸發1次。"
               },
               "level_desc": {
                 "ko-KR": "기본 효과",
@@ -132552,11 +132552,11 @@
             {
               "level": 2,
               "skill_desc": {
-                "ko-KR": "베스타의 최대 생명력이 <b><color=#2A80D8>5%</color></b> 증가합니다. 베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>20%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-                "en-US": "Increases Besta's Max HP by <b><color=#2A80D8>5%</color></b>. Grants self <b><color=#DD982C>Barrier</color></b> for 2 turns and removes all stacks of <b><color=#DD982C>Leap</color></b> if Leap is at max stacks after being attacked. Inflicts <b><color=#DD982C>Repel</color></b> on a random enemy with a <b><color=#2A80D8>20%</color></b> chance after being attacked by an attack that targets all. Additional trigger occurs once per turn. This effect can trigger while Toughness is broken.",
-                "ja-JP": "ベスタの最大HPが<b><color=#2A80D8>5％</color></b>上がる。ベスタが攻撃を受けた後、自身の跳躍が最大スタックであれば、自身に2ターン<b><color=#DD982C>バリア</color></b>を発生させ、<b><color=#DD982C>跳躍</color></b>スタックをすべて消去する。全体攻撃を受けた後、<b><color=#2A80D8>20％</color></b>でランダムな敵に<b><color=#DD982C>撃退</color></b>を発動する。追加発動効果は1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
+                "ko-KR": "베스타의 최대 생명력이 <b><color=#2A80D8>5%</color></b> 증가합니다. 베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>20%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생합니다.",
+                "en-US": "베스타의 최대 생명력이 <b><color=#2A80D8>5%</color></b> 증가합니다. 베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>20%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생합니다.",
+                "ja-JP": "베스타의 최대 생명력이 <b><color=#2A80D8>5%</color></b> 증가합니다. 베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>20%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생합니다.",
                 "zh-TW": "薇絲塔的最大生命力增加<b><color=#2A80D8>5%</color></b>。薇絲塔受到攻擊後，若自身的躍進為最大層數，對自身產生2回合<b><color=#DD982C>護盾</color></b>，並消耗所有<b><color=#DD982C>躍進</color></b>層數。受到全體攻擊後，有<b><color=#2A80D8>20%</color></b>機率對隨機敵人發動<b><color=#DD982C>擊退</color></b>。額外發動效果每回合僅觸發1次。",
-                "zh-CN": "薇丝塔的最大生命力增加<b><color=#2A80D8>5%</color></b>。薇丝塔受到攻击后，若自身的跃进为最大层数，对自身产生2回合<b><color=#DD982C>护盾</color></b>，并消耗所有<b><color=#DD982C>跃进</color></b>层数。受到全体攻击后，有<b><color=#2A80D8>20%</color></b>几率对随机敌人发动<b><color=#DD982C>击退</color></b>。额外发动效果每回合仅触发1次。"
+                "zh-CN": "薇絲塔的最大生命力增加<b><color=#2A80D8>5%</color></b>。薇絲塔受到攻擊後，若自身的躍進為最大層數，對自身產生2回合<b><color=#DD982C>護盾</color></b>，並消耗所有<b><color=#DD982C>躍進</color></b>層數。受到全體攻擊後，有<b><color=#2A80D8>20%</color></b>機率對隨機敵人發動<b><color=#DD982C>擊退</color></b>。額外發動效果每回合僅觸發1次。"
               },
               "level_desc": {
                 "ko-KR": "기본 효과",
@@ -132577,11 +132577,11 @@
             {
               "level": 3,
               "skill_desc": {
-                "ko-KR": "베스타의 최대 생명력이 <b><color=#2A80D8>10%</color></b> 증가합니다. 베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>30%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-                "en-US": "Increases Besta's Max HP by <b><color=#2A80D8>10%</color></b>. Grants self <b><color=#DD982C>Barrier</color></b> for 2 turns and removes all stacks of <b><color=#DD982C>Leap</color></b> if Leap is at max stacks after being attacked. Inflicts <b><color=#DD982C>Repel</color></b> on a random enemy with a <b><color=#2A80D8>30%</color></b> chance after being attacked by an attack that targets all. Additional trigger occurs once per turn. This effect can trigger while Toughness is broken.",
-                "ja-JP": "ベスタの最大HPが<b><color=#2A80D8>10％</color></b>上がる。ベスタが攻撃を受けた後、自身の跳躍が最大スタックであれば、自身に2ターン<b><color=#DD982C>バリア</color></b>を発生させ、<b><color=#DD982C>跳躍</color></b>スタックをすべて消去する。全体攻撃を受けた後、<b><color=#2A80D8>30％</color></b>でランダムな敵に<b><color=#DD982C>撃退</color></b>を発動する。追加発動効果は1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
+                "ko-KR": "베스타의 최대 생명력이 <b><color=#2A80D8>10%</color></b> 증가합니다. 베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>30%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생합니다.",
+                "en-US": "베스타의 최대 생명력이 <b><color=#2A80D8>10%</color></b> 증가합니다. 베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>30%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생합니다.",
+                "ja-JP": "베스타의 최대 생명력이 <b><color=#2A80D8>10%</color></b> 증가합니다. 베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>30%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생합니다.",
                 "zh-TW": "薇絲塔的最大生命力增加<b><color=#2A80D8>10%</color></b>。薇絲塔受到攻擊後，若自身的躍進為最大層數，對自身產生2回合<b><color=#DD982C>護盾</color></b>，並消耗所有<b><color=#DD982C>躍進</color></b>層數。受到全體攻擊後，有<b><color=#2A80D8>30%</color></b>機率對隨機敵人發動<b><color=#DD982C>擊退</color></b>。額外發動效果每回合僅觸發1次。",
-                "zh-CN": "薇丝塔的最大生命力增加<b><color=#2A80D8>10%</color></b>。薇丝塔受到攻击后，若自身的跃进为最大层数，对自身产生2回合<b><color=#DD982C>护盾</color></b>，并消耗所有<b><color=#DD982C>跃进</color></b>层数。受到全体攻击后，有<b><color=#2A80D8>30%</color></b>几率对随机敌人发动<b><color=#DD982C>击退</color></b>。额外发动效果每回合仅触发1次。"
+                "zh-CN": "薇絲塔的最大生命力增加<b><color=#2A80D8>10%</color></b>。薇絲塔受到攻擊後，若自身的躍進為最大層數，對自身產生2回合<b><color=#DD982C>護盾</color></b>，並消耗所有<b><color=#DD982C>躍進</color></b>層數。受到全體攻擊後，有<b><color=#2A80D8>30%</color></b>機率對隨機敵人發動<b><color=#DD982C>擊退</color></b>。額外發動效果每回合僅觸發1次。"
               },
               "level_desc": {
                 "ko-KR": "기본 효과",
@@ -132614,11 +132614,11 @@
             {
               "level": 4,
               "skill_desc": {
-                "ko-KR": "베스타의 최대 생명력이 <b><color=#2A80D8>15%</color></b> 증가합니다. 베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>40%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생하며 강인도 격파 상태에서도 발생합니다.",
-                "en-US": "Increases Besta's Max HP by <b><color=#2A80D8>15%</color></b>. Grants self <b><color=#DD982C>Barrier</color></b> for 2 turns and removes all stacks of <b><color=#DD982C>Leap</color></b> if Leap is at max stacks after being attacked. Inflicts <b><color=#DD982C>Repel</color></b> on a random enemy with a <b><color=#2A80D8>40%</color></b> chance after being attacked by an attack that targets all. Additional trigger occurs once per turn. This effect can trigger while Toughness is broken.",
-                "ja-JP": "ベスタの最大HPが<b><color=#2A80D8>15％</color></b>上がる。ベスタが攻撃を受けた後、自身の跳躍が最大スタックであれば、自身に2ターン<b><color=#DD982C>バリア</color></b>を発生させ、<b><color=#DD982C>跳躍</color></b>スタックをすべて消去する。全体攻撃を受けた後、<b><color=#2A80D8>40％</color></b>でランダムな敵に<b><color=#DD982C>撃退</color></b>を発動する。追加発動効果は1ターンに1回のみ発生し、強靭度ブレイク状態でも発生する。",
+                "ko-KR": "베스타의 최대 생명력이 <b><color=#2A80D8>15%</color></b> 증가합니다. 베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>40%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생합니다.",
+                "en-US": "베스타의 최대 생명력이 <b><color=#2A80D8>15%</color></b> 증가합니다. 베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>40%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생합니다.",
+                "ja-JP": "베스타의 최대 생명력이 <b><color=#2A80D8>15%</color></b> 증가합니다. 베스타가 피격 후 자신의 도약이 최대 스택이면 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시키고 <b><color=#DD982C>도약</color></b> 스택을 모두 소거합니다. 전체 공격에 피격 후 <b><color=#2A80D8>40%</color></b> 확률로 무작위 적에게 <b><color=#DD982C>격퇴</color></b>를 발동합니다. 추가 발동 효과는 1턴에 1번만 발생합니다.",
                 "zh-TW": "薇絲塔的最大生命力增加<b><color=#2A80D8>15%</color></b>。薇絲塔受到攻擊後，若自身的躍進為最大層數，對自身產生2回合<b><color=#DD982C>護盾</color></b>，並消耗所有<b><color=#DD982C>躍進</color></b>層數。受到全體攻擊後，有<b><color=#2A80D8>40%</color></b>機率對隨機敵人發動<b><color=#DD982C>擊退</color></b>。額外發動效果每回合僅觸發1次。",
-                "zh-CN": "薇丝塔的最大生命力增加<b><color=#2A80D8>15%</color></b>。薇丝塔受到攻击后，若自身的跃进为最大层数，对自身产生2回合<b><color=#DD982C>护盾</color></b>，并消耗所有<b><color=#DD982C>跃进</color></b>层数。受到全体攻击后，有<b><color=#2A80D8>40%</color></b>几率对随机敌人发动<b><color=#DD982C>击退</color></b>。额外发动效果每回合仅触发1次。"
+                "zh-CN": "薇絲塔的最大生命力增加<b><color=#2A80D8>15%</color></b>。薇絲塔受到攻擊後，若自身的躍進為最大層數，對自身產生2回合<b><color=#DD982C>護盾</color></b>，並消耗所有<b><color=#DD982C>躍進</color></b>層數。受到全體攻擊後，有<b><color=#2A80D8>40%</color></b>機率對隨機敵人發動<b><color=#DD982C>擊退</color></b>。額外發動效果每回合僅觸發1次。"
               },
               "level_desc": {
                 "ko-KR": "기본 효과",

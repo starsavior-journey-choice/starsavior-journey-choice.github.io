@@ -68,11 +68,11 @@ const iconTag = (src, cls = "icon") => src
    journey_choice.json 의 ref.frame / ref.frame_bg 가 정한다 — FE 는 칠하기만 한다.
    아이템 아이콘은 원본이 풀컬러라 프레임을 씌우지 않는다(색 6,406종). */
 function refIcon(ref, big) {
-  if (!ref || !ref.img) return "";
+  if (!ref || !ref.image) return "";
   /* 배경은 항목마다 다르다 — 잠재력은 일반/구원자전용/역할전용/범용으로 갈리고
      그 판정은 만드는 쪽이 해서 frame(색) · frame_bg(문양 이미지)로 실어 보낸다.
      이미지가 없으면 브라우저가 그냥 안 그리고 색이 남는다. */
-  if (!ref.frame && !ref.frame_bg) return iconTag(ref.img, big ? "icon icon-lg" : "icon");
+  if (!ref.frame && !ref.frame_bg) return iconTag(ref.image, big ? "icon icon-lg" : "icon");
   /* 배경 이미지가 있으면 그것만 쓴다 — 이미지에 둥근 모서리/투명부가 있어서
      아래에 색을 깔면 모서리로 색이 삐져나온다. 색은 이미지가 없을 때의 폴백이다.
      background-image 를 **직접** 넣는다. 커스텀 프로퍼티(--frame-bg)에 url() 을
@@ -82,7 +82,7 @@ function refIcon(ref, big) {
     ? `background-image:url('${ref.frame_bg}')`
     : `background-color:${ref.frame}`;
   return `<span class="icon-frame${big ? " lg" : ""}" ` +
-         `style="${esc(style)}">${iconTag(ref.img, "icon")}</span>`;
+         `style="${esc(style)}">${iconTag(ref.image, "icon")}</span>`;
 }
 
 /* ------------------------------------------------------------------
