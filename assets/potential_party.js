@@ -252,13 +252,13 @@ function renderObtained() {
   /* 이름 오름차순. 단일과 택1 묶음을 한 목록에 섞는다 — 묶음의 대표 이름은
      옵션 중 사전순 첫 이름이다. */
   const entries = [...singles.values()]
-    .map((e) => ({ type: "single", ...e, rep: L(e.p.name) }))
+    .map((e) => ({ type: "single", p: e.p, sources: e.sources, rep: L(e.p.name) }))
     .concat(groups.map((g) => ({
-      type: "group", ...g,
+      type: "group", arc: g.arc, set: g.set, opts: g.opts.map((x) => x.p),
       rep: g.opts.map(({ p }) => L(p.name))
         .sort((a, b) => a.localeCompare(b, LANG))[0],
     })));
-  entries.sort((x, y) => x.rep.localeCompare(y.rep, LANG));
+  entries.sort((a, b) => a.rep.localeCompare(b.rep, LANG));
 
   el.innerHTML = entries.map((e) => {
     if (e.type === "single") {
@@ -271,7 +271,7 @@ function renderObtained() {
       </button>`;
     }
     /* 택1 묶음 — [아이콘 통찰의 솜씨 또는 아이콘 파괴의 솜씨 중 택1] */
-    const parts = e.opts.map(({ p }) => `${iconHtml(p)}${esc(L(p.name))}`);
+    const parts = e.opts.map((p) => `${iconHtml(p)}${esc(L(p.name))}`);
     return `<button type="button" class="poten-chip group" data-arc="${e.arc.id}"
         data-set="${e.set.event_id}">
       ${parts.join(`<span class="or">${esc(t("ap_or"))}</span>`)}
@@ -279,17 +279,33 @@ function renderObtained() {
     </button>`;
   }).join("");
 
+  /* 클릭 핸들러는 칩의 data-* 속성으로 대상을 찾는다(원래 스타일).
+     병합 칩의 출처는 클릭 시점에 편성 전체를 훑어 모은다. */
   el.querySelectorAll(".poten-chip").forEach((chip) => {
     chip.addEventListener("click", () => {
       if (chip.classList.contains("group")) {
         const arc = byId(Number(chip.dataset.arc));
         const set = (arc.potential_sets || [])
-          .find((s) => String(s.event_id) === chip.dataset.set);
+          .find((st) => String(st.event_id) === chip.dataset.set);
         showGroupPop(arc, set);
         return;
       }
-      const e = singles.get(Number(chip.dataset.p));
-      showPop(e.p, e.sources);
+      const pid = Number(chip.dataset.p);
+      const sources = [];
+      let found = null;
+      for (const arc of selected()) {
+        const p = arc.potentials.find((x) => x.id === pid);
+        if (p) { found = p; sources.push(L(arc.name)); }
+      }
+      const sv = saviorId != null ? bySaviorId(saviorId) : null;
+      if (sv) {
+        /* 렌더 때와 같은 조건 — 공명 단계가 resoLevel 이하인 변형만 출처다 */
+        const u = (sv.resonance_potens || [])
+          .find((x) => x.poten && x.poten.id === pid
+                       && (x.step ?? Infinity) <= resoLevel);
+        if (u) { found = u.poten; sources.push(L(sv.name)); }
+      }
+      showPop(found, sources);
     });
   });
 }
