@@ -25,6 +25,7 @@ let TEMPLATES = {};
 let ENTITIES = {};
 /* SD_* -> 5개국어 라벨. 데이터에서 모은다 — 난이도 이름을 i18n 에 또 적지 않는다. */
 let DIFFICULTIES = new Map();
+let DIFFICULTY_KEYS = [];   /* SD_* 전체 — 배제 필터의 "숨길 난이도" 계산에 쓴다 */
 let repaintTheme = () => {};
 let renderTabs = () => {};
 let CARDS = [];
@@ -184,17 +185,24 @@ function variantHtml(v, loc) {
   }${v.condition ? conditionBlock(v.condition, loc) : ""}<div class="rewards">${body}</div></div>`;
 }
 
-/** 난이도를 고르면 그 난이도의 경우만 남긴다.
+/** 난이도를 고르면 선택한 난이도를 **포함하는 변형만** 남긴다.
  *
- * 한 선택지 안에 난이도가 있는 경우와 없는 경우가 섞이는 일은 0건이다
- * (난이도 미확정 건은 만드는 쪽에서 이미 뺐다). 그래서 "난이도 축이 있는
- * 선택지" 면 전부 있고, 없으면 전부 없다 — 걸러도 빈 선택지가 남지 않는다.
+ * 예: 슬라포칼립스(이지/노말/하드 개별 변형) 하드 선택 -> 하드 변형만 표시.
+ * 비치발리볼처럼 한 변형이 이지+노말+하드 를 모두 가리키는 경우도 있어서
+ * (difficulty_keys = [E,N,H]) "숨길 키와 겹치면 숨김" 으로 하면 이런 변형이
+ * 어떤 선택에서도 사라진다 — 포함 판정이 정답이다. 키가 없는 변형(난이도
+ * 축이 아닌 선택지)은 항상 남긴다.
+ *
+ * 모든 변형이 가려진 선택지는 빈 목록을 돌려준다 — 이벤트 통째 숨김 여부는
+ * render 와 cardHtml 이 판단한다.
  */
 function visibleVariants(c) {
   const all = c.variants || [];
   if (!activeDiff) return all;
-  const scoped = all.filter((v) => (v.difficulty_keys || []).includes(activeDiff));
-  return scoped.length ? scoped : all;
+  return all.filter((v) => {
+    const ks = v.difficulty_keys || [];
+    return !ks.length || ks.includes(activeDiff);
+  });
 }
 
 function choiceHtml(c, i, total, key) {
@@ -228,8 +236,11 @@ function cardHtml(card) {
     .concat(e.type ? [`<span class="badge">${esc(L(e.type))}</span>`] : [])
     .join("");
 
-  const choices = (e.choices || [])
-    .map((c, i) => choiceHtml(c, i, e.choices.length, card.key)).join("");
+  /* 난이도 필터로 변형이 모두 가려진 선택지는 아예 그리지 않는다 —
+     빈 선택지 상자가 남으면 "선택지가 사라졌나" 착각을 준다. */
+  const kept = (e.choices || []).filter((c) => visibleVariants(c).length);
+  const choices = kept
+    .map((c, i) => choiceHtml(c, i, kept.length, card.key)).join("");
 
   const ids = card.ids && card.ids.length ? ` title="EventGroupId ${card.ids.join(", ")}"` : "";
   return `<article class="event">
@@ -406,11 +417,6 @@ function buildCards(doc) {
 const variantCount = (event) =>
   (event.choices || []).reduce((n, c) => n + visibleVariants(c).length, 0);
 
-/* 필터도 표시 라벨이 아니라 SD_* 로 비교한다 — 언어를 바꿔도 결과가 같다. */
-const hasDifficulty = (event, want) =>
-  (event.choices || []).some((c) => (c.variants || []).some((v) =>
-    (v.difficulty_keys || []).includes(want)));
-
 /* ------------------------------------------------------------------
    렌더 / 이벤트
    ------------------------------------------------------------------ */
@@ -423,7 +429,9 @@ function render() {
   const html = [];
   for (const card of CARDS) {
     if (activeSource && card.source !== activeSource) continue;
-    if (activeDiff && !hasDifficulty(card.event, activeDiff)) continue;
+    /* 난이도 배제로 보여줄 변형이 하나도 안 남으면 그때만 카드를 숨긴다 —
+       이벤트가 난이도 필터로 통째로 사라지는 일은 없다. */
+    if (activeDiff && variantCount(card.event) === 0) continue;
     if (q && !card.s.includes(q)) continue;
     events += 1;
     variants += variantCount(card.event);
@@ -559,6 +567,7 @@ fetch(DATA_URL)
     ENTITIES = doc._entities || {};
     CARDS = buildCards(doc);
     DIFFICULTIES = collectDifficulties(CARDS);
+    DIFFICULTY_KEYS = [...DIFFICULTIES.keys()];
     setLang(LANG);
     repaintTheme = mountTheme(document.getElementById("theme"));
     buildControls();
