@@ -21136,6 +21136,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "battle_names": [
                 {
                   "ko-KR": "약탈자 토벌 의뢰 Ⅰ",
@@ -21275,10 +21278,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -21289,6 +21289,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "battle_names": [
                 {
@@ -21432,9 +21435,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             }
           ]
@@ -21589,6 +21589,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "battle_names": [
                 {
@@ -21782,10 +21785,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -21796,6 +21796,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "battle_names": [
                 {
@@ -21992,9 +21995,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -22006,6 +22006,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "battle_names": [
                 {
@@ -22132,9 +22135,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             },
             {
@@ -22146,6 +22146,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "battle_names": [
                 {
@@ -22274,9 +22277,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             },
             {
@@ -22288,6 +22288,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "battle_names": [
                 {
@@ -22416,9 +22419,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -22593,6 +22593,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "battle_names": [
                 {
                   "ko-KR": "탈영병 토벌 의뢰 Ⅰ",
@@ -22717,10 +22720,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -22731,6 +22731,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "battle_names": [
                 {
@@ -22856,10 +22859,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -22870,6 +22870,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "battle_names": [
                 {
@@ -22995,10 +22998,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -23009,6 +23009,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "battle_names": [
                 {
@@ -23137,9 +23140,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -23151,6 +23151,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "battle_names": [
                 {
@@ -23279,9 +23282,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -23293,6 +23293,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "battle_names": [
                 {
@@ -23421,9 +23424,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             }
           ]
@@ -23591,6 +23591,9 @@
                   "zh-CN": "困难"
                 }
               ],
+              "difficulty_keys": [
+                "SD_HARD"
+              ],
               "battle_names": [
                 {
                   "ko-KR": "남작 토벌 의뢰 Ⅰ",
@@ -23733,9 +23736,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             },
             {
@@ -23747,6 +23747,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "battle_names": [
                 {
@@ -23892,9 +23895,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             },
             {
@@ -23906,6 +23906,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "battle_names": [
                 {
@@ -24051,9 +24054,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -24176,6 +24176,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "battle_names": [
                 {
@@ -24331,9 +24334,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             },
             {
@@ -24345,6 +24345,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "battle_names": [
                 {
@@ -24502,9 +24505,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             },
             {
@@ -24516,6 +24516,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "battle_names": [
                 {
@@ -24673,9 +24676,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -24811,6 +24811,11 @@
                   "zh-CN": "困难"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY",
+                "SD_NORMAL",
+                "SD_HARD"
+              ],
               "battle_names": [
                 {
                   "ko-KR": "플로라 긴급 토벌 의뢰",
@@ -24896,12 +24901,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY",
-                "SD_NORMAL",
-                "SD_HARD"
-              ]
+              "failure_rewards": null
             }
           ]
         }
@@ -25109,6 +25109,11 @@
                   "zh-CN": "困难"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY",
+                "SD_NORMAL",
+                "SD_HARD"
+              ],
               "battle_names": [
                 {
                   "ko-KR": "칼라이드 긴급 의뢰",
@@ -25194,12 +25199,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY",
-                "SD_NORMAL",
-                "SD_HARD"
-              ]
+              "failure_rewards": null
             }
           ]
         }
@@ -25770,6 +25770,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "condition": {
                 "type": "RR_COIN_USE",
                 "value": 50,
@@ -25838,10 +25841,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -25853,6 +25853,9 @@
                   "zh-CN": "普通"
                 }
               ],
+              "difficulty_keys": [
+                "SD_NORMAL"
+              ],
               "condition": {
                 "type": "RR_COIN_USE",
                 "value": 50,
@@ -25922,9 +25925,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -25937,6 +25937,9 @@
                   "zh-CN": "困难"
                 }
               ],
+              "difficulty_keys": [
+                "SD_HARD"
+              ],
               "condition": {
                 "type": "RR_COIN_USE",
                 "value": 50,
@@ -26006,9 +26009,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -26031,6 +26031,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -26104,10 +26107,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -26118,6 +26118,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -26192,9 +26195,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -26206,6 +26206,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -26280,9 +26283,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -26306,6 +26306,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "condition": {
                 "type": "RR_STAMINA_USE",
                 "value": 20,
@@ -26393,10 +26396,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -26408,6 +26408,9 @@
                   "zh-CN": "普通"
                 }
               ],
+              "difficulty_keys": [
+                "SD_NORMAL"
+              ],
               "condition": {
                 "type": "RR_STAMINA_USE",
                 "value": 20,
@@ -26496,9 +26499,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -26511,6 +26511,9 @@
                   "zh-CN": "困难"
                 }
               ],
+              "difficulty_keys": [
+                "SD_HARD"
+              ],
               "condition": {
                 "type": "RR_STAMINA_USE",
                 "value": 20,
@@ -26599,9 +26602,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -26625,6 +26625,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "condition": null,
               "success_rewards": [
                 [
@@ -26654,10 +26657,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -26669,6 +26669,9 @@
                   "zh-CN": "普通"
                 }
               ],
+              "difficulty_keys": [
+                "SD_NORMAL"
+              ],
               "condition": null,
               "success_rewards": [
                 [
@@ -26699,9 +26702,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -26714,6 +26714,9 @@
                   "zh-CN": "困难"
                 }
               ],
+              "difficulty_keys": [
+                "SD_HARD"
+              ],
               "condition": null,
               "success_rewards": [
                 [
@@ -26744,9 +26747,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -26794,6 +26794,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "condition": {
                 "type": "RR_COIN_USE",
                 "value": 50,
@@ -26862,10 +26865,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -26877,6 +26877,9 @@
                   "zh-CN": "普通"
                 }
               ],
+              "difficulty_keys": [
+                "SD_NORMAL"
+              ],
               "condition": {
                 "type": "RR_COIN_USE",
                 "value": 50,
@@ -26946,9 +26949,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -26961,6 +26961,9 @@
                   "zh-CN": "困难"
                 }
               ],
+              "difficulty_keys": [
+                "SD_HARD"
+              ],
               "condition": {
                 "type": "RR_COIN_USE",
                 "value": 50,
@@ -27030,9 +27033,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -27055,6 +27055,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -27112,10 +27115,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -27126,6 +27126,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -27184,9 +27187,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -27198,6 +27198,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -27256,9 +27259,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -27282,12 +27282,12 @@
                   "zh-CN": "简单"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_EASY"
-              ]
+              ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -27299,12 +27299,12 @@
                   "zh-CN": "普通"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_NORMAL"
               ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null,
               "pp_scale": 15000
             },
             {
@@ -27317,12 +27317,12 @@
                   "zh-CN": "困难"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_HARD"
               ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null,
               "pp_scale": 25000
             }
           ]
@@ -27369,6 +27369,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_COIN_USE",
@@ -27423,10 +27426,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -27437,6 +27437,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_COIN_USE",
@@ -27492,9 +27495,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -27506,6 +27506,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_COIN_USE",
@@ -27561,9 +27564,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -27586,6 +27586,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -27644,10 +27647,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -27658,6 +27658,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -27717,9 +27720,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -27731,6 +27731,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -27790,9 +27793,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -27816,6 +27816,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "condition": null,
               "success_rewards": [
                 [
@@ -27833,10 +27836,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -27847,6 +27847,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": null,
               "success_rewards": [
@@ -27866,9 +27869,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -27880,6 +27880,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": null,
               "success_rewards": [
@@ -27899,9 +27902,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -27949,6 +27949,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "condition": {
                 "type": "RR_COIN_USE",
                 "value": 80,
@@ -28002,10 +28005,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -28016,6 +28016,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_COIN_USE",
@@ -28071,9 +28074,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -28085,6 +28085,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_COIN_USE",
@@ -28140,9 +28143,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -28165,6 +28165,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -28223,10 +28226,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -28237,6 +28237,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -28296,9 +28299,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -28310,6 +28310,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -28369,9 +28372,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -28395,6 +28395,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "condition": null,
               "success_rewards": [
                 [
@@ -28412,10 +28415,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -28426,6 +28426,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": null,
               "success_rewards": [
@@ -28445,9 +28448,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -28459,6 +28459,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": null,
               "success_rewards": [
@@ -28478,9 +28481,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -28527,6 +28527,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_STAMINA_USE",
@@ -28615,10 +28618,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -28629,6 +28629,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAMINA_USE",
@@ -28718,9 +28721,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -28732,6 +28732,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAMINA_USE",
@@ -28821,9 +28824,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -28846,6 +28846,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -28919,10 +28922,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -28933,6 +28933,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -29007,9 +29010,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -29021,6 +29021,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -29095,9 +29098,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -29121,12 +29121,12 @@
                   "zh-CN": "简单"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_EASY"
-              ]
+              ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -29138,12 +29138,12 @@
                   "zh-CN": "普通"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_NORMAL"
               ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null,
               "pp_scale": 15000
             },
             {
@@ -29156,12 +29156,12 @@
                   "zh-CN": "困难"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_HARD"
               ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null,
               "pp_scale": 25000
             }
           ]
@@ -29208,6 +29208,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -29281,10 +29284,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -29295,6 +29295,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -29369,9 +29372,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -29383,6 +29383,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -29457,9 +29460,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -29482,6 +29482,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -29539,10 +29542,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -29553,6 +29553,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -29611,9 +29614,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -29625,6 +29625,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -29683,9 +29686,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -29708,6 +29708,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_STAMINA_USE",
@@ -29764,10 +29767,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -29778,6 +29778,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAMINA_USE",
@@ -29835,9 +29838,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -29849,6 +29849,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAMINA_USE",
@@ -29906,9 +29909,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -29932,6 +29932,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "condition": null,
               "success_rewards": [
                 [
@@ -29961,10 +29964,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -29976,6 +29976,9 @@
                   "zh-CN": "普通"
                 }
               ],
+              "difficulty_keys": [
+                "SD_NORMAL"
+              ],
               "condition": null,
               "success_rewards": [
                 [
@@ -30006,9 +30009,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -30021,6 +30021,9 @@
                   "zh-CN": "困难"
                 }
               ],
+              "difficulty_keys": [
+                "SD_HARD"
+              ],
               "condition": null,
               "success_rewards": [
                 [
@@ -30051,9 +30054,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -30100,6 +30100,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -30173,10 +30176,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -30187,6 +30187,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -30261,9 +30264,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -30275,6 +30275,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -30349,9 +30352,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -30374,6 +30374,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -30431,10 +30434,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -30445,6 +30445,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -30503,9 +30506,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -30517,6 +30517,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -30575,9 +30578,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -30600,6 +30600,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_STAMINA_USE",
@@ -30656,10 +30659,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -30670,6 +30670,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAMINA_USE",
@@ -30727,9 +30730,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -30741,6 +30741,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAMINA_USE",
@@ -30798,9 +30801,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -30824,6 +30824,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "condition": null,
               "success_rewards": [
                 [
@@ -30853,10 +30856,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -30868,6 +30868,9 @@
                   "zh-CN": "普通"
                 }
               ],
+              "difficulty_keys": [
+                "SD_NORMAL"
+              ],
               "condition": null,
               "success_rewards": [
                 [
@@ -30898,9 +30901,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -30913,6 +30913,9 @@
                   "zh-CN": "困难"
                 }
               ],
+              "difficulty_keys": [
+                "SD_HARD"
+              ],
               "condition": null,
               "success_rewards": [
                 [
@@ -30943,9 +30946,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -30995,6 +30995,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -31069,10 +31072,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -31083,6 +31083,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -31157,10 +31160,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -31171,6 +31171,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -31246,9 +31249,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -31260,6 +31260,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -31335,9 +31338,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -31349,6 +31349,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -31424,9 +31427,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             },
             {
@@ -31438,6 +31438,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -31513,9 +31516,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -31539,6 +31539,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "condition": {
                 "type": "RR_STAMINA_USE",
                 "value": 10,
@@ -31566,10 +31569,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -31581,6 +31581,9 @@
                   "zh-CN": "普通"
                 }
               ],
+              "difficulty_keys": [
+                "SD_NORMAL"
+              ],
               "condition": {
                 "type": "RR_STAMINA_USE",
                 "value": 10,
@@ -31609,9 +31612,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -31624,6 +31624,9 @@
                   "zh-CN": "困难"
                 }
               ],
+              "difficulty_keys": [
+                "SD_HARD"
+              ],
               "condition": {
                 "type": "RR_STAMINA_USE",
                 "value": 10,
@@ -31652,9 +31655,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -31678,12 +31678,12 @@
                   "zh-CN": "简单"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_EASY"
-              ]
+              ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -31695,12 +31695,12 @@
                   "zh-CN": "普通"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_NORMAL"
               ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null,
               "pp_scale": 15000
             },
             {
@@ -31713,12 +31713,12 @@
                   "zh-CN": "困难"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_HARD"
               ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null,
               "pp_scale": 25000
             }
           ]
@@ -31766,6 +31766,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "condition": {
                 "type": "RR_STAT",
                 "target": "JST_POWER",
@@ -31809,10 +31812,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -31823,6 +31823,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -31868,9 +31871,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -31882,6 +31882,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -31927,9 +31930,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -31953,6 +31953,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "condition": {
                 "type": "RR_PP_USE",
                 "value": 10,
@@ -31995,10 +31998,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -32010,6 +32010,9 @@
                   "zh-CN": "普通"
                 }
               ],
+              "difficulty_keys": [
+                "SD_NORMAL"
+              ],
               "condition": {
                 "type": "RR_PP_USE",
                 "value": 10,
@@ -32053,9 +32056,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -32068,6 +32068,9 @@
                   "zh-CN": "困难"
                 }
               ],
+              "difficulty_keys": [
+                "SD_HARD"
+              ],
               "condition": {
                 "type": "RR_PP_USE",
                 "value": 10,
@@ -32111,9 +32114,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -32137,12 +32137,12 @@
                   "zh-CN": "简单"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_EASY"
-              ]
+              ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -32154,12 +32154,12 @@
                   "zh-CN": "普通"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_NORMAL"
               ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null,
               "pp_scale": 15000
             },
             {
@@ -32172,12 +32172,12 @@
                   "zh-CN": "困难"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_HARD"
               ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null,
               "pp_scale": 25000
             }
           ]
@@ -32225,6 +32225,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "condition": {
                 "type": "RR_STAT",
                 "target": "JST_HEALTH",
@@ -32268,10 +32271,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -32282,6 +32282,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -32327,9 +32330,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -32341,6 +32341,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "condition": {
                 "type": "RR_STAT",
@@ -32386,9 +32389,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -32412,6 +32412,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "condition": {
                 "type": "RR_COIN_USE",
                 "value": 20,
@@ -32453,10 +32456,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -32468,6 +32468,9 @@
                   "zh-CN": "普通"
                 }
               ],
+              "difficulty_keys": [
+                "SD_NORMAL"
+              ],
               "condition": {
                 "type": "RR_COIN_USE",
                 "value": 20,
@@ -32510,9 +32513,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -32525,6 +32525,9 @@
                   "zh-CN": "困难"
                 }
               ],
+              "difficulty_keys": [
+                "SD_HARD"
+              ],
               "condition": {
                 "type": "RR_COIN_USE",
                 "value": 20,
@@ -32567,9 +32570,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -32593,12 +32593,12 @@
                   "zh-CN": "简单"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_EASY"
-              ]
+              ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -32610,12 +32610,12 @@
                   "zh-CN": "普通"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_NORMAL"
               ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null,
               "pp_scale": 15000
             },
             {
@@ -32628,12 +32628,12 @@
                   "zh-CN": "困难"
                 }
               ],
-              "condition": null,
-              "success_rewards": [],
-              "failure_rewards": null,
               "difficulty_keys": [
                 "SD_HARD"
               ],
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null,
               "pp_scale": 25000
             }
           ]
@@ -32680,6 +32680,9 @@
                   "zh-CN": "普通"
                 }
               ],
+              "difficulty_keys": [
+                "SD_NORMAL"
+              ],
               "condition": null,
               "success_rewards": [
                 [
@@ -32713,9 +32716,6 @@
                   }
                 ]
               ],
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -32727,6 +32727,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "condition": null,
               "success_rewards": [
@@ -32759,10 +32762,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             }
           ]
         }
@@ -39845,6 +39845,9 @@
                   "zh-CN": "简单"
                 }
               ],
+              "difficulty_keys": [
+                "SD_EASY"
+              ],
               "battle_names": [
                 {
                   "ko-KR": "토벌 평가전",
@@ -39924,10 +39927,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -39938,6 +39938,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "battle_names": [
                 {
@@ -40319,9 +40322,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -40334,6 +40334,9 @@
                   "zh-CN": "困难"
                 }
               ],
+              "difficulty_keys": [
+                "SD_HARD"
+              ],
               "battle_names": [
                 {
                   "ko-KR": "토벌 평가전",
@@ -40714,9 +40717,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]
@@ -40765,6 +40765,9 @@
                   "zh-TW": "簡單",
                   "zh-CN": "简单"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_EASY"
               ],
               "battle_names": [
                 {
@@ -40942,10 +40945,7 @@
                   }
                 ]
               ],
-              "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_EASY"
-              ]
+              "failure_rewards": null
             },
             {
               "difficulties": [
@@ -40956,6 +40956,9 @@
                   "zh-TW": "普通",
                   "zh-CN": "普通"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_NORMAL"
               ],
               "battle_names": [
                 {
@@ -41284,9 +41287,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_NORMAL"
-              ],
               "pp_scale": 15000
             },
             {
@@ -41298,6 +41298,9 @@
                   "zh-TW": "困難",
                   "zh-CN": "困难"
                 }
+              ],
+              "difficulty_keys": [
+                "SD_HARD"
               ],
               "battle_names": [
                 {
@@ -41776,9 +41779,6 @@
                 ]
               ],
               "failure_rewards": null,
-              "difficulty_keys": [
-                "SD_HARD"
-              ],
               "pp_scale": 25000
             }
           ]

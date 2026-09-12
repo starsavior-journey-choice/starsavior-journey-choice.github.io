@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>잠재력</title>
+<link rel="stylesheet" href="assets/theme.css?v=24">
+<script>
+/* 저장된 테마를 첫 페인트 전에 적용한다(모듈은 defer 라 한 프레임 늦다). */
+try {
+  var m = localStorage.getItem("ss-theme");
+  if (m === "light" || m === "dark") document.documentElement.setAttribute("data-theme", m);
+} catch (e) { /* 접근이 막힌 브라우저 — 시스템 설정으로 간다 */ }
+</script>
+<style>
+/* 잠재력 페이지 전용 모양. 카드·섹션 제목 등 공용 컴포넌트는 theme.css,
+   공통 footer 는 assets/partials.js 가 담당한다 — 여기엔 이 페이지의 배치만. */
+#out { width: 100%; }
+/* 스탯 인자 아이콘 — 테두리 없이 육각형 배경만 보이게 한다. */
+.icon-frame.no-border { border: 0; }
+/* 스탯 인자(육각형)는 배경 + 글리프 조합. 원본 아이콘 통째로 쓰면 육각형이
+   잘리고 글리프가 차 보이므로, 칸을 키우고 배경은 잘리지 않게(contain),
+   글리프는 칸의 6할로 줄인다. 사각 프레임 모서리도 육각형에는 거슬리므로
+   border-radius 도 빼고, 배경을 늘려 잘리지 않게 한다. */
+.icon-frame.stat-icon {
+  width: 2.1em; height: 2.1em;
+  border: 0; border-radius: 0;
+  background-size: contain; background-position: center;
+  background-repeat: no-repeat;
+}
+.stat-glyph { width: 60%; height: 60%; object-fit: contain; }
+.badge-sub {
+  font-size: 0.72rem; padding: 1px 7px; border-radius: 4px;
+  background: var(--result-bg); border: 1px solid var(--border-color);
+  color: var(--text-sub);
+}
+.badge-sub.savior { color: var(--banner-active); border-color: var(--banner-active); }
+.levels { list-style: none; margin: 0; padding: 0; }
+.levels li {
+  display: grid; grid-template-columns: auto auto 1fr; gap: 4px 8px;
+  align-items: baseline;
+  padding: 4px 0; font-size: 0.8rem; line-height: 1.5;
+  border-top: 1px solid var(--border-color);
+}
+.levels li:first-child { border-top: 0; }
+.lv { font-weight: 700; white-space: nowrap; }
+.pp { color: var(--text-sub); white-space: nowrap; }
+.stat-sub {
+  margin: 12px 0 6px; font-size: 0.9rem; font-weight: 700;
+  color: var(--accent);
+}
+/* 계수 상자 — 게임의 "계수 (공격력 계수 0.32 …)" 줄. 설명 아래, 레벨 목록 위.
+   라벨은 데이터가 싣는다. */
+/* 버프 연동 — 설명이 가리키는 전투 버프 칩(카드 맨 아래)과 그 자리 상세. */
+.buff-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+.buff-chip {
+  display: inline-flex; align-items: center; gap: 5px;
+  border: 1px solid var(--border-color); border-radius: 6px;
+  padding: 2px 8px 2px 3px;
+  background: var(--result-bg); color: inherit; font: inherit; font-size: 0.76rem;
+  cursor: pointer;
+}
+.buff-chip:hover { border-color: var(--banner-active); }
+.buff-chip img { width: 20px; height: 20px; object-fit: contain; flex: none; }
+.buff-detail {
+  margin-top: 8px; padding: 8px 10px;
+  border: 1px solid var(--border-color); border-radius: 6px;
+  background: var(--result-bg);
+  font-size: 0.8rem; line-height: 1.55;
+}
+.buff-detail .buff-head { display: flex; align-items: center; gap: 7px; margin-bottom: 4px; }
+.buff-detail img { width: 24px; height: 24px; object-fit: contain; flex: none; }
+.buff-detail .buff-name { font-weight: 700; }
+.buff-detail .buff-kind {
+  font-size: 0.64rem; padding: 0 5px; border-radius: 4px;
+  border: 1px solid var(--border-color); color: var(--text-sub);
+}
+.buff-detail .buff-kind.buff { color: var(--banner-active); border-color: var(--banner-active); }
+.buff-detail .buff-desc { color: var(--text-color); }
+</style>
+</head>
+<body>
+
+<div class="journey-container">
+  <!-- 화면 문구는 assets/i18n.js 가 채운다. 그룹 제목(일반/특수/스탯 잠재력)과
+       스탯 이름(힘/체력…)은 게임 용어라 resolved/potentials.json 이 5개 언어로
+       싣고 온다 — 여기 하드코딩하지 않는다. -->
+  <div class="page-head">
+    <h1 class="page-title"><span data-i18n="title_potential">잠재력</span><small><span
+      id="stat-count">–</span><span data-i18n="stat_potens">개 잠재력</span></small></h1>
+    <span class="spacer"></span>
+    <button type="button" class="theme-toggle" id="theme">◐</button>
+  </div>
+
+  <div class="search-box-wrapper">
+    <input type="search" id="q" autocomplete="off">
+    <select id="lang" data-i18n-label="language">
+      <option value="ko-KR">한국어</option>
+      <option value="en-US">English</option>
+      <option value="ja-JP">日本語</option>
+      <option value="zh-TW">繁體</option>
+      <option value="zh-CN">简体</option>
+    </select>
+  </div>
+
+  <div class="tabs" id="tabs"></div>
+
+  <div id="out"><p class="status" data-i18n="loading">불러오는 중…</p></div>
+
+  <footer class="site-footer" data-site-footer></footer>
+</div>
+
+<script type="module" src="assets/potential.js?v=11"></script>
+</body>
+</html>

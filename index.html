@@ -3,41 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>스타 세이비어 DB</title>
-<link rel="canonical" href="journey-choice.html">
-<!-- 지금은 페이지가 하나라서 그리로 넘긴다. 내용을 여기에 복사하면 두 파일을
-     같이 고쳐야 하므로 리다이렉트로 둔다. 페이지가 늘면 이 파일이 목록이 된다.
-
-     replace() 를 쓴다 — href 대입이면 뒤로 가기가 이 파일로 돌아와 무한히 튄다.
-     meta refresh 는 스크립트가 막힌 환경용 폴백이고, 그마저 안 되면 아래 링크가
-     보인다. 세 겹을 두는 이유는 이게 사이트의 유일한 진입점이기 때문이다. -->
-<script>location.replace("journey-choice.html" + location.search + location.hash);</script>
-<meta http-equiv="refresh" content="0; url=journey-choice.html">
+<title>스타 세이비어 DB V2</title>
+<!-- 진입점. journey-choice 로 자동으로 넘기지 않는다 — 페이지가 늘었으므로
+     여기가 목록이다. 이전에는 location.replace 리다이렉트였다. -->
+<link rel="stylesheet" href="assets/theme.css?v=24">
+<script>
+/* 저장된 테마를 첫 페인트 전에 적용한다(다른 페이지와 같은 규칙). */
+try {
+  var m = localStorage.getItem("ss-theme");
+  if (m === "light" || m === "dark") document.documentElement.setAttribute("data-theme", m);
+} catch (e) { /* 접근이 막힌 브라우저 — 시스템 설정으로 간다 */ }
+</script>
 <style>
-  /* 리다이렉트가 한 프레임이라도 보이는 경우를 위해 — 흰 화면이 번쩍이지 않게
-     뷰어의 테마를 따른다. */
-  :root { color-scheme: light dark; }
-  body {
-    margin: 0; min-height: 100vh;
-    display: flex; align-items: center; justify-content: center;
-    font: 14px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI",
-          "Noto Sans KR", Roboto, sans-serif;
-    background: #f5f5f5; color: #1a1a1a;
-  }
-  a { color: #2f6fc4; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #1a1a1a; color: #e8e8e8; }
-    a { color: #60a5fa; }
-  }
-  .box { text-align: center; padding: 24px; }
-  h1 { margin: 0 0 6px; font-size: 1.1rem; font-weight: 700; }
-  p { margin: 0; opacity: 0.7; }
+/* 랜딩 전용 모양. 팔레트는 theme.css 의 변수를 쓴다 — 다크 팔레트가 바뀌면
+   같이 따라간다. 페이지 자체가 작아 공용 클래스를 늘리지 않았다. */
+:root { color-scheme: light dark; }
+body {
+  margin: 0; min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--bg-color, #f2f3f5); color: var(--text-color, #24252a);
+  font: 15px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI",
+        "Noto Sans KR", Roboto, sans-serif;
+}
+.wrap { text-align: center; padding: 32px 20px; max-width: 640px; }
+h1 {
+  margin: 0 0 4px; font-size: 1.7rem; font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.sub { margin: 0 0 28px; color: var(--text-sub, #6b6f76); font-size: 0.95rem; }
+.cards {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px; text-align: left;
+}
+.landing-card {
+  display: block; padding: 18px 18px 16px;
+  background: var(--card-bg, #fff);
+  border: 1px solid var(--border-color, #dfe1e5); border-radius: 12px;
+  color: inherit; text-decoration: none;
+  transition: transform 0.12s ease, border-color 0.12s ease;
+}
+.landing-card:hover, .landing-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--banner-active, #3f6fb5);
+  outline: none;
+}
+.landing-card h2 { margin: 0 0 4px; font-size: 1.05rem; font-weight: 700; }
+.landing-card p { margin: 0; font-size: 0.82rem; color: var(--text-sub, #6b6f76); line-height: 1.55; }
+.foot { margin-top: 28px; font-size: 0.75rem; color: var(--text-sub, #6b6f76); }
+.foot a { color: inherit; }
 </style>
 </head>
 <body>
-<div class="box">
-  <h1>스타 세이비어 DB</h1>
-  <p><a href="journey-choice.html">여정 선택지</a> 로 이동합니다.</p>
+<div class="wrap">
+  <h1>스타 세이비어 DB V2</h1>
+  <p class="sub">여정 선택지 · 잠재력 · 잠재력 편성 · 버프</p>
+
+  <div class="cards">
+    <a class="landing-card" href="journey-choice.html">
+      <h2>여정 선택지</h2>
+      <p>여정 이벤트의 선택지와 조건, 성공·실패 보상을 한 화면에서 봅니다.</p>
+    </a>
+    <a class="landing-card" href="potential.html">
+      <h2>잠재력</h2>
+      <p>일반·특수 잠재력과 여정 스탯 인자를 모아 봅니다.</p>
+    </a>
+    <a class="landing-card" href="potential_party.html">
+      <h2>잠재력 편성</h2>
+      <p>구원자 1명과 아르카나 5개를 편성해 얻을 수 있는 잠재력을 한눈에 봅니다.</p>
+    </a>
+    <a class="landing-card" href="buff.html">
+      <h2>버프</h2>
+      <p>전투 버프와 디버프 효과를 검색해 봅니다.</p>
+    </a>
+  </div>
+
+  <p class="foot">
+    게임 '스타 세이비어'의 비영리 팬 프로젝트입니다.<br>
+    &copy; STUDIOBSIDE Co. Ltd All Rights Reserved.
+  </p>
 </div>
 </body>
 </html>

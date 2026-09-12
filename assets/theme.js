@@ -7,7 +7,7 @@
  * 모듈을 body 뒤에서 불러도 첫 프레임이 깜빡이지 않도록, HTML <head> 에
  * 인라인으로 apply(read()) 를 먼저 한 줄 실행한다(theme-boot).
  */
-import { t } from "./i18n.js?v=22";
+import { t } from "./i18n.js?v=28";
 
 const KEY = "ss-theme";
 const ORDER = ["system", "light", "dark"];

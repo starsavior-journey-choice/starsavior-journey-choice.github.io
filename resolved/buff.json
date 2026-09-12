@@ -1,0 +1,5040 @@
+{
+  "_note": "buffs = 전투 버프/디버프. kind 는 buff/debuff(언어 무관 키)고 표시 이름은 _kinds 를 본다 — 클라 원문이라 '버프/디버프' 와 표기가 다를 수 있다. name/desc 은 text[lang] 그대로 출력하면 된다. 아이콘이 더미(BUFF_DUMMY.png)인 내부 버프와 테스트 버프는 게임 UI 에 표시되지 않는 것이므로 싣지 않았다. stats 도 일부러 떼었다 — 수치는 desc 문장에 들어 있다. coeffs 는 지속 피해 (출혈/연소/빙결/중독) 데미지 테이블 계수(만분율을 소수로 바꾼 값) — 클라 화면엔 숫자가 없지만 전투 계산의 클라 값이다. 라벨은 _coeff_labels[stat], 상자 제목은 _coeff_labels.title.",
+  "_kinds": {
+    "buff": {
+      "ko-KR": "강화 효과",
+      "en-US": "Enhancement Level",
+      "ja-JP": "強化",
+      "zh-TW": "強化效果",
+      "zh-CN": "强化效果"
+    },
+    "debuff": {
+      "ko-KR": "약화 효과",
+      "en-US": "Debuffs",
+      "ja-JP": "弱体化",
+      "zh-TW": "弱化效果",
+      "zh-CN": "弱化效果"
+    }
+  },
+  "_coeff_labels": {
+    "title": {
+      "ko-KR": "계수",
+      "en-US": "Coefficient",
+      "ja-JP": "倍率",
+      "zh-TW": "係數",
+      "zh-CN": "系数"
+    },
+    "atk": {
+      "ko-KR": "공격력 계수",
+      "en-US": "ATK Coefficient",
+      "ja-JP": "攻撃力倍率",
+      "zh-TW": "攻擊力係數",
+      "zh-CN": "攻击力系数"
+    },
+    "hp": {
+      "ko-KR": "생명력 계수",
+      "en-US": "HP Coefficient",
+      "ja-JP": "HP倍率",
+      "zh-TW": "生命力係數",
+      "zh-CN": "生命力系数"
+    }
+  },
+  "buffs": [
+    {
+      "id": 1001,
+      "str_id": "BI_ATTACK_INCREASE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "공격력 증가",
+        "en-US": "ATK Up",
+        "ja-JP": "攻撃力アップ",
+        "zh-TW": "攻擊力增加",
+        "zh-CN": "攻击力增加"
+      },
+      "desc": {
+        "ko-KR": "공격력이 30% 증가합니다.",
+        "en-US": "Increases ATK by 30%.",
+        "ja-JP": "攻撃力が30%上がる。",
+        "zh-TW": "攻擊力增加30%。",
+        "zh-CN": "攻击力增加30%。"
+      },
+      "image": "images/buffs/BUFF_ATTACK_INCREASE.webp"
+    },
+    {
+      "id": 1002,
+      "str_id": "BI_ATTACK_AMPLIFICATION",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "상급 공격력 증가",
+        "en-US": "Greater ATK Up",
+        "ja-JP": "上級攻撃力アップ",
+        "zh-TW": "高階攻擊力增加",
+        "zh-CN": "高级攻击力增加"
+      },
+      "desc": {
+        "ko-KR": "공격력이 50% 증가합니다.",
+        "en-US": "Increases ATK by 50%.",
+        "ja-JP": "攻撃力が50%上がる。",
+        "zh-TW": "攻擊力增加50%。",
+        "zh-CN": "攻击力增加50%。"
+      },
+      "image": "images/buffs/BUFF_ATTACK_AMPLIFICATION.webp"
+    },
+    {
+      "id": 1003,
+      "str_id": "BI_DEFENSE_INCREASE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "방어력 증가",
+        "en-US": "DEF Up",
+        "ja-JP": "防御力アップ",
+        "zh-TW": "防禦力增加",
+        "zh-CN": "防御力增加"
+      },
+      "desc": {
+        "ko-KR": "방어력이 30% 증가합니다.",
+        "en-US": "Increases DEF by 30%.",
+        "ja-JP": "防御力が30%上がる。",
+        "zh-TW": "防禦力增加30%。",
+        "zh-CN": "防御力增加30%。"
+      },
+      "image": "images/buffs/BUFF_DEFENSE_INCREASE.webp"
+    },
+    {
+      "id": 1004,
+      "str_id": "BI_DEFENSE_AMPLIFICATION",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "상급 방어력 증가",
+        "en-US": "Greater DEF Up",
+        "ja-JP": "上級防御力アップ",
+        "zh-TW": "高階防禦力增加",
+        "zh-CN": "高级防御力增加"
+      },
+      "desc": {
+        "ko-KR": "방어력이 50% 증가합니다.",
+        "en-US": "Increases DEF by 50%.",
+        "ja-JP": "防御力が50%上がる。",
+        "zh-TW": "防禦力增加50%。",
+        "zh-CN": "防御力增加50%。"
+      },
+      "image": "images/buffs/BUFF_DEFENSE_AMPLIFICATION.webp"
+    },
+    {
+      "id": 1005,
+      "str_id": "BI_SPEED_INCREASE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "속도 증가",
+        "en-US": "SPD Up",
+        "ja-JP": "速度アップ",
+        "zh-TW": "速度增加",
+        "zh-CN": "速度增加"
+      },
+      "desc": {
+        "ko-KR": "속도가 20% 증가합니다.",
+        "en-US": "SPD increases by 20%.",
+        "ja-JP": "速度が20%上がる。",
+        "zh-TW": "速度增加20%。",
+        "zh-CN": "速度增加20%。"
+      },
+      "image": "images/buffs/BUFF_SPEED_INCREASE.webp"
+    },
+    {
+      "id": 1006,
+      "str_id": "BI_CRITICAL_CHANCE_INCREASE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "치명타 확률 증가",
+        "en-US": "CRIT Rate Up",
+        "ja-JP": "会心率アップ",
+        "zh-TW": "暴擊率增加",
+        "zh-CN": "暴击率增加"
+      },
+      "desc": {
+        "ko-KR": "치명타 확률이 30% 증가합니다.",
+        "en-US": "Increases CRIT Rate by 30%.",
+        "ja-JP": "会心率が30%上がる。",
+        "zh-TW": "暴擊率增加30%。",
+        "zh-CN": "暴击率增加30%。"
+      },
+      "image": "images/buffs/BUFF_CRITICAL_CHANCE_INCREASE.webp"
+    },
+    {
+      "id": 1007,
+      "str_id": "BI_CRITICAL_CHANCE_AMPLIFICATION",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "상급 치명타 확률 증가",
+        "en-US": "Greater CRIT Rate Up",
+        "ja-JP": "上級会心率アップ",
+        "zh-TW": "高階暴擊率增加",
+        "zh-CN": "高级暴击率增加"
+      },
+      "desc": {
+        "ko-KR": "치명타 확률이 50% 증가합니다.",
+        "en-US": "Increases CRIT Rate by 50%.",
+        "ja-JP": "会心率が50%上がる。",
+        "zh-TW": "暴擊率增加50%。",
+        "zh-CN": "暴击率增加50%。"
+      },
+      "image": "images/buffs/BUFF_CRITICAL_CHANCE_AMPLIFICATION.webp"
+    },
+    {
+      "id": 1008,
+      "str_id": "BI_CRITICAL_DAMAGE_INCREASE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "치명타 피해 증가",
+        "en-US": "CRIT DMG Increase",
+        "ja-JP": "会心ダメージアップ",
+        "zh-TW": "暴擊傷害增加",
+        "zh-CN": "暴击伤害增加"
+      },
+      "desc": {
+        "ko-KR": "치명타 피해가 30% 증가합니다.",
+        "en-US": "Increases CRIT DMG by 30%.",
+        "ja-JP": "会心ダメージが30%上がる。",
+        "zh-TW": "暴擊傷害增加30%。",
+        "zh-CN": "暴击伤害增加30%。"
+      },
+      "image": "images/buffs/BUFF_CRITICAL_DAMAGE_INCREASE.webp"
+    },
+    {
+      "id": 1009,
+      "str_id": "BI_CRITICAL_DAMAGE_AMPLIFICATION",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "상급 치명타 피해 증가",
+        "en-US": "Greater CRIT DMG Increase",
+        "ja-JP": "上級会心ダメージアップ",
+        "zh-TW": "高階暴擊傷害增加",
+        "zh-CN": "高级暴击伤害增加"
+      },
+      "desc": {
+        "ko-KR": "치명타 피해가 50% 증가합니다.",
+        "en-US": "Increases CRIT DMG by 50%.",
+        "ja-JP": "会心ダメージが50%上がる。",
+        "zh-TW": "暴擊傷害增加50%。",
+        "zh-CN": "暴击伤害增加50%。"
+      },
+      "image": "images/buffs/BUFF_CRITICAL_DAMAGE_AMPLIFICATION.webp"
+    },
+    {
+      "id": 1010,
+      "str_id": "BI_EFFECT_HIT_INCREASE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "효과 적중 증가",
+        "en-US": "Effect Hit Up",
+        "ja-JP": "効果命中アップ",
+        "zh-TW": "效果命中增加",
+        "zh-CN": "效果命中增加"
+      },
+      "desc": {
+        "ko-KR": "효과 적중이 30% 증가합니다.",
+        "en-US": "Increases Effect Hit by 30%.",
+        "ja-JP": "効果的中が30%上がる。",
+        "zh-TW": "效果命中增加30%。",
+        "zh-CN": "效果命中增加30%。"
+      },
+      "image": "images/buffs/BUFF_EFFECT_HIT_INCREASE.webp"
+    },
+    {
+      "id": 1011,
+      "str_id": "BI_EFFECT_HIT_AMPLIFICATION",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "상급 효과 적중 증가",
+        "en-US": "Greater Effect Hit Up",
+        "ja-JP": "上級効果命中アップ",
+        "zh-TW": "高階效果命中增加",
+        "zh-CN": "高级效果命中增加"
+      },
+      "desc": {
+        "ko-KR": "효과 적중이 50% 증가합니다.",
+        "en-US": "Increases Effect Hit by 50%.",
+        "ja-JP": "効果命中が50%上がる。",
+        "zh-TW": "效果命中增加50%。",
+        "zh-CN": "效果命中增加50%。"
+      },
+      "image": "images/buffs/BUFF_EFFECT_HIT_AMPLIFICATION.webp"
+    },
+    {
+      "id": 1012,
+      "str_id": "BI_EFFECT_EVADE_INCREASE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "효과 저항 증가",
+        "en-US": "Effect RES Up",
+        "ja-JP": "効果耐性アップ",
+        "zh-TW": "效果抗性增加",
+        "zh-CN": "效果抗性增加"
+      },
+      "desc": {
+        "ko-KR": "효과 저항이 30% 증가합니다.",
+        "en-US": "Increases Effect RES by 30%.",
+        "ja-JP": "効果耐性が30%上がる。",
+        "zh-TW": "效果抗性增加30%。",
+        "zh-CN": "效果抗性增加30%。"
+      },
+      "image": "images/buffs/BUFF_EFFECT_EVADE_INCREASE.webp"
+    },
+    {
+      "id": 1013,
+      "str_id": "BI_EFFECT_EVADE_AMPLIFICATION",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "상급 효과 저항 증가",
+        "en-US": "Greater Effect RES Up",
+        "ja-JP": "上級効果耐性アップ",
+        "zh-TW": "高階效果抗性增加",
+        "zh-CN": "高级效果抗性增加"
+      },
+      "desc": {
+        "ko-KR": "효과 저항이 50% 증가합니다.",
+        "en-US": "Increases Effect RES by 50%.",
+        "ja-JP": "効果耐性が50%上がる。",
+        "zh-TW": "效果抗性增加50%。",
+        "zh-CN": "效果抗性增加50%。"
+      },
+      "image": "images/buffs/BUFF_EFFECT_EVADE_AMPLIFICATION.webp"
+    },
+    {
+      "id": 1014,
+      "str_id": "BI_GUARD",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "수호",
+        "en-US": "Guard",
+        "ja-JP": "守護",
+        "zh-TW": "守護",
+        "zh-CN": "守护"
+      },
+      "desc": {
+        "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
+        "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
+        "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
+        "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
+        "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
+      },
+      "image": "images/buffs/BUFF_GUARD.webp"
+    },
+    {
+      "id": 1015,
+      "str_id": "BI_GUARD_CAN_NOT_DISPEL_INFINITE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "수호(해제불가)",
+        "en-US": "Guard (Undispellable)",
+        "ja-JP": "守護(解除不可)",
+        "zh-TW": "守護（無法解除）",
+        "zh-CN": "守护（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
+        "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
+        "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
+        "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
+        "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
+      },
+      "image": "images/buffs/BUFF_GUARD_CAN_NOT_DISPEL.webp"
+    },
+    {
+      "id": 1016,
+      "str_id": "BI_SKILL_ATTACK_INCREASE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "기본기 피해량 증가",
+        "en-US": "Basic Skill DMG Increase",
+        "ja-JP": "基本スキルダメージ増加",
+        "zh-TW": "普攻傷害量增加",
+        "zh-CN": "普攻伤害量增加"
+      },
+      "desc": {
+        "ko-KR": "기본기의 피해량이 15% 증가합니다.",
+        "en-US": "Basic Skill DMG increases by 15%.",
+        "ja-JP": "基本スキルのダメージが15%上がる。",
+        "zh-TW": "普攻的傷害量增加15%。",
+        "zh-CN": "普攻的伤害量增加15%。"
+      },
+      "image": "images/buffs/BUFF_SKILL_ATTACK_INCREASE.webp"
+    },
+    {
+      "id": 1017,
+      "str_id": "BI_SKILL_SPECIAL_INCREASE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "특수기 피해량 증가",
+        "en-US": "Special Skill DMG Increase",
+        "ja-JP": "特殊スキルダメージ増加",
+        "zh-TW": "特殊技傷害量增加",
+        "zh-CN": "特殊技伤害量增加"
+      },
+      "desc": {
+        "ko-KR": "특수기의 피해량이 15% 증가합니다.",
+        "en-US": "Special Skill DMG increases by 15%.",
+        "ja-JP": "特殊スキルのダメージが15%上がる。",
+        "zh-TW": "特殊技的傷害量增加15%。",
+        "zh-CN": "特殊技的伤害量增加15%。"
+      },
+      "image": "images/buffs/BUFF_SKILL_SPECIAL_INCREASE.webp"
+    },
+    {
+      "id": 1018,
+      "str_id": "BI_SKILL_HYPER_INCREASE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "궁극기 피해량 증가",
+        "en-US": "Ultimate Skill DMG Increase",
+        "ja-JP": "究極スキルダメージ増加",
+        "zh-TW": "必殺技傷害量增加",
+        "zh-CN": "必杀技伤害量增加"
+      },
+      "desc": {
+        "ko-KR": "궁극기의 피해량이 15% 증가합니다.",
+        "en-US": "Ultimate Skill DMG increases by 15%.",
+        "ja-JP": "究極スキルのダメージが15%上がる。",
+        "zh-TW": "必殺技的傷害量增加15%。",
+        "zh-CN": "必杀技的伤害量增加15%。"
+      },
+      "image": "images/buffs/BUFF_SKILL_HYPER_INCREASE.webp"
+    },
+    {
+      "id": 1019,
+      "str_id": "BI_RATE_DAMAGE_UP",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "주는 피해량 증가",
+        "en-US": "DMG Dealt Increase",
+        "ja-JP": "与ダメージ増加",
+        "zh-TW": "造成的傷害量增加",
+        "zh-CN": "造成的伤害量增加"
+      },
+      "desc": {
+        "ko-KR": "주는 피해량이 80% 증가합니다.",
+        "en-US": "Damage dealt increases by 80%.",
+        "ja-JP": "与ダメージが80%上がる。",
+        "zh-TW": "造成的傷害量增加80%。",
+        "zh-CN": "造成的伤害量增加80%。"
+      },
+      "image": "images/buffs/BUFF_RATE_DAMAGE_UP.webp"
+    },
+    {
+      "id": 1020,
+      "str_id": "BI_RATE_DAMAGE_REDUCE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "받는 피해량 감소",
+        "en-US": "DMG Taken Reduction",
+        "ja-JP": "被ダメージ減少",
+        "zh-TW": "所受傷害量減少",
+        "zh-CN": "所受伤害量减少"
+      },
+      "desc": {
+        "ko-KR": "받는 피해량이 80% 감소합니다.",
+        "en-US": "Damage taken decreases by 80%.",
+        "ja-JP": "被ダメージが80%減少する。",
+        "zh-TW": "所受傷害量減少80%。",
+        "zh-CN": "所受伤害量减少80%。"
+      },
+      "image": "images/buffs/BUFF_RATE_DAMAGE_REDUCE.webp"
+    },
+    {
+      "id": 1021,
+      "str_id": "BI_RATE_DAMAGE_REDUCE_ADJUST_ORDER",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "받는 피해량 감소(질서 속성)",
+        "en-US": "DMG Taken Reduction (Order Attribute)",
+        "ja-JP": "被ダメージ減少(秩序属性)",
+        "zh-TW": "所受傷害量減少（秩序屬性）",
+        "zh-CN": "所受伤害量减少（秩序属性）"
+      },
+      "desc": {
+        "ko-KR": "질서 속성 유닛에게 받는 피해량이 50% 감소합니다.",
+        "en-US": "Damage taken from Order Attribute units decreases by 50%.",
+        "ja-JP": "秩序属性のユニットから被ダメージが50%減少する。",
+        "zh-TW": "對秩序屬性角色所受傷害量減少50%。",
+        "zh-CN": "对秩序属性角色所受伤害量减少50%。"
+      },
+      "image": "images/buffs/BUFF_RATE_DAMAGE_REDUCE.webp"
+    },
+    {
+      "id": 1022,
+      "str_id": "BI_RATE_DAMAGE_REDUCE_ADJUST_CHAOS",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "받는 피해량 감소(혼돈 속성)",
+        "en-US": "DMG Taken Reduction (Chaos Attribute)",
+        "ja-JP": "被ダメージ減少(混沌属性)",
+        "zh-TW": "所受傷害量減少（混沌屬性）",
+        "zh-CN": "所受伤害量减少（混沌属性）"
+      },
+      "desc": {
+        "ko-KR": "혼돈 속성 유닛에게 받는 피해량이 50% 감소합니다.",
+        "en-US": "Damage taken from Chaos Attribute units decreases by 50%.",
+        "ja-JP": "混沌属性のユニットから被ダメージが50%減少する。",
+        "zh-TW": "對混沌屬性角色所受傷害量減少50%。",
+        "zh-CN": "对混沌属性角色所受伤害量减少50%。"
+      },
+      "image": "images/buffs/BUFF_RATE_DAMAGE_REDUCE.webp"
+    },
+    {
+      "id": 1023,
+      "str_id": "BI_RATE_REVENGE_ATTACK",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "반격 증가",
+        "en-US": "Counterattack Up",
+        "ja-JP": "反撃増加",
+        "zh-TW": "反擊增加",
+        "zh-CN": "反击增加"
+      },
+      "desc": {
+        "ko-KR": "반격 확률이 25% 증가합니다.",
+        "en-US": "Counterattack Chance increases by 25%.",
+        "ja-JP": "反撃発生率が25%上がる。",
+        "zh-TW": "反擊率增加25%。",
+        "zh-CN": "反击率增加25%。"
+      },
+      "image": "images/buffs/BUFF_REVENGE_ATTACK.webp"
+    },
+    {
+      "id": 1024,
+      "str_id": "BI_RATE_CROSS_ATTACK",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "협공 증가",
+        "en-US": "Dual Attack Up",
+        "ja-JP": "挟撃増加",
+        "zh-TW": "夾攻增加",
+        "zh-CN": "夹攻增加"
+      },
+      "desc": {
+        "ko-KR": "협공 확률이 25% 증가합니다.",
+        "en-US": "Dual Attack Chance increases by 25%.",
+        "ja-JP": "挟撃の発生率が25%上がる。",
+        "zh-TW": "夾攻率增加25%。",
+        "zh-CN": "夹攻率增加25%。"
+      },
+      "image": "images/buffs/BUFF_CROSS_ATTACK.webp"
+    },
+    {
+      "id": 1025,
+      "str_id": "BI_RATE_POWER_REVENGE_ATTACK",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "강화 반격",
+        "en-US": "Enhanced Counterattack",
+        "ja-JP": "強化反撃",
+        "zh-TW": "強化反擊",
+        "zh-CN": "强化反击"
+      },
+      "desc": {
+        "ko-KR": "반격 확률이 100% 증가합니다.",
+        "en-US": "Counterattack Chance increases by 100%.",
+        "ja-JP": "反撃発生率が100%上がる。",
+        "zh-TW": "反擊率增加100%。",
+        "zh-CN": "反击率增加100%。"
+      },
+      "image": "images/buffs/BUFF_REVENGE_ATTACK.webp"
+    },
+    {
+      "id": 1026,
+      "str_id": "BI_RATE_POWER_CROSS_ATTACK",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "강화 협공",
+        "en-US": "Enhanced Dual Attack",
+        "ja-JP": "強化挟撃",
+        "zh-TW": "強化夾攻",
+        "zh-CN": "强化夹攻"
+      },
+      "desc": {
+        "ko-KR": "협공 확률이 100% 증가합니다.",
+        "en-US": "Dual Attack Chance increases by 100%.",
+        "ja-JP": "挟撃発生率が100%上がる。",
+        "zh-TW": "夾攻率增加100%。",
+        "zh-CN": "夹攻率增加100%。"
+      },
+      "image": "images/buffs/BUFF_CROSS_ATTACK.webp"
+    },
+    {
+      "id": 1027,
+      "str_id": "BI_HEAL_RECEIVE_INCREASE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "회복 증가",
+        "en-US": "Recovery Up",
+        "ja-JP": "回復増加",
+        "zh-TW": "恢復增加",
+        "zh-CN": "恢复增加"
+      },
+      "desc": {
+        "ko-KR": "받는 회복량이 30% 증가합니다.",
+        "en-US": "Increases Incoming Healing by 30%.",
+        "ja-JP": "受ける回復量が30%上がる。",
+        "zh-TW": "所受恢復量增加30%。",
+        "zh-CN": "所受恢复量增加30%。"
+      },
+      "image": "images/buffs/BUFF_HEAL_RECEIVE_INCREASE.webp"
+    },
+    {
+      "id": 1028,
+      "str_id": "BI_HEAL_RECEIVE_AMPLIFICATION",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "상급 회복 증가",
+        "en-US": "Greater Recovery Up",
+        "ja-JP": "上級回復量アップ",
+        "zh-TW": "高階恢復增加",
+        "zh-CN": "高级恢复增加"
+      },
+      "desc": {
+        "ko-KR": "받는 회복량이 50% 증가합니다.",
+        "en-US": "Increases Recovery Taken by 50%.",
+        "ja-JP": "受ける回復量が50%上がる。",
+        "zh-TW": "所受恢復量增加50%。",
+        "zh-CN": "所受恢复量增加50%。"
+      },
+      "image": "images/buffs/BUFF_HEAL_RECEIVE_AMPLIFICATION.webp"
+    },
+    {
+      "id": 1029,
+      "str_id": "BI_EVADE_INCREASE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "회피율 증가",
+        "en-US": "Evasion Up",
+        "ja-JP": "回避率上昇",
+        "zh-TW": "迴避率增加",
+        "zh-CN": "回避率增加"
+      },
+      "desc": {
+        "ko-KR": "회피율이 50% 증가합니다.",
+        "en-US": "Evasion increases by 50%.",
+        "ja-JP": "回避率が50%上がる。",
+        "zh-TW": "迴避率增加50%。",
+        "zh-CN": "回避率增加50%。"
+      },
+      "image": "images/buffs/BUFF_EVADE_INCREASE.webp"
+    },
+    {
+      "id": 1030,
+      "str_id": "BI_EVADE_AMPLIFICATION",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "상급 회피율 증가",
+        "en-US": "Greater Evasion Up",
+        "ja-JP": "上級回避率上昇",
+        "zh-TW": "高階迴避率增加",
+        "zh-CN": "高阶回避率增加"
+      },
+      "desc": {
+        "ko-KR": "회피율이 50% 증가합니다.",
+        "en-US": "Evasion increases by 50%.",
+        "ja-JP": "回避率が50%上がる。",
+        "zh-TW": "迴避率增加50%。",
+        "zh-CN": "回避率增加50%。"
+      },
+      "image": "images/buffs/BUFF_EVADE_INCREASE.webp"
+    },
+    {
+      "id": 1031,
+      "str_id": "BI_VAMPIRISM",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "흡혈",
+        "en-US": "Lifesteal",
+        "ja-JP": "吸血",
+        "zh-TW": "吸血",
+        "zh-CN": "吸血"
+      },
+      "desc": {
+        "ko-KR": "공격 시 피해량의 30%만큼 생명력을 회복합니다.",
+        "en-US": "Restores 30% of damage as HP on attack.",
+        "ja-JP": "攻撃時、ダメージ量の30%分のHPを回復します。",
+        "zh-TW": "攻擊時，恢復傷害量30%的生命力。",
+        "zh-CN": "攻击时，恢复伤害量30%的生命力。"
+      },
+      "image": "images/buffs/BUFF_VAMPIRISM.webp"
+    },
+    {
+      "id": 1032,
+      "str_id": "BI_DEBUFFBAN",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "면역",
+        "en-US": "Immunity",
+        "ja-JP": "免疫",
+        "zh-TW": "免疫",
+        "zh-CN": "免疫"
+      },
+      "desc": {
+        "ko-KR": "지속 턴 동안 모든 약화 효과와 일부 감소, 연장, 단축 효과가 적용되지 않습니다. 강화 효과 해제로 해제될 수 있습니다.",
+        "en-US": "All debuffs and some reduction, extension, and shortening effects do not apply. Can be removed by buff removal.",
+        "ja-JP": "効果が続く間、全ての弱体化と一部の減少・延長・短縮効果が適用されない。強化解除により解除される場合がある。",
+        "zh-TW": "在持續回合期間不套用所有弱化效果及部分減少、延長、縮短效果。可用解除強化效果來解除。",
+        "zh-CN": "在持续回合期间不套用所有弱化效果及部分减少、延长、缩短效果。可用解除强化效果来解除。"
+      },
+      "image": "images/buffs/BUFF_DEBUFFBAN.webp"
+    },
+    {
+      "id": 1033,
+      "str_id": "BI_DEBUFFBAN_CAN_NOT_DISPEL",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "면역(해제불가)",
+        "en-US": "Immunity (Undispellable)",
+        "ja-JP": "免疫(解除不可)",
+        "zh-TW": "免疫（無法解除）",
+        "zh-CN": "免疫（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "지속 턴 동안 모든 약화 효과와 일부 감소, 연장, 단축 효과가 적용되지 않습니다. 강화 효과 해제로 해제될 수 없습니다.",
+        "en-US": "All debuffs and some reduction, extension, and shortening effects do not apply. Cannot be removed by buff removal.",
+        "ja-JP": "効果が続く間、全ての弱体化と一部の減少・延長・短縮効果が適用されない。強化解除により解除されない。",
+        "zh-TW": "在持續回合期間不套用所有弱化效果及部分減少、延長、縮短效果。無法透過解除強化效果來解除。",
+        "zh-CN": "在持续回合期间不套用所有弱化效果及部分减少、延长、缩短效果。无法通过解除强化效果来解除。"
+      },
+      "image": "images/buffs/BUFF_DEBUFFBAN_CAN_NOT_DISPEL.webp"
+    },
+    {
+      "id": 1034,
+      "str_id": "BI_HIDE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "은신",
+        "en-US": "Stealth",
+        "ja-JP": "潜伏",
+        "zh-TW": "隱身",
+        "zh-CN": "隐身"
+      },
+      "desc": {
+        "ko-KR": "다른 아군이 있을 경우 공격 대상으로 선택될 수 없습니다. 타격 시 적의 선제 방어 발생을 무시합니다.",
+        "en-US": "Cannot be targeted while other allies are present. Ignores the enemy's Preemptive Guard on attack.",
+        "ja-JP": "他の味方がいる場合、攻撃対象として選択できない。攻撃時、敵の先制防御発生を無視する。",
+        "zh-TW": "有其他我軍時，無法被選為攻擊目標。攻擊時無視敵人的主動防禦發生。",
+        "zh-CN": "有其他我军时，无法被选为攻击目标。攻击时无视敌人的主动防御发生。"
+      },
+      "image": "images/buffs/BUFF_HIDE.webp"
+    },
+    {
+      "id": 1035,
+      "str_id": "BI_HIDEDETECT",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "은신 감지",
+        "en-US": "Stealth Detection",
+        "ja-JP": "潜伏感知",
+        "zh-TW": "偵測隱身",
+        "zh-CN": "侦测隐身"
+      },
+      "desc": {
+        "ko-KR": "은신 상태 유닛을 공격할 수 있게 됩니다.",
+        "en-US": "Can target units with Stealth.",
+        "ja-JP": "潜伏状態のユニットを攻撃できるようになります。",
+        "zh-TW": "可攻擊隱身狀態的角色。",
+        "zh-CN": "可攻击隐身状态的角色。"
+      },
+      "image": "images/buffs/BUFF_HIDEDETECT.webp"
+    },
+    {
+      "id": 1036,
+      "str_id": "BI_IMMORTAL",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "불사",
+        "en-US": "Immortality",
+        "ja-JP": "不死身",
+        "zh-TW": "不死",
+        "zh-CN": "不死"
+      },
+      "desc": {
+        "ko-KR": "지속 턴 동안 사망하지 않습니다.",
+        "en-US": "Will not die for the duration.",
+        "ja-JP": "効果が続く間、戦闘不能になりません。",
+        "zh-TW": "在持續回合期間不會進入戰鬥不能狀態。",
+        "zh-CN": "在持续回合期间不会进入战斗不能状态。"
+      },
+      "image": "images/buffs/BUFF_IMMORTAL.webp"
+    },
+    {
+      "id": 1037,
+      "str_id": "BI_INVINCIBLE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "무적",
+        "en-US": "Invincibility",
+        "ja-JP": "無敵",
+        "zh-TW": "無敵",
+        "zh-CN": "无敌"
+      },
+      "desc": {
+        "ko-KR": "지속 턴 동안 피해를 받지 않습니다.",
+        "en-US": "Will not take damage for the duration.",
+        "ja-JP": "効果が続く間、ダメージを受けません。",
+        "zh-TW": "在持續回合期間不受傷害。",
+        "zh-CN": "在持续回合期间不受伤害。"
+      },
+      "image": "images/buffs/BUFF_INVINCIBLE.webp"
+    },
+    {
+      "id": 1038,
+      "str_id": "BI_BARRIER",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "보호막",
+        "en-US": "Barrier",
+        "ja-JP": "バリア",
+        "zh-TW": "護盾",
+        "zh-CN": "护盾"
+      },
+      "desc": {
+        "ko-KR": "피해를 받을 때 생명력을 대신해 정해진 수치만큼 피해를 흡수합니다.",
+        "en-US": "Absorbs a fixed amount of damage instead of losing HP when taking damage.",
+        "ja-JP": "ダメージを受ける際、HPの代わりに一定分のダメージを吸収する。",
+        "zh-TW": "受到傷害時，代替生命力吸收固定數值的傷害。",
+        "zh-CN": "受到伤害时，代替生命力吸收固定数值的伤害。"
+      },
+      "image": "images/buffs/BUFF_BARRIER.webp"
+    },
+    {
+      "id": 1039,
+      "str_id": "BI_BARRIER_CAN_NOT_DISPEL",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "보호막(해제불가)",
+        "en-US": "Barrier (Undispellable)",
+        "ja-JP": "バリア(解除不可)",
+        "zh-TW": "護盾（無法解除）",
+        "zh-CN": "护盾（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "피해를 받을 때 생명력을 대신해 정해진 수치만큼 피해를 흡수합니다.",
+        "en-US": "Absorbs a fixed amount of damage instead of losing HP when taking damage.",
+        "ja-JP": "ダメージを受ける際、HPの代わりに一定分のダメージを吸収する。",
+        "zh-TW": "受到傷害時，代替生命力吸收固定數值的傷害。",
+        "zh-CN": "受到伤害时，代替生命力吸收固定数值的伤害。"
+      },
+      "image": "images/buffs/BUFF_BARRIER_CAN_NOT_DISPEL.webp"
+    },
+    {
+      "id": 1040,
+      "str_id": "BI_BARRIER_NO_REUSE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "보호막",
+        "en-US": "Barrier",
+        "ja-JP": "バリア",
+        "zh-TW": "護盾",
+        "zh-CN": "护盾"
+      },
+      "desc": {
+        "ko-KR": "피해를 받을 때 생명력을 대신해 정해진 수치만큼 피해를 흡수합니다.",
+        "en-US": "Absorbs a fixed amount of damage instead of losing HP when taking damage.",
+        "ja-JP": "ダメージを受ける際、HPの代わりに一定分のダメージを吸収する。",
+        "zh-TW": "受到傷害時，代替生命力吸收固定數值的傷害。",
+        "zh-CN": "受到伤害时，代替生命力吸收固定数值的伤害。"
+      },
+      "image": "images/buffs/BUFF_BARRIER.webp"
+    },
+    {
+      "id": 1041,
+      "str_id": "BI_SKILL_NULLIFIER",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "스킬 피해 무효",
+        "en-US": "Skill DMG Nullification",
+        "ja-JP": "スキルダメージ無効",
+        "zh-TW": "技能傷害無效",
+        "zh-CN": "技能伤害无效"
+      },
+      "desc": {
+        "ko-KR": "스킬에 대한 피해를 무효화합니다. 약화 효과로 인한 피해는 무효화하지 않습니다.",
+        "en-US": "Nullifies damage from skills. Does not nullify debuff damage.",
+        "ja-JP": "スキルによるダメージを無効化する。弱体化によるダメージは無効化されません。",
+        "zh-TW": "有關技能的傷害變為無效，但來自弱化效果的傷害不受此影響。",
+        "zh-CN": "有关技能的伤害变为无效，但来自弱化效果的伤害不受此影响。"
+      },
+      "image": "images/buffs/BUFF_SKILL_NULLIFIER.webp"
+    },
+    {
+      "id": 1042,
+      "str_id": "BI_CONTINUOUS_HEAL",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "지속 회복",
+        "en-US": "Continuous Recovery",
+        "ja-JP": "リジェネ",
+        "zh-TW": "持續恢復",
+        "zh-CN": "持续恢复"
+      },
+      "desc": {
+        "ko-KR": "턴 시작 시, 최대 생명력의 15% 만큼 회복합니다.",
+        "en-US": "Recovers HP equal to 15% of Max HP at the start of the turn.",
+        "ja-JP": "ターン開始時、最大HPの15%を回復する。",
+        "zh-TW": "回合開始時，恢復最大生命力的15%。",
+        "zh-CN": "回合开始时，恢复最大生命力的15%。"
+      },
+      "image": "images/buffs/BUFF_CONTINUOUS_HEAL.webp"
+    },
+    {
+      "id": 1043,
+      "str_id": "BI_CONTINUOUS_HEAL_INFINITE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "지속 회복",
+        "en-US": "Continuous Recovery",
+        "ja-JP": "リジェネ",
+        "zh-TW": "持續恢復",
+        "zh-CN": "持续恢复"
+      },
+      "desc": {
+        "ko-KR": "턴 시작 시, 최대 생명력의 15% 만큼 회복합니다.",
+        "en-US": "Recovers HP equal to 15% of Max HP at the start of the turn.",
+        "ja-JP": "ターン開始時、最大HPの15%を回復する。",
+        "zh-TW": "回合開始時，恢復最大生命力的15%。",
+        "zh-CN": "回合开始时，恢复最大生命力的15%。"
+      },
+      "image": "images/buffs/BUFF_CONTINUOUS_HEAL_CAN_NOT_DISPEL.webp"
+    },
+    {
+      "id": 1044,
+      "str_id": "BI_CONTINUOUS_HEAL_ATK",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "지속 회복",
+        "en-US": "Continuous Recovery",
+        "ja-JP": "リジェネ",
+        "zh-TW": "持續恢復",
+        "zh-CN": "持续恢复"
+      },
+      "desc": {
+        "ko-KR": "턴 시작 시, 공격력의 80% 만큼 회복합니다.",
+        "en-US": "Recovers HP equal to 80% of ATK at the start of the turn.",
+        "ja-JP": "ターン開始時、攻撃力の80%分の体力を回復する。",
+        "zh-TW": "回合開始時，恢復攻擊力的80%。",
+        "zh-CN": "回合开始时，恢复攻击力的80%。"
+      },
+      "image": "images/buffs/BUFF_CONTINUOUS_HEAL.webp"
+    },
+    {
+      "id": 1046,
+      "str_id": "BI_IMMUNE_AGGRO",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "도발 면역",
+        "en-US": "Taunt Immunity",
+        "ja-JP": "挑発免疫",
+        "zh-TW": "挑釁免疫",
+        "zh-CN": "挑衅免疫"
+      },
+      "desc": {
+        "ko-KR": "도발 상태에 걸리지 않습니다.",
+        "en-US": "Cannot be affected by Taunt.",
+        "ja-JP": "挑発状態になりません。",
+        "zh-TW": "不會陷入挑釁狀態。",
+        "zh-CN": "不会陷入挑衅状态。"
+      },
+      "image": "images/buffs/BUFF_IMMUNE_AGGRO.webp"
+    },
+    {
+      "id": 1047,
+      "str_id": "BI_IMMUNE_STUN",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "기절 면역",
+        "en-US": "Stun Immunity",
+        "ja-JP": "気絶免疫",
+        "zh-TW": "暈眩免疫",
+        "zh-CN": "晕眩免疫"
+      },
+      "desc": {
+        "ko-KR": "기절 상태에 걸리지 않습니다.",
+        "en-US": "Cannot be affected by Stun.",
+        "ja-JP": "気絶状態になりません。",
+        "zh-TW": "不會陷入暈眩狀態。",
+        "zh-CN": "不会陷入晕眩状态。"
+      },
+      "image": "images/buffs/BUFF_IMMUNE_STUN.webp"
+    },
+    {
+      "id": 1048,
+      "str_id": "BI_IMMUNE_SLEEP",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "수면 면역",
+        "en-US": "Sleep Immunity",
+        "ja-JP": "睡眠免疫",
+        "zh-TW": "睡眠免疫",
+        "zh-CN": "睡眠免疫"
+      },
+      "desc": {
+        "ko-KR": "수면 상태에 걸리지 않습니다.",
+        "en-US": "Cannot be affected by Sleep.",
+        "ja-JP": "睡眠状態になりません。",
+        "zh-TW": "不會陷入睡眠狀態。",
+        "zh-CN": "不会陷入睡眠状态。"
+      },
+      "image": "images/buffs/BUFF_IMMUNE_SLEEP.webp"
+    },
+    {
+      "id": 1049,
+      "str_id": "BI_IMMUNE_SILENCE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "침묵 면역",
+        "en-US": "Silence Immunity",
+        "ja-JP": "沈黙免疫",
+        "zh-TW": "沉默免疫",
+        "zh-CN": "沉默免疫"
+      },
+      "desc": {
+        "ko-KR": "침묵 상태에 걸리지 않습니다.",
+        "en-US": "Cannot be affected by Silence.",
+        "ja-JP": "沈黙状態になりません。",
+        "zh-TW": "不會陷入沉默狀態。",
+        "zh-CN": "不会陷入沉默状态。"
+      },
+      "image": "images/buffs/BUFF_IMMUNE_SILENCE.webp"
+    },
+    {
+      "id": 1050,
+      "str_id": "BI_BADGE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "증표",
+        "en-US": "Token",
+        "ja-JP": "証し",
+        "zh-TW": "信物",
+        "zh-CN": "信物"
+      },
+      "desc": {
+        "ko-KR": "주는 피해량이 10% 증가하고 받는 피해량이 10% 감소합니다.",
+        "en-US": "Damage dealt increases by 10% and damage taken decreases by 10%.",
+        "ja-JP": "与ダメージが10%増え、被ダメージが10%減る。",
+        "zh-TW": "造成的傷害量增加10%，所受傷害量減少10%。",
+        "zh-CN": "造成的伤害量增加10%，所受伤害量减少10%。"
+      },
+      "image": "images/buffs/BUFF_BADGE.webp"
+    },
+    {
+      "id": 1056,
+      "str_id": "BI_CRUSH",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "파쇄",
+        "en-US": "Shatter",
+        "ja-JP": "破砕",
+        "zh-TW": "破碎",
+        "zh-CN": "破碎"
+      },
+      "desc": {
+        "ko-KR": "공격력이 10% 증가하고 주는 강인도 고정 피해가 1 증가합니다.",
+        "en-US": "Increases ATK by 10% and deals 1 more Toughness Fixed DMG on attack.",
+        "ja-JP": "攻撃力が10％上がり、強靭度固定ダメージが1上がる。",
+        "zh-TW": "自身的攻擊力增加10%，強韌度固定傷害增加1。",
+        "zh-CN": "自身的攻击力增加10%，强韧度固定伤害增加1。"
+      },
+      "image": "images/buffs/BUFF_CRUSH.webp"
+    },
+    {
+      "id": 1057,
+      "str_id": "BI_SURE_HIT",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "필중",
+        "en-US": "Sure Hit",
+        "ja-JP": "必中",
+        "zh-TW": "必中",
+        "zh-CN": "必中"
+      },
+      "desc": {
+        "ko-KR": "타격 시 항상 명중하며 적의 선제 방어 발생을 무시합니다.",
+        "en-US": "Guarantees attacks hit and ignores Preemptive Guard Chance on attack.",
+        "ja-JP": "攻撃が必ず命中し、敵の先制防御発生を無視する。",
+        "zh-TW": "攻擊時必定命中，並無視敵人的主動防禦發生。",
+        "zh-CN": "攻击时必定命中，并无视敌人的主动防御发生。"
+      },
+      "image": "images/buffs/BUFF_SURE_HIT.webp"
+    },
+    {
+      "id": 1058,
+      "str_id": "BI_SUPER_ARMOR_DAMAGE_BAN",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "강인도 피해 무효",
+        "en-US": "Toughness DMG Nullification",
+        "ja-JP": "強靭度ダメージ無効",
+        "zh-TW": "強韌度傷害無效",
+        "zh-CN": "强韧度伤害无效"
+      },
+      "desc": {
+        "ko-KR": "강인도 피해를 받지 않습니다.",
+        "en-US": "Will not take Toughness DMG.",
+        "ja-JP": "強靭度ダメージを受けません。",
+        "zh-TW": "不會受到強韌度傷害。",
+        "zh-CN": "不会受到强韧度伤害。"
+      },
+      "image": "images/buffs/BUFF_SUPERARMOR_DAMAGE_BAN.webp"
+    },
+    {
+      "id": 1059,
+      "str_id": "BI_SUPER_ARMOR_DAMAGE_BAN_GLOBAL",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "강인도 피해 무효",
+        "en-US": "Toughness DMG Nullification",
+        "ja-JP": "強靭度ダメージ無効",
+        "zh-TW": "強韌度傷害無效",
+        "zh-CN": "强韧度伤害无效"
+      },
+      "desc": {
+        "ko-KR": "강인도 피해를 받지 않습니다. 누군가 턴 종료 시 턴 수가 차감됩니다.",
+        "en-US": "Immune to Toughness DMG. Turn count is reduced at the end of anyone's turn.",
+        "ja-JP": "強靭度ダメージを受けません。いずれのターン終了時、ターン数が減少します。",
+        "zh-TW": "不會受到強韌度傷害。每當有人回合結束時，回合數將扣減。",
+        "zh-CN": "不会受到强韧度伤害。每当有人回合结束时，回合数将扣减。"
+      },
+      "image": "images/buffs/BUFF_SUPERARMOR_DAMAGE_BAN.webp"
+    },
+    {
+      "id": 1060,
+      "str_id": "BI_BARRIER_CAN_NOT_DISPEL_INFINITE",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "보호막(해제불가)",
+        "en-US": "Barrier (Undispellable)",
+        "ja-JP": "バリア(解除不可)",
+        "zh-TW": "護盾（無法解除）",
+        "zh-CN": "护盾（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "피해를 받을 때 생명력을 대신해 정해진 수치만큼 피해를 흡수합니다.",
+        "en-US": "Absorbs a fixed amount of damage instead of losing HP when taking damage.",
+        "ja-JP": "ダメージを受ける際、HPの代わりに一定分のダメージを吸収する。",
+        "zh-TW": "受到傷害時，代替生命力吸收固定數值的傷害。",
+        "zh-CN": "受到伤害时，代替生命力吸收固定数值的伤害。"
+      },
+      "image": "images/buffs/BUFF_BARRIER_CAN_NOT_DISPEL.webp"
+    },
+    {
+      "id": 1501,
+      "str_id": "BI_ATTACK_DECREASE",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "공격력 감소",
+        "en-US": "ATK Down",
+        "ja-JP": "攻撃力ダウン",
+        "zh-TW": "攻擊力減少",
+        "zh-CN": "攻击力减少"
+      },
+      "desc": {
+        "ko-KR": "공격력이 30% 감소합니다.",
+        "en-US": "Decreases ATK by 30%.",
+        "ja-JP": "攻撃力が30%減少します。",
+        "zh-TW": "攻擊力減少30%。",
+        "zh-CN": "攻击力减少30%。"
+      },
+      "image": "images/buffs/DEBUFF_ATTACK_DECREASE.webp"
+    },
+    {
+      "id": 1502,
+      "str_id": "BI_ATTACK_ABBREVIATE",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "상급 공격력 감소",
+        "en-US": "Greater ATK Down",
+        "ja-JP": "上級攻撃力ダウン",
+        "zh-TW": "高階攻擊力減少",
+        "zh-CN": "高级攻击力减少"
+      },
+      "desc": {
+        "ko-KR": "공격력이 50% 감소합니다.",
+        "en-US": "Reduces ATK by 50%.",
+        "ja-JP": "攻撃力が50%下がる。",
+        "zh-TW": "攻擊力減少50%。",
+        "zh-CN": "攻击力减少50%。"
+      },
+      "image": "images/buffs/DEBUFF_ATTACK_ABBREVIATE.webp"
+    },
+    {
+      "id": 1503,
+      "str_id": "BI_DEFENSE_DECREASE",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "방어력 감소",
+        "en-US": "DEF Down",
+        "ja-JP": "防御力ダウン",
+        "zh-TW": "防禦力減少",
+        "zh-CN": "防御力减少"
+      },
+      "desc": {
+        "ko-KR": "방어력이 30% 감소합니다.",
+        "en-US": "Decreases DEF by 30%.",
+        "ja-JP": "防御力が30%減少します。",
+        "zh-TW": "防禦力減少30%。",
+        "zh-CN": "防御力减少30%。"
+      },
+      "image": "images/buffs/DEBUFF_DEFENSE_DECREASE.webp"
+    },
+    {
+      "id": 1504,
+      "str_id": "BI_DEFENSE_ABBREVIATE",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "상급 방어력 감소",
+        "en-US": "Greater DEF Down",
+        "ja-JP": "上級防御力ダウン",
+        "zh-TW": "高階防禦力減少",
+        "zh-CN": "高级防御力减少"
+      },
+      "desc": {
+        "ko-KR": "방어력이 50% 감소합니다.",
+        "en-US": "Reduces DEF by 50%.",
+        "ja-JP": "防御力が50%下がる。",
+        "zh-TW": "防禦力減少50%。",
+        "zh-CN": "防御力减少50%。"
+      },
+      "image": "images/buffs/DEBUFF_DEFENSE_ABBREVIATE.webp"
+    },
+    {
+      "id": 1505,
+      "str_id": "BI_SPEED_DECREASE",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "속도 감소",
+        "en-US": "SPD Down",
+        "ja-JP": "速度ダウン",
+        "zh-TW": "速度減少",
+        "zh-CN": "速度减少"
+      },
+      "desc": {
+        "ko-KR": "속도가 20% 감소합니다.",
+        "en-US": "SPD decreases by 20%.",
+        "ja-JP": "速度が20%低下する。",
+        "zh-TW": "速度減少20%。",
+        "zh-CN": "速度减少20%。"
+      },
+      "image": "images/buffs/DEBUFF_SPEED_DECREASE.webp"
+    },
+    {
+      "id": 1506,
+      "str_id": "BI_EFFECT_EVADE_DECREASE",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "효과 저항 감소",
+        "en-US": "Effect RES Down",
+        "ja-JP": "効果耐性ダウン",
+        "zh-TW": "效果抗性減少",
+        "zh-CN": "效果抗性减少"
+      },
+      "desc": {
+        "ko-KR": "효과 저항이 30% 감소합니다.",
+        "en-US": "Decreases Effect RES by 30%.",
+        "ja-JP": "効果耐性が30%減少します。",
+        "zh-TW": "效果抗性減少30%。",
+        "zh-CN": "效果抗性减少30%。"
+      },
+      "image": "images/buffs/DEBUFF_EFFECT_EVADE_DECREASE.webp"
+    },
+    {
+      "id": 1507,
+      "str_id": "BI_EFFECT_EVADE_ABBREVIATE",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "상급 효과 저항 감소",
+        "en-US": "Greater Effect RES Down",
+        "ja-JP": "上級効果耐性ダウン",
+        "zh-TW": "高階效果抗性減少",
+        "zh-CN": "高级效果抗性减少"
+      },
+      "desc": {
+        "ko-KR": "효과 저항이 50% 감소합니다.",
+        "en-US": "Reduces Effect RES by 50%.",
+        "ja-JP": "効果耐性が50%下がる。",
+        "zh-TW": "效果抗性減少50%。",
+        "zh-CN": "效果抗性减少50%。"
+      },
+      "image": "images/buffs/DEBUFF_EFFECT_EVADE_ABBREVIATE.webp"
+    },
+    {
+      "id": 1508,
+      "str_id": "BI_RATE_HIT_DECREASE",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "명중률 감소",
+        "en-US": "ACC Down",
+        "ja-JP": "命中率ダウン",
+        "zh-TW": "命中率減少",
+        "zh-CN": "命中率减少"
+      },
+      "desc": {
+        "ko-KR": "명중률이 30% 감소합니다.",
+        "en-US": "Decreases ACC by 30%.",
+        "ja-JP": "命中率が30%低下します。",
+        "zh-TW": "命中率減少30%。",
+        "zh-CN": "命中率减少30%。"
+      },
+      "image": "images/buffs/DEBUFF_RATE_HIT_DECREASE.webp"
+    },
+    {
+      "id": 1509,
+      "str_id": "BI_HEAL_RECEIVE_DECREASE",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "회복 감소",
+        "en-US": "Recovery Down",
+        "ja-JP": "回復量ダウン",
+        "zh-TW": "恢復減少",
+        "zh-CN": "恢复减少"
+      },
+      "desc": {
+        "ko-KR": "받는 회복량이 50% 감소합니다.",
+        "en-US": "Healing received decreases by 50%.",
+        "ja-JP": "受ける回復量が50%減少する。",
+        "zh-TW": "所受恢復量減少50%。",
+        "zh-CN": "所受恢复量减少50%。"
+      },
+      "image": "images/buffs/DEBUFF_HEAL_RECEIVE_DECREASE.webp"
+    },
+    {
+      "id": 1510,
+      "str_id": "BI_HEAL_RECEIVE_ABBREVIATE",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "상급 회복 감소",
+        "en-US": "Greater Recovery Down",
+        "ja-JP": "上級回復量ダウン",
+        "zh-TW": "高階恢復減少",
+        "zh-CN": "高级恢复减少"
+      },
+      "desc": {
+        "ko-KR": "받는 회복량이 50% 감소합니다.",
+        "en-US": "Healing received decreases by 50%.",
+        "ja-JP": "受ける回復量が50%減少する。",
+        "zh-TW": "所受恢復量減少50%。",
+        "zh-CN": "所受恢复量减少50%。"
+      },
+      "image": "images/buffs/DEBUFF_HEAL_RECEIVE_ABBREVIATE.webp"
+    },
+    {
+      "id": 1511,
+      "str_id": "BI_EVADE_DECREASE",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "회피율 감소",
+        "en-US": "Evasion Down",
+        "ja-JP": "回避率ダウン",
+        "zh-TW": "迴避率減少",
+        "zh-CN": "回避率减少"
+      },
+      "desc": {
+        "ko-KR": "회피율이 50% 감소합니다.",
+        "en-US": "Evasion decreases by 50%.",
+        "ja-JP": "回避率が50%低下する。",
+        "zh-TW": "迴避率減少50%。",
+        "zh-CN": "回避率减少50%。"
+      },
+      "image": "images/buffs/DEBUFF_EVADE_DECREASE.webp"
+    },
+    {
+      "id": 1512,
+      "str_id": "BI_EVADE_ABBREVIATE",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "상급 회피율 감소",
+        "en-US": "Greater Evasion Down",
+        "ja-JP": "上級回避率ダウン",
+        "zh-TW": "高階迴避率減少",
+        "zh-CN": "高阶回避率减少"
+      },
+      "desc": {
+        "ko-KR": "회피율이 50% 감소합니다.",
+        "en-US": "Evasion decreases by 50%.",
+        "ja-JP": "回避率が50%低下する。",
+        "zh-TW": "迴避率減少50%。",
+        "zh-CN": "回避率减少50%。"
+      },
+      "image": "images/buffs/DEBUFF_EVADE_DECREASE.webp"
+    },
+    {
+      "id": 1513,
+      "str_id": "BI_HEALBAN",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "회복 불가",
+        "en-US": "Heal Block",
+        "ja-JP": "回復不可",
+        "zh-TW": "無法恢復",
+        "zh-CN": "无法恢复"
+      },
+      "desc": {
+        "ko-KR": "모든 회복효과를 받을 수 없게 됩니다.",
+        "en-US": "Cannot receive any healing effects.",
+        "ja-JP": "すべての回復効果が適用されなくなります。",
+        "zh-TW": "將無法受到任何恢復效果。",
+        "zh-CN": "将无法受到任何恢复效果。"
+      },
+      "image": "images/buffs/DEBUFF_HEALBAN.webp"
+    },
+    {
+      "id": 1514,
+      "str_id": "BI_CHAIN",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "운명의 사슬",
+        "en-US": "Chain of Fate",
+        "ja-JP": "運命の鎖",
+        "zh-TW": "命運鎖鏈",
+        "zh-CN": "命运锁链"
+      },
+      "desc": {
+        "ko-KR": "전체 공격에 피격 시 받는 피해량이 20% 증가합니다.",
+        "en-US": "Damage taken from all-target attacks increases by 20%.",
+        "ja-JP": "全体攻撃による被ダメージが20%増加する。",
+        "zh-TW": "受到全體攻擊時，所受傷害量增加20%。",
+        "zh-CN": "受到全体攻击时，所受伤害量增加20%。"
+      },
+      "image": "images/buffs/DEBUFF_CHAIN.webp"
+    },
+    {
+      "id": 1515,
+      "str_id": "BI_AGGRO",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "도발",
+        "en-US": "Taunt",
+        "ja-JP": "挑発",
+        "zh-TW": "挑釁",
+        "zh-CN": "挑衅"
+      },
+      "desc": {
+        "ko-KR": "턴 시작 시 도발한 시전자에게 강제로 기본기를 사용합니다.",
+        "en-US": "Forcibly uses a Basic Skill on the unit that inflicted Taunt at the start of the turn.",
+        "ja-JP": "ターン開始時、挑発した発動者に強制的に基本スキルを使用する。",
+        "zh-TW": "回合開始時，對挑釁的施展者強制使用普攻。",
+        "zh-CN": "回合开始时，对挑衅的施展者强制使用普攻。"
+      },
+      "image": "images/buffs/DEBUFF_AGGRO.webp"
+    },
+    {
+      "id": 1516,
+      "str_id": "BI_STUN",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "기절",
+        "en-US": "Stun",
+        "ja-JP": "気絶",
+        "zh-TW": "暈眩",
+        "zh-CN": "晕眩"
+      },
+      "desc": {
+        "ko-KR": "지속 턴 동안 행동할 수 없습니다.",
+        "en-US": "Cannot act for the duration.",
+        "ja-JP": "効果が続く間、行動不可状態になります。",
+        "zh-TW": "在持續回合期間無法行動。",
+        "zh-CN": "在持续回合期间无法行动。"
+      },
+      "image": "images/buffs/DEBUFF_STUN.webp"
+    },
+    {
+      "id": 1517,
+      "str_id": "BI_SLEEP",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "수면",
+        "en-US": "Sleep",
+        "ja-JP": "睡眠",
+        "zh-TW": "睡眠",
+        "zh-CN": "睡眠"
+      },
+      "desc": {
+        "ko-KR": "지속 턴 동안 행동불가 상태가 됩니다. 피격 시 상태가 해제됩니다.",
+        "en-US": "Becomes unable to act for the duration. The state is removed upon getting hit.",
+        "ja-JP": "効果が続く間、行動不可状態になります。攻撃を受けると解除されます。",
+        "zh-TW": "在持續回合期間進入無法行動狀態，受到攻擊時解除狀態。",
+        "zh-CN": "在持续回合期间进入无法行动状态，受到攻击时解除状态。"
+      },
+      "image": "images/buffs/DEBUFF_SLEEP.webp"
+    },
+    {
+      "id": 1518,
+      "str_id": "BI_SILENCE",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "침묵",
+        "en-US": "Silence",
+        "ja-JP": "沈黙",
+        "zh-TW": "沉默",
+        "zh-CN": "沉默"
+      },
+      "desc": {
+        "ko-KR": "지속 턴 동안 쿨타임이 있는 액티브 스킬을 사용할 수 없습니다.",
+        "en-US": "Active Skills with Cooldowns are disabled for the duration.",
+        "ja-JP": "効果が続く間、クールタイムのあるアクティブスキルを使用できません。",
+        "zh-TW": "在持續回合期間無法使用具有冷卻時間的主動技能。",
+        "zh-CN": "在持续回合期间无法使用具有冷却时间的主动技能。"
+      },
+      "image": "images/buffs/DEBUFF_SILENCE.webp"
+    },
+    {
+      "id": 1519,
+      "str_id": "BI_EXHAUSTION",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "탈진",
+        "en-US": "Exhaustion",
+        "ja-JP": "脱力",
+        "zh-TW": "虛脫",
+        "zh-CN": "虚脱"
+      },
+      "desc": {
+        "ko-KR": "지속 턴 동안 일반 패시브 스킬이 발동하지 않습니다.",
+        "en-US": "Normal passive skills do not activate for the duration.",
+        "ja-JP": "効果が続く間、通常パッシブスキルが発動しなくなります。",
+        "zh-TW": "在持續回合期間無法發動普通被動技能。",
+        "zh-CN": "在持续回合期间无法发动普通被动技能。"
+      },
+      "image": "images/buffs/DEBUFF_EXHAUSTION.webp"
+    },
+    {
+      "id": 1520,
+      "str_id": "BI_PARALYSIS",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "마비",
+        "en-US": "Paralysis",
+        "ja-JP": "麻痺",
+        "zh-TW": "麻痺",
+        "zh-CN": "麻痹"
+      },
+      "desc": {
+        "ko-KR": "지속 턴 동안 트리거 스킬이 발동하지 않습니다.",
+        "en-US": "Trigger skills do not activate for the duration.",
+        "ja-JP": "効果が続く間、トリガースキルが発動しません。",
+        "zh-TW": "在持續回合期間無法發動觸發技能。",
+        "zh-CN": "在持续回合期间无法发动触发技能。"
+      },
+      "image": "images/buffs/DEBUFF_PARALYSIS.webp"
+    },
+    {
+      "id": 1521,
+      "str_id": "BI_BUFFBAN",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "강화 불가",
+        "en-US": "Enhancements Disabled",
+        "ja-JP": "強化不可",
+        "zh-TW": "無法強化",
+        "zh-CN": "无法强化"
+      },
+      "desc": {
+        "ko-KR": "지속 턴 동안 모든 강화 효과가 적용되지 않습니다. 약화 효과 해제로 해제될 수 있습니다.",
+        "en-US": "All buffs do not apply for the duration. Can be removed by debuff removal.",
+        "ja-JP": "効果が続く間、全ての強化が適用されない。弱体化解除により解除される場合がある。",
+        "zh-TW": "在持續回合期間不套用所有強化效果。可用解除弱化效果來解除。",
+        "zh-CN": "在持续回合期间不套用所有强化效果。可用解除弱化效果来解除。"
+      },
+      "image": "images/buffs/DEBUFF_BUFFBAN.webp"
+    },
+    {
+      "id": 1522,
+      "str_id": "BI_BURN",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "연소",
+        "en-US": "Burn",
+        "ja-JP": "燃焼",
+        "zh-TW": "燃燒",
+        "zh-CN": "燃烧"
+      },
+      "desc": {
+        "ko-KR": "턴 시작 시 시전자의 공격력에 비례해 연소 피해를 받습니다.",
+        "en-US": "Takes Burn damage proportional to caster's ATK at the start of the turn.",
+        "ja-JP": "ターン開始時、発動者の攻撃力に比例した燃焼ダメージを受ける。",
+        "zh-TW": "回合開始時，依施展者的攻擊力比例承受燃燒傷害。",
+        "zh-CN": "回合开始时，依施展者的攻击力比例承受燃烧伤害。"
+      },
+      "image": "images/buffs/DEBUFF_BURN.webp",
+      "coeffs": [
+        {
+          "stat": "atk",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": 1523,
+      "str_id": "BI_BLEEDING",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "출혈",
+        "en-US": "Bleed",
+        "ja-JP": "出血",
+        "zh-TW": "失血",
+        "zh-CN": "失血"
+      },
+      "desc": {
+        "ko-KR": "턴 시작 시 시전자의 공격력에 비례해 대량의 출혈 피해를 받습니다.",
+        "en-US": "Takes heavy Bleed damage proportional to the caster's ATK at the start of the turn.",
+        "ja-JP": "ターン開始時、発動者の攻撃力に比例した大量の出血ダメージを受ける。",
+        "zh-TW": "回合開始時，依施展者的攻擊力比例承受大量失血傷害。",
+        "zh-CN": "回合开始时，依施展者的攻击力比例承受大量失血伤害。"
+      },
+      "image": "images/buffs/DEBUFF_BLEEDING.webp",
+      "coeffs": [
+        {
+          "stat": "atk",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": 1524,
+      "str_id": "BI_POISON",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "중독",
+        "en-US": "Poison",
+        "ja-JP": "中毒",
+        "zh-TW": "中毒",
+        "zh-CN": "中毒"
+      },
+      "desc": {
+        "ko-KR": "턴 시작 시 시전자의 최대 생명력에 비례해 중독 피해를 받습니다.",
+        "en-US": "Takes Poison damage proportional to the caster's Max HP at the start of the turn.",
+        "ja-JP": "ターン開始時、発動者の最大HPに比例して中毒ダメージを受けます。",
+        "zh-TW": "回合開始時，依施展者的最大生命力比例承受中毒傷害。",
+        "zh-CN": "回合开始时，依施展者的最大生命力比例承受中毒伤害。"
+      },
+      "image": "images/buffs/DEBUFF_POISON.webp",
+      "coeffs": [
+        {
+          "stat": "hp",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": 1525,
+      "str_id": "BI_FREEZING",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "빙결",
+        "en-US": "Freeze",
+        "ja-JP": "凍結",
+        "zh-TW": "凍結",
+        "zh-CN": "冻结"
+      },
+      "desc": {
+        "ko-KR": "속도가 3% 감소합니다. 턴 시작 시 시전자의 공격력에 비례해 소량의 빙결 피해를 받습니다.",
+        "en-US": "SPD decreases by 3%. Takes minor Freeze damage proportional to the caster's ATK at the start of the turn.",
+        "ja-JP": "速度が3%低下する。ターン開始時、発動者の攻撃力に比例した少量の凍結ダメージを受ける。",
+        "zh-TW": "速度減少3%。回合開始時，依施展者的攻擊力比例承受少量凍結傷害。",
+        "zh-CN": "速度减少3%。回合开始时，依施展者的攻击力比例承受少量冻结伤害。"
+      },
+      "image": "images/buffs/DEBUFF_FREEZING.webp",
+      "coeffs": [
+        {
+          "stat": "atk",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": 1530,
+      "str_id": "BI_ISOLATIOIN",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "고립",
+        "en-US": "Isolation",
+        "ja-JP": "孤立",
+        "zh-TW": "孤立",
+        "zh-CN": "孤立"
+      },
+      "desc": {
+        "ko-KR": "선제 방어가 발생할 확률이 50% 감소합니다.",
+        "en-US": "Reduces Preemptive Guard Chance by 50%.",
+        "ja-JP": "先制防御の発生率が50%下がる。",
+        "zh-TW": "主動防禦發動機率減少50%。",
+        "zh-CN": "主动防御发动概率减少50%。"
+      },
+      "image": "images/buffs/DEBUFF_ISOLATION.webp"
+    },
+    {
+      "id": 4001,
+      "str_id": "BI_ORBITAL_ARRAY_OMEGA",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "오메가 프로토콜",
+        "en-US": "Omega Protocol",
+        "ja-JP": "オメガプロトコル",
+        "zh-TW": "奧米嘉協議",
+        "zh-CN": "奥米嘉协议"
+      },
+      "desc": {
+        "ko-KR": "공격력과 효과 적중이 15% 증가합니다.",
+        "en-US": "ATK and Effect Hit increase by 15%.",
+        "ja-JP": "攻撃力と効果命中が15%上がる。",
+        "zh-TW": "攻擊力與效果命中增加15%。",
+        "zh-CN": "攻击力与效果命中增加15%。"
+      },
+      "image": "images/buffs/BUFF_ORBITAL_ARRAY_OMEGA.webp"
+    },
+    {
+      "id": 5001,
+      "str_id": "BI_CONDITION_WORST",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "WORST 컨디션(해제불가)",
+        "en-US": "WORST Condition (Undispellable)",
+        "ja-JP": "WORSTコンディション(解除不可)",
+        "zh-TW": "WORST狀態（無法解除）",
+        "zh-CN": "WORST状态（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 10% 감소합니다.",
+        "en-US": "SPD decreases by 10%.",
+        "ja-JP": "速度が10%低下する。",
+        "zh-TW": "速度減少10%。",
+        "zh-CN": "速度减少10%。"
+      },
+      "image": "images/buffs/DEBUFF_CONDITION_WORST.webp"
+    },
+    {
+      "id": 5002,
+      "str_id": "BI_CONDITION_BAD",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "BAD 컨디션(해제불가)",
+        "en-US": "BAD Condition (Undispellable)",
+        "ja-JP": "BADコンディション(解除不可)",
+        "zh-TW": "BAD狀態（無法解除）",
+        "zh-CN": "BAD状态（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 5% 감소합니다.",
+        "en-US": "SPD decreases by 5%.",
+        "ja-JP": "速度が5%低下する。",
+        "zh-TW": "速度減少5%。",
+        "zh-CN": "速度减少5%。"
+      },
+      "image": "images/buffs/DEBUFF_CONDITION_BAD.webp"
+    },
+    {
+      "id": 5003,
+      "str_id": "BI_CONDITION_GOOD",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "GOOD 컨디션(해제불가)",
+        "en-US": "GOOD Condition (Undispellable)",
+        "ja-JP": "GOODコンディション(解除不可)",
+        "zh-TW": "GOOD狀態（無法解除）",
+        "zh-CN": "GOOD状态（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 5% 증가합니다.",
+        "en-US": "SPD increases by 5%.",
+        "ja-JP": "速度が5%上がる。",
+        "zh-TW": "速度增加5%。",
+        "zh-CN": "速度增加5%。"
+      },
+      "image": "images/buffs/BUFF_CONDITION_GOOD.webp"
+    },
+    {
+      "id": 5004,
+      "str_id": "BI_CONDITION_BEST",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "BEST 컨디션(해제불가)",
+        "en-US": "BEST Condition (Undispellable)",
+        "ja-JP": "BESTコンディション(解除不可)",
+        "zh-TW": "BEST狀態（無法解除）",
+        "zh-CN": "BEST状态（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 10% 증가합니다.",
+        "en-US": "SPD increases by 10%.",
+        "ja-JP": "速度が10%上がる。",
+        "zh-TW": "速度增加10%。",
+        "zh-CN": "速度增加10%。"
+      },
+      "image": "images/buffs/BUFF_CONDITION_BEST.webp"
+    },
+    {
+      "id": 5011,
+      "str_id": "BI_STAMINA_WORST",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "스태미나 매우 적음(해제불가)",
+        "en-US": "Very Low Stamina (Undispellable)",
+        "ja-JP": "スタミナ：非常に少ない(解除不可)",
+        "zh-TW": "耐力極少（無法解除）",
+        "zh-CN": "耐力极少（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "최대 생명력이 20% 감소합니다.",
+        "en-US": "Decreases Max HP by 20%.",
+        "ja-JP": "最大HPが20%減る。",
+        "zh-TW": "最大生命力減少20%。",
+        "zh-CN": "最大生命力减少20%。"
+      },
+      "image": "images/buffs/DEBUFF_CONDITION_WORST.webp"
+    },
+    {
+      "id": 5012,
+      "str_id": "BI_STAMINA_BAD",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "스태미나 적음(해제불가)",
+        "en-US": "Low Stamina (Undispellable)",
+        "ja-JP": "スタミナ：少ない(解除不可)",
+        "zh-TW": "耐力較少（無法解除）",
+        "zh-CN": "耐力较少（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "최대 생명력이 10% 감소합니다.",
+        "en-US": "Decreases Max HP by 10%.",
+        "ja-JP": "最大HPが10%減る。",
+        "zh-TW": "最大生命力減少10%。",
+        "zh-CN": "最大生命力减少10%。"
+      },
+      "image": "images/buffs/DEBUFF_CONDITION_BAD.webp"
+    },
+    {
+      "id": 5013,
+      "str_id": "BI_STAMINA_NORMAL",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "스태미나 보통(해제불가)",
+        "en-US": "Normal Stamina (Undispellable)",
+        "ja-JP": "スタミナ：普通(解除不可)",
+        "zh-TW": "耐力普通（無法解除）",
+        "zh-CN": "耐力普通（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "최대 생명력이 10% 증가합니다.",
+        "en-US": "Increases Max HP by 10%.",
+        "ja-JP": "最大HPが10%上がる。",
+        "zh-TW": "最大生命力增加10%。",
+        "zh-CN": "最大生命力增加10%。"
+      },
+      "image": "images/buffs/BUFF_CONDITION_GOOD.webp"
+    },
+    {
+      "id": 5014,
+      "str_id": "BI_STAMINA_GOOD",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "스태미나 충분(해제불가)",
+        "en-US": "High Stamina (Undispellable)",
+        "ja-JP": "スタミナ：十分(解除不可)",
+        "zh-TW": "耐力充足（無法解除）",
+        "zh-CN": "耐力充足（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "최대 생명력이 20% 증가합니다.",
+        "en-US": "Increases Max HP by 20%.",
+        "ja-JP": "最大HPが20%上がる。",
+        "zh-TW": "最大生命力增加20%。",
+        "zh-CN": "最大生命力增加20%。"
+      },
+      "image": "images/buffs/BUFF_CONDITION_GOOD.webp"
+    },
+    {
+      "id": 5015,
+      "str_id": "BI_STAMINA_BEST",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "스태미나 매우 많음(해제불가)",
+        "en-US": "Very High Stamina (Undispellable)",
+        "ja-JP": "スタミナ：非常に多い(解除不可)",
+        "zh-TW": "耐力極多（無法解除）",
+        "zh-CN": "耐力极多（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "최대 생명력이 30% 증가합니다.",
+        "en-US": "Max HP increases by 30%.",
+        "ja-JP": "最大HPが30%上がる。",
+        "zh-TW": "最大生命力增加30%。",
+        "zh-CN": "最大生命力增加30%。"
+      },
+      "image": "images/buffs/BUFF_CONDITION_BEST.webp"
+    },
+    {
+      "id": 5101,
+      "str_id": "BI_JOURNEY_RETRY_BUFF_01",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "꺾이지 않는 마음 Ⅰ(해제불가)",
+        "en-US": "Unbreakable Will I (Undispellable)",
+        "ja-JP": "折れない心Ⅰ(解除不可)",
+        "zh-TW": "不屈的心意Ⅰ（無法解除）",
+        "zh-CN": "不屈的心意Ⅰ（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "주는 피해량이 10% 증가하고 받는 피해량이 10% 감소합니다.",
+        "en-US": "Damage dealt increases by 10% and damage taken decreases by 10%.",
+        "ja-JP": "与ダメージが10%増え、被ダメージが10%減る。",
+        "zh-TW": "造成的傷害量增加10%，所受傷害量減少10%。",
+        "zh-CN": "造成的伤害量增加10%，所受伤害量减少10%。"
+      },
+      "image": "images/buffs/BUFF_JOURNEY_RETRY_01.webp"
+    },
+    {
+      "id": 5102,
+      "str_id": "BI_JOURNEY_RETRY_BUFF_02",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "꺾이지 않는 마음 Ⅱ(해제불가)",
+        "en-US": "Unbreakable Will II (Undispellable)",
+        "ja-JP": "折れない心Ⅱ(解除不可)",
+        "zh-TW": "不屈的心意Ⅱ（無法解除）",
+        "zh-CN": "不屈的心意Ⅱ（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "주는 피해량이 20% 증가하고 받는 피해량이 20% 감소합니다.",
+        "en-US": "Damage dealt increases by 20% and damage taken decreases by 20%.",
+        "ja-JP": "与ダメージが20%上昇し、被ダメージが20%減少する。",
+        "zh-TW": "造成的傷害量增加20%，所受傷害量減少20%。",
+        "zh-CN": "造成的伤害量增加20%，所受伤害量减少20%。"
+      },
+      "image": "images/buffs/BUFF_JOURNEY_RETRY_02.webp"
+    },
+    {
+      "id": 5103,
+      "str_id": "BI_JOURNEY_RETRY_BUFF_03",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "꺾이지 않는 마음 Ⅲ(해제불가)",
+        "en-US": "Unbreakable Will III (Undispellable)",
+        "ja-JP": "折れない心Ⅲ(解除不可)",
+        "zh-TW": "不屈的心意Ⅲ（無法解除）",
+        "zh-CN": "不屈的心意Ⅲ（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "주는 피해량이 30% 증가하고 받는 피해량이 30% 감소합니다.",
+        "en-US": "Damage dealt increases by 30% and damage taken decreases by 30%.",
+        "ja-JP": "与ダメージが30%上昇し、被ダメージが30%減少する。",
+        "zh-TW": "造成的傷害量增加30%，所受傷害量減少30%。",
+        "zh-CN": "造成的伤害量增加30%，所受伤害量减少30%。"
+      },
+      "image": "images/buffs/BUFF_JOURNEY_RETRY_03.webp"
+    },
+    {
+      "id": 6001,
+      "str_id": "BI_CHARM_5011511_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "정밀 조준",
+        "en-US": "Precision Aim",
+        "ja-JP": "精密照準",
+        "zh-TW": "精密瞄準",
+        "zh-CN": "精密瞄准"
+      },
+      "desc": {
+        "ko-KR": "치명타 확률이 100% 증가하고 피해량의 50%만큼 생명력을 회복합니다. 타격 후 해제됩니다.",
+        "en-US": "Increases CRIT Rate by 100% and restores HP equal to 50% of damage dealt. Removed after attack.",
+        "ja-JP": "会心率が100％上がり、ダメージの50％分のHPを回復する。攻撃後、解除される。",
+        "zh-TW": "暴擊率增加100%，並恢復相當於傷害量50%的生命力。攻擊後解除。",
+        "zh-CN": "暴击率增加100%，并恢复相当于伤害量50%的生命力。攻击后解除。"
+      },
+      "image": "images/buffs/BUFF_JOURNEY_SNIPEAIM.webp"
+    },
+    {
+      "id": 6003,
+      "str_id": "BI_CHARM_5011507_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "신속 배달",
+        "en-US": "Express Delivery",
+        "ja-JP": "迅速配送",
+        "zh-TW": "快速送貨",
+        "zh-CN": "快速送货"
+      },
+      "desc": {
+        "ko-KR": "속도가 30% 증가합니다.",
+        "en-US": "SPD increases by 30%.",
+        "ja-JP": "速度が30%上がる。",
+        "zh-TW": "速度增加30%。",
+        "zh-CN": "速度增加30%。"
+      },
+      "image": "images/buffs/BUFF_SPEED_INCREASE.webp"
+    },
+    {
+      "id": 7003,
+      "str_id": "BI_CHARM_50620061",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "과충전(해제불가)",
+        "en-US": "Overcharge (Undispellable)",
+        "ja-JP": "オーバーチャージ(解除不可)",
+        "zh-TW": "過載（無法解除）",
+        "zh-CN": "过载（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "기본기 사용 후 해당 적에게 자신의 최대 생명력에 비례한 특수 피해를 발생시킵니다.",
+        "en-US": "Deals Special DMG to the target that scales with the holder's Max HP after using a Basic Skill.",
+        "ja-JP": "基本スキル使用後、その敵に自身の最大HPに比例した特殊ダメージを発生させる。",
+        "zh-TW": "使用普攻後，對該敵人造成依自身最大生命力比例的特殊傷害。",
+        "zh-CN": "使用普攻后，对该敌人造成依自身最大生命力比例的特殊伤害。"
+      },
+      "image": "images/buffs/BUFF_RATE_DAMAGE_UP.webp"
+    },
+    {
+      "id": 7004,
+      "str_id": "BI_CHARM_50620071",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "파쇄",
+        "en-US": "Shatter",
+        "ja-JP": "破砕",
+        "zh-TW": "破碎",
+        "zh-CN": "破碎"
+      },
+      "desc": {
+        "ko-KR": "구원자의 기본기에 피격 시 자신의 강인도가 감소합니다.",
+        "en-US": "Self Toughness decreases when attacked by a Savior's Basic Skill.",
+        "ja-JP": "救援者の基本スキルを受けた際、自身の強靭度が減少する。",
+        "zh-TW": "受到救援者的普攻時，自身的強韌度減少。",
+        "zh-CN": "受到救援者的普攻时，自身的强韧度减少。"
+      },
+      "image": "images/buffs/DEBUFF_EXHAUSTION.webp"
+    },
+    {
+      "id": 9025,
+      "str_id": "BI_POTEN_PASSIVE_110291",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "천문의 묘리",
+        "en-US": "Essence of the Celestial Art",
+        "ja-JP": "天問の妙理",
+        "zh-TW": "天問奧妙",
+        "zh-CN": "天问奥妙"
+      },
+      "desc": {
+        "ko-KR": "치명타 확률이 100% 증가합니다.",
+        "en-US": "Increases CRIT Rate by 100%.",
+        "ja-JP": "会心率が100%上がる。",
+        "zh-TW": "暴擊率增加100%。",
+        "zh-CN": "暴击率增加100%。"
+      },
+      "image": "images/buffs/BUFF_CELESTIAL_ART_STRATEGY.webp"
+    },
+    {
+      "id": 9026,
+      "str_id": "BI_POTEN_PASSIVE_110031",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "지금이니!(해제불가)",
+        "en-US": "Now's My Chance! (Undispellable)",
+        "ja-JP": "今だ！(解除不可)",
+        "zh-TW": "就是現在！（無法解除）",
+        "zh-CN": "就是现在！（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "완벽한 기회가 찾아올 것이라는 예감이 듭니다. 최대 5회 중첩됩니다.",
+        "en-US": "The signs point to a perfect opportunity. Stacks up to 5 times.",
+        "ja-JP": "完璧な機会がくるという予感がする。この効果は最大5回までスタックできる。",
+        "zh-TW": "我有預感，完美的機會即將到來。最多可疊加5次。",
+        "zh-CN": "我有预感，完美的机会即将到来。最多可叠加5次。"
+      },
+      "image": "images/buffs/BUFF_TIME_IS_NOW.webp"
+    },
+    {
+      "id": 10001,
+      "str_id": "BI_ADJUSTTYPE_RESOURCE_SUN",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "점화",
+        "en-US": "Ignition",
+        "ja-JP": "点火",
+        "zh-TW": "點火",
+        "zh-CN": "点火"
+      },
+      "desc": {
+        "ko-KR": "별 속성 유닛에게 주는 피해량이 1% 증가합니다. 최대 5스택까지 적용됩니다. 부스트 효과는 강화/약화 효과와 무관하게 독립적으로 적용됩니다.",
+        "en-US": "Damage dealt to Star Attribute units increases by 1%. Applies up to 5 stacks. This boost applies independently of buffs and debuffs.",
+        "ja-JP": "星属性ユニットへの与ダメージが1%アップ。最大5スタックまで適用される。ブースト効果は強化/弱体化に関係なく、独立して適用される。",
+        "zh-TW": "對星辰屬性角色造成的傷害量增加1%。最多可套用5層。加速效果獨立套用，不受強化／弱化效果影響。",
+        "zh-CN": "对星辰属性角色造成的伤害量增加1%。最多可适用5层。加速效果独立适用，不受强化／弱化效果影响。"
+      },
+      "image": "images/buffs/BUFF_BOOST_IGNITION.webp"
+    },
+    {
+      "id": 10002,
+      "str_id": "BI_ADJUSTTYPE_RESOURCE_MOON",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "냉각",
+        "en-US": "Chill",
+        "ja-JP": "冷却",
+        "zh-TW": "冷凍",
+        "zh-CN": "冷冻"
+      },
+      "desc": {
+        "ko-KR": "태양 속성 유닛에게 주는 피해량이 1% 증가합니다. 최대 5스택까지 적용됩니다. 부스트 효과는 강화/약화 효과와 무관하게 독립적으로 적용됩니다.",
+        "en-US": "Damage dealt to Sun Attribute units increases by 1%. Applies up to 5 stacks. This boost applies independently of buffs and debuffs.",
+        "ja-JP": "太陽属性ユニットへの与ダメージが1%アップ。最大5スタックまで適用される。ブースト効果は強化/弱体化に関係なく、独立して適用される。",
+        "zh-TW": "對太陽屬性角色造成的傷害量增加1%。最多可套用5層。加速效果獨立套用，不受強化／弱化效果影響。",
+        "zh-CN": "对太阳属性角色造成的伤害量增加1%。最多可适用5层。加速效果独立适用，不受强化／弱化效果影响。"
+      },
+      "image": "images/buffs/BUFF_BOOST_COOLING.webp"
+    },
+    {
+      "id": 10003,
+      "str_id": "BI_ADJUSTTYPE_RESOURCE_STAR",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "도약",
+        "en-US": "Leap",
+        "ja-JP": "跳躍",
+        "zh-TW": "躍進",
+        "zh-CN": "跃进"
+      },
+      "desc": {
+        "ko-KR": "달 속성 유닛에게 주는 피해량이 1% 증가합니다. 최대 5스택까지 적용됩니다. 부스트 효과는 강화/약화 효과와 무관하게 독립적으로 적용됩니다.",
+        "en-US": "Damage dealt to Moon Attribute units increases by 1%. Applies up to 5 stacks. This boost applies independently of buffs and debuffs.",
+        "ja-JP": "月属性ユニットへの与ダメージが1%アップ。最大5スタックまで適用される。ブースト効果は強化/弱体化に関係なく、独立して適用される。",
+        "zh-TW": "對月亮屬性角色造成的傷害量增加1%。最多可套用5層。加速效果獨立套用，不受強化／弱化效果影響。",
+        "zh-CN": "对月亮属性角色造成的伤害量增加1%。最多可适用5层。加速效果独立适用，不受强化／弱化效果影响。"
+      },
+      "image": "images/buffs/BUFF_BOOST_ADVANCE.webp"
+    },
+    {
+      "id": 10004,
+      "str_id": "BI_ADJUSTTYPE_RESOURCE_CHAOS",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "격동",
+        "en-US": "Agitation",
+        "ja-JP": "激動",
+        "zh-TW": "躁動",
+        "zh-CN": "躁动"
+      },
+      "desc": {
+        "ko-KR": "질서 속성 유닛에게 주는 피해량이 1% 증가합니다. 최대 5스택까지 적용됩니다. 부스트 효과는 강화/약화 효과와 무관하게 독립적으로 적용됩니다.",
+        "en-US": "Damage dealt to Order Attribute units increases by 1%. Applies up to 5 stacks. This boost applies independently of buffs and debuffs.",
+        "ja-JP": "秩序属性ユニットへの与ダメージが1%アップ。最大5スタックまで適用される。ブースト効果は強化/弱体化に関係なく、独立して適用される。",
+        "zh-TW": "對秩序屬性角色造成的傷害量增加1%。最多可套用5層。加速效果獨立套用，不受強化／弱化效果影響。",
+        "zh-CN": "对秩序属性角色造成的伤害量增加1%。最多可适用5层。加速效果独立适用，不受强化／弱化效果影响。"
+      },
+      "image": "images/buffs/BUFF_BOOST_FERMENT.webp"
+    },
+    {
+      "id": 10005,
+      "str_id": "BI_ADJUSTTYPE_RESOURCE_ORDER",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "통찰",
+        "en-US": "Insight",
+        "ja-JP": "洞察",
+        "zh-TW": "洞察",
+        "zh-CN": "洞察"
+      },
+      "desc": {
+        "ko-KR": "혼돈 속성 유닛에게 주는 피해량이 1% 증가합니다. 최대 5스택까지 적용됩니다. 부스트 효과는 강화/약화 효과와 무관하게 독립적으로 적용됩니다.",
+        "en-US": "Damage dealt to Chaos Attribute units increases by 1%. Applies up to 5 stacks. This boost applies independently of buffs and debuffs.",
+        "ja-JP": "混沌属性ユニットへの与ダメージが1%アップ。最大5スタックまで適用される。ブースト効果は強化/弱体化に関係なく、独立して適用される。",
+        "zh-TW": "對混沌屬性角色造成的傷害量增加1%。最多可套用5層。加速效果獨立套用，不受強化／弱化效果影響。",
+        "zh-CN": "对混沌属性角色造成的伤害量增加1%。最多可适用5层。加速效果独立适用，不受强化／弱化效果影响。"
+      },
+      "image": "images/buffs/BUFF_BOOST_INSIGHT.webp"
+    },
+    {
+      "id": 10021,
+      "str_id": "BI_VOYAGER_SMILE_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "스마일 매트릭스(해제불가)",
+        "en-US": "Smile Matrix (Undispellable)",
+        "ja-JP": "スマイル・マトリックス(解除不可)",
+        "zh-TW": "微笑矩陣（無法解除）",
+        "zh-CN": "微笑矩阵（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력이 5%씩 증가합니다. 최대 10회 중첩됩니다.",
+        "en-US": "Increases ATK by 5% (stacks up to 10 times).",
+        "ja-JP": "攻撃力が5%ずつ上がる。最大10回までスタックできる。",
+        "zh-TW": "攻擊力增加5%。最多可疊加10次。",
+        "zh-CN": "攻击力增加5%。最多可叠加10次。"
+      },
+      "image": "images/buffs/BUFF_SMILE_MATRIX.webp"
+    },
+    {
+      "id": 10031,
+      "str_id": "BI_VOYAGER_ORACLE_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "속박",
+        "en-US": "Bind",
+        "ja-JP": "束縛",
+        "zh-TW": "束縛",
+        "zh-CN": "束缚"
+      },
+      "desc": {
+        "ko-KR": "전체 공격에 피격 시 받는 피해량이 20% 증가합니다.",
+        "en-US": "Damage taken from all-target attacks increases by 20%.",
+        "ja-JP": "全体攻撃による被ダメージが20%増加する。",
+        "zh-TW": "受到全體攻擊時，所受傷害量增加20%。",
+        "zh-CN": "受到全体攻击时，所受伤害量增加20%。"
+      },
+      "image": "images/buffs/DEBUFF_CHAIN.webp"
+    },
+    {
+      "id": 10051,
+      "str_id": "BI_MAID_LANTERN_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "칠흑의 잔향(해제불가)",
+        "en-US": "Umbral Echo (Undispellable)",
+        "ja-JP": "漆黒の残響(解除不可)",
+        "zh-TW": "漆黑殘響（無法解除）",
+        "zh-CN": "漆黑残响（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력과 효과 저항이 20% 증가합니다.",
+        "en-US": "Increases ATK and Effect RES by 20%.",
+        "ja-JP": "攻撃力と効果耐性が20％上がる。",
+        "zh-TW": "攻擊力與效果抗性增加20%。",
+        "zh-CN": "攻击力与效果抗性增加20%。"
+      },
+      "image": "images/buffs/BUFF_FISSURED_LIGHT.webp"
+    },
+    {
+      "id": 10091,
+      "str_id": "BI_MAID_TWOHANDER_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "깨어나는 기억(해제불가)",
+        "en-US": "Awakened Memory (Undispellable)",
+        "ja-JP": "目覚める記憶(解除不可)",
+        "zh-TW": "甦醒的記憶（無法解除）",
+        "zh-CN": "苏醒的记忆（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "궁극기 피해량이 50%씩 증가합니다. 최대 3회 중첩됩니다.",
+        "en-US": "Deals 50% increased Ultimate Skill DMG. Stacks up to 3 times.",
+        "ja-JP": "究極スキルのダメージが50%ずつ上がる。最大3回までスタック可能。",
+        "zh-TW": "必殺技傷害量增加50%。最多可疊加3次。",
+        "zh-CN": "必杀技伤害量增加50%。最多可叠加3次。"
+      },
+      "image": "images/buffs/BUFF_MAID_TWOHANDER.webp"
+    },
+    {
+      "id": 10111,
+      "str_id": "BI_KINGDOM_SHIELDER_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "모나스티르의 규율",
+        "en-US": "Rule of Monastir",
+        "ja-JP": "モナスティルの規律",
+        "zh-TW": "莫納斯提爾規律",
+        "zh-CN": "莫纳斯提尔规律"
+      },
+      "desc": {
+        "ko-KR": "방어력과 효과 적중이 15% 증가합니다.",
+        "en-US": "Increases DEF and self Effect Hit by 15%.",
+        "ja-JP": "防御力と効果命中が15%上がる。",
+        "zh-TW": "防禦力與效果命中增加15%。",
+        "zh-CN": "防御力与效果命中增加15%。"
+      },
+      "image": "images/buffs/BUFF_MONASTIR_RULES.webp"
+    },
+    {
+      "id": 10141,
+      "str_id": "BI_NIGHTMARE_REAPER_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "영몽의 빛",
+        "en-US": "Light of the Phantasm",
+        "ja-JP": "霊夢の光",
+        "zh-TW": "靈夢之光",
+        "zh-CN": "灵梦之光"
+      },
+      "desc": {
+        "ko-KR": "공격력과 속도가 15% 증가합니다.",
+        "en-US": "ATK and SPD increase by 15%.",
+        "ja-JP": "攻撃力と速度が15%上がる。",
+        "zh-TW": "攻擊力與速度增加15%。",
+        "zh-CN": "攻击力与速度增加15%。"
+      },
+      "image": "images/buffs/BUFF_LUCID_DREAM_LIGHT.webp"
+    },
+    {
+      "id": 10161,
+      "str_id": "BI_EASTERN_SWORDMASTER_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "청죽만검(해제불가)",
+        "en-US": "Azure Bamboo Thousand Blades (Undispellable)",
+        "ja-JP": "青竹萬剣(解除不可)",
+        "zh-TW": "青竹萬刃（無法解除）",
+        "zh-CN": "青竹万刃（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력과 방어력이 {0}%씩 증가합니다. 최대 3회 중첩됩니다.",
+        "en-US": "ATK and DEF increase by {0}%. Stacks up to 3 times.",
+        "ja-JP": "攻撃力と防御力が{0}%ずつ上がる。最大3回までスタック可能。",
+        "zh-TW": "攻擊力與防禦力增加{0}%。最多可疊加3次。",
+        "zh-CN": "攻击力与防御力增加{0}%。最多可叠加3次。"
+      },
+      "image": "images/buffs/BUFF_EASTERN_SWORDMASTERD_1.webp"
+    },
+    {
+      "id": 10171,
+      "str_id": "BI_INCOGNITA_LANDGRAVE_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "복수심(해제불가)",
+        "en-US": "Drive for Revenge (Undispellable)",
+        "ja-JP": "復讐心(解除不可)",
+        "zh-TW": "復仇心（無法解除）",
+        "zh-CN": "复仇心（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력과 효과 적중이 25% 증가합니다.",
+        "en-US": "Increases ATK and Effect Hit by 25%.",
+        "ja-JP": "攻撃力と効果命中が25%上がる。",
+        "zh-TW": "攻擊力與效果命中增加25%。",
+        "zh-CN": "攻击力与效果命中增加25%。"
+      },
+      "image": "images/buffs/BUFF_VENGEANCE.webp"
+    },
+    {
+      "id": 10241,
+      "str_id": "BI_SAINTESS_ELF_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "성스러운 가호",
+        "en-US": "Holy Blessing",
+        "ja-JP": "聖なる加護",
+        "zh-TW": "聖潔的庇佑",
+        "zh-CN": "圣洁的庇佑"
+      },
+      "desc": {
+        "ko-KR": "받는 피해량이 25% 감소하고 효과 저항이 25% 증가합니다.",
+        "en-US": "Takes 25% reduced damage and increases self Effect RES by 25%.",
+        "ja-JP": "被ダメージが25%下がり、効果耐性が25%上がる。",
+        "zh-TW": "所受傷害量減少25%，效果抗性增加25%。",
+        "zh-CN": "所受伤害量减少25%，效果抗性增加25%。"
+      },
+      "image": "images/buffs/BUFF_HOLY_BLESS.webp"
+    },
+    {
+      "id": 10251,
+      "str_id": "BI_APOSTLE_TYRIA_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "참극의 가시(해제불가)",
+        "en-US": "Thorns of Ruin (Undispellable)",
+        "ja-JP": "惨劇の棘(解除不可)",
+        "zh-TW": "慘劇之棘（無法解除）",
+        "zh-CN": "惨剧之棘（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "치명적인 위험에 점차 노출됩니다. 최대 3회 중첩됩니다. 명중, 효과 저항, 면역 효과와 관계없이 발생합니다. 시전자가 사망 시 해제됩니다.",
+        "en-US": "Slowly becomes exposed to lethal danger. Stacks up to 3 times. Ignores ACC, Effect RES, and Immunity. Removes this effect if the caster is defeated.",
+        "ja-JP": "どんどん致命的な危険に露出される。最大3回スタック可能。命中、効果耐性、免疫に関係なく発生する。発動者が戦闘不能になると解除される。",
+        "zh-TW": "逐漸暴露於致命危險中。最多可疊加3次。與命中、效果抗性、免疫效果無關，必定觸發。施展者死亡時解除。",
+        "zh-CN": "逐渐暴露于致命危险中。最多可叠加3次。与命中、效果抗性、免疫效果无关，必定触发。施展者死亡时解除。"
+      },
+      "image": "images/buffs/DEBUFF_TRAGEDY_THORN_1.webp"
+    },
+    {
+      "id": 10252,
+      "str_id": "BI_APOSTLE_TYRIA_2",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "참극의 가시(해제불가)",
+        "en-US": "Thorns of Ruin (Undispellable)",
+        "ja-JP": "惨劇の棘(解除不可)",
+        "zh-TW": "慘劇之棘（無法解除）",
+        "zh-CN": "惨剧之棘（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "치명적인 위험에 점차 노출됩니다. 최대 3회 중첩됩니다. 명중, 효과 저항, 면역 효과와 관계없이 발생합니다. 시전자가 사망 시 해제됩니다.",
+        "en-US": "Slowly becomes exposed to lethal danger. Stacks up to 3 times. Ignores ACC, Effect RES, and Immunity. Removes this effect if the caster is defeated.",
+        "ja-JP": "どんどん致命的な危険に露出される。最大3回スタック可能。命中、効果耐性、免疫に関係なく発生する。発動者が戦闘不能になると解除される。",
+        "zh-TW": "逐漸暴露於致命危險中。最多可疊加3次。與命中、效果抗性、免疫效果無關，必定觸發。施展者死亡時解除。",
+        "zh-CN": "逐渐暴露于致命危险中。最多可叠加3次。与命中、效果抗性、免疫效果无关，必定触发。施展者死亡时解除。"
+      },
+      "image": "images/buffs/DEBUFF_TRAGEDY_THORN_2.webp"
+    },
+    {
+      "id": 10253,
+      "str_id": "BI_APOSTLE_TYRIA_3",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "참극의 가시(해제불가)",
+        "en-US": "Thorns of Ruin (Undispellable)",
+        "ja-JP": "惨劇の棘(解除不可)",
+        "zh-TW": "慘劇之棘（無法解除）",
+        "zh-CN": "惨剧之棘（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "치명적인 위험에 점차 노출됩니다. 최대 3회 중첩됩니다. 명중, 효과 저항, 면역 효과와 관계없이 발생합니다. 시전자가 사망 시 해제됩니다.",
+        "en-US": "Slowly becomes exposed to lethal danger. Stacks up to 3 times. Ignores ACC, Effect RES, and Immunity. Removes this effect if the caster is defeated.",
+        "ja-JP": "どんどん致命的な危険に露出される。最大3回スタック可能。命中、効果耐性、免疫に関係なく発生する。発動者が戦闘不能になると解除される。",
+        "zh-TW": "逐漸暴露於致命危險中。最多可疊加3次。與命中、效果抗性、免疫效果無關，必定觸發。施展者死亡時解除。",
+        "zh-CN": "逐渐暴露于致命危险中。最多可叠加3次。与命中、效果抗性、免疫效果无关，必定触发。施展者死亡时解除。"
+      },
+      "image": "images/buffs/DEBUFF_TRAGEDY_THORN_3.webp"
+    },
+    {
+      "id": 10254,
+      "str_id": "BI_APOSTLE_TYRIA_4",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "참극의 가시(해제불가)",
+        "en-US": "Thorns of Ruin (Undispellable)",
+        "ja-JP": "惨劇の棘(解除不可)",
+        "zh-TW": "慘劇之棘（無法解除）",
+        "zh-CN": "惨剧之棘（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "치명적인 위험에 점차 노출됩니다. 최대 3회 중첩됩니다. 명중, 효과 저항, 면역 효과와 관계없이 발생합니다. 시전자가 사망 시 해제됩니다.",
+        "en-US": "Slowly becomes exposed to lethal danger. Stacks up to 3 times. Ignores ACC, Effect RES, and Immunity. Removes this effect if the caster is defeated.",
+        "ja-JP": "どんどん致命的な危険に露出される。最大3回スタック可能。命中、効果耐性、免疫に関係なく発生する。発動者が戦闘不能になると解除される。",
+        "zh-TW": "逐漸暴露於致命危險中。最多可疊加3次。與命中、效果抗性、免疫效果無關，必定觸發。施展者死亡時解除。",
+        "zh-CN": "逐渐暴露于致命危险中。最多可叠加3次。与命中、效果抗性、免疫效果无关，必定触发。施展者死亡时解除。"
+      },
+      "image": "images/buffs/DEBUFF_TRAGEDY_THORN.webp"
+    },
+    {
+      "id": 10311,
+      "str_id": "BI_STARPIERCER_OMEGA_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "파워업 스타",
+        "en-US": "Power-Up Star",
+        "ja-JP": "パワーアップスター",
+        "zh-TW": "強化之星",
+        "zh-CN": "强化之星"
+      },
+      "desc": {
+        "ko-KR": "속도가 5%씩 증가합니다. 최대 3회 중첩됩니다.",
+        "en-US": "Increases SPD by 5%. Stacks up to 3 times.",
+        "ja-JP": "速度が5%ずつ上がる。最大3回までスタック可能。",
+        "zh-TW": "速度增加5%。最多可疊加3次。",
+        "zh-CN": "速度增加5%。最多可叠加3次。"
+      },
+      "image": "images/buffs/BUFF_POWER_UP_STAR.webp"
+    },
+    {
+      "id": 10321,
+      "str_id": "BI_BUNNY_KNIGHT_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "럭키 토큰(해제불가)",
+        "en-US": "Lucky Token (Undispellable)",
+        "ja-JP": "ラッキートークン(解除不可)",
+        "zh-TW": "幸運代幣（無法解除）",
+        "zh-CN": "幸运代币（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "방어력을 20% 관통합니다.",
+        "en-US": "Penetrates 20% of DEF.",
+        "ja-JP": "防御力を20%貫通する。",
+        "zh-TW": "貫穿20%防禦力。",
+        "zh-CN": "贯穿20%防御力。"
+      },
+      "image": "images/buffs/BUFF_BUNNY_KNIGHT_1.webp"
+    },
+    {
+      "id": 10331,
+      "str_id": "BI_WEST_BEAMSWORD_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "서부의 바람",
+        "en-US": "Western Winds",
+        "ja-JP": "西部の風",
+        "zh-TW": "西部風暴",
+        "zh-CN": "西部风暴"
+      },
+      "desc": {
+        "ko-KR": "속도가 25% 증가합니다.",
+        "en-US": "Increases SPD by 25%.",
+        "ja-JP": "速度が25%上がる。",
+        "zh-TW": "速度增加25%。",
+        "zh-CN": "速度增加25%。"
+      },
+      "image": "images/buffs/BUFF_WEST_BEAMSWORD.webp"
+    },
+    {
+      "id": 10341,
+      "str_id": "BI_WEST_ROD_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "미지의 주문",
+        "en-US": "Unknown Hex",
+        "ja-JP": "未知の呪文",
+        "zh-TW": "未知咒語",
+        "zh-CN": "未知咒语"
+      },
+      "desc": {
+        "ko-KR": "효과 저항이 20%, 속도가 10% 감소합니다.",
+        "en-US": "Effect RES decreases by 20% and SPD by 10%.",
+        "ja-JP": "効果耐性が20%、速度が10%低下する。",
+        "zh-TW": "效果抗性減少20%，速度減少10%。",
+        "zh-CN": "效果抗性减少20%，速度减少10%。"
+      },
+      "image": "images/buffs/DEBUFF_WEST_ROD.webp"
+    },
+    {
+      "id": 10412,
+      "str_id": "BI_WILD_HOG_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "폭주 모드(해제불가)",
+        "en-US": "Berserk Mode (Undispellable)",
+        "ja-JP": "暴走モード(解除不可)",
+        "zh-TW": "暴走模式（無法解除）",
+        "zh-CN": "暴走模式（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 30% 증가합니다.",
+        "en-US": "SPD increases by 30%.",
+        "ja-JP": "速度が30%上がる。",
+        "zh-TW": "速度增加30%。",
+        "zh-CN": "速度增加30%。"
+      },
+      "image": "images/buffs/BUFF_OVERRUN_MODE.webp"
+    },
+    {
+      "id": 10431,
+      "str_id": "BI_BUNNY_SCISSORS_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "노멀볼(해제불가)",
+        "en-US": "Normal Ball (Undispellable)",
+        "ja-JP": "ノーマルボール(解除不可)",
+        "zh-TW": "普通球（無法解除）",
+        "zh-CN": "普通球（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "주는 피해량이 1% 증가합니다.",
+        "en-US": "Deals 1% increased damage.",
+        "ja-JP": "与ダメージが1%上がる。",
+        "zh-TW": "造成的傷害量增加1%。",
+        "zh-CN": "造成的伤害量增加1%。"
+      },
+      "image": "images/buffs/BUFF_NORMAL_BALL.webp"
+    },
+    {
+      "id": 10432,
+      "str_id": "BI_BUNNY_SCISSORS_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "세븐볼(해제불가)",
+        "en-US": "Seven Ball (Undispellable)",
+        "ja-JP": "セブンボール(解除不可)",
+        "zh-TW": "七號球（無法解除）",
+        "zh-CN": "七号球（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "주는 피해량이 7% 증가합니다.",
+        "en-US": "Damage dealt increases by 5%.",
+        "ja-JP": "与ダメージが7%上がる。",
+        "zh-TW": "造成的傷害量增加7%。",
+        "zh-CN": "造成的伤害量增加7%。"
+      },
+      "image": "images/buffs/BUFF_SEVEN_BALL.webp"
+    },
+    {
+      "id": 10441,
+      "str_id": "BI_BUNNY_SPEAR_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "잭팟 블룸",
+        "en-US": "Jackpot Bloom",
+        "ja-JP": "ジャックポットブルーム",
+        "zh-TW": "頭獎怒放",
+        "zh-CN": "头奖怒放"
+      },
+      "desc": {
+        "ko-KR": "치명타 확률과 치명타 피해가 20% 증가합니다.",
+        "en-US": "CRIT Rate and CRIT DMG increase by 20%.",
+        "ja-JP": "会心率と会心ダメージが20%上がる。",
+        "zh-TW": "暴擊率與暴擊傷害增加20%。",
+        "zh-CN": "暴击率与暴击伤害增加20%。"
+      },
+      "image": "images/buffs/BUFF_JACKPOT_BLOOM.webp"
+    },
+    {
+      "id": 10451,
+      "str_id": "BI_SUMMER_ORACLE_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "워터 프루프 선크림",
+        "en-US": "Waterproof Sunscreen",
+        "ja-JP": "ウォータープルーフ日焼け止め",
+        "zh-TW": "防水防曬乳",
+        "zh-CN": "防水防晒乳"
+      },
+      "desc": {
+        "ko-KR": "치명타 피해 저항이 50% 증가합니다.",
+        "en-US": "Increases CRIT DMG RES by 50%.",
+        "ja-JP": "会心ダメージ耐性が50%上がる。",
+        "zh-TW": "暴擊傷害抗性增加50%。",
+        "zh-CN": "暴击伤害抗性增加50%。"
+      },
+      "image": "images/buffs/BUFF_WATERPROOF_SUNSCREEN.webp"
+    },
+    {
+      "id": 10461,
+      "str_id": "BI_SUMMER_SMILE_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "스파클라(해제불가)",
+        "en-US": "Sparkler (Undispellable)",
+        "ja-JP": "線香花火(解除不可)",
+        "zh-TW": "仙女棒（無法解除）",
+        "zh-CN": "仙女棒（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "스마일이 폭죽에 불을 붙입니다. 최대 3회 중첩됩니다.",
+        "en-US": "Smile lights a sparkler. Stacks up to 3 times.",
+        "ja-JP": "スマイルが花火に火をつける。最大3回までスタックできる。",
+        "zh-TW": "微笑點燃煙火。最多可疊加3次。",
+        "zh-CN": "微笑点燃烟火。最多可叠加3次。"
+      },
+      "image": "images/buffs/BUFF_SPARKLER.webp"
+    },
+    {
+      "id": 10462,
+      "str_id": "BI_SUMMER_SMILE_2",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "물폭탄",
+        "en-US": "Aqua Bomb",
+        "ja-JP": "水爆弾",
+        "zh-TW": "水炸彈",
+        "zh-CN": "水炸弹"
+      },
+      "desc": {
+        "ko-KR": "스마일이 물장난의 대상으로 지목합니다.",
+        "en-US": "Smile marks the target for a water fight.",
+        "ja-JP": "スマイルが水遊びの標的を選ぶ。",
+        "zh-TW": "微笑指定為玩水目標。",
+        "zh-CN": "微笑指定为玩水目标。"
+      },
+      "image": "images/buffs/DEBUFF_WATER_BOMB.webp"
+    },
+    {
+      "id": 10491,
+      "str_id": "BI_INDEPENDENT_DRAGON_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "뒤엉킨 꿈결",
+        "en-US": "Entangled Dream",
+        "ja-JP": "絡み合う夢",
+        "zh-TW": "糾纏的夢境",
+        "zh-CN": "纠缠的梦境"
+      },
+      "desc": {
+        "ko-KR": "공격력이 10% 감소합니다.",
+        "en-US": "ATK decreases by 10%.",
+        "ja-JP": "攻撃力が10%低下する。",
+        "zh-TW": "攻擊力減少10%。",
+        "zh-CN": "攻击力减少10%。"
+      },
+      "image": "images/buffs/DEBUFF_TWISTED_DREAMY.webp"
+    },
+    {
+      "id": 10511,
+      "str_id": "BI_CONSTRUCT_GADGET_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "철거 모드",
+        "en-US": "Demolition Mode",
+        "ja-JP": "解体モード",
+        "zh-TW": "拆除模式",
+        "zh-CN": "拆除模式"
+      },
+      "desc": {
+        "ko-KR": "피해량이 10% 증가합니다.",
+        "en-US": "Deals 10% increased damage.",
+        "ja-JP": "ダメージが10%上がる。",
+        "zh-TW": "傷害量增加10%。",
+        "zh-CN": "伤害量增加10%。"
+      },
+      "image": "images/buffs/BUFF_DEMOLITION_MODE.webp"
+    },
+    {
+      "id": 10521,
+      "str_id": "BI_DETECTIVE_WATSON_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "토끼씨의 수사 자문",
+        "en-US": "Mr. Rabbit's Detective Consulting",
+        "ja-JP": "ウサギさんの捜査アドバイス",
+        "zh-TW": "兔子先生的調查諮詢",
+        "zh-CN": "兔子先生的调查咨询"
+      },
+      "desc": {
+        "ko-KR": "치명타 확률이 15% 증가합니다.",
+        "en-US": "CRIT Rate increases by 15%.",
+        "ja-JP": "会心率が15%上がる。",
+        "zh-TW": "暴擊率增加15%。",
+        "zh-CN": "暴击率增加15%。"
+      },
+      "image": "images/buffs/BUFF_MR_RABBIT_INVESTIGATION_START.webp"
+    },
+    {
+      "id": 10541,
+      "str_id": "BI_DRESS_STRANIS_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "별빛 소망(해제불가)",
+        "en-US": "Starlight Wish (Undispellable)",
+        "ja-JP": "星灯りの願い(解除不可)",
+        "zh-TW": "星光心願（無法解除）",
+        "zh-CN": "星光心愿（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 10% 증가하고 효과 저항이 30% 증가합니다.",
+        "en-US": "Increases SPD by 10% and self Effect RES by 30%.",
+        "ja-JP": "速度が10%上がり、効果耐性が30%上がる。",
+        "zh-TW": "速度增加10%，效果抗性增加30%。",
+        "zh-CN": "速度增加10%，效果抗性增加30%。"
+      },
+      "image": "images/buffs/BUFF_STARLIGHT_WISH.webp"
+    },
+    {
+      "id": 10551,
+      "str_id": "BI_WEDDING_SHIELDER_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "사랑의 서약(해제불가)",
+        "en-US": "Oath of Devotion (Undispellable)",
+        "ja-JP": "愛の誓約",
+        "zh-TW": "愛的誓約（無法解除）",
+        "zh-CN": "爱的誓约（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "효과 저항이 20% 증가합니다. 부활 시에도 유지됩니다.",
+        "en-US": "Increases Effect RES by 20%. Maintained even after revival.",
+        "ja-JP": "効果耐性が20%上がる。復活しても維持されます。",
+        "zh-TW": "效果抗性增加20%。復活時仍舊維持。",
+        "zh-CN": "效果抗性增加20%。复活时仍旧维持。"
+      },
+      "image": "images/buffs/BUFF_PLEDGE_OF_LOVE.webp"
+    },
+    {
+      "id": 10571,
+      "str_id": "BI_BUNNY_PRAY_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "하이 롤러(해제불가)",
+        "en-US": "High Roller (Undispellable)",
+        "ja-JP": "ハイローラー(解除不可)",
+        "zh-TW": "豪賭之客（無法解除）",
+        "zh-CN": "豪赌之客（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "기본기 피해량이 1%씩 증가합니다. 최대 5회 중첩됩니다.",
+        "en-US": "Deals 1% increased Basic Skill DMG. Stacks up to 5 times.",
+        "ja-JP": "基本スキルのダメージが1%ずつ上がる。最大5回までスタック可能。",
+        "zh-TW": "普攻傷害量增加1%。最多可疊加5次。",
+        "zh-CN": "普攻伤害量增加1%。最多可叠加5次。"
+      },
+      "image": "images/buffs/BUFF_HIGH_ROLLER.webp"
+    },
+    {
+      "id": 10581,
+      "str_id": "BI_STRANISEARL_ROSEBLADE_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "밤에 피는 꽃(해제불가)",
+        "en-US": "Nocturnal Bloom (Undispellable)",
+        "ja-JP": "夜に咲く花(解除不可)",
+        "zh-TW": "夜綻之花（無法解除）",
+        "zh-CN": "夜绽之花（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 10% 증가하고 방어력을 20% 관통합니다.",
+        "en-US": "Increases SPD by 10%. Penetrates 20% of DEF.",
+        "ja-JP": "速度が10％上がり、防御力を20%貫通する。",
+        "zh-TW": "速度增加10%，貫穿20%防禦力。",
+        "zh-CN": "速度增加10%，贯穿20%防御力。"
+      },
+      "image": "images/buffs/BUFF_NOCTURNAL_FLOWER.webp"
+    },
+    {
+      "id": 16061,
+      "str_id": "BI_CONSTRUCT_WRENCH_SSR_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "부서진 너트",
+        "en-US": "Fractured Nut",
+        "ja-JP": "壊れたナット",
+        "zh-TW": "破損螺帽",
+        "zh-CN": "破损螺帽"
+      },
+      "desc": {
+        "ko-KR": "마르실이 부서진 너트를 줍습니다. 최대 3회 중첩됩니다.",
+        "en-US": "Marcille picks up fractured nuts. Stacks up to 3 times.",
+        "ja-JP": "マルシルが壊れたナットを拾う。最大3回までスタック可能。",
+        "zh-TW": "瑪爾希撿起破損螺帽。最多可疊加3次。",
+        "zh-CN": "玛尔希捡起破损螺帽。最多可叠加3次。"
+      },
+      "image": "images/buffs/BUFF_BROKEN_NUT.webp"
+    },
+    {
+      "id": 16062,
+      "str_id": "BI_CONSTRUCT_WRENCH_SSR_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "헥사 너트",
+        "en-US": "Hex Nut",
+        "ja-JP": "ヘキサナット",
+        "zh-TW": "六角螺帽",
+        "zh-CN": "六角螺帽"
+      },
+      "desc": {
+        "ko-KR": "치명타 피해가 30% 증가하고 강인도가 격파된 상태의 적에게 주는 피해가 15% 증가합니다. 타격 후 해제됩니다.",
+        "en-US": "Increase CRIT DMG by 30%. Deals 15% more DMG if the enemy's Toughness is broken. Removed after attack.",
+        "ja-JP": "会心ダメージが30％上がり、強靭度がブレイク状態の敵に与えるダメージが15％上がる。攻撃後に解除される。",
+        "zh-TW": "暴擊傷害增加30%，對強韌度擊破狀態的敵人造成的傷害增加15%。攻擊後解除。",
+        "zh-CN": "暴击伤害增加30%，对强韧度击破状态的敌人造成的伤害增加15%。攻击后解除。"
+      },
+      "image": "images/buffs/BUFF_HEXA_NUT.webp"
+    },
+    {
+      "id": 16102,
+      "str_id": "BI_MAID_SCISSORS_SSR_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "싹둑싹둑!",
+        "en-US": "Snippy Snip!",
+        "ja-JP": "チョキチョキ！",
+        "zh-TW": "喀嚓喀嚓！",
+        "zh-CN": "喀嚓喀嚓！"
+      },
+      "desc": {
+        "ko-KR": "공격력과 효과 적중이 15% 증가합니다.",
+        "en-US": "ATK and Effect Hit increase by 15%.",
+        "ja-JP": "攻撃力と効果命中が15%上がる。",
+        "zh-TW": "攻擊力與效果命中增加15%。",
+        "zh-CN": "攻击力与效果命中增加15%。"
+      },
+      "image": "images/buffs/BUFF_SNIP_SNIP.webp"
+    },
+    {
+      "id": 30011,
+      "str_id": "BI_FAFNIR_DESCENT_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "파프닐의 강림(해제불가)",
+        "en-US": "Fafnir's Descent (Undispellable)",
+        "ja-JP": "ファフニール降臨(解除不可)",
+        "zh-TW": "法夫尼爾降臨（無法解除）",
+        "zh-CN": "法夫尼尔降临（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "방어력이 20% 증가하고 피해를 받을 때 생명력을 대신해 정해진 수치만큼 피해를 흡수합니다. 보호막과 관련된 효과에 영향을 받습니다.",
+        "en-US": "Increases DEF by 20% and absorbs a fixed amount of damage instead of losing HP when taking damage. Affected by Barrier-related effects.",
+        "ja-JP": "防御力が20%上がり、ダメージを受ける際にHPの代わりに設定値分のダメージを吸収する。バリア関連の効果が適用されます。",
+        "zh-TW": "防禦力增加20%，且受到傷害時，代替生命力吸收固定數值的傷害。會受到護盾與相關效果的影響。",
+        "zh-CN": "防御力增加20%，且受到伤害时，代替生命力吸收固定数值的伤害。会受到护盾与相关效果的影响。"
+      },
+      "image": "images/buffs/BUFF_VALKYRIE.webp"
+    },
+    {
+      "id": 30031,
+      "str_id": "BI_ASHES_THRONE_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "옥좌의 주인(해제불가)",
+        "en-US": "Owner of the Throne (Undispellable)",
+        "ja-JP": "玉座の主(解除不可)",
+        "zh-TW": "王座之主人（無法解除）",
+        "zh-CN": "王座之主人（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "기본기 피해량과 속도가 15% 증가합니다.",
+        "en-US": "Increases Basic Skill DMG and SPD by 15%.",
+        "ja-JP": "基本スキルダメージ量と速度が15%増加します。",
+        "zh-TW": "普攻傷害量與速度增加15%。",
+        "zh-CN": "普攻伤害量与速度增加15%。"
+      },
+      "image": "images/buffs/BUFF_THRONE.webp"
+    },
+    {
+      "id": 30032,
+      "str_id": "BI_HELLFIRE_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "업화(해제불가)",
+        "en-US": "Inferno (Undispellable)",
+        "ja-JP": "業火(解除不可)",
+        "zh-TW": "業火（無法解除）",
+        "zh-CN": "业火（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "자신의 업화 중첩 수에 따라 왕의 심판이 강화됩니다. 최대 3회 중첩됩니다.",
+        "en-US": "Enhances Ruler's Judgement for each stack of Inferno. Stacks up to 3 times.",
+        "ja-JP": "自身の業火スタック数に応じて王の審判が強化される。最大3回までスタック可能。",
+        "zh-TW": "根據自身業火疊加層數強化君王審判。最多可疊加3次。",
+        "zh-CN": "根据自身业火叠加层数强化君王审判。最多可叠加3次。"
+      },
+      "image": "images/buffs/BUFF_FIAME.webp"
+    },
+    {
+      "id": 30034,
+      "str_id": "BI_EASTERN_SWORDMASTER_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "청풍(해제불가)",
+        "en-US": "Clear Wind (Undispellable)",
+        "ja-JP": "清風(解除不可)",
+        "zh-TW": "清風（無法解除）",
+        "zh-CN": "清风（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 10% 증가합니다.",
+        "en-US": "SPD increases by 10%.",
+        "ja-JP": "速度が10%上がる。",
+        "zh-TW": "速度增加10%。",
+        "zh-CN": "速度增加10%。"
+      },
+      "image": "images/buffs/BUFF_EASTERN_SWORDMASTERD_1.webp"
+    },
+    {
+      "id": 30035,
+      "str_id": "BI_EASTERN_SWORDMASTER_3",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "명월(해제불가)",
+        "en-US": "Bright Moon (Undispellable)",
+        "ja-JP": "明月(解除不可)",
+        "zh-TW": "明月（無法解除）",
+        "zh-CN": "明月（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력이 20% 증가합니다.",
+        "en-US": "Increases ATK by 20%.",
+        "ja-JP": "攻撃力が20%上がる。",
+        "zh-TW": "攻擊力增加20%。",
+        "zh-CN": "攻击力增加20%。"
+      },
+      "image": "images/buffs/BUFF_EASTERN_SWORDMASTERD_2.webp"
+    },
+    {
+      "id": 100041,
+      "str_id": "BI_DOLL_BOMBER_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "태엽 가속",
+        "en-US": "Spring Acceleration",
+        "ja-JP": "ぜんまい加速",
+        "zh-TW": "發條加速",
+        "zh-CN": "发条加速"
+      },
+      "desc": {
+        "ko-KR": "속도가 10% 증가합니다.",
+        "en-US": "SPD increases by 10%.",
+        "ja-JP": "速度が10%上がる。",
+        "zh-TW": "速度增加10%。",
+        "zh-CN": "速度增加10%。"
+      },
+      "image": "images/buffs/BUFF_DOLL_BOMBER_1.webp"
+    },
+    {
+      "id": 100051,
+      "str_id": "BI_DRONE_SPARROW_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "경계 모드",
+        "en-US": "Alert Mode",
+        "ja-JP": "警戒モード",
+        "zh-TW": "警戒模式",
+        "zh-CN": "警戒模式"
+      },
+      "desc": {
+        "ko-KR": "공격력과 반격 확률이 20% 증가합니다.",
+        "en-US": "ATK and Counterattack Chance increase by 20%.",
+        "ja-JP": "攻撃力と反撃発生率が20%上がる。",
+        "zh-TW": "攻擊力與反擊率增加20%。",
+        "zh-CN": "攻击力与反击率增加20%。"
+      },
+      "image": "images/buffs/BUFF_REVENGE_ATTACK.webp"
+    },
+    {
+      "id": 100091,
+      "str_id": "BI_ARCHON_SPEAR_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "침식(해제불가)",
+        "en-US": "Erosion (Undispellable)",
+        "ja-JP": "浸食(解除不可)",
+        "zh-TW": "侵蝕（無法解除）",
+        "zh-CN": "侵蚀（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "받는 피해량이 {0}%씩 증가합니다. 최대 10회 중첩됩니다.",
+        "en-US": "Damage taken increases by {0}%. Stacks up to 10 times.",
+        "ja-JP": "被ダメージが{0}%ずつ増加する。最大10回までスタック可能。",
+        "zh-TW": "所受傷害量增加{0}%。最多可疊加10次。",
+        "zh-CN": "所受伤害量增加{0}%。最多可叠加10次。"
+      },
+      "image": "images/buffs/DEBUFF_ARCHON_SPEAR_1.webp"
+    },
+    {
+      "id": 100092,
+      "str_id": "BI_ARCHON_SPEAR_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "퇴적(해제불가)",
+        "en-US": "Sedimentation (Undispellable)",
+        "ja-JP": "堆積(解除不可)",
+        "zh-TW": "堆積（無法解除）",
+        "zh-CN": "堆积（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력이 {0}%씩 증가합니다. 최대 10회 중첩됩니다.",
+        "en-US": "ATK increases by {0}%. Stacks up to 10 times.",
+        "ja-JP": "攻撃力が{0}%ずつ上がる。最大10回までスタック可能。",
+        "zh-TW": "攻擊力增加{0}%。最多可疊加10次。",
+        "zh-CN": "攻击力增加{0}%。最多可叠加10次。"
+      },
+      "image": "images/buffs/BUFF_VOW.webp"
+    },
+    {
+      "id": 200192,
+      "str_id": "BI_MUGGING_CROWBAR_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "서투름",
+        "en-US": "Clumsiness",
+        "ja-JP": "不器用",
+        "zh-TW": "笨拙",
+        "zh-CN": "笨拙"
+      },
+      "desc": {
+        "ko-KR": "충격 피해로 받는 피해량이 15% 증가합니다.",
+        "en-US": "Impact DMG taken increases by 15%.",
+        "ja-JP": "衝撃ダメージによる被ダメージ量が15%増える。",
+        "zh-TW": "以衝擊傷害所受的傷害量減少15%。",
+        "zh-CN": "以冲击伤害所受的伤害量减少15%。"
+      },
+      "image": "images/buffs/DEBUFF_MOGULUS_CROWN_1.webp"
+    },
+    {
+      "id": 300061,
+      "str_id": "BI_DEMORAIGIS_CORE_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "스며드는 공포",
+        "en-US": "Seeping Fear",
+        "ja-JP": "染み入る恐怖",
+        "zh-TW": "滲透的恐懼",
+        "zh-CN": "渗透的恐惧"
+      },
+      "desc": {
+        "ko-KR": "공격력이 10% 감소합니다. 해당 약화 효과는 추가 적용이 가능합니다.",
+        "en-US": "ATK decreases by 10%. This debuff can be applied repeatedly.",
+        "ja-JP": "攻撃力が10%低下する。この弱体化は追加適用できる。",
+        "zh-TW": "攻擊力減少10%。該弱化效果可額外套用。",
+        "zh-CN": "攻击力减少10%。该弱化效果可额外适用。"
+      },
+      "image": "images/buffs/DEBUFF_DEMORAIGIS_CORE_1.webp"
+    },
+    {
+      "id": 300081,
+      "str_id": "BI_VETERAN_BARON_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "노련한 기사",
+        "en-US": "Veteran Knight",
+        "ja-JP": "ベテラン騎士",
+        "zh-TW": "老練的騎士",
+        "zh-CN": "老练的骑士"
+      },
+      "desc": {
+        "ko-KR": "속도와 치명타 확률이 20% 증가합니다.",
+        "en-US": "SPD and CRIT Rate increase by 20%.",
+        "ja-JP": "速度と会心率が20%上がる。",
+        "zh-TW": "速度與暴擊率增加20%。",
+        "zh-CN": "速度与暴击率增加20%。"
+      },
+      "image": "images/buffs/BUFF_VETERAN_BARON_1.webp"
+    },
+    {
+      "id": 300082,
+      "str_id": "BI_VETERAN_BARON_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "전장의 검술",
+        "en-US": "Battlefield Swordsmanship",
+        "ja-JP": "戦場の剣術",
+        "zh-TW": "戰場劍術",
+        "zh-CN": "战场剑术"
+      },
+      "desc": {
+        "ko-KR": "공격력과 속도가 20% 증가합니다.",
+        "en-US": "ATK and SPD increase by 20%.",
+        "ja-JP": "攻撃力と速度が20%上がる。",
+        "zh-TW": "攻擊力與速度增加20%。",
+        "zh-CN": "攻击力与速度增加20%。"
+      },
+      "image": "images/buffs/BUFF_VETERAN_BARON_2.webp"
+    },
+    {
+      "id": 300091,
+      "str_id": "BI_BODYGUARD_HANDS_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "보안 강화",
+        "en-US": "Security Reinforcement",
+        "ja-JP": "セキュリティ強化",
+        "zh-TW": "強化安全",
+        "zh-CN": "强化安全"
+      },
+      "desc": {
+        "ko-KR": "속도와 효과 적중이 3% 증가합니다. 해당 강화 효과는 추가 적용이 가능합니다.",
+        "en-US": "SPD and Effect Hit increase by 3%. This buff can be applied repeatedly.",
+        "ja-JP": "速度と効果命中が3%上昇する。この強化は追加適用できる。",
+        "zh-TW": "速度與效果命中減少3%。該強化效果可額外套用。",
+        "zh-CN": "速度与效果命中减少3%。该强化效果可额外适用。"
+      },
+      "image": "images/buffs/BUFF_BODYGUARD_HANDS_1.webp"
+    },
+    {
+      "id": 300101,
+      "str_id": "BI_VETERAN_GUN_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "수은 총알(해제불가)",
+        "en-US": "Mercury Bullet (Undispellable)",
+        "ja-JP": "水銀の弾丸(解除不可)",
+        "zh-TW": "水銀子彈（無法解除）",
+        "zh-CN": "水银子弹（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "단일 대상에게 주는 피해량과 방어력 관통이 5% 씩 증가합니다. 최대 5회 중첩됩니다.",
+        "en-US": "Damage dealt and DEF Penetration against single targets increase by 5%. Stacks up to 5 times.",
+        "ja-JP": "単体に与えるダメージと防御力貫通が5%ずつ上がる。最大5回までスタック可能。",
+        "zh-TW": "對單一目標造成的傷害量與防禦力貫穿增加5%。最多可疊加5次。",
+        "zh-CN": "对单一目标造成的伤害量与防御力贯穿增加5%。最多可叠加5次。"
+      },
+      "image": "images/buffs/BUFF_VETERAN_GUN_1.webp"
+    },
+    {
+      "id": 300111,
+      "str_id": "BI_VETERAN_SHIELD_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "황금의 의지",
+        "en-US": "Golden Will",
+        "ja-JP": "黄金の意志",
+        "zh-TW": "黃金意志",
+        "zh-CN": "黄金意志"
+      },
+      "desc": {
+        "ko-KR": "방어력과 속도가 20% 증가합니다.",
+        "en-US": "DEF and SPD increase by 20%.",
+        "ja-JP": "防御力と速度が20%上がる。",
+        "zh-TW": "防禦力與速度增加20%。",
+        "zh-CN": "防御力与速度增加20%。"
+      },
+      "image": "images/buffs/BUFF_VETERAN_SHIELD_1.webp"
+    },
+    {
+      "id": 300161,
+      "str_id": "BI_MOGULUS_CROWN_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "몰락한 사념(해제불가)",
+        "en-US": "Fallen Will (Undispellable)",
+        "ja-JP": "没落した思念(解除不可)",
+        "zh-TW": "沉淪的思念（無法解除）",
+        "zh-CN": "沉沦的思念（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 0으로 고정되고 받는 피해량이 10% 증가합니다. 누군가 턴 종료 시 턴 수가 차감됩니다.",
+        "en-US": "SPD is fixed at 0 and damage taken increases by 10%. The turn count is reduced at the end of each turn.",
+        "ja-JP": "速度が0に固定され、被ダメージが10%増加する。誰かがターン終了時にターン数が減算されます。",
+        "zh-TW": "速度固定為0，且所受傷害量增加10%。每當有人回合結束時，回合數將扣減。",
+        "zh-CN": "速度固定为0，且所受伤害量增加10%。每当有人回合结束时，回合数将扣减。"
+      },
+      "image": "images/buffs/DEBUFF_MOGULUS_CROWN_1.webp"
+    },
+    {
+      "id": 300162,
+      "str_id": "BI_MOGULUS_CROWN_2",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "몰락한 사념(해제불가)",
+        "en-US": "Fallen Will (Undispellable)",
+        "ja-JP": "没落した思念(解除不可)",
+        "zh-TW": "沉淪的思念（無法解除）",
+        "zh-CN": "沉沦的思念（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 0으로 고정되고 받는 피해량이 20% 증가합니다. 누군가 턴 종료 시 턴 수가 차감됩니다.",
+        "en-US": "SPD is fixed at 0 and damage taken increases by 20%. The turn count is reduced at the end of each turn.",
+        "ja-JP": "速度が0に固定され、被ダメージが20%増加する。誰かがターン終了時にターン数が減算されます。",
+        "zh-TW": "速度固定為0，且所受傷害量增加20%。每當有人回合結束時，回合數將扣減。",
+        "zh-CN": "速度固定为0，且所受伤害量增加20%。每当有人回合结束时，回合数将扣减。"
+      },
+      "image": "images/buffs/DEBUFF_MOGULUS_CROWN_1.webp"
+    },
+    {
+      "id": 300163,
+      "str_id": "BI_MOGULUS_CROWN_3",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "몰락한 사념(해제불가)",
+        "en-US": "Fallen Will (Undispellable)",
+        "ja-JP": "没落した思念(解除不可)",
+        "zh-TW": "沉淪的思念（無法解除）",
+        "zh-CN": "沉沦的思念（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 0으로 고정되고 받는 피해량이 30% 증가합니다. 누군가 턴 종료 시 턴 수가 차감됩니다.",
+        "en-US": "SPD is fixed at 0 and damage taken increases by 30%. The turn count is reduced at the end of each turn.",
+        "ja-JP": "速度が0に固定され、被ダメージが30%増加する。誰かがターン終了時にターン数が減算されます。",
+        "zh-TW": "速度固定為0，且所受傷害量增加30%。每當有人回合結束時，回合數將扣減。",
+        "zh-CN": "速度固定为0，且所受伤害量增加30%。每当有人回合结束时，回合数将扣减。"
+      },
+      "image": "images/buffs/DEBUFF_MOGULUS_CROWN_1.webp"
+    },
+    {
+      "id": 300164,
+      "str_id": "BI_MOGULUS_CROWN_4",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "그릇된 의지",
+        "en-US": "Misguided Will",
+        "ja-JP": "歪んだ意志",
+        "zh-TW": "扭曲的意志",
+        "zh-CN": "扭曲的意志"
+      },
+      "desc": {
+        "ko-KR": "궁극기로 받는 피해량이 10%씩 감소합니다. 최대 3회 중첩됩니다.",
+        "en-US": "Takes 10% reduced Ultimate Skill DMG. Stacks up to 3 times.",
+        "ja-JP": "究極スキルによるダメージが10%ずつ。最大3回までスタック可能。",
+        "zh-TW": "因必殺技承受的傷害量減少10%。最多可疊加3次。",
+        "zh-CN": "因必杀技承受的伤害量减少10%。最多可叠加3次。"
+      },
+      "image": "images/buffs/BUFF_WRONG_WILL.webp"
+    },
+    {
+      "id": 300201,
+      "str_id": "BI_PUNISHER_SWORD_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "낙인",
+        "en-US": "Brand",
+        "ja-JP": "烙印",
+        "zh-TW": "烙印",
+        "zh-CN": "烙印"
+      },
+      "desc": {
+        "ko-KR": "공허징벌자가 해당 유닛을 우선적으로 공격합니다.",
+        "en-US": "The Void Punisher prioritizes attacking this unit.",
+        "ja-JP": "空虚の懲罰者がこのユニットを優先的に攻撃する。",
+        "zh-TW": "虛空懲罰者會優先攻擊該角色。",
+        "zh-CN": "虚空惩罚者会优先攻击该角色。"
+      },
+      "image": "images/buffs/DEBUFF_WITNESS_COFFIN_1.webp"
+    },
+    {
+      "id": 300211,
+      "str_id": "BI_WENDIGO_SNOW_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "혹한의 서리(해제불가)",
+        "en-US": "Frost of Perdition (Undispellable)",
+        "ja-JP": "極寒の霜(解除不可)",
+        "zh-TW": "酷寒冰霜（無法解除）",
+        "zh-CN": "酷寒冰霜（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력과 방어력이 10%씩 증가합니다. 최대 3회 중첩됩니다.",
+        "en-US": "ATK and DEF increase by 10%. Stacks up to 3 times.",
+        "ja-JP": "攻撃力と防御力が10%ずつ上がる。最大3回までスタック可能。",
+        "zh-TW": "攻擊力與防禦力增加10%。最多可疊加3次。",
+        "zh-CN": "攻击力与防御力增加10%。最多可叠加3次。"
+      },
+      "image": "images/buffs/BUFF_WENDIGO_SNOW_2.webp"
+    },
+    {
+      "id": 300221,
+      "str_id": "BI_MOTIVATOR_HANDS_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "저항 장막(해제불가)",
+        "en-US": "Resistance Veil (Undispellable)",
+        "ja-JP": "抵抗の障壁(解除不可)",
+        "zh-TW": "抵抗帷幕（無法解除）",
+        "zh-CN": "抵抗帷幕（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "효과 저항이 100% 증가하고 피해를 받을 때 생명력을 대신해 정해진 수치만큼 피해를 흡수합니다. 보호막과 관련된 효과에 영향을 받습니다.",
+        "en-US": "Effect RES increases by 100%, and when taking damage, absorbs a fixed amount of damage instead of losing HP. Affected by Barrier-related effects.",
+        "ja-JP": "効果耐性が100%増加し、ダメージを受ける際にHPの代わりに設定値分のダメージを吸収する。バリア関連の効果が適用されます。",
+        "zh-TW": "效果抗性增加100%，並在受到傷害時，代替生命力吸收固定數值的傷害。會受到與護盾相關效果影響。",
+        "zh-CN": "效果抗性增加100%，并在受到伤害时，代替生命力吸收固定数值的伤害。会受到与护盾相关效果影响。"
+      },
+      "image": "images/buffs/BUFF_MOTIVATOR_HANDS_1.webp"
+    },
+    {
+      "id": 300222,
+      "str_id": "BI_MOTIVATOR_HANDS_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "버전 업그레이드(해제불가)",
+        "en-US": "Version Upgrade (Undispellable)",
+        "ja-JP": "バージョンアップグレード(解除不可)",
+        "zh-TW": "版本升級（無法解除）",
+        "zh-CN": "版本升级（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "받는 피해가 {0}% 감소합니다. 최대 5회 중첩됩니다.",
+        "en-US": "Damage taken decreases by {0}%. Stacks up to 5 times.",
+        "ja-JP": "被ダメージが{0}%減少する。最大5回までスタック可能。",
+        "zh-TW": "承受的傷害減少{0}%。最多可疊加5次。",
+        "zh-CN": "承受的伤害减少{0}%。最多可叠加5次。"
+      },
+      "image": "images/buffs/BUFF_MOTIVATOR_HANDS_2.webp"
+    },
+    {
+      "id": 300231,
+      "str_id": "BI_PERSES_SWORD_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "원령",
+        "en-US": "Wraith",
+        "ja-JP": "怨霊",
+        "zh-TW": "怨靈",
+        "zh-CN": "怨灵"
+      },
+      "desc": {
+        "ko-KR": "단일 공격에 피격 시 받는 피해량이 {0}% 감소합니다.",
+        "en-US": "Damage taken decreases by {0}% when attacked by a single-target attack.",
+        "ja-JP": "単体攻撃の被ダメージが{0}%減少する。",
+        "zh-TW": "受到單一攻擊時，所受傷害量減少{0}%。",
+        "zh-CN": "受到单一攻击时，所受伤害量减少{0}%。"
+      },
+      "image": "images/buffs/BUFF_PERSES_SWORD_1.webp"
+    },
+    {
+      "id": 300331,
+      "str_id": "BI_GOLEM_HANDS_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "마멸된 파편(해제불가)",
+        "en-US": "Decayed Fragment (Undispellable)",
+        "ja-JP": "摩滅した破片(解除不可)",
+        "zh-TW": "磨損的碎片（無法解除）",
+        "zh-CN": "磨损的碎片（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "방어력이 3%씩 감소합니다. 최대 10회 중첩됩니다.",
+        "en-US": "DEF decreases by 3%. Stacks up to 10 times.",
+        "ja-JP": "防御力が3%ずつ低下する。最大10回までスタック可能。",
+        "zh-TW": "防禦力減少3%。最多可疊加10次。",
+        "zh-CN": "防御力减少3%。最多可叠加10次。"
+      },
+      "image": "images/buffs/DEBUFF_DEFENSE_DECREASE.webp"
+    },
+    {
+      "id": 300332,
+      "str_id": "BI_GOLEM_HANDS_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "연마된 파편(해제불가)",
+        "en-US": "Polished Fragment (Undispellable)",
+        "ja-JP": "磨かれた破片(解除不可)",
+        "zh-TW": "磨製的碎片（無法解除）",
+        "zh-CN": "磨制的碎片（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력이 3%씩 증가합니다. 최대 10회 중첩됩니다.",
+        "en-US": "ATK increases by 3%. Stacks up to 10 times.",
+        "ja-JP": "攻撃力が3%ずつ上昇します。最大10回までスタックできます。",
+        "zh-TW": "攻擊力增加3%。最多可疊加10次。",
+        "zh-CN": "攻击力增加3%。最多可叠加10次。"
+      },
+      "image": "images/buffs/BUFF_ATTACK_INCREASE.webp"
+    },
+    {
+      "id": 300341,
+      "str_id": "BI_FALLEN_DUALSWORD_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "공허 방패(해제불가)",
+        "en-US": "Void Shield (Undispellable)",
+        "ja-JP": "空虚の盾(解除不可)",
+        "zh-TW": "虛空盾牌（無法解除）",
+        "zh-CN": "虚空盾牌（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "피해를 받을 때 생명력을 대신해 정해진 수치만큼 피해를 흡수합니다. 보호막과 관련된 효과에 영향을 받습니다.",
+        "en-US": "Absorbs a fixed amount of damage instead of losing HP when taking damage. Affected by Barrier-related effects.",
+        "ja-JP": "ダメージを受ける際、HPの代わりに一定分のダメージを吸収する。バリアに関連する効果に影響を受けます。",
+        "zh-TW": "受到傷害時，代替生命力吸收固定數值的傷害。會受到護盾與相關效果的影響。",
+        "zh-CN": "受到伤害时，代替生命力吸收固定数值的伤害。会受到护盾与相关效果的影响。"
+      },
+      "image": "images/buffs/BUFF_BARRIER_CAN_NOT_DISPEL.webp"
+    },
+    {
+      "id": 300351,
+      "str_id": "BI_BELLWETHER_MANE_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "영혼 구속",
+        "en-US": "Soul Bind",
+        "ja-JP": "魂束縛",
+        "zh-TW": "靈魂束縛",
+        "zh-CN": "灵魂束缚"
+      },
+      "desc": {
+        "ko-KR": "최대 생명력이 15% 감소합니다.",
+        "en-US": "Max HP decreases by 15%.",
+        "ja-JP": "最大HPが15%減る。",
+        "zh-TW": "最大生命力減少15%。",
+        "zh-CN": "最大生命力减少15%。"
+      },
+      "image": "images/buffs/DEBUFF_BELLWETHER_MANE_1.webp"
+    },
+    {
+      "id": 300371,
+      "str_id": "BI_COHESION_FLOWER_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "공허 포자",
+        "en-US": "Void Spore",
+        "ja-JP": "空虚の胞子",
+        "zh-TW": "虛空孢子",
+        "zh-CN": "虚空孢子"
+      },
+      "desc": {
+        "ko-KR": "속도와 효과 저항이 5% 감소합니다. 턴 시작 시 시전자의 공격력에 비례해 피해를 받습니다.",
+        "en-US": "SPD and Effect RES decrease by 5%. The caster takes damage that scales with the caster's ATK at the start of the turn.",
+        "ja-JP": "速度と効果耐性が5%低下する。ターン開始時、発動者の攻撃力に比例してダメージを受けます。",
+        "zh-TW": "速度與效果抗性減少5%。回合開始時，依施展者的攻擊力比例承受傷害。",
+        "zh-CN": "速度与效果抗性减少5%。回合开始时，依施展者的攻击力比例承受伤害。"
+      },
+      "image": "images/buffs/DEBUFF_COHESION_FLOWER_1.webp",
+      "coeffs": [
+        {
+          "stat": "atk",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": 300381,
+      "str_id": "BI_USURPER_CHAIR_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "찬탈의 흔적",
+        "en-US": "Mark of Usurpation",
+        "ja-JP": "奪取の痕跡",
+        "zh-TW": "篡奪之痕",
+        "zh-CN": "篡夺之痕"
+      },
+      "desc": {
+        "ko-KR": "방어력과 속도가 3% 감소합니다. 해당 약화 효과는 추가 적용이 가능합니다.",
+        "en-US": "DEF and SPD decrease by 3%. This debuff can be applied repeatedly.",
+        "ja-JP": "防御力と速度が3%下がる。この弱体化は追加適用できる。",
+        "zh-TW": "防禦力與速度減少3%。該弱化效果可額外套用。",
+        "zh-CN": "防御力与速度减少3%。该弱化效果可额外适用。"
+      },
+      "image": "images/buffs/DEBUFF_USURPER_CHAIR_1.webp"
+    },
+    {
+      "id": 300391,
+      "str_id": "BI_PUNISHER_HANDS_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "징벌 집행(해제불가)",
+        "en-US": "Judgement Execution (Undispellable)",
+        "ja-JP": "懲罰執行(解除不可)",
+        "zh-TW": "懲罰執行（無法解除）",
+        "zh-CN": "惩罚执行（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도와 효과 저항이 20% 증가합니다.",
+        "en-US": "SPD and Effect RES increase by 20%.",
+        "ja-JP": "速度と効果耐性が20%上がる。",
+        "zh-TW": "速度與效果抗性增加20%。",
+        "zh-CN": "速度与效果抗性增加20%。"
+      },
+      "image": "images/buffs/BUFF_PUNISHER_HANDS_1.webp"
+    },
+    {
+      "id": 300401,
+      "str_id": "BI_PILGRIM_ALIEN_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "고행",
+        "en-US": "Penance",
+        "ja-JP": "苦行",
+        "zh-TW": "苦行",
+        "zh-CN": "苦行"
+      },
+      "desc": {
+        "ko-KR": "공격력과 속도가 20% 증가합니다.",
+        "en-US": "ATK and SPD increase by 20%.",
+        "ja-JP": "攻撃力と速度が20%上がる。",
+        "zh-TW": "攻擊力與速度增加20%。",
+        "zh-CN": "攻击力与速度增加20%。"
+      },
+      "image": "images/buffs/BUFF_PILGRIM_ALIEN_1.webp"
+    },
+    {
+      "id": 300402,
+      "str_id": "BI_PILGRIM_ALIEN_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "금제·계",
+        "en-US": "Forbidden Seal: Realm",
+        "ja-JP": "禁制・癸",
+        "zh-TW": "禁制·戒",
+        "zh-CN": "禁制·戒"
+      },
+      "desc": {
+        "ko-KR": "특수기에 피격 시 받는 피해량이 20% 감소합니다.",
+        "en-US": "Damage taken decreases by 20% when attacked by a Special Skill.",
+        "ja-JP": "特殊スキルを受けると、被ダメージが20%減少する。",
+        "zh-TW": "受到特殊技攻擊時，所受傷害量減少20%。",
+        "zh-CN": "受到特殊技攻击时，所受伤害量减少20%。"
+      },
+      "image": "images/buffs/BUFF_PILGRIM_ALIEN_2.webp"
+    },
+    {
+      "id": 300403,
+      "str_id": "BI_PILGRIM_ALIEN_3",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "금제·갑",
+        "en-US": "Forbidden Seal: Prime",
+        "ja-JP": "禁制・甲",
+        "zh-TW": "禁制·甲",
+        "zh-CN": "禁制·甲"
+      },
+      "desc": {
+        "ko-KR": "궁극기에 피격 시 받는 피해량이 20% 감소합니다.",
+        "en-US": "Damage taken decreases by 20% when attacked by an Ultimate Skill.",
+        "ja-JP": "究極スキルを受けると、被ダメージが20%減少する。",
+        "zh-TW": "受到必殺技攻擊時，所受傷害量減少20%。",
+        "zh-CN": "受到必杀技攻击时，所受伤害量减少20%。"
+      },
+      "image": "images/buffs/BUFF_PILGRIM_ALIEN_3.webp"
+    },
+    {
+      "id": 300412,
+      "str_id": "BI_TUNER_CROWN_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "조율(해제불가)",
+        "en-US": "Attunement (Undispellable)",
+        "ja-JP": "調律(解除不可)",
+        "zh-TW": "調律（無法解除）",
+        "zh-CN": "调律（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력과 속도가 3%씩 증가합니다. 최대 5회 중첩됩니다.",
+        "en-US": "ATK and SPD increase by 3%. Stacks up to 5 times.",
+        "ja-JP": "攻撃力と速度が3%ずつ上がる。最大5回までスタック可能。",
+        "zh-TW": "攻擊力與速度增加3%。最多可疊加5次。",
+        "zh-CN": "攻击力与速度增加3%。最多可叠加5次。"
+      },
+      "image": "images/buffs/BUFF_TUNER_CROWN_1.webp"
+    },
+    {
+      "id": 300413,
+      "str_id": "BI_TUNER_CROWN_3",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "불협화음(해제불가)",
+        "en-US": "Discord (Undispellable)",
+        "ja-JP": "不協和音(解除不可)",
+        "zh-TW": "不協和音（無法解除）",
+        "zh-CN": "不协和音（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 100% 감소합니다. 누군가 턴 종료 시 턴 수가 차감됩니다.",
+        "en-US": "SPD decreases by 100%. The turn count is reduced at the end of any unit's turn.",
+        "ja-JP": "速度が100%低下する。誰かがターン終了時にターン数が減少する。",
+        "zh-TW": "速度減少100%。每當有人回合結束時，回合數將扣減。",
+        "zh-CN": "速度减少100%。每当有人回合结束时，回合数将扣减。"
+      },
+      "image": "images/buffs/DEBUFF_TUNER_CROWN_2.webp"
+    },
+    {
+      "id": 300421,
+      "str_id": "BI_EXCEED_EYES_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "어긋난 본질(해제불가)",
+        "en-US": "Distorted Essence (Undispellable)",
+        "ja-JP": "歪んだ本質(解除不可)",
+        "zh-TW": "扭曲的本質（無法解除）",
+        "zh-CN": "扭曲的本质（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "방어력과 속도가 5% 증가합니다.",
+        "en-US": "DEF and SPD increase by 5%.",
+        "ja-JP": "防御力と速度が5%上がる。",
+        "zh-TW": "防禦力與速度增加5%。",
+        "zh-CN": "防御力与速度增加5%。"
+      },
+      "image": "images/buffs/BUFF_EXCEED_EYES_1.webp"
+    },
+    {
+      "id": 300422,
+      "str_id": "BI_EXCEED_EYES_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "뒤집힌 진리(해제불가)",
+        "en-US": "Inverted Truth (Undispellable)",
+        "ja-JP": "逆転した真実(解除不可)",
+        "zh-TW": "顛覆的真理（無法解除）",
+        "zh-CN": "颠覆的真理（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "방어력과 속도가 10% 증가합니다.",
+        "en-US": "DEF and SPD increase by 10%.",
+        "ja-JP": "防御力と速度が10%上がる。",
+        "zh-TW": "防禦力與速度增加10%。",
+        "zh-CN": "防御力与速度增加10%。"
+      },
+      "image": "images/buffs/BUFF_EXCEED_EYES_2.webp"
+    },
+    {
+      "id": 300423,
+      "str_id": "BI_EXCEED_EYES_3",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "왜곡된 섭리(해제불가)",
+        "en-US": "Warped Providence (Undispellable)",
+        "ja-JP": "歪んだ摂理(解除不可)",
+        "zh-TW": "扭曲的法則（無法解除）",
+        "zh-CN": "扭曲的法则（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "방어력과 속도가 15% 증가합니다.",
+        "en-US": "DEF and SPD increase by 15%.",
+        "ja-JP": "防御力と速度が15%上がる。",
+        "zh-TW": "防禦力與速度增加15%。",
+        "zh-CN": "防御力与速度增加15%。"
+      },
+      "image": "images/buffs/BUFF_EXCEED_EYES_3.webp"
+    },
+    {
+      "id": 300561,
+      "str_id": "BI_WEST_BEAMSWORD_BOSS_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "압도적인 힘",
+        "en-US": "Overwhelming Power",
+        "ja-JP": "圧倒的な力",
+        "zh-TW": "壓倒性的力量",
+        "zh-CN": "压倒性的力量"
+      },
+      "desc": {
+        "ko-KR": "피해량이 15%, 속도가 15% 증가합니다.",
+        "en-US": "Damage dealt and SPD increase by 15%.",
+        "ja-JP": "ダメージが15%、速度が15%上がる。",
+        "zh-TW": "傷害量增加15%，速度增加15%。",
+        "zh-CN": "伤害量增加15%，速度增加15%。"
+      },
+      "image": "images/buffs/BUFF_WEST_BEAMSWORD.webp"
+    },
+    {
+      "id": 300601,
+      "str_id": "BI_HAPPY68_PEACE_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "장악",
+        "en-US": "Suppress",
+        "ja-JP": "掌握",
+        "zh-TW": "掌控",
+        "zh-CN": "掌控"
+      },
+      "desc": {
+        "ko-KR": "공격력과 효과 저항이 5% 감소합니다. 해당 약화 효과는 추가 적용이 가능합니다.",
+        "en-US": "ATK and Effect RES decrease by 5%. This debuff can be applied repeatedly.",
+        "ja-JP": "攻撃力と効果耐性が5%減少する。該当弱体化は追加適用できる。",
+        "zh-TW": "攻擊力與效果抗性減少5%。該弱化效果可額外套用。",
+        "zh-CN": "攻击力与效果抗性减少5%。该弱化效果可额外适用。"
+      },
+      "image": "images/buffs/DEBUFF_HAPPY68_MAD_1.webp"
+    },
+    {
+      "id": 300611,
+      "str_id": "BI_HAPPY68_MAD_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "말살명령",
+        "en-US": "Extermination Order",
+        "ja-JP": "抹殺命令",
+        "zh-TW": "抹殺命令",
+        "zh-CN": "抹杀命令"
+      },
+      "desc": {
+        "ko-KR": "속도와 효과 적중이 20% 증가합니다.",
+        "en-US": "SPD and Effect Hit increase by 20%.",
+        "ja-JP": "速度と効果命中が20%上がる。",
+        "zh-TW": "速度與效果命中增加20%。",
+        "zh-CN": "速度与效果命中增加20%。"
+      },
+      "image": "images/buffs/BUFF_HAPPY68_PEACE_1.webp"
+    },
+    {
+      "id": 300641,
+      "str_id": "BI_VOYAGER_STRANIS_BOSS_CUBE_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "오메가 카드",
+        "en-US": "Omega Card",
+        "ja-JP": "オメガカード",
+        "zh-TW": "奧米嘉卡",
+        "zh-CN": "奥米嘉卡"
+      },
+      "desc": {
+        "ko-KR": "치명타 확률이 10% 증가합니다. 해당 강화 효과는 추가 적용이 가능합니다.",
+        "en-US": "CRIT Rate increases by 10%. This buff can be applied repeatedly.",
+        "ja-JP": "会心率が10%上がる。この強化は追加適用できる。",
+        "zh-TW": "暴擊率增加10%。該強化效果可額外套用。",
+        "zh-CN": "暴击率增加10%。该强化效果可额外适用。"
+      },
+      "image": "images/buffs/BUFF_OMEGA_CARD.webp"
+    },
+    {
+      "id": 300651,
+      "str_id": "BI_VOYAGER_ORACLE_BOSS_CUBE_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "슈퍼 오메가 카드",
+        "en-US": "Super Omega Card",
+        "ja-JP": "スーパーオメガカード",
+        "zh-TW": "超級奧米嘉卡",
+        "zh-CN": "超级奥米嘉卡"
+      },
+      "desc": {
+        "ko-KR": "치명타 확률과 치명타 피해량이 10% 증가합니다. 해당 강화 효과는 추가 적용이 가능합니다.",
+        "en-US": "CRIT Rate and CRIT DMG increase by 10%. This buff can be applied repeatedly.",
+        "ja-JP": "会心率と会心ダメージが10%上がる。この強化は追加適用できる。",
+        "zh-TW": "暴擊率與暴擊傷害量增加10%。該強化效果可額外套用。",
+        "zh-CN": "暴击率与暴击伤害量增加10%。该强化效果可额外适用。"
+      },
+      "image": "images/buffs/BUFF_SUPER_OMEGA_CARD.webp"
+    },
+    {
+      "id": 300661,
+      "str_id": "BI_DEMORAIGIS_CORE_LIGHT_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "끝없는 장막",
+        "en-US": "Endless Veil",
+        "ja-JP": "果てしない幕",
+        "zh-TW": "無盡的帷幕",
+        "zh-CN": "无尽的帷幕"
+      },
+      "desc": {
+        "ko-KR": "주는 피해량이 3% 증가하고 전체 공격으로 받는 피해량이 3% 감소합니다. 해당 강화 효과는 추가 적용이 가능합니다.",
+        "en-US": "Damage dealt increases by 3% and damage taken from all-target attacks decreases by 3%. This buff can be applied repeatedly.",
+        "ja-JP": "与ダメージが3%増え、全体攻撃で被ダメージが3%減る。この強化は追加適用できる。",
+        "zh-TW": "造成的傷害量增加3%，整體攻擊所受傷害量減少3%。該強化效果可額外套用。",
+        "zh-CN": "造成的伤害量增加3%，整体攻击所受伤害量减少3%。该强化效果可额外适用。"
+      },
+      "image": "images/buffs/BUFF_INFINITY_TABERNACLE.webp"
+    },
+    {
+      "id": 300671,
+      "str_id": "BI_CARBONPUNK_LORD_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "오버클럭(해제불가)",
+        "en-US": "Overclock (Undispellable)",
+        "ja-JP": "オーバークロック(解除不可)",
+        "zh-TW": "超頻（無法解除）",
+        "zh-CN": "超频（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "카본펑크 칸의 기계팔이 가속하기 시작합니다. 최대 5회 중첩됩니다.",
+        "en-US": "Carbonpunk Khan's mechanical arm begins to accelerate. Stacks up to 5 times.",
+        "ja-JP": "カーボンパンク・カンの機械アームが加速し始める。最大5回スタック可能。",
+        "zh-TW": "卡本龐克可汗的機械手臂開始加速。最多可疊加5次。",
+        "zh-CN": "卡本庞克可汗的机械手臂开始加速。最多可叠加5次。"
+      },
+      "image": "images/buffs/BUFF_OVER_CLOCK.webp"
+    },
+    {
+      "id": 300672,
+      "str_id": "BI_CARBONPUNK_LORD_2",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "오버히트(해제불가)",
+        "en-US": "Overheat (Undispellable)",
+        "ja-JP": "オーバーヒート(解除不可)",
+        "zh-TW": "過熱（無法解除）",
+        "zh-CN": "过热（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "카본펑크 칸의 기계팔이 과열되기 시작합니다. 최대 5회 중첩됩니다.",
+        "en-US": "Carbonpunk Khan's mechanical arm begins to overheat. Stacks up to 5 times.",
+        "ja-JP": "カーボンパンク・カンの機械アームが過熱し始める。最大5回スタック可能。",
+        "zh-TW": "卡本龐克可汗的機械手臂開始過熱。最多可疊加5次。",
+        "zh-CN": "卡本庞克可汗的机械手臂开始过热。最多可叠加5次。"
+      },
+      "image": "images/buffs/DEBUFF_OVER_HEAT.webp"
+    },
+    {
+      "id": 300673,
+      "str_id": "BI_CARBONPUNK_LORD_3",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "과열 상태",
+        "en-US": "Overheated",
+        "ja-JP": "過熱状態",
+        "zh-TW": "過熱狀態",
+        "zh-CN": "过热状态"
+      },
+      "desc": {
+        "ko-KR": "받는 피해량이 15% 증가하고 지속 턴 동안 행동할 수 없습니다.",
+        "en-US": "Takes 15% increased damage and cannot act for the duration.",
+        "ja-JP": "被ダメージが15%が増加し、効果が続く間、行動できません。",
+        "zh-TW": "所受傷害量增加15%，且在持續回合期間無法行動。",
+        "zh-CN": "所受伤害量增加15%，且在持续回合期间无法行动。"
+      },
+      "image": "images/buffs/DEBUFF_STUN.webp"
+    },
+    {
+      "id": 300681,
+      "str_id": "BI_EXCEED_UNSEAL_5",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "제행무상",
+        "en-US": "Impermanent Existence",
+        "ja-JP": "諸行無常",
+        "zh-TW": "諸行無常",
+        "zh-CN": "诸行无常"
+      },
+      "desc": {
+        "ko-KR": "공격력과 효과 적중이 10% 감소합니다. 해당 약화 효과는 추가 적용이 가능합니다.",
+        "en-US": "Decreases self ATK and self Effect Hit by 10%. This debuff can be applied repeatedly.",
+        "ja-JP": "攻撃力と効果命中が10%低下する。この弱体化は追加適用できる。",
+        "zh-TW": "攻擊力與效果命中減少10%。該弱化效果可額外套用。",
+        "zh-CN": "攻击力与效果命中减少10%。该弱化效果可额外套用。"
+      },
+      "image": "images/buffs/DEBUFF_DAWN_EYE.webp"
+    },
+    {
+      "id": 300691,
+      "str_id": "BI_HATCHLING_GUARD_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "열 번째 과업(해제불가)",
+        "en-US": "Tenth Trial (Undispellable)",
+        "ja-JP": "第十の課業(解除不可)",
+        "zh-TW": "第十項任務（無法解除）",
+        "zh-CN": "第十项任务（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "피해량이 30% 감소합니다.",
+        "en-US": "Deals 30% reduced damage.",
+        "ja-JP": "ダメージが30%減少する。",
+        "zh-TW": "傷害量減少30%。",
+        "zh-CN": "伤害量减少30%。"
+      },
+      "image": "images/buffs/DEBUFF_IMPOSED_DUTY.webp"
+    },
+    {
+      "id": 300692,
+      "str_id": "BI_HATCHLING_GUARD_2",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "용의 역린",
+        "en-US": "Dragon's Reverse Scale",
+        "ja-JP": "竜の逆鱗",
+        "zh-TW": "龍之逆鱗",
+        "zh-CN": "龙之逆鳞"
+      },
+      "desc": {
+        "ko-KR": "궁극기로 받는 피해량이 50% 증가합니다. 해당 약화 효과는 추가 적용이 가능합니다.",
+        "en-US": "Takes 50% increased Ultimate Skill DMG. This debuff can be applied repeatedly.",
+        "ja-JP": "究極スキルの被ダメージが50%増加する。この弱体化は追加適用できる。",
+        "zh-TW": "因必殺技承受的傷害量增加50%。該弱化效果可額外套用。",
+        "zh-CN": "因必杀技承受的伤害量增加50%。该弱化效果可额外套用。"
+      },
+      "image": "images/buffs/DEBUFF_EXPOSED_SCALE.webp"
+    },
+    {
+      "id": 300695,
+      "str_id": "BI_HATCHLING_GUARD_5",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "철혈의 비늘갑",
+        "en-US": "Ironblood Scale Armor",
+        "ja-JP": "鉄血の鱗甲",
+        "zh-TW": "鐵血鱗甲",
+        "zh-CN": "铁血鳞甲"
+      },
+      "desc": {
+        "ko-KR": "방어력이 50% 증가합니다. 누군가 턴 종료 시 턴 수가 차감됩니다.",
+        "en-US": "Increases DEF by 50%. The turn count is reduced at the end of any unit's turn.",
+        "ja-JP": "防御力が50％上がる。誰かがターン終了時にターン数が減る。",
+        "zh-TW": "防禦力增加50%。每當有人回合結束時，回合數將扣減。",
+        "zh-CN": "防御力增加50%。每当有人回合结束时，回合数将扣减。"
+      },
+      "image": "images/buffs/BUFF_IRONBLOOD_SCALE.webp"
+    },
+    {
+      "id": 300697,
+      "str_id": "BI_HATCHLING_GUARD_7",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "용의 역린",
+        "en-US": "Dragon's Reverse Scale",
+        "ja-JP": "竜の逆鱗",
+        "zh-TW": "龍之逆鱗",
+        "zh-CN": "龙之逆鳞"
+      },
+      "desc": {
+        "ko-KR": "궁극기와 전체 공격으로 받는 피해량이 50% 증가합니다. 해당 약화 효과는 추가 적용이 가능합니다.",
+        "en-US": "Takes 50% increased Ultimate Skill DMG and all-target attack DMG. This debuff can be applied repeatedly.",
+        "ja-JP": "究極スキルと全体攻撃の被ダメージが50%上がる。この弱体化は追加適用できる。",
+        "zh-TW": "因必殺技與全體攻擊承受的傷害量增加50%。該弱化效果可額外套用。",
+        "zh-CN": "因必杀技与全体攻击承受的伤害量增加50%。该弱化效果可额外套用。"
+      },
+      "image": "images/buffs/DEBUFF_EXPOSED_SCALE.webp"
+    },
+    {
+      "id": 300711,
+      "str_id": "BI_MAGICIAN_HYPNOSIS_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "토끼(해제불가)",
+        "en-US": "Rabbit (Undispellable)",
+        "ja-JP": "ウサギ(解除不可)",
+        "zh-TW": "兔子（無法解除）",
+        "zh-CN": "兔子（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "최대 생명력이 가장 높은 적을 우선 공격합니다.",
+        "en-US": "Prioritizes attacking the enemy with the highest Max HP.",
+        "ja-JP": "最大HPが最も高い敵を優先して攻撃する。",
+        "zh-TW": "優先攻擊最大生命力最高的敵人。",
+        "zh-CN": "优先攻击最大生命力最高的敌人。"
+      },
+      "image": "images/buffs/BUFF_MAGICIAN_HYPNOSIS_RABBIT.webp"
+    },
+    {
+      "id": 300712,
+      "str_id": "BI_MAGICIAN_HYPNOSIS_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "비둘기(해제불가)",
+        "en-US": "Pigeon (Undispellable)",
+        "ja-JP": "鳩(解除不可)",
+        "zh-TW": "白鴿（無法解除）",
+        "zh-CN": "白鸽（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력이 가장 높은 적을 우선 공격합니다.",
+        "en-US": "Prioritizes attacking the enemy with the highest ATK.",
+        "ja-JP": "攻撃力が最も高い敵を優先して攻撃する。",
+        "zh-TW": "優先攻擊攻擊力最高的敵人。",
+        "zh-CN": "优先攻击攻击力最高的敌人。"
+      },
+      "image": "images/buffs/BUFF_MAGICIAN_HYPNOSIS_PIGEON.webp"
+    },
+    {
+      "id": 300713,
+      "str_id": "BI_MAGICIAN_HYPNOSIS_3",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "펑!(해제불가)",
+        "en-US": "Poof! (Undispellable)",
+        "ja-JP": "ボフッ！(解除不可)",
+        "zh-TW": "砰！（無法解除）",
+        "zh-CN": "砰！（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "행동 게이지가 가장 높은 적을 우선 공격합니다.",
+        "en-US": "Prioritizes attacking the enemy with the highest Action Gauge.",
+        "ja-JP": "行動ゲージが最も高い敵を優先して攻撃する。",
+        "zh-TW": "優先攻擊行動條最高的敵人。",
+        "zh-CN": "优先攻击行动条最高的敌人。"
+      },
+      "image": "images/buffs/BUFF_MAGICIAN_HYPNOSIS_BOMB.webp"
+    },
+    {
+      "id": 300714,
+      "str_id": "BI_MAGICIAN_HYPNOSIS_4",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "마술쇼의 서포터즈(해제불가)",
+        "en-US": "Magic Show Supporters (Undispellable)",
+        "ja-JP": "マジックショー・サポーター(解除不可)",
+        "zh-TW": "魔術秀助手（無法解除）",
+        "zh-CN": "魔术秀助手（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "받는 피해량이 50% 감소하고 속도가 0으로 고정됩니다. 피격 시 상태가 해제됩니다.",
+        "en-US": "Takes 50% reduced damage and SPD is fixed at 0. This effect is removed when attacked.",
+        "ja-JP": "被ダメージが50%減少し、速度が0に固定される。攻撃を受けると解除される。",
+        "zh-TW": "所受傷害量減少50%，且速度固定為0。受到攻擊時解除狀態。",
+        "zh-CN": "所受伤害量减少50%，且速度固定为0。受到攻击时解除状态。"
+      },
+      "image": "images/buffs/BUFF_MAGICIAN_HYPNOSIS_SUPPORTERS.webp"
+    },
+    {
+      "id": 300716,
+      "str_id": "BI_MAGICIAN_HYPNOSIS_6",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "기절(해제불가)",
+        "en-US": "Stun (Undispellable)",
+        "ja-JP": "気絶(解除不可)",
+        "zh-TW": "暈眩（無法解除）",
+        "zh-CN": "晕眩（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "지속 턴 동안 행동할 수 없습니다.",
+        "en-US": "Cannot act for the duration.",
+        "ja-JP": "効果が続く間、行動不可状態になります。",
+        "zh-TW": "在持續回合期間無法行動。",
+        "zh-CN": "在持续回合期间无法行动。"
+      },
+      "image": "images/buffs/DEBUFF_STUN_CANNOTDISPEL.webp"
+    },
+    {
+      "id": 300721,
+      "str_id": "BI_TUNER_CROWN_PURPLE_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "악상",
+        "en-US": "Motif",
+        "ja-JP": "楽想",
+        "zh-TW": "樂思",
+        "zh-CN": "乐思"
+      },
+      "desc": {
+        "ko-KR": "공격력과 속도가 5%씩 증가합니다. 최대 5회 중첩됩니다. 해당 효과는 강인도 격파 시 해제됩니다.",
+        "en-US": "Increases ATK and SPD by 5% per stack. Stacks up to 5 times. Removes this effect when Toughness is broken.",
+        "ja-JP": "攻撃力と速度が5%ずつ上がる。最大5回までスタック可能。この効果は強靭度ブレイク時解除される。",
+        "zh-TW": "攻擊力與速度增加5%。最多可疊加5次。該效果在強韌度被擊破時解除。",
+        "zh-CN": "攻击力与速度增加5%。最多可叠加5次。该效果在强韧度被击破时解除。"
+      },
+      "image": "images/buffs/BUFF_TUNER_CROWN_1.webp"
+    },
+    {
+      "id": 300731,
+      "str_id": "BI_COUNTERSIDE_HILDE_BOSS_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "인내(해제불가)",
+        "en-US": "Endurance (Undispellable)",
+        "ja-JP": "忍耐(解除不可)",
+        "zh-TW": "韌性（無法解除）",
+        "zh-CN": "韧性（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "힐데가 교전을 준비합니다. 최대 3회 중첩됩니다. 최대 중첩에서 피격 시 해제됩니다.",
+        "en-US": "Hilde prepares for engagement. Stacks up to 3 times. Removes stacks when attacked at max stacks.",
+        "ja-JP": "ヒルデが交戦を準備する。最大3回までスタック可能。最大スタック状態で攻撃を受けると解除される。",
+        "zh-TW": "希爾德進入交戰準備狀態。最多可疊加3次。在最大層數時受到攻擊則會解除。",
+        "zh-CN": "希尔德进入交战准备状态。最多可叠加3次。在最大层数时受到攻击则会解除。"
+      },
+      "image": "images/buffs/BUFF_COUNTERSIDE_HILDE_DEFENSIVE_STANCE_STACK.webp"
+    },
+    {
+      "id": 300732,
+      "str_id": "BI_COUNTERSIDE_HILDE_BOSS_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "방어 태세",
+        "en-US": "Defensive Stance",
+        "ja-JP": "防御態勢",
+        "zh-TW": "防禦狀態",
+        "zh-CN": "防御状态"
+      },
+      "desc": {
+        "ko-KR": "힐데가 방어 태세를 갖춥니다.",
+        "en-US": "Hilde assumes a Defensive Stance.",
+        "ja-JP": "ヒルデが防御態勢を備える。",
+        "zh-TW": "希爾德擺出防禦狀態。",
+        "zh-CN": "希尔德摆出防御状态。"
+      },
+      "image": "images/buffs/BUFF_COUNTERSIDE_HILDE_DEFENSIVE_STANCE.webp"
+    },
+    {
+      "id": 300741,
+      "str_id": "BI_COUNTERSIDE_ROSARIA_BOSS_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "흑염",
+        "en-US": "Black Flame",
+        "ja-JP": "黒炎",
+        "zh-TW": "黑焰",
+        "zh-CN": "黑焰"
+      },
+      "desc": {
+        "ko-KR": "주는 피해량이 15% 증가합니다. 해당 약화 효과는 추가 적용이 가능합니다.",
+        "en-US": "Increases damage dealt by 15%. This debuff can be applied repeatedly.",
+        "ja-JP": "与ダメージが15％上がる。この弱体化は追加適用できる。",
+        "zh-TW": "造成的傷害量增加15%。該弱化效果可額外套用。",
+        "zh-CN": "造成的伤害量增加15%。该弱化效果可额外套用。"
+      },
+      "image": "images/buffs/BUFF_COUNTERSIDE_ROSARIA_BLACK_FLAME.webp"
+    },
+    {
+      "id": 300773,
+      "str_id": "BI_WHITEDRAGON_WINDFAN_BOSS_3",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "티엔 고유 버프(해제불가)",
+        "en-US": "Tien's Unique Buff (Undispellable)",
+        "ja-JP": "ティエンの固有バフ(解除不可)",
+        "zh-TW": "天專屬增益效果（無法解除）",
+        "zh-CN": "天专属增益效果（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
+        "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
+        "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
+        "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
+        "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
+      },
+      "image": "images/buffs/BUFF_GUARD_CAN_NOT_DISPEL.webp"
+    },
+    {
+      "id": 300781,
+      "str_id": "BI_WHITEDRAGON_METEORWHIP_BOSS_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "시엔 고유 버프(해제불가)",
+        "en-US": "Xien's Unique Buff (Undispellable)",
+        "ja-JP": "シエンの固有バフ(解除不可)",
+        "zh-TW": "仙專屬增益效果（無法解除）",
+        "zh-CN": "仙专属增益效果（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "강인도 피해를 받지 않으며 지속 턴 동안 모든 약화 효과와 일부 감소, 연장, 단축 효과가 적용되지 않습니다. 속도가 0으로 고정됩니다.",
+        "en-US": "Does not take Toughness DMG. All debuffs and some reduction, extension, and shortening effects do not apply for the duration. SPD is fixed at 0.",
+        "ja-JP": "強靭度ダメージを受けず、効果が続く間、全ての弱体化と一部の減少・延長・短縮効果が適用されない。速度は0に固定される。",
+        "zh-TW": "不受強韌度傷害，在持續回合期間不套用所有弱化效果及部分減少、延長、縮短效果。速度固定為0。",
+        "zh-CN": "不受强韧度伤害，在持续回合期间不套用所有弱化效果及部分减少、延长、缩短效果。速度固定为0。"
+      },
+      "image": "images/buffs/BUFF_DEBUFFBAN.webp"
+    },
+    {
+      "id": 300791,
+      "str_id": "BI_WHITEDRAGON_BOSS_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "결속(해제불가)",
+        "en-US": "Move As One (Undispellable)",
+        "ja-JP": "結束(解除不可)",
+        "zh-TW": "連結（無法解除）",
+        "zh-CN": "链接（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "티엔과 시엔이 서로 결속하기 시작합니다.",
+        "en-US": "Tien and Xien are starting to move as one.",
+        "ja-JP": "ティエンとシエンが互いに結束を開始する。",
+        "zh-TW": "天與仙開始互相連結。",
+        "zh-CN": "天与仙开始互相链接。"
+      },
+      "image": "images/buffs/BUFF_WHITEDRAGON_BOSS_1.webp"
+    },
+    {
+      "id": 300792,
+      "str_id": "BI_WHITEDRAGON_BOSS_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "청룡의 자세(해제불가)",
+        "en-US": "Azure Dragon Stance (Undispellable)",
+        "ja-JP": "青龍の構え(解除不可)",
+        "zh-TW": "青龍之姿（無法解除）",
+        "zh-CN": "青龙之姿（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "단일 공격에 피격 후 자신에게 단절(해제불가)을 발생시키고 해제됩니다.",
+        "en-US": "Grants self Severance (Undispellable) and removes Azure Dragon Stance (Undispellable) from self after being attacked by a single-target attack.",
+        "ja-JP": "単体攻撃を受けた後、自身に断絶(解除不可)を発生させ、解除される。",
+        "zh-TW": "受到單一攻擊後，自身獲得斷絕（無法解除）並解除效果。",
+        "zh-CN": "受到单一攻击后，自身获得断绝（无法解除）并解除效果。"
+      },
+      "image": "images/buffs/BUFF_WHITEDRAGON_BOSS_2.webp"
+    },
+    {
+      "id": 300793,
+      "str_id": "BI_WHITEDRAGON_BOSS_3",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "백호의 자세(해제불가)",
+        "en-US": "White Tiger Stance (Undispellable)",
+        "ja-JP": "白虎の構え(解除不可)",
+        "zh-TW": "白虎之姿（無法解除）",
+        "zh-CN": "白虎之姿（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "전체 공격에 피격 후 자신에게 단절(해제불가)을 발생시키고 해제됩니다.",
+        "en-US": "Grants self Severance (Undispellable) and removes White Tiger Stance (Undispellable) from self after being attacked by an attack that targets all.",
+        "ja-JP": "全体攻撃を受けた後、自身に断絶(解除不可)を発生させ、解除される。",
+        "zh-TW": "受到全體攻擊後，自身獲得斷絕（無法解除）並解除效果。",
+        "zh-CN": "受到全体攻击后，自身获得断绝（无法解除）并解除效果。"
+      },
+      "image": "images/buffs/BUFF_WHITEDRAGON_BOSS_3.webp"
+    },
+    {
+      "id": 300794,
+      "str_id": "BI_WHITEDRAGON_BOSS_4",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "단절(해제불가)",
+        "en-US": "Severance (Undispellable)",
+        "ja-JP": "断絶(解除不可)",
+        "zh-TW": "斷絕（無法解除）",
+        "zh-CN": "断绝（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "피격 후 단절(해제불가)이 최대 중첩이면 결속(해제불가)과 함께 해제됩니다. 최대 3회 중첩됩니다.",
+        "en-US": "Removes Severance (Undispellable) and Move As One (Undispellable) after being attacked if Severance (Undispellable) is at max stacks. Stacks up to 3 times.",
+        "ja-JP": "攻撃を受けた後、断絶(解除不可)が最大スタックであれば、結束(解除不可)とともに解除される。最大3回までスタック可能。",
+        "zh-TW": "受到攻擊後，若斷絕（無法解除）為最大層數，則會與連結（無法解除）一同解除。最多可疊加3次。",
+        "zh-CN": "受到攻击后，若断绝（无法解除）为最大层数，则会与链接（无法解除）一同解除。最多可叠加3次。"
+      },
+      "image": "images/buffs/DEBUFF_WHITEDRAGON_BOSS_1.webp"
+    },
+    {
+      "id": 300801,
+      "str_id": "BI_VOIDER_DAGGER_BOSS_EVENT_01",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "고대의 보물(해제불가)",
+        "en-US": "Ancient Treasure (Undispellable)",
+        "ja-JP": "古代の宝物(解除不可)",
+        "zh-TW": "古代的寶物（無法解除）",
+        "zh-CN": "古代的宝物（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "방어력이 50% 증가합니다. 피격 시 해제됩니다.",
+        "en-US": "Increases DEF by 50%. Removes this effect when attacked.",
+        "ja-JP": "防御力が50%上がる。攻撃を受けると解除される。",
+        "zh-TW": "防禦力增加50%。攻擊後解除。",
+        "zh-CN": "防御力增加50%。攻击后解除。"
+      },
+      "image": "images/buffs/BUFF_VOIDER_DAGGER_TREASURE.webp"
+    },
+    {
+      "id": 300821,
+      "str_id": "BI_PILGRIM_ALIEN_RED_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "금제·계(해제불가)",
+        "en-US": "Forbidden Seal: Realm (Undispellable)",
+        "ja-JP": "禁制・癸(解除不可)",
+        "zh-TW": "禁制·戒（無法解除）",
+        "zh-CN": "禁制·戒（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "특수기에 피격 시 받는 피해량이 20% 감소합니다.",
+        "en-US": "Damage taken decreases by 20% when attacked by a Special Skill.",
+        "ja-JP": "特殊スキルを受けると、被ダメージが20%減少する。",
+        "zh-TW": "受到特殊技攻擊時，所受傷害量減少20%。",
+        "zh-CN": "受到特殊技攻击时，所受伤害量减少20%。"
+      },
+      "image": "images/buffs/BUFF_PILGRIM_ALIEN_RED_1.webp"
+    },
+    {
+      "id": 300822,
+      "str_id": "BI_PILGRIM_ALIEN_RED_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "금제·갑(해제불가)",
+        "en-US": "Forbidden Seal: Prime (Undispellable)",
+        "ja-JP": "禁制・甲(解除不可)",
+        "zh-TW": "禁制·甲（無法解除）",
+        "zh-CN": "禁制·甲（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "궁극기에 피격 시 받는 피해량이 20% 감소합니다.",
+        "en-US": "Damage taken decreases by 20% when attacked by an Ultimate Skill.",
+        "ja-JP": "究極スキルを受けると、被ダメージが20%減少する。",
+        "zh-TW": "受到必殺技攻擊時，所受傷害量減少20%。",
+        "zh-CN": "受到必杀技攻击时，所受伤害量减少20%。"
+      },
+      "image": "images/buffs/BUFF_PILGRIM_ALIEN_RED_2.webp"
+    },
+    {
+      "id": 300831,
+      "str_id": "BI_WITNESS_COFFIN_RED_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "낙인",
+        "en-US": "Brand",
+        "ja-JP": "烙印",
+        "zh-TW": "烙印",
+        "zh-CN": "烙印"
+      },
+      "desc": {
+        "ko-KR": "공허멸시자가 해당 유닛을 우선적으로 공격합니다.",
+        "en-US": "The Void Scorner prioritizes attacking this unit.",
+        "ja-JP": "空虚蔑視者がこのユニットを優先的に攻撃する。",
+        "zh-TW": "虛空蔑視者會優先攻擊該角色。",
+        "zh-CN": "虚空蔑视者会优先攻击该角色。"
+      },
+      "image": "images/buffs/DEBUFF_WITNESS_COFFIN_1.webp"
+    },
+    {
+      "id": 300841,
+      "str_id": "BI_CRUNNADUN_AXE_BOSS_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "족장을 지켜라!(해제불가)",
+        "en-US": "Protect the Chief! (Undispellable)",
+        "ja-JP": "族長を守れ！(解除不可)",
+        "zh-TW": "守護族長！（無法解除）",
+        "zh-CN": "守护族长！（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
+        "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
+        "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
+        "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
+        "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
+      },
+      "image": "images/buffs/BUFF_GUARD_CAN_NOT_DISPEL.webp"
+    },
+    {
+      "id": 300871,
+      "str_id": "BI_AUTOMATON_MINIGUN_BOSS_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "신부 경쟁(해제불가)",
+        "en-US": "Bridal Wars (Undispellable)",
+        "ja-JP": "花嫁競争(解除不可)",
+        "zh-TW": "新娘競爭（無法解除）",
+        "zh-CN": "新娘竞争（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력이 3%씩 증가합니다. 최대 10회 중첩됩니다.",
+        "en-US": "ATK increases by 3%. Stacks up to 10 times.",
+        "ja-JP": "攻撃力が3%ずつ上昇します。最大10回までスタックできます。",
+        "zh-TW": "攻擊力增加3%。最多可疊加10次。",
+        "zh-CN": "攻击力增加3%。最多可叠加10次。"
+      },
+      "image": "images/buffs/BUFF_BRIDE_RACE.webp"
+    },
+    {
+      "id": 300872,
+      "str_id": "BI_AUTOMATON_MINIGUN_BOSS_2",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "들러리(해제불가)",
+        "en-US": "Bridesmaid (Undispellable)",
+        "ja-JP": "ブライズメイド(解除不可)",
+        "zh-TW": "伴娘（無法解除）",
+        "zh-CN": "伴娘（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력, 방어력, 속도가 0으로 고정되고 받는 피해량이 100% 증가합니다. 행동 게이지 증가 효과가 적용되지 않습니다. 명중, 효과 저항, 면역 효과와 관계없이 발생합니다.",
+        "en-US": "ATK, DEF, and SPD is fixed at 0. Damage taken increases by 100%. Action Gauge increase effects are not applied. Ignores ACC, Effect RES, and Immunity.",
+        "ja-JP": "攻撃力、防御力、速度が0に固定され、被ダメージが100％上がる。行動ゲージ増加効果が適用されない。命中、効果耐性、免疫に関係なく発生する。",
+        "zh-TW": "攻擊力、防禦力、速度固定為0，且所受傷害量增加100%。不會套用行動條增加效果。此效果將無視命中、效果抗性與免疫狀態。",
+        "zh-CN": "攻击力、防御力、速度固定为0，且所受伤害量增加100%。不会套用行动条增加效果。此效果将无视命中、效果抗性与免疫状态。"
+      },
+      "image": "images/buffs/DEBUFF_BRIDESMAID.webp"
+    },
+    {
+      "id": 300874,
+      "str_id": "BI_AUTOMATON_MINIGUN_BOSS_4",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "부케",
+        "en-US": "Bouquet",
+        "ja-JP": "ブーケ",
+        "zh-TW": "捧花",
+        "zh-CN": "捧花"
+      },
+      "desc": {
+        "ko-KR": "공격력이 30% 증가합니다.",
+        "en-US": "Increases ATK by 30%.",
+        "ja-JP": "攻撃力が30%上がる。",
+        "zh-TW": "攻擊力增加30%。",
+        "zh-CN": "攻击力增加30%。"
+      },
+      "image": "images/buffs/BUFF_BOUQUET.webp"
+    },
+    {
+      "id": 300879,
+      "str_id": "BI_AUTOMATON_MINIGUN_BOSS_8",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "보호막(해제불가)",
+        "en-US": "Barrier (Undispellable)",
+        "ja-JP": "バリア(解除不可)",
+        "zh-TW": "護盾（無法解除）",
+        "zh-CN": "护盾（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "강인도 피해를 받지 않으며 공격력이 70% 감소하고 속도가 20% 감소합니다. 피해를 받을 때 생명력을 대신해 정해진 수치만큼 피해를 흡수합니다. 보호막과 관련된 효과에 영향을 받습니다.",
+        "en-US": "Does not take Toughness DMG. Increases ATK by 70%. Reduces SPD by 20%. Absorbs a fixed amount of damage instead of losing HP when taking damage. Affected by Barrier-related effects.",
+        "ja-JP": "強靭度ダメージを受けなくなり、攻撃力が70％下がり、速度が20％下がる。ダメージを受けた時、HPの代わりに設定値分のダメージを吸収する。バリア関連の効果が適用されない。",
+        "zh-TW": "不收強韌度傷害，攻擊力減少70%，速度減少20%。受到傷害時，將不會扣除生命力，而是改為吸收固定數值的傷害。 會受到與護盾相關效果的影響。且攻擊力降低70%、速度降低20%。",
+        "zh-CN": "不收强韧度伤害，攻击力减少70%，速度减少20%。受到伤害时，将不会扣除生命力，而是改为吸收固定数值的伤害。 会受到与护盾相关效果的影响。且攻击力降低70%、速度降低20%。"
+      },
+      "image": "images/buffs/BUFF_BARRIER_CAN_NOT_DISPEL.webp"
+    },
+    {
+      "id": 300881,
+      "str_id": "BI_APOSTLE_TYRIA_BOSS_COSMO_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "어긋난 시계바늘(해제불가)",
+        "en-US": "Distorted Clock Hands (Undispellable)",
+        "ja-JP": "歪んだ時計針(解除不可)",
+        "zh-TW": "錯位的時針（無法解除）",
+        "zh-CN": "错位的时针（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "티리아의 시간축이 어긋나고 있습니다. 최대 3회 중첩됩니다.",
+        "en-US": "Tyria's temporal axis is falling out of sync. Stacks up to 3 times.",
+        "ja-JP": "ティリアの時間軸が歪んでいる。最大3回までスタック可能。",
+        "zh-TW": "緹莉雅的時間軸正在發生偏移。最多可疊加3次。",
+        "zh-CN": "缇莉雅的时间轴正在发生偏移。最多可叠加3次。"
+      },
+      "image": "images/buffs/DEBUFF_TIME_MISALIGNED_NEEDLE.webp"
+    },
+    {
+      "id": 300882,
+      "str_id": "BI_APOSTLE_TYRIA_BOSS_COSMO_2",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "타임 패러독스",
+        "en-US": "Paradox Shift",
+        "ja-JP": "タイム・パラドックス",
+        "zh-TW": "時間悖論",
+        "zh-CN": "时间悖论"
+      },
+      "desc": {
+        "ko-KR": "속도가 0으로 고정되고 받는 피해량이 100% 증가합니다. 누군가 턴 종료 시 턴 수가 차감됩니다.",
+        "en-US": "SPD is fixed at 0 and damage taken increases by 100%. The turn count is reduced at the end of each turn.",
+        "ja-JP": "速度が0に固定され、被ダメージが100％上がる。誰かがターン終了時にターン数が減る。",
+        "zh-TW": "速度固定為0，且所受傷害量增加100%。每當有人回合結束時，回合數將扣減。",
+        "zh-CN": "速度固定为0，且所受伤害量增加100%。每当有人回合结束时，回合数将扣减。"
+      },
+      "image": "images/buffs/DEBUFF_TIME_PARADOX.webp"
+    },
+    {
+      "id": 300883,
+      "str_id": "BI_APOSTLE_TYRIA_BOSS_COSMO_3",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "타임 패러독스",
+        "en-US": "Paradox Shift",
+        "ja-JP": "タイム・パラドックス",
+        "zh-TW": "時間悖論",
+        "zh-CN": "时间悖论"
+      },
+      "desc": {
+        "ko-KR": "속도가 0으로 고정되고 받는 피해량이 100% 증가합니다. 누군가 턴 종료 시 턴 수가 차감됩니다.",
+        "en-US": "SPD is fixed at 0 and damage taken increases by 100%. The turn count is reduced at the end of each turn.",
+        "ja-JP": "速度が0に固定され、被ダメージが100％上がる。誰かがターン終了時にターン数が減る。",
+        "zh-TW": "速度固定為0，且所受傷害量增加100%。每當有人回合結束時，回合數將扣減。",
+        "zh-CN": "速度固定为0，且所受伤害量增加100%。每当有人回合结束时，回合数将扣减。"
+      },
+      "image": "images/buffs/DEBUFF_TIME_PARADOX.webp"
+    },
+    {
+      "id": 300891,
+      "str_id": "BI_APOSTLE_GILLE_BOSS_COSMO_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "낮의 주기(해제불가)",
+        "en-US": "Daytime Cycle (Undispellable)",
+        "ja-JP": "昼の周期(解除不可)",
+        "zh-TW": "白晝週期（無法解除）",
+        "zh-CN": "白昼周期（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "효과 저항이 0 으로 고정됩니다.",
+        "en-US": "Effect RES is fixed at 0.",
+        "ja-JP": "効果耐性が0に固定される。",
+        "zh-TW": "效果抗性固定為0。",
+        "zh-CN": "效果抗性固定为0。"
+      },
+      "image": "images/buffs/BUFF_CYCLE_DAY.webp"
+    },
+    {
+      "id": 300892,
+      "str_id": "BI_APOSTLE_GILLE_BOSS_COSMO_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "밤의 주기(해제불가)",
+        "en-US": "Nighttime Cycle (Undispellable)",
+        "ja-JP": "夜の周期(解除不可)",
+        "zh-TW": "黑夜週期（無法解除）",
+        "zh-CN": "黑夜周期（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "효과 저항이 100% 증가합니다.",
+        "en-US": "Effect RES increases by 100%.",
+        "ja-JP": "効果耐性が100%上昇する。",
+        "zh-TW": "效果抗性增加100%。",
+        "zh-CN": "效果抗性增加100%。"
+      },
+      "image": "images/buffs/BUFF_CYCLE_NIGHT.webp"
+    },
+    {
+      "id": 300893,
+      "str_id": "BI_APOSTLE_GILLE_BOSS_COSMO_3",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "주기 계율",
+        "en-US": "Cycle Edict",
+        "ja-JP": "周期戒律",
+        "zh-TW": "週期戒律",
+        "zh-CN": "周期戒律"
+      },
+      "desc": {
+        "ko-KR": "기본기로 받는 피해가 30% 증가합니다. 해당 약화 효과는 추가 적용이 가능합니다.",
+        "en-US": "Takes 30% increased Basic Skill DMG. This debuff can be applied repeatedly.",
+        "ja-JP": "基本スキルによる被ダメージが30％上がる。この弱体化は追加適用できる。",
+        "zh-TW": "因普攻承受的傷害量增加30%。該弱化效果可額外套用。",
+        "zh-CN": "因普攻承受的伤害量增加30%。该弱化效果可额外套用。"
+      },
+      "image": "images/buffs/DEBUFF_CYCLE_PRECEPT.webp"
+    },
+    {
+      "id": 300902,
+      "str_id": "BI_APOSTLE_TYRIA_BOSS_MAINSTORY_2",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "참극의 가시(해제불가)",
+        "en-US": "Thorns of Ruin (Undispellable)",
+        "ja-JP": "惨劇の棘(解除不可)",
+        "zh-TW": "慘劇之棘（無法解除）",
+        "zh-CN": "惨剧之棘（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "치명적인 위험에 점차 노출됩니다. 최대 3회 중첩됩니다. 명중, 효과 저항, 면역 효과와 관계없이 발생합니다.",
+        "en-US": "Slowly becomes exposed to lethal danger. Stacks up to 3 times. Ignores ACC, Effect RES, and Immunity.",
+        "ja-JP": "どんどん致命的な危険に露出される。最大3回スタック可能。命中、効果耐性、免疫に関係なく発生する。",
+        "zh-TW": "逐漸暴露於致命危險中。最多可疊加3次。與命中、效果抗性、免疫效果無關，必定觸發。",
+        "zh-CN": "逐渐暴露于致命危险中。最多可叠加3次。与命中、效果抗性、免疫效果无关，必定触发。"
+      },
+      "image": "images/buffs/DEBUFF_TRAGEDY_THORN.webp"
+    },
+    {
+      "id": 300921,
+      "str_id": "BI_HAPPY68_PEACE_BLACK_BOSS_RUSH_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "인형실",
+        "en-US": "Puppet Strings",
+        "ja-JP": "操り糸",
+        "zh-TW": "人偶絲",
+        "zh-CN": "人偶丝"
+      },
+      "desc": {
+        "ko-KR": "방어력이 20% 감소합니다. 해당 약화 효과는 추가 적용이 가능합니다.",
+        "en-US": "Reduces DEF by 20%. This debuff can be applied repeatedly.",
+        "ja-JP": "防御力が20%低下する。この弱体化は追加適用できる。",
+        "zh-TW": "防禦力減少20%。該弱化效果可額外套用。",
+        "zh-CN": "防御力减少20%。该弱化效果可额外套用。"
+      },
+      "image": "images/buffs/DEBUFF_HAPPY68_MAD_1.webp"
+    },
+    {
+      "id": 300931,
+      "str_id": "BI_SHARK_CHAIN_BOSS_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "농땡이",
+        "en-US": "Slacker",
+        "ja-JP": "サボり",
+        "zh-TW": "偷懶",
+        "zh-CN": "偷懒"
+      },
+      "desc": {
+        "ko-KR": "심해의 폭군이 농땡이를 부리기 시작합니다. 최대 3회 중첩됩니다.",
+        "en-US": "The Tyrant of the Deep starts slacking off. Stacks up to 3 times.",
+        "ja-JP": "深海の暴君がサボり始める。最大3回までスタックできる。",
+        "zh-TW": "深海暴君開始偷懶。最多可疊加3次。",
+        "zh-CN": "深海暴君开始偷懒。最多可叠加3次。"
+      },
+      "image": "images/buffs/DEBUFF_SLACK_OFF.webp"
+    },
+    {
+      "id": 300932,
+      "str_id": "BI_SHARK_CHAIN_BOSS_2",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "나태",
+        "en-US": "Sloth",
+        "ja-JP": "怠惰",
+        "zh-TW": "懶惰",
+        "zh-CN": "懒惰"
+      },
+      "desc": {
+        "ko-KR": "주는 피해량이 30% 감소하고 받는 피해량이 30% 증가합니다. 타격 후 해제됩니다.",
+        "en-US": "Reduces damage dealt by 30%. Increases damage taken by 30%. This effect is removed after attacking.",
+        "ja-JP": "与ダメージが30％下がり、被ダメージが30％上がる。攻撃後、解除されます。",
+        "zh-TW": "造成的傷害量減少30%，所受傷害量增加30%。攻擊後解除。",
+        "zh-CN": "造成的伤害量减少30%，所受伤害量增加30%。攻击后解除。"
+      },
+      "image": "images/buffs/DEBUFF_INDOLENCE.webp"
+    },
+    {
+      "id": 300933,
+      "str_id": "BI_SHARK_CHAIN_BOSS_3",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "날카로운 이빨(해제불가)",
+        "en-US": "Razor Fangs (Undispellable)",
+        "ja-JP": "鋭い歯(解除不可)",
+        "zh-TW": "鋒利牙齒（無法解除）",
+        "zh-CN": "锋利牙齿（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "턴 시작 시 시전자의 공격력에 비례해 피해를 받습니다. 명중, 효과 저항, 면역 효과와 관계없이 발생합니다.",
+        "en-US": "Takes damage proportional to the caster's ATK at the start of the turn. Ignores ACC, Effect RES, and Immunity.",
+        "ja-JP": "ターン開始時、発動者の攻撃力に比例してダメージを受ける。効果耐性および免疫、命中に関係なく発生する。",
+        "zh-TW": "回合開始時，依施展者的攻擊力比例承受傷害。不受命中、效果抗性、免疫效果影響。",
+        "zh-CN": "回合开始时，依施展者的攻击力比例承受伤害。不受命中、效果抗性、免疫效果影响。"
+      },
+      "image": "images/buffs/DEBUFF_SHARP_TOOTH.webp",
+      "coeffs": [
+        {
+          "stat": "atk",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": 300934,
+      "str_id": "BI_SHARK_CHAIN_BOSS_4",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "굼뜬 이동(해제불가)",
+        "en-US": "Sluggish Movement (Undispellable)",
+        "ja-JP": "鈍い移動(解除不可)",
+        "zh-TW": "遲緩移動（無法解除）",
+        "zh-CN": "迟缓移动（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "심해의 폭군이 느리게 움직입니다. 최대 4회 중첩됩니다.",
+        "en-US": "The Tyrant of the Deep moves sluggishly. Stacks up to 4 times.",
+        "ja-JP": "深海の暴君が鈍く動く。最大4回までスタックできる。",
+        "zh-TW": "深海暴君緩慢移動。最多可疊加4次。",
+        "zh-CN": "深海暴君缓慢移动。最多可叠加4次。"
+      },
+      "image": "images/buffs/BUFF_SLOW_MOVEMENT.webp"
+    },
+    {
+      "id": 300941,
+      "str_id": "BI_OLBERS_JOUST_BOSS_COSMO_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "초즌",
+        "en-US": "Chosen",
+        "ja-JP": "選ばれし者",
+        "zh-TW": "受選",
+        "zh-CN": "受选"
+      },
+      "desc": {
+        "ko-KR": "방어력 관통이 50% 증가하고 피해량이 300% 증가합니다.",
+        "en-US": "Increases DEF Penetration by 50%. Increases damage dealt by 300%.",
+        "ja-JP": "防御力貫通が50％上がり、ダメージが300%上がる。",
+        "zh-TW": "防禦力貫穿增加50%，傷害量增加300%。",
+        "zh-CN": "防御力贯穿增加50%，伤害量增加300%。"
+      },
+      "image": "images/buffs/BUFF_CHOSEN.webp"
+    },
+    {
+      "id": 300942,
+      "str_id": "BI_OLBERS_JOUST_BOSS_COSMO_2",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "영웅의 혼(해제불가)",
+        "en-US": "Souls of the Heroes (Undispellable)",
+        "ja-JP": "英雄の魂(解除不可)",
+        "zh-TW": "英雄之魂（無法解除）",
+        "zh-CN": "英雄之魂（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "영웅들의 단말이 울려 퍼집니다. 최대 4회 중첩됩니다.",
+        "en-US": "The heroes' final words echo throughout the battlefield. Stacks up to 4 times.",
+        "ja-JP": "英雄の断末魔が響く。最大4回までスタックできる。",
+        "zh-TW": "英雄們的終端紛紛響起。最多可疊加4次。",
+        "zh-CN": "英雄们的终端纷纷响起。最多可叠加4次。"
+      },
+      "image": "images/buffs/DEBUFF_HERO_SOUL.webp"
+    },
+    {
+      "id": 300944,
+      "str_id": "BI_OLBERS_JOUST_BOSS_COSMO_4",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "혼의 균열(해제불가)",
+        "en-US": "Fractured Soul (Undispellable)",
+        "ja-JP": "魂の亀裂(解除不可)",
+        "zh-TW": "魂之裂痕（無法解除）",
+        "zh-CN": "魂之裂痕（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 0으로 고정됩니다. 받는 피해량이 100% 증가합니다. 피격 시 타격자의 행동 게이지를 100% 증가시킵니다. 누군가 턴 종료 시 턴 수가 차감됩니다.",
+        "en-US": "SPD is fixed at 0. Increases damage taken by 100%. Fills the attacker's action gauge by 100% when attacked. The turn count is reduced at the end of anyone's turn.",
+        "ja-JP": "速度が0に固定される。被ダメージが100％上がる。攻撃を受けた時、攻撃者の行動ゲージを100％増やす。いずれのターン終了時、ターン数が減少する。",
+        "zh-TW": "速度固定為0，且所受傷害量增加100%。受到攻擊時，使攻擊者的行動條增加100%。每當有人回合結束時，回合數將扣減。",
+        "zh-CN": "速度固定为0，且所受伤害量增加100%。受到攻击时，使攻击者的行动条增加100%。每当有人回合结束时，回合数将扣减。"
+      },
+      "image": "images/buffs/DEBUFF_SOUL_BREAK.webp"
+    },
+    {
+      "id": 300950,
+      "str_id": "BI_DISPARITY_WINGS_WHITE_BOSS_COSMO_0",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "조율 왜곡(해제불가)",
+        "en-US": "Distorted Attunement (Undispellable)",
+        "ja-JP": "調律歪曲(解除不可)",
+        "zh-TW": "調律失真（無法解除）",
+        "zh-CN": "调律失真（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도와 방어력이 50% 감소합니다.",
+        "en-US": "Decreases SPD and DEF by 50%.",
+        "ja-JP": "速度と防御力が50％下がる。",
+        "zh-TW": "速度與防禦力減少50%。",
+        "zh-CN": "速度与防御力减少50%。"
+      },
+      "image": "images/buffs/DEBUFF_TIME_DILATION.webp"
+    },
+    {
+      "id": 300951,
+      "str_id": "BI_DISPARITY_WINGS_WHITE_BOSS_COSMO_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "잔재된 괴리(해제불가)",
+        "en-US": "Lingering Dissonance (Undispellable)",
+        "ja-JP": "残滓の乖離(解除不可)",
+        "zh-TW": "殘存乖離（無法解除）",
+        "zh-CN": "残存乖离（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "괴리의 힘이 쌓여갑니다. 최대 3회 중첩됩니다.",
+        "en-US": "The power of Dissonance is building up. Stacks up to 3 times.",
+        "ja-JP": "乖離の力が高まる。最大3回スタック可能。",
+        "zh-TW": "乖離之力逐漸累積。最多可疊加3次。",
+        "zh-CN": "乖离之力逐渐累积。最多可叠加3次。"
+      },
+      "image": "images/buffs/BUFF_RESIDUAL_MEMORY_1.webp"
+    },
+    {
+      "id": 300952,
+      "str_id": "BI_DISPARITY_WINGS_WHITE_BOSS_COSMO_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "잔재된 괴리(해제불가)",
+        "en-US": "Lingering Dissonance (Undispellable)",
+        "ja-JP": "残滓の乖離(解除不可)",
+        "zh-TW": "殘存乖離（無法解除）",
+        "zh-CN": "残存乖离（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "괴리의 힘이 쌓여갑니다. 최대 3회 중첩됩니다.",
+        "en-US": "The power of Dissonance is building up. Stacks up to 3 times.",
+        "ja-JP": "乖離の力が高まる。最大3回スタック可能。",
+        "zh-TW": "乖離之力逐漸累積。最多可疊加3次。",
+        "zh-CN": "乖离之力逐渐累积。最多可叠加3次。"
+      },
+      "image": "images/buffs/BUFF_RESIDUAL_MEMORY_2.webp"
+    },
+    {
+      "id": 300953,
+      "str_id": "BI_DISPARITY_WINGS_WHITE_BOSS_COSMO_3",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "잔재된 괴리(해제불가)",
+        "en-US": "Lingering Dissonance (Undispellable)",
+        "ja-JP": "残滓の乖離(解除不可)",
+        "zh-TW": "殘存乖離（無法解除）",
+        "zh-CN": "残存乖离（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "괴리의 힘이 쌓여갑니다. 최대 3회 중첩됩니다.",
+        "en-US": "The power of Dissonance is building up. Stacks up to 3 times.",
+        "ja-JP": "乖離の力が高まる。最大3回スタック可能。",
+        "zh-TW": "乖離之力逐漸累積。最多可疊加3次。",
+        "zh-CN": "乖离之力逐渐累积。最多可叠加3次。"
+      },
+      "image": "images/buffs/BUFF_RESIDUAL_MEMORY_3.webp"
+    },
+    {
+      "id": 300954,
+      "str_id": "BI_DISPARITY_WINGS_WHITE_BOSS_COSMO_4",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "편애의 잔향(해제불가)",
+        "en-US": "Favoritism's Echo (Undispellable)",
+        "ja-JP": "偏愛の残響(解除不可)",
+        "zh-TW": "偏愛殘響（無法解除）",
+        "zh-CN": "偏爱残响（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "강인도 피해를 받지 않습니다. 최대 7회 중첩됩니다.",
+        "en-US": "Will not take Toughness DMG. Stacks up to 7 times.",
+        "ja-JP": "強靭度ダメージを受けません。最大7回スタック可能。",
+        "zh-TW": "不會受到強韌度傷害。最多可疊加7次。",
+        "zh-CN": "不会受到强韧度伤害。最多可叠加7次。"
+      },
+      "image": "images/buffs/BUFF_AFTERGLOW_OF_FAVORITISM.webp"
+    },
+    {
+      "id": 300955,
+      "str_id": "BI_DISPARITY_WINGS_WHITE_BOSS_COSMO_5",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "심상 균열(해제불가)",
+        "en-US": "Fractured Mindscape (Undispellable)",
+        "ja-JP": "心象亀裂(解除不可)",
+        "zh-TW": "心象裂痕（無法解除）",
+        "zh-CN": "心象裂痕（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "특수기와 궁극기로 받는 피해가 120% 증가합니다.",
+        "en-US": "Increases DMG Taken from Special Skills and Ultimate Skills by 120%.",
+        "ja-JP": "特殊スキル、究極スキルの被ダメージが120%上がる。",
+        "zh-TW": "特殊技與必殺技所受傷害增加120%。",
+        "zh-CN": "特殊技与必杀技所受伤害增加120%。"
+      },
+      "image": "images/buffs/DEBUFF_CRACK_IN_MEMORY.webp"
+    },
+    {
+      "id": 300961,
+      "str_id": "BI_SHADOW_BELL_BOSS_CUBE_01",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "그림자의 저주(해제불가)",
+        "en-US": "Shadow Curse (Undispellable)",
+        "ja-JP": "影の呪い(解除不可)",
+        "zh-TW": "影之詛咒（無法解除）",
+        "zh-CN": "影之诅咒（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "효과 저항이 20% 감소합니다.",
+        "en-US": "Reduces Effect RES by 20%.",
+        "ja-JP": "効果耐性が20%ダウン。",
+        "zh-TW": "效果抗性減少20%。",
+        "zh-CN": "效果抗性减少20%。"
+      },
+      "image": "images/buffs/DEBUFF_SHADOW_CURSE.webp"
+    },
+    {
+      "id": 300971,
+      "str_id": "BI_SHADOW_TWOHANDER_BOSS_CUBE_01",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "메이드의 블로킹(해제불가)",
+        "en-US": "Maid's Guard (Undispellable)",
+        "ja-JP": "メイドのブロッキング(解除不可)",
+        "zh-TW": "女僕的防守（無法解除）",
+        "zh-CN": "女仆的防守（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "받는 피해량이 50% 감소합니다. 누군가 턴 종료 시 턴 수가 차감됩니다.",
+        "en-US": "Reduces damage taken by 50%. The turn count is reduced at the end of anyone's turn.",
+        "ja-JP": "被ダメージが50％下がる。いずれのターン終了時、ターン数が減少する。",
+        "zh-TW": "所受傷害量減少50%。每當有人回合結束時，回合數將扣減。",
+        "zh-CN": "所受伤害量减少50%。每当有人回合结束时，回合数将扣减。"
+      },
+      "image": "images/buffs/BUFF_MAID_BLOCKING.webp"
+    },
+    {
+      "id": 300981,
+      "str_id": "BI_SHADOW_SNIPER_BOSS_CUBE_01",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "표적(해제불가)",
+        "en-US": "Target (Undispellable)",
+        "ja-JP": "標的(解除不可)",
+        "zh-TW": "標記（無法解除）",
+        "zh-CN": "标记（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "받는 피해량이 10% 증가합니다.",
+        "en-US": "Increases damage taken by 10%.",
+        "ja-JP": "被ダメージが10%上がる。",
+        "zh-TW": "所受傷害量增加10%。",
+        "zh-CN": "所受伤害量增加10%。"
+      },
+      "image": "images/buffs/DEBUFF_CHECK_TARGET.webp"
+    },
+    {
+      "id": 300991,
+      "str_id": "BI_SHADOW_DRUID_BOSS_CUBE_01",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "무력화(해제불가)",
+        "en-US": "Neutralization (Undispellable)",
+        "ja-JP": "無力化(解除不可)",
+        "zh-TW": "癱瘓（無法解除）",
+        "zh-CN": "瘫痪（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력이 0으로 고정됩니다.",
+        "en-US": "ATK is fixed at 0.",
+        "ja-JP": "攻撃力が0に固定される。",
+        "zh-TW": "攻擊力固定為0。",
+        "zh-CN": "攻击力固定为0。"
+      },
+      "image": "images/buffs/DEBUFF_NEUTRALIZATION.webp"
+    },
+    {
+      "id": 301001,
+      "str_id": "BI_SHADOW_SWORDMASTER_BOSS_CUBE_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "격검(해제불가)",
+        "en-US": "Sword Strike (Undispellable)",
+        "ja-JP": "撃剣(解除不可)",
+        "zh-TW": "撃刃（無法解除）",
+        "zh-CN": "撃刃（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "단일 공격 피격 시 받는 피해량이 30% 감소합니다.",
+        "en-US": "Reduces damage taken by 30% upon being attacked by a single-target attack.",
+        "ja-JP": "単体攻撃を受けた時、被ダメージが30%下がる。",
+        "zh-TW": "受到單一攻擊時，所受傷害量減少30%。",
+        "zh-CN": "受到单一攻击时，所受伤害量减少30%。"
+      },
+      "image": "images/buffs/BUFF_STRIKE_SWORD.webp"
+    },
+    {
+      "id": 301002,
+      "str_id": "BI_SHADOW_SWORDMASTER_BOSS_CUBE_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "역검(해제불가)",
+        "en-US": "Reverse Grip (Undispellable)",
+        "ja-JP": "逆剣(解除不可)",
+        "zh-TW": "逆刃（無法解除）",
+        "zh-CN": "逆刃（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "전체 공격 피격 시 받는 피해량이 30% 감소합니다.",
+        "en-US": "Reduces damage taken by 30% upon being attacked by an AoE attack.",
+        "ja-JP": "全体攻撃を受けた時、被ダメージが30%下がる。",
+        "zh-TW": "受到全體攻擊時，所受傷害量減少30%。",
+        "zh-CN": "受到全体攻击时，所受伤害量减少30%。"
+      },
+      "image": "images/buffs/BUFF_REVERSE_SWORD.webp"
+    },
+    {
+      "id": 301011,
+      "str_id": "BI_SHADOW_VAGABOND_BOSS_CUBE_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "운룡(해제불가)",
+        "en-US": "Cloud Dragon (Undispellable)",
+        "ja-JP": "雲龍(解除不可)",
+        "zh-TW": "雲龍（無法解除）",
+        "zh-CN": "云龙（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "전체 공격으로 받는 피해가 30% 감소합니다.",
+        "en-US": "Reduces damage taken from AoE attacks by 30%.",
+        "ja-JP": "全体攻撃の被ダメージが30%下がる。",
+        "zh-TW": "全體攻擊所受傷害減少30%。",
+        "zh-CN": "全体攻击所受伤害减少30%。"
+      },
+      "image": "images/buffs/BUFF_CLOUD_DRAGON.webp"
+    },
+    {
+      "id": 301012,
+      "str_id": "BI_SHADOW_VAGABOND_BOSS_CUBE_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "풍호(해제불가)",
+        "en-US": "Gale Tiger (Undispellable)",
+        "ja-JP": "風虎(解除不可)",
+        "zh-TW": "風虎（無法解除）",
+        "zh-CN": "风虎（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "단일 공격으로 받는 피해가 30% 감소합니다.",
+        "en-US": "Reduces damage taken from single-target attacks by 30%.",
+        "ja-JP": "単体攻撃の被ダメージが30%下がる。",
+        "zh-TW": "單一攻擊所受傷害減少30%。",
+        "zh-CN": "单一攻击所受伤害减少30%。"
+      },
+      "image": "images/buffs/BUFF_WIND_TIGER.webp"
+    },
+    {
+      "id": 301021,
+      "str_id": "BI_DISPARITY_WINGS_WHITE_BOSS_EVENT_STORY_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "편애의 잔향(해제불가)",
+        "en-US": "Favoritism's Echo (Undispellable)",
+        "ja-JP": "偏愛の残響(解除不可)",
+        "zh-TW": "偏愛殘響（無法解除）",
+        "zh-CN": "偏爱残响（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "강인도 피해를 받지 않습니다. 최대 6회 중첩됩니다.",
+        "en-US": "Will not take Toughness DMG. Stacks up to 6 times.",
+        "ja-JP": "強靭度ダメージを受けません。最大6回スタック可能。",
+        "zh-TW": "不會受到強韌度傷害。最多可疊加6次。",
+        "zh-CN": "不会受到强韧度伤害。最多可叠加6次。"
+      },
+      "image": "images/buffs/BUFF_AFTERGLOW_OF_FAVORITISM.webp"
+    },
+    {
+      "id": 301041,
+      "str_id": "BI_SILVERPLATE_CAPTAIN_WHITE_BOSS_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "기사의 의지(해제불가)",
+        "en-US": "Knight's Will (Undispellable)",
+        "ja-JP": "騎士の意志(解除不可)",
+        "zh-TW": "騎士的意志（無法解除）",
+        "zh-CN": "骑士的意志（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력과 속도가 10%씩 증가합니다. 최대 3회 중첩됩니다.",
+        "en-US": "Increases ATK and SPD by 10%. Stacks up to 3 times.",
+        "ja-JP": "攻撃力と速度が10%ずつ上がる。この効果は最大3回までスタックできる。",
+        "zh-TW": "攻擊力與速度增加10%。最多可疊加3次。",
+        "zh-CN": "攻击力与速度增加10%。最多可叠加3次。"
+      },
+      "image": "images/buffs/BUFF_WILL_OF_KNIGHT.webp"
+    },
+    {
+      "id": 9999915,
+      "str_id": "BI_BARRIER_STAT_PLUS",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "보호막 vs 상성 피해 감소",
+        "en-US": "Barrier vs Attribute DMG Taken Reduction",
+        "ja-JP": "バリア vs 属性相性ダメージ減少",
+        "zh-TW": "護盾 vs 相剋傷害減少",
+        "zh-CN": "护盾vs相克伤害减少"
+      },
+      "desc": {
+        "ko-KR": "피해를 받을 때 생명력을 대신해 정해진 수치만큼 피해를 흡수합니다.",
+        "en-US": "Absorbs a fixed amount of damage instead of losing HP when taking damage.",
+        "ja-JP": "ダメージを受ける際、HPの代わりに一定分のダメージを吸収する。",
+        "zh-TW": "受到傷害時，代替生命力吸收固定數值的傷害。",
+        "zh-CN": "受到伤害时，代替生命力吸收固定数值的伤害。"
+      },
+      "image": "images/buffs/BUFF_BARRIER.webp"
+    }
+  ]
+}

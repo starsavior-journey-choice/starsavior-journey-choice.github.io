@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>버프</title>
+<link rel="stylesheet" href="assets/theme.css?v=24">
+<script>
+/* 저장된 테마를 첫 페인트 전에 적용한다(모듈은 defer 라 한 프레임 늦다). */
+try {
+  var m = localStorage.getItem("ss-theme");
+  if (m === "light" || m === "dark") document.documentElement.setAttribute("data-theme", m);
+} catch (e) { /* 접근이 막힌 브라우저 — 시스템 설정으로 간다 */ }
+</script>
+<style>
+/* 버프 페이지 전용 모양. 카드·섹션 제목 등 공용 컴포넌트는 theme.css,
+   공통 footer 는 assets/partials.js 가 담당한다 — 여기엔 이 페이지의 배치만. */
+#out { width: 100%; }
+.badge-kind {
+  font-size: 0.72rem; padding: 1px 7px; border-radius: 4px;
+  border: 1px solid var(--border-color); color: var(--text-sub);
+}
+/* 버프(강화)/디버프(약화) 색은 theme.css 의 성공/실패 팔레트를 쓴다 —
+   라이트·다크 두 팔레트가 이미 정의되어 있어 테마 전환을 공짜로 따라간다. */
+.badge-kind.buff   { background: var(--success-bg); border-color: var(--success-border); }
+.badge-kind.debuff { background: var(--fail-bg);    border-color: var(--fail-border); }
+.card-desc { margin: 0; font-size: 0.85rem; line-height: 1.55; }
+</style>
+</head>
+<body>
+
+<div class="journey-container">
+  <!-- 화면 문구는 assets/i18n.js 가 채운다. 분류 제목(강화 효과/약화 효과)은
+       게임 용어라 resolved/buff.json 이 5개 언어로 싣고 온다(_kinds) —
+       여기 하드코딩하지 않는다. -->
+  <div class="page-head">
+    <h1 class="page-title"><span data-i18n="title_buff">버프</span><small><span
+      id="stat-count">–</span><span data-i18n="stat_buffs">개 버프</span></small></h1>
+    <span class="spacer"></span>
+    <button type="button" class="theme-toggle" id="theme">◐</button>
+  </div>
+
+  <div class="search-box-wrapper">
+    <input type="search" id="q" autocomplete="off">
+    <select id="lang" data-i18n-label="language">
+      <option value="ko-KR">한국어</option>
+      <option value="en-US">English</option>
+      <option value="ja-JP">日本語</option>
+      <option value="zh-TW">繁體</option>
+      <option value="zh-CN">简体</option>
+    </select>
+  </div>
+
+  <div class="tabs" id="tabs"></div>
+
+  <div id="out"><p class="status" data-i18n="loading">불러오는 중…</p></div>
+
+  <footer class="site-footer" data-site-footer></footer>
+</div>
+
+<script type="module" src="assets/buff.js?v=6"></script>
+</body>
+</html>

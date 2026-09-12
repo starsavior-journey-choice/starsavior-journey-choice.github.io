@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>잠재력 편성</title>
+<link rel="stylesheet" href="assets/theme.css?v=24">
+<script>
+/* 저장된 테마를 첫 페인트 전에 적용한다(모듈은 defer 라 한 프레임 늦다). */
+try {
+  var m = localStorage.getItem("ss-theme");
+  if (m === "light" || m === "dark") document.documentElement.setAttribute("data-theme", m);
+} catch (e) { /* 접근이 막힌 브라우저 — 시스템 설정으로 간다 */ }
+</script>
+<style>
+/* 아르카나 편성 페이지 전용 모양. 공통은 theme.css — 카드 배치만 여기 둔다
+   (theme.css 를 고치면 여정 페이지의 ?v 도 올라가야 하므로 분리했다).
+   컨테이너가 align-items:center 플렉스라 자식이 내용 폭으로 줄어든다 —
+   목록 영역은 전체 폭이어야 한다. */
+#out, .party-panel { width: 100%; min-width: 0; }
+
+.party-panel {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+/* 편성 패널 안의 행 제목(구원자 / 아르카나) — 같은 패널, 다른 행. */
+.party-sub {
+  font-size: 0.8rem; font-weight: 700; color: var(--text-sub);
+  margin: 10px 0 6px;
+}
+.party-sub:first-of-type { margin-top: 2px; }
+.party-head {
+  display: flex; align-items: center; gap: 8px;
+  flex-wrap: wrap; margin-bottom: 10px;
+}
+.party-title { margin: 0; font-size: 0.95rem; font-weight: 700; }
+
+/* ── 메인 스탯 요약 — 우상단, 칸마다 박스로 분리 ─────────────────── */
+.stat-row { display: flex; gap: 6px; flex-wrap: wrap; margin-left: auto; }
+.stat-chip {
+  display: inline-flex; align-items: center; gap: 5px;
+  border: 1px solid var(--border-color); border-radius: 8px;
+  padding: 3px 9px 3px 5px;
+  background: var(--result-bg);
+  font-size: 0.88rem; font-weight: 700;
+}
+.stat-chip img { width: 26px; height: 26px; object-fit: contain; }
+.stat-chip.inactive img { filter: grayscale(1); opacity: 0.38; }
+.stat-chip.inactive { color: var(--text-sub); font-weight: 400; }
+
+/* ── 아르카나 선택 칸(5슬롯) ───────────────────────────────────── */
+/* minmax(0,1fr) — 그리드 칸이 내용 최소폭보다 작아질 수 있게 한다.
+   1fr 만 쓰면 칸이 좁아질 때 내용이 박스 밖으로 삐져나간다. */
+.slots {
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px;
+}
+.slot {
+  min-width: 0;
+  aspect-ratio: 1 / 1.15;
+  border: 2px dashed var(--border-color);
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--result-bg);
+  cursor: pointer; padding: 6px 4px;
+}
+.slot.filled {
+  border-style: solid;
+  border-color: var(--banner-active);
+  flex-direction: column; gap: 4px;
+}
+.slot img { max-width: 100%; max-height: 80%; object-fit: contain; }
+.slot .slot-name {
+  font-size: 0.9rem; font-weight: 700; color: var(--text-color);
+  text-align: center; line-height: 1.25;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  max-width: 100%;
+}
+.slot .slot-sub {
+  font-size: 0.72rem; color: var(--text-sub);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  max-width: 100%;
+}
+.slot .slot-hint { color: var(--text-sub); font-size: 1.2rem; }
+@media (max-width: 560px) {
+  .slots { gap: 5px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .slot { padding: 3px 2px; }
+  .slot .slot-name { font-size: 0.72rem; }
+  .slot .slot-sub { font-size: 0.62rem; }
+  .stat-chip { font-size: 0.78rem; padding: 2px 6px 2px 4px; }
+  .stat-chip img { width: 22px; height: 22px; }
+}
+
+/* ── 획득 잠재력 목록 — 칩을 누르면 상세가 뜬다 ──────────────────── */
+.obtained { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.poten-chip {
+  display: flex; align-items: center; gap: 6px;
+  border: 1px solid var(--border-color); border-radius: 6px;
+  padding: 3px 8px 3px 4px;
+  background: var(--result-bg);
+  color: inherit; font: inherit; font-size: 0.78rem;
+  cursor: pointer;
+}
+.poten-chip:hover { border-color: var(--banner-active); }
+.poten-chip img { width: 24px; height: 24px; object-fit: contain; }
+/* 칩의 잠재력 아이콘 — journey-choice 와 같은 icon-frame(배경 문양 + 테두리). */
+.poten-chip .icon-frame { width: 24px; height: 24px; }
+/* 중복 획득 배지 — 같은 잠재력이 여러 출처에서 오면 "이름 n". 출처는 팝업이
+   보여주므로 칩에는 아르카나 이름을 넣지 않는다. */
+.poten-chip .count {
+  font-size: 0.68rem; font-weight: 700; line-height: 1;
+  padding: 2px 6px; border-radius: 8px;
+  border: 1px solid var(--banner-active); color: var(--banner-active);
+}
+/* 택1 묶음 — [A 또는 B 중 택1]. 옵션이 여러 쌍이라 칩이 길어지므로
+   줄바꿈을 허용한다. */
+.poten-chip.group { flex-wrap: wrap; }
+.poten-chip .or { color: var(--text-sub); }
+.poten-chip .alt {
+  font-size: 0.62rem; padding: 0 5px; border-radius: 4px;
+  border: 1px solid var(--banner-active); color: var(--banner-active);
+}
+.poten-chip .kind {
+  font-size: 0.62rem; padding: 0 5px; border-radius: 4px;
+  border: 1px solid var(--border-color); color: var(--text-sub);
+}
+.poten-chip .kind.special { color: var(--banner-active); border-color: var(--banner-active); }
+
+/* ── 잠재력 상세 팝오버 — 화면 아래 고정 시트. 레이아웃을 흐트러뜨리지
+   않고 설명만 얹어 보여준다. 아무 곳이나 누르면 닫힌다. ─────────── */
+.poten-pop-back {
+  position: fixed; inset: 0; z-index: 40;
+  background: rgba(0,0,0,0.35);
+}
+.poten-pop {
+  position: fixed; z-index: 50;
+  left: 50%; transform: translateX(-50%);
+  bottom: 18px;
+  width: min(560px, calc(100vw - 24px));
+  max-height: 60vh; overflow-y: auto;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color); border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+  padding: 14px 16px;
+  font-size: 0.84rem; line-height: 1.6;
+}
+.poten-pop .pop-head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.poten-pop .pop-head .icon-wrap { flex: none; }
+.poten-pop .pop-name { font-size: 1rem; font-weight: 700; }
+.poten-pop .pop-kind {
+  font-size: 0.66rem; padding: 1px 6px; border-radius: 4px;
+  border: 1px solid var(--border-color); color: var(--text-sub);
+}
+.poten-pop .pop-kind.special { color: var(--banner-active); border-color: var(--banner-active); }
+.poten-pop .pop-desc { color: var(--text-color); }
+/* 출처 줄 — 단일 칩 팝업(합쳐진 중복 포함)과 택1 묶음 팝업 모두가 쓴다. */
+.poten-pop .pop-sources { margin-top: 6px; font-size: 0.72rem; color: var(--text-sub); }
+/* 택1 묶음의 갈림길 목록 — 선택지 이름 + 그 잠재력 설명까지(단일 상세와 같은 정보). */
+.poten-pop .pop-alts { margin: 10px 0 0; padding: 0; list-style: none; }
+.poten-pop .pop-alts li { margin-bottom: 10px; }
+.poten-pop .pop-alts li:last-child { margin-bottom: 0; }
+.poten-pop .pop-opt-head { display: flex; align-items: center; gap: 6px; font-weight: 700; }
+.poten-pop .pop-opt-head .icon-frame { width: 22px; height: 22px; }
+.poten-pop .pop-alts .choice { font-weight: 400; color: var(--text-sub); }
+.poten-pop .pop-opt-desc { margin: 2px 0 0 28px; color: var(--text-sub); font-size: 0.78rem; line-height: 1.55; }
+
+/* ── 아르카나 목록 ────────────────────────────────────────────── */
+.arcana-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 10px;
+}
+.arcana-card {
+  display: flex; gap: 10px; align-items: flex-start;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color); border-radius: 8px;
+  padding: 10px; cursor: pointer;
+  text-align: left; color: inherit; font: inherit;
+  transition: transform 0.1s ease, border-color 0.1s ease;
+}
+.arcana-card:hover { transform: translateY(-1px); border-color: var(--banner-active); }
+.arcana-card.selected { opacity: 0.45; cursor: default; }
+.arcana-card.selected:hover { transform: none; border-color: var(--border-color); }
+.arcana-card img.thumb { width: 74px; height: 96px; object-fit: contain; flex: none; }
+.arcana-info { min-width: 0; flex: 1; }
+.arcana-name { margin: 0; font-size: 0.92rem; font-weight: 700; }
+.arcana-char { font-size: 0.75rem; color: var(--text-sub); margin: 2px 0 4px; }
+.rarity {
+  font-size: 0.68rem; font-weight: 700; padding: 1px 6px; border-radius: 4px;
+  background: var(--result-bg); border: 1px solid var(--border-color);
+  color: var(--text-sub); margin-left: 4px;
+}
+.rarity.SSR { color: var(--legendary, #c9962f); border-color: var(--legendary, #c9962f); }
+.main-stat-ico { width: 20px; height: 20px; object-fit: contain; vertical-align: -4px; }
+.card-top { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+
+/* ── 잠재력 드롭다운 — 안에 검색이 있고 일반/특수 절로 나뉜다 ────── */
+.poten-select { position: relative; }
+.poten-select summary {
+  list-style: none; cursor: pointer;
+  border: 1px solid var(--border-color); border-radius: 6px;
+  padding: 6px 10px; font-size: 0.85rem;
+  display: flex; align-items: center; gap: 6px;
+  background: var(--card-bg); min-width: 190px;
+}
+.poten-select summary::-webkit-details-marker { display: none; }
+/* 필터 해제(✕) — summary 안 버튼이라 details 토글과 겹리지 않게 stopPropagation. */
+.poten-clear {
+  border: 0; background: none; cursor: pointer;
+  color: var(--text-sub); font: inherit; padding: 0 2px; line-height: 1;
+}
+.poten-clear:hover { color: var(--banner-active); }
+.poten-list {
+  position: absolute; z-index: 20; top: calc(100% + 4px); right: 0;
+  width: 300px; max-height: 400px; overflow-y: auto;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color); border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+  padding: 6px;
+}
+.poten-list .poten-search {
+  width: 100%; box-sizing: border-box;
+  margin-bottom: 6px; padding: 5px 8px;
+  border: 1px solid var(--border-color); border-radius: 6px;
+  background: var(--result-bg); color: var(--text-color);
+  font: inherit; font-size: 0.8rem;
+}
+.poten-list .poten-sec {
+  font-size: 0.72rem; font-weight: 700; color: var(--text-sub);
+  padding: 6px 8px 2px;
+}
+.poten-list button {
+  display: flex; align-items: center; gap: 8px; width: 100%;
+  border: 0; background: none; color: inherit; font: inherit;
+  padding: 5px 8px; border-radius: 6px; cursor: pointer;
+  text-align: left; font-size: 0.8rem;
+}
+.poten-list button:hover { background: var(--result-bg); }
+.poten-list button.on { background: var(--banner-active); color: #fff; }
+.poten-list img { width: 26px; height: 26px; object-fit: contain; flex: none; }
+.poten-list .icon-frame { width: 26px; height: 26px; }
+
+/* ── 구원자 행 — 선택 칸 1 + 공명 레벨 + 구원자 드롭다운 ─────────── */
+.savior-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.savior-slots { flex: none; grid-template-columns: minmax(0, 150px); }
+.savior-slots .slot { aspect-ratio: 1 / 1; }
+.reso-level {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 0.85rem; font-weight: 700;
+}
+.reso-level select {
+  border: 1px solid var(--border-color); border-radius: 6px;
+  background: var(--card-bg); color: var(--text-color);
+  font: inherit; padding: 4px 6px;
+}
+.reso-hint { font-size: 0.7rem; color: var(--text-sub); flex-basis: 100%; }
+/* 구원자 드롭다운 행 — 이름(희귀도) + 공명으로 얻는 잠재력 한 줄. 검색이
+   잠재력 이름에도 걸리므로, "왜 이 구원자가 나왔는지" 를 행에서 바로 보인다. */
+.savior-body .savior-col { display: flex; flex-direction: column; min-width: 0; gap: 1px; }
+.savior-body .savior-line { display: flex; align-items: baseline; gap: 6px; }
+.savior-body .potens {
+  font-size: 0.66rem; color: var(--text-sub);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+@media (max-width: 560px) {
+  .savior-slots { grid-template-columns: minmax(0, 120px); }
+  .reso-hint { display: none; }
+}
+.help-toggle[aria-pressed="true"] {
+  background: var(--banner-active);
+  border-color: var(--banner-active);
+  color: #fff;
+}
+</style>
+</head>
+<body>
+
+<div class="journey-container">
+  <div class="page-head">
+    <h1 class="page-title"><span data-i18n="title_potential_party">잠재력 편성</span><small><span
+      id="stat-count">–</span><span data-i18n="stat_arcanas">개 아르카나</span></small></h1>
+    <span class="spacer"></span>
+    <button type="button" class="help-toggle" id="help-toggle" data-i18n="help_toggle"
+            aria-expanded="false" aria-controls="help">? 표기 설명</button>
+    <button type="button" class="theme-toggle" id="theme">◐</button>
+  </div>
+
+  <div class="detail help-panel" id="help" role="note" hidden>
+    <div class="help-row"><span data-i18n-html="ap_help_savior"></span></div>
+    <div class="help-row"><span data-i18n-html="ap_help_pick"></span></div>
+    <div class="help-row"><span data-i18n-html="ap_help_remove"></span></div>
+    <div class="help-row"><span data-i18n-html="ap_help_stat"></span></div>
+    <div class="help-row"><span data-i18n-html="ap_help_search"></span></div>
+    <div class="help-row"><span data-i18n-html="ap_help_dropdown"></span></div>
+    <div class="help-row"><span data-i18n-html="ap_help_detail"></span></div>
+    <p class="help-close" data-i18n="help_close"></p>
+  </div>
+
+  <!-- 편성 패널 — 인게임은 구원자 1명이 아르카나 5장을 장착한다. 구원자 행 +
+       아르카나 행을 한 패널에 두고, 획득 목록은 아래 패널로 분리한다. -->
+  <div class="party-panel">
+    <div class="party-head">
+      <h2 class="party-title" data-i18n="ap_party_title">편성</h2>
+      <span class="spacer"></span>
+      <div class="stat-row" id="stat-row" hidden></div>
+      <button type="button" class="help-toggle" id="reset" data-i18n="ap_reset" hidden>초기화</button>
+    </div>
+    <div class="party-sub" data-i18n="ap_savior">구원자</div>
+    <div class="savior-row">
+      <div class="slots savior-slots" id="savior-slot"></div>
+      <details class="poten-select" id="savior-select">
+        <summary><span id="savior-label" data-i18n="ap_pick_savior">구원자 선택</span></summary>
+        <div class="poten-list" id="savior-list"></div>
+      </details>
+      <label class="reso-level">
+        <span data-i18n="ap_resonance">공명 레벨</span>
+        <select id="reso-level" data-i18n-label="ap_resonance"></select>
+      </label>
+      <span class="reso-hint" data-i18n="ap_resonance_hint"></span>
+    </div>
+    <div class="party-sub" data-i18n="ap_slots_title">아르카나</div>
+    <div class="slots" id="slots"></div>
+  </div>
+
+  <!-- 획득 패널 — 편성(구원자+아르카나)에서 얻을 수 있는 잠재력만 따로 본다. -->
+  <div class="party-panel" style="margin-top:10px;">
+    <div class="party-head">
+      <h2 class="party-title" data-i18n="ap_obtained_title">획득 가능한 잠재력</h2>
+      <span class="spacer"></span>
+      <span style="font-size:0.7rem; color:var(--text-sub);" data-i18n="ap_obtained_hint"></span>
+      <button type="button" class="help-toggle" id="show-special" aria-pressed="false"
+              data-i18n="ap_show_special">특수 잠재력</button>
+    </div>
+    <div class="obtained" id="obtained"></div>
+  </div>
+
+  <!-- 검색 + 잠재력 드롭다운 -->
+  <div class="search-box-wrapper" style="margin-top:10px;">
+    <input type="search" id="q" autocomplete="off">
+    <details class="poten-select" id="poten-select">
+      <summary><span id="poten-filter-label" data-i18n="ap_poten_filter">잠재력 필터</span>
+        <button type="button" id="poten-clear" class="poten-clear" hidden
+                data-i18n-label="ap_filter_clear" aria-label="필터 해제">✕</button></summary>
+      <div class="poten-list" id="poten-list"></div>
+    </details>
+    <select id="lang" data-i18n-label="language">
+      <option value="ko-KR">한국어</option>
+      <option value="en-US">English</option>
+      <option value="ja-JP">日本語</option>
+      <option value="zh-TW">繁體</option>
+      <option value="zh-CN">简体</option>
+    </select>
+  </div>
+
+  <div id="out"><p class="status" data-i18n="loading">불러오는 중…</p></div>
+
+  <footer class="site-footer" data-site-footer></footer>
+</div>
+
+<script type="module" src="assets/potential_party.js?v=16"></script>
+</body>
+</html>

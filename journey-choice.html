@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>여정 선택지</title>
-<link rel="stylesheet" href="assets/theme.css?v=22">
+<link rel="stylesheet" href="assets/theme.css?v=24">
 <script>
 /* 저장된 테마를 첫 페인트 전에 적용한다(모듈은 defer 라 한 프레임 늦다). */
 try {
@@ -67,35 +67,9 @@ try {
 
   <div id="out" class="journey-info-wrapper"><p class="status" data-i18n="loading">불러오는 중…</p></div>
 
-  <footer class="site-footer">
-    <p data-i18n="foot_fan"></p>
-    <p data-i18n="foot_own"></p>
-    <p>&copy; STUDIOBSIDE Co. Ltd All Rights Reserved.</p>
-
-    <!-- 제보 창구와 방문 수. 저작권 표기 아래에 둔다.
-         링크는 **공개** 저장소로 보낸다. 소스 저장소는 private 이라
-         방문자에게는 404 다. 카운터 키(hits.sh 뒤의 문자열)는 그대로 둔다 —
-         바꾸면 지금까지 센 숫자가 0 부터 다시 시작한다.
-         방문 수는 hits.sh 를 쓴다 — 가입이 없고 대상 키가 그냥 문자열이다.
-         우리 도메인이 아니라 Cloudflare 가 캐시하지 않으므로 배포와 무관하게
-         숫자가 올라간다. 서비스가 죽으면 onerror 가 배지를 지운다(깨진
-         이미지가 남지 않는다). -->
-    <!-- 배포 시각. build-info.json 을 배포 스크립트가 쓰고 JS 가 채운다.
-         HTML 에 직접 박지 않는 이유: 이 파일은 소스이자 배포본이라, 매 배포에
-         타임스탬프만 다른 diff 가 생겨 손으로 고친 내용과 섞인다. -->
-    <p class="foot-built" id="built" hidden></p>
-
-    <p class="foot-links">
-      <span class="foot-contact"><span data-i18n="foot_contact"></span>
-        Discord <code>e_n_t_r_y</code></span>
-      <a href="https://github.com/starsavior-journey-choice/starsavior-journey-choice.github.io" data-i18n-label="foot_hits"
-         target="_blank" rel="noopener noreferrer">
-        <img class="foot-hits" alt="" loading="lazy" onerror="this.remove()"
-             src="https://hits.sh/github.com/starsavior-journey-choice/starsavior-journey-choice-clone-starsavior-database.svg?style=flat-square&amp;label=hits&amp;color=555555"></a>
-    </p>
-  </footer>
+  <footer class="site-footer" data-site-footer></footer>
 </div>
 
-<script type="module" src="assets/journey-choice.js?v=23"></script>
+<script type="module" src="assets/journey-choice.js?v=27"></script>
 </body>
 </html>

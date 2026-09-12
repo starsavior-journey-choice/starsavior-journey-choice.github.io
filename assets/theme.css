@@ -671,3 +671,46 @@ input[type="search"]::placeholder { color: var(--text-sub); }
   .journey-container { padding: 10px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* ── 카드 컴포넌트 — potential / buff 두 페이지가 같은 모양을 쓴다 ──
+   예전엔 각 페이지 인라인 <style> 에 복제돼 있었다(2026-09 공통화).
+   journey-choice 는 카드 대신 자체 배치를 쓰므로 영향이 없다. */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+.card-head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.card-name { margin: 0; font-size: 1rem; font-weight: 700; }
+.card-badges { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 3px; }
+.card-desc { margin: 0 0 8px; font-size: 0.85rem; line-height: 1.55; }
+.sec-title {
+  margin: 18px 0 8px; font-size: 1.05rem; font-weight: 700;
+  display: flex; align-items: baseline; gap: 8px;
+}
+.sec-title small { font-size: 0.8rem; font-weight: 400; color: var(--text-sub); }
+
+/* 계수 상자 — 게임 잠재력/버프 화면의 "계수 (공격력 계수 0.25 …)" 줄.
+   potential.html / buff.html 두 페이지가 같은 모양을 쓴다(2026-09 공통화). */
+.coeffs {
+  margin: 0 0 8px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px;
+}
+.coeff-title { font-size: 0.72rem; font-weight: 700; color: var(--text-sub); }
+.coeff {
+  font-size: 0.72rem; padding: 1px 7px; border-radius: 4px;
+  background: var(--result-bg); border: 1px solid var(--border-color);
+}
+.coeff b { font-weight: 700; }
+
+
+/* 카드 그리드 — potential(.poten-grid)/buff(.buff-grid) 가 같은 클래스별칭으로 쓴다.
+   클래스 이름은 페이지별로 유지(js/도메인 용어)하고 모양만 여기서 공유한다. */
+.poten-grid,
+.buff-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 10px;
+}
+

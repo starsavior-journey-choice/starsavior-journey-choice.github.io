@@ -3,10 +3,13 @@
  * journey_choice.json 은 조인과 문장 조립이 끝난 파일이다. 보상/조건마다
  * text[lang] 5개국어와 icon 이 들어 있어, 여기서는 id -> 이름 해석도,
  * 타입별 문구 분기도 하지 않는다.
- * (문구는 전부 클라 원문 — starsavior-converter/script/export/make_fe_json.py 참고)
+ * (문구는 전부 클라 원문 — starsavior-converter/script/core/builders/resolved/journey_choice.py 참고)
  */
-import { mount as mountTheme } from "./theme.js?v=22";
-import { setLang, t } from "./i18n.js?v=22";
+import { mount as mountTheme } from "./theme.js?v=27";
+import { setLang, t } from "./i18n.js?v=28";
+import { injectFooter } from "./partials.js?v=1";
+
+injectFooter();
 
 /* 루트 run.sh 가 starsavior-converter/result/{images,resolved} 를 여기로 복사한다.
    그래서 배포본의 상대경로(images/…)가 그대로 맞는다. */
