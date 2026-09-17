@@ -350,7 +350,7 @@
     "desc": {
       "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
       "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
-      "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
+      "ja-JP": "味方がダメージを受けると、そのダメージの30％を代わりに受ける。ダメージの分配効果は最も高い効果のみ適用される。",
       "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
       "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
     },
@@ -376,7 +376,7 @@
     "desc": {
       "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
       "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
-      "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
+      "ja-JP": "味方がダメージを受けると、そのダメージの30％を代わりに受ける。ダメージの分配効果は最も高い効果のみ適用される。",
       "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
       "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
     },
@@ -909,18 +909,18 @@
     "id": 1037,
     "str_id": "BI_INVINCIBLE",
     "name": {
-      "ko-KR": "무적",
-      "en-US": "Invincibility",
-      "ja-JP": "無敵",
-      "zh-TW": "無敵",
-      "zh-CN": "无敌"
+      "ko-KR": "",
+      "en-US": "",
+      "ja-JP": "",
+      "zh-TW": "",
+      "zh-CN": ""
     },
     "desc": {
-      "ko-KR": "지속 턴 동안 피해를 받지 않습니다.",
-      "en-US": "Will not take damage for the duration.",
-      "ja-JP": "効果が続く間、ダメージを受けません。",
-      "zh-TW": "在持續回合期間不受傷害。",
-      "zh-CN": "在持续回合期间不受伤害。"
+      "ko-KR": "",
+      "en-US": "",
+      "ja-JP": "",
+      "zh-TW": "",
+      "zh-CN": ""
     },
     "stats": [],
     "image": "images/buffs/BUFF_INVINCIBLE.webp"
@@ -2023,6 +2023,26 @@
     "image": "images/buffs/DEBUFF_ISOLATION.webp"
   },
   {
+    "id": 1531,
+    "str_id": "BI_DISABLE_CROSS_ATTACK",
+    "name": {
+      "ko-KR": "협공 불가",
+      "en-US": "Dual Attack Block",
+      "ja-JP": "挟撃不可",
+      "zh-TW": "無法夾攻",
+      "zh-CN": "无法夹攻"
+    },
+    "desc": {
+      "ko-KR": "협공이 발생하지 않습니다. 보스 몬스터에게는 적용되지 않습니다.",
+      "en-US": "Disables Dual Attacks. This effect does not apply to Boss Monsters.",
+      "ja-JP": "挟撃が発生しない。ボスモンスターには適用されない。",
+      "zh-TW": "不會觸發夾攻。此效果不套用於首領。",
+      "zh-CN": "不会触发夹攻。此效果不套用于首领。"
+    },
+    "stats": [],
+    "image": "images/buffs/DEBUFF_DISABLE_CROSS_ATTACK.webp"
+  },
+  {
     "id": 2001,
     "str_id": "BI_DELETEDEBUFF",
     "name": {
@@ -2503,6 +2523,26 @@
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
+    "id": 2028,
+    "str_id": "BI_FORCE_CROSS_ATTACK",
+    "name": {
+      "ko-KR": "강제 협공",
+      "en-US": "Forced Dual Attack",
+      "ja-JP": "強制挟撃",
+      "zh-TW": "強制夾攻",
+      "zh-CN": "强制夹攻"
+    },
+    "desc": {
+      "ko-KR": "강제로 협공을 발생시킵니다.",
+      "en-US": "Forces a Dual Attack.",
+      "ja-JP": "強制に挟撃を発生させる。",
+      "zh-TW": "強制觸發夾攻。",
+      "zh-CN": "强制触发夹攻。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
     "id": 2501,
     "str_id": "BI_DELETEBUFF",
     "name": {
@@ -2916,8 +2956,8 @@
       "ko-KR": "최대 생명력이 15%씩 감소합니다. 최대 6회 중첩됩니다.",
       "en-US": "Decreases Max HP by 15%. Stacks up to 6 times.",
       "ja-JP": "最大HPが15%ずつ減る。最大6回までスタック可能。",
-      "zh-TW": "最大生命力增加15%。最多可疊加6次。",
-      "zh-CN": "最大生命力增加15%。最多可叠加6次。"
+      "zh-TW": "最大生命力減少15%。最多可疊加6次。",
+      "zh-CN": "最大生命力减少15%。最多可叠加6次"
     },
     "stats": [
       {
@@ -4861,6 +4901,188 @@
         "type": "atk",
         "is_percent": true,
         "value": 200
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 7501,
+    "str_id": "BI_CHARM_54000011",
+    "name": {
+      "ko-KR": "고용량 충전지",
+      "en-US": "High-Capacity Battery",
+      "ja-JP": "大容量バッテリー",
+      "zh-TW": "大容量充電電池",
+      "zh-CN": "大容量充电电池"
+    },
+    "desc": {
+      "ko-KR": "전투 시작 시 자신의 공격력이 6%씩 증가합니다. 최대 5회 중첩됩니다.",
+      "en-US": "Increases self ATK by 6% at the start of battle. Stacks up to 5 times.",
+      "ja-JP": "戦闘開始時、自身の攻撃力が6%ずつ上がる。この効果は最大5回までスタックできる。",
+      "zh-TW": "戰鬥開始時，自身的攻擊力增加6%。最多可疊加5次。",
+      "zh-CN": "战斗开始时，自身的攻击力增加6%。最多可叠加5次。"
+    },
+    "stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "value": 600
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 7502,
+    "str_id": "BI_CHARM_54000021",
+    "name": {
+      "ko-KR": "검은방울버섯",
+      "en-US": "Blackbell Mushroom",
+      "ja-JP": "黒鈴キノコ",
+      "zh-TW": "黑鈴菇",
+      "zh-CN": "黑铃菇"
+    },
+    "desc": {
+      "ko-KR": "기본기 피격 시 받는 피해량이 15% 감소합니다.",
+      "en-US": "Reduces self DMG Taken by 15% when attacked by a Basic Skill.",
+      "ja-JP": "基本スキルの攻撃を受ける時、被ダメージが15%減少する。",
+      "zh-TW": "受到普攻攻擊時，所受傷害量減少15%。",
+      "zh-CN": "受到普攻攻击时，所受伤害量减少15%。"
+    },
+    "stats": [
+      {
+        "type": "damage_reduce_skill_attack",
+        "is_percent": true,
+        "value": 1500
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 7505,
+    "str_id": "BI_CHARM_54000051",
+    "name": {
+      "ko-KR": "일각수의 뿔",
+      "en-US": "Unicorn Horn",
+      "ja-JP": "一角獣の角",
+      "zh-TW": "獨角獸之角",
+      "zh-CN": "独角兽之角"
+    },
+    "desc": {
+      "ko-KR": "궁극기 사용 후 자신의 치명타 확률이 10%씩 증가합니다. 최대 5회 중첩됩니다.",
+      "en-US": "Increases self CRIT Rate by 10% after using an Ultimate Skill. Stacks up to 5 times.",
+      "ja-JP": "究極スキル使用後、自身の会心率が10%ずつ上がる。この効果は最大5回までスタックできる。",
+      "zh-TW": "使用必殺技後，自身的暴擊率每次增加10%。最多可疊加5次。",
+      "zh-CN": "使用必杀技后，自身的暴击率每次增加10%。最多可叠加5次。"
+    },
+    "stats": [
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "value": 1000
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 7515,
+    "str_id": "BI_CHARM_54000151",
+    "name": {
+      "ko-KR": "인어의 눈물",
+      "en-US": "Mermaid Tear",
+      "ja-JP": "人魚の涙",
+      "zh-TW": "人魚之淚",
+      "zh-CN": "人鱼之泪"
+    },
+    "desc": {
+      "ko-KR": "최초 전투 시작 시 자신의 최대 생명력이 30% 증가합니다.",
+      "en-US": "Increases self Max HP by 30% at the start of the first battle.",
+      "ja-JP": "戦闘開始時、自身の最大HPが30%上がる。",
+      "zh-TW": "首次戰鬥開始時，自身的最大生命力增加30%。",
+      "zh-CN": "首次战斗开始时，自身的最大生命力增加30%。"
+    },
+    "stats": [
+      {
+        "type": "hp",
+        "is_percent": true,
+        "value": 3000
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 7516,
+    "str_id": "BI_CHARM_54000161",
+    "name": {
+      "ko-KR": "H의 사건 수첩",
+      "en-US": "H's Case Notes",
+      "ja-JP": "Hの事件簿",
+      "zh-TW": "H的案件手冊",
+      "zh-CN": "H的案件手册"
+    },
+    "desc": {
+      "ko-KR": "치명타 발생 시 자신의 방어력 관통이 5%씩 증가합니다. 최대 3회 중첩합니다.",
+      "en-US": "Increases self DEF Penetration by 5% on Critical Hit. Stacks up to 3 times.",
+      "ja-JP": "会心発生時、自身の防御力貫通が5%ずつ上がる。この効果は最大3回までスタックできる。",
+      "zh-TW": "發生暴擊時，自身的防禦力貫穿每次增加5%。最多可疊加3次。",
+      "zh-CN": "发生暴击时，自身的防御力贯穿每次增加5%。最多可叠加3次。"
+    },
+    "stats": [
+      {
+        "type": "penetrate_def",
+        "is_percent": true,
+        "value": 500
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 7517,
+    "str_id": "BI_CHARM_54000171",
+    "name": {
+      "ko-KR": "시계 태엽 기계 새",
+      "en-US": "Clockwork Bird",
+      "ja-JP": "時計仕掛けの機械鳥",
+      "zh-TW": "發條機關鳥",
+      "zh-CN": "发条机关鸟"
+    },
+    "desc": {
+      "ko-KR": "스킬 사용 후 자신의 속도가 3%씩 증가합니다. 최대 5회 중첩합니다.",
+      "en-US": "Increases self SPD by 3% after using a Skill. Stacks up to 5 times.",
+      "ja-JP": "スキル使用後、自身の速度が3%ずつ上がる。この効果は最大5回までスタックできる。",
+      "zh-TW": "使用技能後，自身的速度每次增加3%。最多可疊加5次。",
+      "zh-CN": "使用技能后，自身的速度每次增加3%。最多可叠加5次。"
+    },
+    "stats": [
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": 300
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 7519,
+    "str_id": "BI_CHARM_54000191",
+    "name": {
+      "ko-KR": "수상한 연금술사의 물약",
+      "en-US": "Suspicious Alchemy Potion",
+      "ja-JP": "怪しい錬金術師の薬液",
+      "zh-TW": "可疑鍊金術士的藥水",
+      "zh-CN": "可疑炼金术士的药水"
+    },
+    "desc": {
+      "ko-KR": "특수기 타격 시 자신이 보유한 강화 효과 하나 당 피해량이 10%씩 증가하며 최대 5개까지 적용됩니다.",
+      "en-US": "Deals 10% increased damage with a Special Skill for each buff on self, up to 5 buffs.",
+      "ja-JP": "特殊スキルの攻撃時、自身が持つ強化効果1つにつき、ダメージが10％ずつ上がる。この効果は最大5回まで適用される。",
+      "zh-TW": "特殊技攻擊時，自身每持有一個強化效果，傷害量增加10%，最多可套用至5個。",
+      "zh-CN": "特殊技攻击时，自身每持有一个强化效果，伤害量增加10%，最多可套用至5个。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 1000
       }
     ],
     "image": "images/buffs/BUFF_DUMMY.webp"
@@ -6842,6 +7064,26 @@
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
+    "id": 8604,
+    "str_id": "BI_STAR_CHALLENGE_EX_4",
+    "name": {
+      "ko-KR": "폭주 : 수호",
+      "en-US": "Rampage: Guard",
+      "ja-JP": "暴走：守護",
+      "zh-TW": "暴走：守護",
+      "zh-CN": "暴走：守护"
+    },
+    "desc": {
+      "ko-KR": "아군 피격 더미 버프입니다.",
+      "en-US": "Dummy buff used for ally hit detection",
+      "ja-JP": "味方の攻撃受けチェック用ダミーバフです。",
+      "zh-TW": "我軍受擊虛擬增益。",
+      "zh-CN": "我军受击虚拟增益。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
     "id": 9001,
     "str_id": "BI_POTEN_PASSIVE_24001",
     "name": {
@@ -7591,6 +7833,32 @@
       "zh-CN": "造成特殊伤害（流星）。"
     },
     "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 9032,
+    "str_id": "BI_POTEN_PASSIVE_31004",
+    "name": {
+      "ko-KR": "전투의 열기",
+      "en-US": "Battle Fervor",
+      "ja-JP": "戦闘の熱気",
+      "zh-TW": "戰鬥熱意",
+      "zh-CN": "战斗热意"
+    },
+    "desc": {
+      "ko-KR": "타격 시 자신의 피해량이 10%씩 증가합니다. 최대 2회 중첩되며 턴 종료 시 중첩 횟수를 모두 초기화시킵니다.",
+      "en-US": "When attacking, increases self damage dealt by 10%. Stacks up to 2 times. Resets all stacks at the end of the turn.",
+      "ja-JP": "攻撃時、自身のダメージが10％ずつ上がる。この効果は最大2回までスタックできる。ターン終了時、スタックをすべて初期化する。",
+      "zh-TW": "攻擊時，自身傷害量增加10%，最多可疊加2次。回合結束時重置所有疊加數。",
+      "zh-CN": "攻击时，自身伤害量增加10%，最多可叠加2次。回合结束时重置所有叠加数。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 1000
+      }
+    ],
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
@@ -8857,6 +9125,118 @@
       }
     ],
     "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10391,
+    "str_id": "BI_DETECTIVE_PROFESSOR_1",
+    "name": {
+      "ko-KR": "표본 행동 분석",
+      "en-US": "Sample Behavior Analysis",
+      "ja-JP": "見本行動分析",
+      "zh-TW": "樣本行動分析",
+      "zh-CN": "样本行动分析"
+    },
+    "desc": {
+      "ko-KR": "주는 피해량이 10% 증가합니다.",
+      "en-US": "Increases damage dealt by 10%.",
+      "ja-JP": "与ダメージが10%上がる。",
+      "zh-TW": "造成的傷害量增加10%。",
+      "zh-CN": "造成的伤害量增加10%。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 1000
+      }
+    ],
+    "image": "images/buffs/BUFF_BEHAVIORAL_ANALYSIS.webp"
+  },
+  {
+    "id": 10392,
+    "str_id": "BI_DETECTIVE_PROFESSOR_2",
+    "name": {
+      "ko-KR": "표적 각인",
+      "en-US": "Target Engrave",
+      "ja-JP": "標的刻印",
+      "zh-TW": "標記刻印",
+      "zh-CN": "标记刻印"
+    },
+    "desc": {
+      "ko-KR": "특수기로 받는 피해량이 20% 증가합니다.",
+      "en-US": "Increase damage taken from Special Skills by 20%.",
+      "ja-JP": "特殊スキルから受けるダメージが20%上がる。",
+      "zh-TW": "受特殊技所受傷害量增加20%。",
+      "zh-CN": "受特殊技所受伤害量增加20%。"
+    },
+    "stats": [
+      {
+        "type": "damage_reduce_skill_special",
+        "is_percent": true,
+        "value": -2000
+      }
+    ],
+    "image": "images/buffs/DEBUFF_TARGET_MARKING.webp"
+  },
+  {
+    "id": 10393,
+    "str_id": "BI_DETECTIVE_PROFESSOR_3",
+    "name": {
+      "ko-KR": "표본 행동 분석 대상 체크용 버프",
+      "en-US": "Sample Behavior Analysis Check Buff",
+      "ja-JP": "見本行動分析対象チェック用バフ",
+      "zh-TW": "樣本行動分析目標檢查用增益",
+      "zh-CN": "样本行动分析目标检查用增益"
+    },
+    "desc": {
+      "ko-KR": "표본 행동 분석 대상 체크용 더미 버프입니다.",
+      "en-US": "Sample Behavior Analysis Check Buff",
+      "ja-JP": "見本行動分析対象チェック用ダミーバフです。",
+      "zh-TW": "樣本行動分析目標檢查用增益",
+      "zh-CN": "样本行动分析目标检查用增益"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10401,
+    "str_id": "BI_DETECTIVE_SHERIFF_1",
+    "name": {
+      "ko-KR": "현장 대기",
+      "en-US": "On-Site Standby",
+      "ja-JP": "現場待機",
+      "zh-TW": "現場待命",
+      "zh-CN": "现场待命"
+    },
+    "desc": {
+      "ko-KR": "다른 아군이 있을 경우 공격 대상으로 선택될 수 없습니다. 피격 시 해제되지 않으며 은신과 관련된 효과에 영향을 받습니다. 은신의 선제 방어 발생 무시 효과는 적용되지 않습니다.",
+      "en-US": "Cannot be selected as an attack target while another ally is present. Is not removed when attacked and is affected by effects related to Stealth. The Stealth effect that prevents Preemptive Guard from triggering does not apply.",
+      "ja-JP": "他の味方がいる場合、攻撃対象として選択できない。攻撃を受けても解除されなく、潜伏に関連する効果に影響を受けます。潜伏の先制防御無視効果は適用されない。",
+      "zh-TW": "有其他我軍時，無法被選為攻擊目標。受到攻擊時不會解除，且會受到與隱身相關效果的影響。隱身的無視主動防禦發動效果不適用。",
+      "zh-CN": "有其他我军时，无法被选为攻击目标。受到攻击时不会解除，且会受到与隐身相关效果的影响。隐身的无视主动防御发动效果不适用。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_WAITING_ON_SITE.webp"
+  },
+  {
+    "id": 10402,
+    "str_id": "BI_DETECTIVE_SHERIFF_2",
+    "name": {
+      "ko-KR": "전기 충격(해제불가)",
+      "en-US": "Electric Shock (Undispellable)",
+      "ja-JP": "電気衝撃(解除不可)",
+      "zh-TW": "電機（無法解除）",
+      "zh-CN": "电机（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "휴대용 진실 유도기의 전압을 높입니다. 최대 10회 중첩됩니다.",
+      "en-US": "Raises the voltage of the portable truth inducer. Stacks up to 10 times.",
+      "ja-JP": "携帯型真実誘導器の電圧を上げる。この効果は最大10回までスタックできる。",
+      "zh-TW": "提高攜帶式真相誘導器的電壓。最多可疊加10次。",
+      "zh-CN": "提高携带式真相诱导器的电压。最多可叠加10次。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_ELECTRIC_SHOCK.webp"
   },
   {
     "id": 10411,
@@ -12273,6 +12653,32 @@
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
+    "id": 300234,
+    "str_id": "BI_PERSES_SWORD_4",
+    "name": {
+      "ko-KR": "원령",
+      "en-US": "Wraith",
+      "ja-JP": "怨霊",
+      "zh-TW": "怨靈",
+      "zh-CN": "怨灵"
+    },
+    "desc": {
+      "ko-KR": "단일 공격에 피격 시 받는 피해량이 {0}% 감소합니다.",
+      "en-US": "Damage taken decreases by {0}% when attacked by a single-target attack.",
+      "ja-JP": "単体攻撃の被ダメージが{0}%減少する。",
+      "zh-TW": "受到單一攻擊時，所受傷害量減少{0}%。",
+      "zh-CN": "受到单一攻击时，所受伤害量减少{0}%。"
+    },
+    "stats": [
+      {
+        "type": "damage_reduce_skill_enemy_one",
+        "is_percent": true,
+        "value": 100
+      }
+    ],
+    "image": "images/buffs/BUFF_PERSES_SWORD_1.webp"
+  },
+  {
     "id": 300241,
     "str_id": "BI_MAID_SCISSORS_BOSS_EASY_1",
     "name": {
@@ -14992,7 +15398,7 @@
     "desc": {
       "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
       "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
-      "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
+      "ja-JP": "味方がダメージを受けると、そのダメージの30％を代わりに受ける。ダメージの分配効果は最も高い効果のみ適用される。",
       "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
       "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
     },
@@ -15434,7 +15840,7 @@
     "desc": {
       "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
       "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
-      "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
+      "ja-JP": "味方がダメージを受けると、そのダメージの30％を代わりに受ける。ダメージの分配効果は最も高い効果のみ適用される。",
       "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
       "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
     },
@@ -17109,6 +17515,281 @@
         "value": 500
       }
     ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301061,
+    "str_id": "BI_DOOMSDAY_BEAST_BOSS_1",
+    "name": {
+      "ko-KR": "심장 마비(해제불가)",
+      "en-US": "Heart Attack (Undispellable)",
+      "ja-JP": "心臓麻痺(解除不可)",
+      "zh-TW": "心臟麻痺（無法解除）",
+      "zh-CN": "心脏麻痹（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "최대 생명력이 15%씩 감소합니다. 최대 4회 중첩됩니다. 명중, 효과 저항, 면역 효과와 관계없이 발생합니다. 시전자가 사망 시 해제됩니다.",
+      "en-US": "Reduces Max HP by 15%. Stacks up to 4 times. Ignores ACC, Effect RES, and Immunity. Removes this effect if the caster is defeated.",
+      "ja-JP": "最大HPが15％ずつ下がる。この効果は最大4回までスタックできる。この効果は効果耐性、免疫、命中に関係なく発生する。使用者が戦闘不能になると、解除される。",
+      "zh-TW": "最大生命力減少15%。最多可疊加4。此效果不受命中、效果抗性、免疫效果影響。施展者死亡時解除。",
+      "zh-CN": "最大生命力减少15%。最多可叠加4。此效果不受命中、效果抗性、免疫效果影响。施展者死亡时解除。"
+    },
+    "stats": [],
+    "image": "images/buffs/DEBUFF_HEART_ATTACK.webp"
+  },
+  {
+    "id": 301062,
+    "str_id": "BI_DOOMSDAY_BEAST_BOSS_2",
+    "name": {
+      "ko-KR": "심장 마비 중첩 카운팅 버프",
+      "en-US": "Heart Attack Stack Counting Buff",
+      "ja-JP": "心臓麻痺スタックカウントバフ",
+      "zh-TW": "心臟麻痺疊加計數增益",
+      "zh-CN": "心脏麻痹叠加计数增益"
+    },
+    "desc": {
+      "ko-KR": "심장 마비 중첩 횟수 계산용 버프입니다.",
+      "en-US": "Heart Attack Stack Counting Buff",
+      "ja-JP": "心臓麻痺スタック回数計算用バフです。",
+      "zh-TW": "心臟麻痺疊加確認用增益。",
+      "zh-CN": "心脏麻痹叠加确认用增益。"
+    },
+    "stats": [
+      {
+        "type": "hp",
+        "is_percent": true,
+        "value": -1500
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301063,
+    "str_id": "BI_DOOMSDAY_BEAST_BOSS_3",
+    "name": {
+      "ko-KR": "바스커빌의 역작(해제불가)",
+      "en-US": "Masterpiece of the Baskervilles (Undispellable)",
+      "ja-JP": "バスカヴィルの傑作(解除不可)",
+      "zh-TW": "巴斯克維爾的傑作（無法解除）",
+      "zh-CN": "巴斯克维尔的杰作（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "모든 약화 효과와 일부 감소, 연장, 단축 효과가 적용되지 않으며 강인도 피해를 받지 않습니다.",
+      "en-US": "Immune to all debuffs and certain effects that reduce, extend, or shorten effects. Does not take Toughness DMG.",
+      "ja-JP": "すべての弱体化効果と一部のダウン、延長、短縮効果は適用されない。また、強靭度ダメージを受けない。",
+      "zh-TW": "不受所有弱化效果及部分減少、延長、縮短效果影響，且不會受到強韌度傷害。",
+      "zh-CN": "不受所有弱化效果及部分减少、延长、缩短效果影响，且不会受到强韧度伤害。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_BASKERVILLE_MASTERPIECE.webp"
+  },
+  {
+    "id": 301064,
+    "str_id": "BI_DOOMSDAY_BEAST_BOSS_4",
+    "name": {
+      "ko-KR": "억제된 야성(해제불가)",
+      "en-US": "Restrained Ferocity (Undispellable)",
+      "ja-JP": "抑制された野性(解除不可)",
+      "zh-TW": "受抑制的野性（無法解除）",
+      "zh-CN": "受抑制的野性（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "속도가 0으로 고정됩니다. 명중, 효과 저항, 면역 효과와 관계없이 발생합니다.",
+      "en-US": "SPD is fixed at 0. Ignores ACC, Effect RES, and Immunity.",
+      "ja-JP": "速度が0に固定される。この効果は効果耐性、免疫、命中に関係なく発生する。",
+      "zh-TW": "速度固定為0。此效果不受命中、效果抗性、免疫效果影響。",
+      "zh-CN": "速度固定为0。此效果不受命中、效果抗性、免疫效果影响。"
+    },
+    "stats": [],
+    "image": "images/buffs/DEBUFF_REPRESS_WILDNESS.webp"
+  },
+  {
+    "id": 301065,
+    "str_id": "BI_DOOMSDAY_BEAST_BOSS_5",
+    "name": {
+      "ko-KR": "무뎌진 송곳니(해제불가)",
+      "en-US": "Dulled Fang (Undispellable)",
+      "ja-JP": "鈍った牙(解除不可)",
+      "zh-TW": "鈍化的獠牙（無法解除）",
+      "zh-CN": "钝化的獠牙（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "주는 피해량이 5%씩 감소합니다. 최대 4회 중첩됩니다. 궁극기 타격 후 해제됩니다.",
+      "en-US": "Reduces damage dealt by 5%. Stacks up to 4 times. This effect is removed after attacking with an Ultimate Skill.",
+      "ja-JP": "与ダメージが5%ずつ下がる。この効果は最大4回までスタックできる。究極スキルの攻撃後、解除される。",
+      "zh-TW": "造成的傷害量減少5%，最多可疊加4次。必殺技攻擊後解除。",
+      "zh-CN": "造成的伤害量减少5%，最多可叠加4次。必杀技攻击后解除。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": -500
+      }
+    ],
+    "image": "images/buffs/DEBUFF_DULL_FANG.webp"
+  },
+  {
+    "id": 301066,
+    "str_id": "BI_DOOMSDAY_BEAST_BOSS_6",
+    "name": {
+      "ko-KR": "심장 마비 피해 증가 체크",
+      "en-US": "Heart Attack DMG Increase Check",
+      "ja-JP": "心臓麻痺ダメージ増加チェック",
+      "zh-TW": "心臟麻痺傷害增加增加",
+      "zh-CN": "心脏麻痹伤害增加增加"
+    },
+    "desc": {
+      "ko-KR": "적 전체의 심장 마비 중첩 횟수 당 피해량이 증가합니다.",
+      "en-US": "Increases damage dealt for each stack of Heart Attack on all enemies.",
+      "ja-JP": "敵全体の心臓麻痺スタック数につき、ダメージが上がる。",
+      "zh-TW": "依全體敵人的心臟麻痺疊加次數增加傷害量。",
+      "zh-CN": "依全体敌人的心脏麻痹叠加次数增加伤害量。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 500
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301067,
+    "str_id": "BI_DOOMSDAY_BEAST_BOSS_7",
+    "name": {
+      "ko-KR": "패시브 3",
+      "en-US": "Passive 3",
+      "ja-JP": "パッシブスキル3",
+      "zh-TW": "被動3",
+      "zh-CN": "被动3"
+    },
+    "desc": {
+      "ko-KR": "피해량이 25%씩 증가합니다. 해당 효과는 중첩됩니다.",
+      "en-US": "Increases damage dealt by 25%. This effect can stack.",
+      "ja-JP": "ダメージが25%ずつ上がる。この効果はスタックできる。",
+      "zh-TW": "傷害量增加25%。該效果可疊加。",
+      "zh-CN": "伤害量增加25%。该效果可叠加。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 2500
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301068,
+    "str_id": "BI_DOOMSDAY_BEAST_BOSS_8",
+    "name": {
+      "ko-KR": "생명력 회복 체크용 버프",
+      "en-US": "HP Check Buff",
+      "ja-JP": "HP回復チェック用バフ",
+      "zh-TW": "生命力檢查用增益",
+      "zh-CN": "生命力检查用增益"
+    },
+    "desc": {
+      "ko-KR": "생명력 회복 체크용 버프입니다.",
+      "en-US": "HP Recovery Check Buff",
+      "ja-JP": "HP回復チェック用バフです。",
+      "zh-TW": "生命力回復檢查用增益",
+      "zh-CN": "生命力回复检查用增益"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301069,
+    "str_id": "BI_DOOMSDAY_BEAST_BOSS_9",
+    "name": {
+      "ko-KR": "아드레날린(해제불가)",
+      "en-US": "Adrenaline (Undispellable)",
+      "ja-JP": "アドレナリン(解除不可)",
+      "zh-TW": "腎上腺素（無法解除）",
+      "zh-CN": "肾上腺素（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "공격력과 치명타 피해가 20% 증가합니다.",
+      "en-US": "Increases ATK and CRIT DMG by 20%.",
+      "ja-JP": "攻撃力と会心ダメージが20%上がる。",
+      "zh-TW": "攻擊力與暴擊傷害增加20%。",
+      "zh-CN": "攻击力与暴击伤害增加20%。"
+    },
+    "stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "value": 2000
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "value": 2000
+      }
+    ],
+    "image": "images/buffs/BUFF_ADRENALINE.webp"
+  },
+  {
+    "id": 301070,
+    "str_id": "BI_DOOMSDAY_BEAST_BOSS_ANIMSET2",
+    "name": {
+      "ko-KR": "바스커빌의 괴수 애니메이션 변경용 버프",
+      "en-US": "Monster of the Baskervilles Animation Change Buff",
+      "ja-JP": "バスカヴィル家の怪獣のアニメーション変更用バフ",
+      "zh-TW": "巴斯克維爾巨獸動畫變更用增益",
+      "zh-CN": "巴斯克维尔巨兽动画变更用增益"
+    },
+    "desc": {
+      "ko-KR": "바스커빌의 괴수 애니메이션 변경용 버프입니다.",
+      "en-US": "Monster of the Baskervilles Animation change buff",
+      "ja-JP": "バスカヴィル家の怪獣のアニメーション変更用バフです。",
+      "zh-TW": "巴斯克維爾巨獸動畫變更用增益。",
+      "zh-CN": "巴斯克维尔巨兽动画变更用增益。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301071,
+    "str_id": "BI_DOOMSDAY_BEAST_COOL_TURN_UP_1",
+    "name": {
+      "ko-KR": "바스커빌의 괴수 쿨타임 체크용 버프",
+      "en-US": "Monster of the Baskervilles Cooldown Check Buff",
+      "ja-JP": "バスカヴィル家の怪獣のクールタイムチェック用バフ",
+      "zh-TW": "巴斯克維爾巨獸冷卻時間檢查用增益",
+      "zh-CN": "巴斯克维尔巨兽冷却时间检查用增益"
+    },
+    "desc": {
+      "ko-KR": "바스커빌의 괴수 쿨타임 체크용 버프입니다.",
+      "en-US": "Monster of the Baskervilles Cooldown Check Buff",
+      "ja-JP": "バスカヴィル家の怪獣のクールタイムチェック用バフです。",
+      "zh-TW": "巴斯克維爾巨獸冷卻時間檢查用增益。",
+      "zh-CN": "巴斯克维尔巨兽冷却时间检查用增益。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301072,
+    "str_id": "BI_DOOMSDAY_BEAST_COOL_TURN_UP_2",
+    "name": {
+      "ko-KR": "바스커빌의 괴수 쿨타임 증가용 버프",
+      "en-US": "Monster of the Baskervilles Cooldown Increase Buff",
+      "ja-JP": "バスカヴィル家の怪獣のクールタイム増加用バフ",
+      "zh-TW": "巴斯克維爾巨獸冷卻時間增加檢查用增益",
+      "zh-CN": "巴斯克维尔巨兽冷却时间增加检查用增益"
+    },
+    "desc": {
+      "ko-KR": "바스커빌의 괴수 쿨타임 증가용 버프입니다.",
+      "en-US": "Monster of the Baskervilles Cooldown Increase Buff",
+      "ja-JP": "バスカヴィル家の怪獣のクールタイム増加用バフです。",
+      "zh-TW": "巴斯克維爾巨獸冷卻時間增加檢查用增益",
+      "zh-CN": "巴斯克维尔巨兽冷却时间增加检查用增益"
+    },
+    "stats": [],
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {

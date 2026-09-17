@@ -7023,6 +7023,423 @@
     }
   },
   {
+    "id": 7103901,
+    "name": {
+      "ko-KR": "탐닉자의 유흥거리",
+      "en-US": "A Hedonist's Diversion",
+      "ja-JP": "享楽者の慰み",
+      "zh-TW": "耽溺者的消遣",
+      "zh-CN": "耽溺者的消遣"
+    },
+    "char_name": {
+      "ko-KR": "프로페서M",
+      "en-US": "Professor M",
+      "ja-JP": "プロフェッサーM",
+      "zh-TW": "M教授",
+      "zh-CN": "M教授"
+    },
+    "rarity": "SSR",
+    "main_stat": {
+      "ko-KR": "인내",
+      "en-US": "Endurance",
+      "ja-JP": "忍耐",
+      "zh-TW": "韌性",
+      "zh-CN": "韧性"
+    },
+    "image": "images/cards/ARCANA_DETECTIVE_PROFESSOR_SSR_01.webp",
+    "assists": [
+      {
+        "ko-KR": "특수 효과",
+        "en-US": "Special Effects",
+        "ja-JP": "特殊効果",
+        "zh-TW": "特殊效果",
+        "zh-CN": "特殊效果"
+      },
+      {
+        "ko-KR": "레인저",
+        "en-US": "Ranger",
+        "ja-JP": "レンジャー",
+        "zh-TW": "遊俠",
+        "zh-CN": "游侠"
+      }
+    ],
+    "unique_effect": {
+      "name": {
+        "ko-KR": "차가운 이해",
+        "en-US": "Cold Understanding",
+        "ja-JP": "冷たい理解",
+        "zh-TW": "冷冽的理解",
+        "zh-CN": "冷冽的理解"
+      },
+      "desc": {
+        "ko-KR": "인연 포인트 <color=#2A80D8>40</color> 이상일 때 추가 인내 능력치 획득 +1",
+        "en-US": "When Bond Points are at <color=#2A80D8>40</color> or higher Additional Endurance Stat Gain +1",
+        "ja-JP": "絆ポイントが<color=#2A80D8>40</color>以上の場合 追加忍耐ステータス獲得 +1",
+        "zh-TW": "羈絆點數<color=#2A80D8>40</color>以上時 額外獲得韌性能力值 +1",
+        "zh-CN": "羁绊点数<color=#2A80D8>40</color>以上时 额外获得韧性能力值 +1"
+      },
+      "unlock_level": 35,
+      "promote_per_level": 1,
+      "unique_type": "UPAT_ARCANA_POINT",
+      "unique_cond_value": 40,
+      "active_type": "PT_TRAINNING",
+      "value_type": {
+        "ko-KR": "추가 인내 능력치 획득",
+        "en-US": "Additional Endurance Stat Gain",
+        "ja-JP": "追加忍耐ステータス獲得",
+        "zh-TW": "額外獲得韌性能力值",
+        "zh-CN": "额外获得韧性能力值"
+      },
+      "value_int": 1,
+      "value_rate": 0,
+      "value_int_per_promote": 0,
+      "value_rate_per_promote": 0
+    },
+    "journey_start_stats": [
+      {
+        "unlock_level": 20,
+        "promote_per_level": 5,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "인연 포인트 증가",
+          "en-US": "Bond Points Gain",
+          "ja-JP": "絆ポイント増加",
+          "zh-TW": "羈絆點數增加",
+          "zh-CN": "羁绊点数增加"
+        },
+        "value_int": 9,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      }
+    ],
+    "training_effects": [
+      {
+        "unlock_level": 20,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "컨디션 효과 상승",
+          "en-US": "Condition Effect Increase",
+          "ja-JP": "コンディション効果上昇",
+          "zh-TW": "狀態效果提升",
+          "zh-CN": "状态效果提升"
+        },
+        "value_int": 0,
+        "value_rate": 350,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 16
+      },
+      {
+        "unlock_level": 10,
+        "promote_per_level": 20,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "추가 인내 능력치 획득",
+          "en-US": "Additional Endurance Stat Gain",
+          "ja-JP": "追加忍耐ステータス獲得",
+          "zh-TW": "額外獲得韌性能力值",
+          "zh-CN": "额外获得韧性能力值"
+        },
+        "value_int": 1,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "훈련 효과 상승",
+          "en-US": "Training Effectiveness",
+          "ja-JP": "トレーニングの効果上昇",
+          "zh-TW": "訓練效果上升",
+          "zh-CN": "训练效果上升"
+        },
+        "value_int": 0,
+        "value_rate": 900,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 14
+      }
+    ],
+    "telepathy_effects": [
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "초감응 훈련 효과 상승",
+          "en-US": "Super Sensory Training Effectiveness",
+          "ja-JP": "超感応トレーニングの効果上昇",
+          "zh-TW": "超感應訓練效果提升",
+          "zh-CN": "超感应训练效果提升"
+        },
+        "value_int": 0,
+        "value_rate": 1400,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 24
+      },
+      {
+        "unlock_level": 35,
+        "promote_per_level": 5,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "감응 훈련 발생 확률 상승",
+          "en-US": "Sensory Training Chance",
+          "ja-JP": "感応トレーニングの発生率の上昇",
+          "zh-TW": "發生感應訓練機率提升",
+          "zh-CN": "发生感应训练机率提升"
+        },
+        "value_int": 80,
+        "value_rate": 0,
+        "value_int_per_promote": 80,
+        "value_rate_per_promote": 0
+      }
+    ],
+    "support_quest_effects": [],
+    "events": [
+      {
+        "id": 710390101,
+        "name": {
+          "ko-KR": "인기 강좌의 비결",
+          "en-US": "The Secret to a Popular Course",
+          "ja-JP": "人気講座の秘訣",
+          "zh-TW": "熱門講座的祕訣",
+          "zh-CN": "热门讲座的秘诀"
+        },
+        "choices": [
+          {
+            "name": {
+              "ko-KR": "강의 주제의 문제가 아닐까?",
+              "en-US": "Could the lecture topic be the problem?",
+              "ja-JP": "講義のテーマに問題があるんじゃないかな？",
+              "zh-TW": "會不會是授課主題的問題？",
+              "zh-CN": "会不会是授课主题的问题？"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_ENDURANCE",
+                  "min": 10,
+                  "max": 10
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_FOCUS",
+                  "min": 10,
+                  "max": 10
+                }
+              ]
+            ],
+            "failure_rewards": []
+          },
+          {
+            "name": {
+              "ko-KR": "강의 방식의 문제가 아닐까?",
+              "en-US": "Could the teaching style be the problem?",
+              "ja-JP": "講義のやり方に問題があるんじゃないかな？",
+              "zh-TW": "會不會是授課方式的問題？",
+              "zh-CN": "会不会是授课方式的问题？"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 20007,
+                  "min": 1,
+                  "max": 1
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ]
+      },
+      {
+        "id": 710390102,
+        "name": {
+          "ko-KR": "십자말풀이",
+          "en-US": "Crossword Puzzle",
+          "ja-JP": "クロスワード",
+          "zh-TW": "填字遊戲",
+          "zh-CN": "填字游戏"
+        },
+        "choices": [
+          {
+            "name": {
+              "ko-KR": "그웬에게 준다.",
+              "en-US": "Give it to Gwen.",
+              "ja-JP": "グウェンに渡す。",
+              "zh-TW": "給克溫。",
+              "zh-CN": "给克温。"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 21004,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_ENDURANCE",
+                  "min": 12,
+                  "max": 12
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 8,
+                  "max": 8
+                }
+              ]
+            ],
+            "failure_rewards": []
+          },
+          {
+            "name": {
+              "ko-KR": "교수에게 준다.",
+              "en-US": "Give it to the Professor.",
+              "ja-JP": "教授に渡す。",
+              "zh-TW": "給教授。",
+              "zh-CN": "给教授。"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 21005,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_ENDURANCE",
+                  "min": 12,
+                  "max": 12
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 8,
+                  "max": 8
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ],
+        "req_clear_id": 710390101
+      },
+      {
+        "id": 710390103,
+        "name": {
+          "ko-KR": "분홍색 연구",
+          "en-US": "A Study in Pink",
+          "ja-JP": "桃色の研究",
+          "zh-TW": "粉紅研究",
+          "zh-CN": "粉红研究"
+        },
+        "choices": [
+          {
+            "name": {
+              "ko-KR": "분홍색 연구: 미래를 아는 예언자",
+              "en-US": "Pink Research: The Oracle Who Knows the Future",
+              "ja-JP": "桃色の研究：未来を知る予言者",
+              "zh-TW": "粉紅研究：知曉未來的預言者",
+              "zh-CN": "粉红研究：知晓未来的预言者"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 32003
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_ENDURANCE",
+                  "min": 15,
+                  "max": 15
+                }
+              ],
+              [
+                {
+                  "type": "RT_POTEN_POINT",
+                  "min": 20,
+                  "max": 20
+                }
+              ]
+            ],
+            "failure_rewards": []
+          },
+          {
+            "name": {
+              "ko-KR": "분홍색 연구: 모노리스 교단의 성녀",
+              "en-US": "Pink Research: The Saintess of the Monolith Order",
+              "ja-JP": "桃色の研究：モノリス教団の聖女",
+              "zh-TW": "粉紅研究：莫諾利斯教團的聖女",
+              "zh-CN": "粉红研究：莫诺利斯教团的圣女"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 22007,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 32003
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_FOCUS",
+                  "min": 18,
+                  "max": 18
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ],
+        "req_clear_id": 710390102
+      }
+    ],
+    "sp_potential": {
+      "ko-KR": "날렵한 자세",
+      "en-US": "Agile Stance",
+      "ja-JP": "鋭い姿勢",
+      "zh-TW": "敏捷姿態",
+      "zh-CN": "敏捷姿态"
+    }
+  },
+  {
     "id": 7104101,
     "name": {
       "ko-KR": "본 투 비 와일드",

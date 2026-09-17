@@ -2420,6 +2420,26 @@
     }
   },
   {
+    "download": "ILLUST_BG_FOREST_CORRUPTED.png",
+    "image": "images/illust/ILLUST_BG_FOREST_CORRUPTED.webp",
+    "tags": [
+      {
+        "type": "FOREST",
+        "name": {
+          "ko-KR": "숲",
+          "en-US": "FOREST",
+          "ja-JP": "森",
+          "zh-TW": "森林",
+          "zh-CN": "森林"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_FOREST_MYSTIC.png",
     "image": "images/illust/ILLUST_BG_FOREST_MYSTIC.webp",
     "tags": [
@@ -3451,6 +3471,216 @@
           "ja-JP": "ロザリア(フォーレン・ホーク)",
           "zh-TW": "羅莎莉亞(墮落之鷹)",
           "zh-CN": "罗莎莉亚(堕落之鹰)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_DETECTIVE_PROFESSOR_01.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_DETECTIVE_PROFESSOR_01.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "프로페서M(람파디스)",
+          "en-US": "Professor M(Lampadis)",
+          "ja-JP": "プロフェッサーM(ランパディス)",
+          "zh-TW": "M教授(蘭帕迪斯)",
+          "zh-CN": "M教授(兰帕迪斯)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_DETECTIVE_PROFESSOR_02.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_DETECTIVE_PROFESSOR_02.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "프로페서M(람파디스)",
+          "en-US": "Professor M(Lampadis)",
+          "ja-JP": "プロフェッサーM(ランパディス)",
+          "zh-TW": "M教授(蘭帕迪斯)",
+          "zh-CN": "M教授(兰帕迪斯)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_DETECTIVE_PROFESSOR_03.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_DETECTIVE_PROFESSOR_03.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "프로페서M(람파디스)",
+          "en-US": "Professor M(Lampadis)",
+          "ja-JP": "プロフェッサーM(ランパディス)",
+          "zh-TW": "M教授(蘭帕迪斯)",
+          "zh-CN": "M教授(兰帕迪斯)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_DETECTIVE_SHERIFF_01.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_DETECTIVE_SHERIFF_01.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "그웬(람파디스)",
+          "en-US": "Gwen(Lampadis)",
+          "ja-JP": "グウェン(ランパディス)",
+          "zh-TW": "克溫(蘭帕迪斯)",
+          "zh-CN": "克温(兰帕迪斯)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_DETECTIVE_SHERIFF_02.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_DETECTIVE_SHERIFF_02.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "그웬(람파디스)",
+          "en-US": "Gwen(Lampadis)",
+          "ja-JP": "グウェン(ランパディス)",
+          "zh-TW": "克溫(蘭帕迪斯)",
+          "zh-CN": "克温(兰帕迪斯)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_DETECTIVE_SHERIFF_03.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_DETECTIVE_SHERIFF_03.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "그웬(람파디스)",
+          "en-US": "Gwen(Lampadis)",
+          "ja-JP": "グウェン(ランパディス)",
+          "zh-TW": "克溫(蘭帕迪斯)",
+          "zh-CN": "克温(兰帕迪斯)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_DETECTIVE_SHERIFF_04.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_DETECTIVE_SHERIFF_04.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "그웬(람파디스)",
+          "en-US": "Gwen(Lampadis)",
+          "ja-JP": "グウェン(ランパディス)",
+          "zh-TW": "克溫(蘭帕迪斯)",
+          "zh-CN": "克温(兰帕迪斯)"
         }
       }
     ],
@@ -8710,6 +8940,126 @@
     }
   },
   {
+    "download": "ILLUST_BG_SS_EVENT_DETECTIVE_01.png",
+    "image": "images/illust/ILLUST_BG_SS_EVENT_DETECTIVE_01.webp",
+    "tags": [
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_SS_EVENT_DETECTIVE_02.png",
+    "image": "images/illust/ILLUST_BG_SS_EVENT_DETECTIVE_02.webp",
+    "tags": [
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_SS_EVENT_DETECTIVE_03.png",
+    "image": "images/illust/ILLUST_BG_SS_EVENT_DETECTIVE_03.webp",
+    "tags": [
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_SS_EVENT_DETECTIVE_04.png",
+    "image": "images/illust/ILLUST_BG_SS_EVENT_DETECTIVE_04.webp",
+    "tags": [
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_SS_EVENT_DETECTIVE_05.png",
+    "image": "images/illust/ILLUST_BG_SS_EVENT_DETECTIVE_05.webp",
+    "tags": [
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_SS_EVENT_DETECTIVE_06.png",
+    "image": "images/illust/ILLUST_BG_SS_EVENT_DETECTIVE_06.webp",
+    "tags": [
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_SS_EVENT_LANTERN_01.png",
     "image": "images/illust/ILLUST_BG_SS_EVENT_LANTERN_01.webp",
     "tags": [
@@ -12050,8 +12400,128 @@
     }
   },
   {
+    "download": "ILLUST_LOADING_SS_EVENT_CLASH_01.png",
+    "image": "images/illust/ILLUST_LOADING_SS_EVENT_CLASH_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_SS_EVENT_CLASH_02.png",
+    "image": "images/illust/ILLUST_LOADING_SS_EVENT_CLASH_02.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_SS_EVENT_CLASH_03.png",
+    "image": "images/illust/ILLUST_LOADING_SS_EVENT_CLASH_03.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
     "download": "ILLUST_LOADING_SS_EVENT_COUNTERSIDE.png",
     "image": "images/illust/ILLUST_LOADING_SS_EVENT_COUNTERSIDE.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 948
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_SS_EVENT_DETECTIVE_01.png",
+    "image": "images/illust/ILLUST_LOADING_SS_EVENT_DETECTIVE_01.webp",
     "tags": [
       {
         "type": "LOADING",
@@ -12391,6 +12861,46 @@
           "ja-JP": "",
           "zh-TW": "",
           "zh-CN": ""
+        }
+      },
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 948
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_SS_EVENT_OVERLOAD_CUBE_01.png",
+    "image": "images/illust/ILLUST_LOADING_SS_EVENT_OVERLOAD_CUBE_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "CUBE",
+        "name": {
+          "ko-KR": "큐브 팰리스",
+          "en-US": "CUBE PALACE",
+          "ja-JP": "キューブパレス",
+          "zh-TW": "帕萊斯立方",
+          "zh-CN": "帕莱斯立方"
         }
       },
       {

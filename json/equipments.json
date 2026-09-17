@@ -12310,5 +12310,3677 @@
         "gap": 150
       }
     ]
+  },
+  {
+    "id": 510120901,
+    "part": 0,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 1,
+    "name": {
+      "ko-KR": "삭월의 활",
+      "en-US": "New Moon Bow",
+      "ja-JP": "朔月の弓",
+      "zh-TW": "朔月之弓",
+      "zh-CN": "朔月之弓"
+    },
+    "img": "EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      },
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      }
+    ]
+  },
+  {
+    "id": 520120901,
+    "part": 1,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 1,
+    "name": {
+      "ko-KR": "삭월의 팔찌",
+      "en-US": "New Moon Bracelet",
+      "ja-JP": "朔月のブレスレット",
+      "zh-TW": "朔月手鐲",
+      "zh-CN": "朔月手镯"
+    },
+    "img": "EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "main_stats": [
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      },
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 530120901,
+    "part": 2,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 1,
+    "name": {
+      "ko-KR": "삭월의 예장",
+      "en-US": "New Moon Vestment",
+      "ja-JP": "朔月の礼装",
+      "zh-TW": "朔月祭袍",
+      "zh-CN": "朔月祭袍"
+    },
+    "img": "EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "main_stats": [
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      },
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      }
+    ]
+  },
+  {
+    "id": 540120901,
+    "part": 5,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 1,
+    "name": {
+      "ko-KR": "삭월의 샌들",
+      "en-US": "New Moon Sandals",
+      "ja-JP": "朔月のサンダル",
+      "zh-TW": "朔月涼鞋",
+      "zh-CN": "朔月凉鞋"
+    },
+    "img": "EQUIP_COSMO_TIER_2_SHOES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_SHOES.webp",
+    "main_stats": [
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      }
+    ]
+  },
+  {
+    "id": 510220901,
+    "part": 0,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 2,
+    "name": {
+      "ko-KR": "삭월의 활",
+      "en-US": "New Moon Bow",
+      "ja-JP": "朔月の弓",
+      "zh-TW": "朔月之弓",
+      "zh-CN": "朔月之弓"
+    },
+    "img": "EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      },
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      }
+    ]
+  },
+  {
+    "id": 520220901,
+    "part": 1,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 2,
+    "name": {
+      "ko-KR": "삭월의 팔찌",
+      "en-US": "New Moon Bracelet",
+      "ja-JP": "朔月のブレスレット",
+      "zh-TW": "朔月手鐲",
+      "zh-CN": "朔月手镯"
+    },
+    "img": "EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "main_stats": [
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      },
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 530220901,
+    "part": 2,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 2,
+    "name": {
+      "ko-KR": "삭월의 예장",
+      "en-US": "New Moon Vestment",
+      "ja-JP": "朔月の礼装",
+      "zh-TW": "朔月祭袍",
+      "zh-CN": "朔月祭袍"
+    },
+    "img": "EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "main_stats": [
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      },
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      }
+    ]
+  },
+  {
+    "id": 540220901,
+    "part": 5,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 2,
+    "name": {
+      "ko-KR": "삭월의 샌들",
+      "en-US": "New Moon Sandals",
+      "ja-JP": "朔月のサンダル",
+      "zh-TW": "朔月涼鞋",
+      "zh-CN": "朔月凉鞋"
+    },
+    "img": "EQUIP_COSMO_TIER_2_SHOES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_SHOES.webp",
+    "main_stats": [
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      }
+    ]
+  },
+  {
+    "id": 510320901,
+    "part": 0,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 3,
+    "name": {
+      "ko-KR": "삭월의 활",
+      "en-US": "New Moon Bow",
+      "ja-JP": "朔月の弓",
+      "zh-TW": "朔月之弓",
+      "zh-CN": "朔月之弓"
+    },
+    "img": "EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      },
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      }
+    ]
+  },
+  {
+    "id": 520320901,
+    "part": 1,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 3,
+    "name": {
+      "ko-KR": "삭월의 팔찌",
+      "en-US": "New Moon Bracelet",
+      "ja-JP": "朔月のブレスレット",
+      "zh-TW": "朔月手鐲",
+      "zh-CN": "朔月手镯"
+    },
+    "img": "EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "main_stats": [
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      },
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 530320901,
+    "part": 2,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 3,
+    "name": {
+      "ko-KR": "삭월의 예장",
+      "en-US": "New Moon Vestment",
+      "ja-JP": "朔月の礼装",
+      "zh-TW": "朔月祭袍",
+      "zh-CN": "朔月祭袍"
+    },
+    "img": "EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "main_stats": [
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      },
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      }
+    ]
+  },
+  {
+    "id": 540320901,
+    "part": 5,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 3,
+    "name": {
+      "ko-KR": "삭월의 샌들",
+      "en-US": "New Moon Sandals",
+      "ja-JP": "朔月のサンダル",
+      "zh-TW": "朔月涼鞋",
+      "zh-CN": "朔月凉鞋"
+    },
+    "img": "EQUIP_COSMO_TIER_2_SHOES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_SHOES.webp",
+    "main_stats": [
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      }
+    ]
+  },
+  {
+    "id": 510420901,
+    "part": 0,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 4,
+    "name": {
+      "ko-KR": "삭월의 활",
+      "en-US": "New Moon Bow",
+      "ja-JP": "朔月の弓",
+      "zh-TW": "朔月之弓",
+      "zh-CN": "朔月之弓"
+    },
+    "img": "EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      },
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      }
+    ]
+  },
+  {
+    "id": 520420901,
+    "part": 1,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 4,
+    "name": {
+      "ko-KR": "삭월의 팔찌",
+      "en-US": "New Moon Bracelet",
+      "ja-JP": "朔月のブレスレット",
+      "zh-TW": "朔月手鐲",
+      "zh-CN": "朔月手镯"
+    },
+    "img": "EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "main_stats": [
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      },
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 530420901,
+    "part": 2,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 4,
+    "name": {
+      "ko-KR": "삭월의 예장",
+      "en-US": "New Moon Vestment",
+      "ja-JP": "朔月の礼装",
+      "zh-TW": "朔月祭袍",
+      "zh-CN": "朔月祭袍"
+    },
+    "img": "EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "main_stats": [
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      },
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      }
+    ]
+  },
+  {
+    "id": 540420901,
+    "part": 5,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 4,
+    "name": {
+      "ko-KR": "삭월의 샌들",
+      "en-US": "New Moon Sandals",
+      "ja-JP": "朔月のサンダル",
+      "zh-TW": "朔月涼鞋",
+      "zh-CN": "朔月凉鞋"
+    },
+    "img": "EQUIP_COSMO_TIER_2_SHOES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_SHOES.webp",
+    "main_stats": [
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      }
+    ]
+  },
+  {
+    "id": 510520901,
+    "part": 0,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 5,
+    "name": {
+      "ko-KR": "삭월의 활",
+      "en-US": "New Moon Bow",
+      "ja-JP": "朔月の弓",
+      "zh-TW": "朔月之弓",
+      "zh-CN": "朔月之弓"
+    },
+    "img": "EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      },
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      }
+    ]
+  },
+  {
+    "id": 520520901,
+    "part": 1,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 5,
+    "name": {
+      "ko-KR": "삭월의 팔찌",
+      "en-US": "New Moon Bracelet",
+      "ja-JP": "朔月のブレスレット",
+      "zh-TW": "朔月手鐲",
+      "zh-CN": "朔月手镯"
+    },
+    "img": "EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "main_stats": [
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      },
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 530520901,
+    "part": 2,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 5,
+    "name": {
+      "ko-KR": "삭월의 예장",
+      "en-US": "New Moon Vestment",
+      "ja-JP": "朔月の礼装",
+      "zh-TW": "朔月祭袍",
+      "zh-CN": "朔月祭袍"
+    },
+    "img": "EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "main_stats": [
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      },
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      }
+    ]
+  },
+  {
+    "id": 540520901,
+    "part": 5,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 5,
+    "name": {
+      "ko-KR": "삭월의 샌들",
+      "en-US": "New Moon Sandals",
+      "ja-JP": "朔月のサンダル",
+      "zh-TW": "朔月涼鞋",
+      "zh-CN": "朔月凉鞋"
+    },
+    "img": "EQUIP_COSMO_TIER_2_SHOES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_SHOES.webp",
+    "main_stats": [
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      }
+    ]
+  },
+  {
+    "id": 510620901,
+    "part": 0,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 6,
+    "name": {
+      "ko-KR": "삭월의 활",
+      "en-US": "New Moon Bow",
+      "ja-JP": "朔月の弓",
+      "zh-TW": "朔月之弓",
+      "zh-CN": "朔月之弓"
+    },
+    "img": "EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      },
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      }
+    ]
+  },
+  {
+    "id": 520620901,
+    "part": 1,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 6,
+    "name": {
+      "ko-KR": "삭월의 팔찌",
+      "en-US": "New Moon Bracelet",
+      "ja-JP": "朔月のブレスレット",
+      "zh-TW": "朔月手鐲",
+      "zh-CN": "朔月手镯"
+    },
+    "img": "EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "main_stats": [
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      },
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 530620901,
+    "part": 2,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 6,
+    "name": {
+      "ko-KR": "삭월의 예장",
+      "en-US": "New Moon Vestment",
+      "ja-JP": "朔月の礼装",
+      "zh-TW": "朔月祭袍",
+      "zh-CN": "朔月祭袍"
+    },
+    "img": "EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "main_stats": [
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      },
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      }
+    ]
+  },
+  {
+    "id": 540620901,
+    "part": 5,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 6,
+    "name": {
+      "ko-KR": "삭월의 샌들",
+      "en-US": "New Moon Sandals",
+      "ja-JP": "朔月のサンダル",
+      "zh-TW": "朔月涼鞋",
+      "zh-CN": "朔月凉鞋"
+    },
+    "img": "EQUIP_COSMO_TIER_2_SHOES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_SHOES.webp",
+    "main_stats": [
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      }
+    ]
+  },
+  {
+    "id": 510720901,
+    "part": 0,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 7,
+    "name": {
+      "ko-KR": "삭월의 활",
+      "en-US": "New Moon Bow",
+      "ja-JP": "朔月の弓",
+      "zh-TW": "朔月之弓",
+      "zh-CN": "朔月之弓"
+    },
+    "img": "EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      },
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      }
+    ]
+  },
+  {
+    "id": 520720901,
+    "part": 1,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 7,
+    "name": {
+      "ko-KR": "삭월의 팔찌",
+      "en-US": "New Moon Bracelet",
+      "ja-JP": "朔月のブレスレット",
+      "zh-TW": "朔月手鐲",
+      "zh-CN": "朔月手镯"
+    },
+    "img": "EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "main_stats": [
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      },
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 530720901,
+    "part": 2,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 7,
+    "name": {
+      "ko-KR": "삭월의 예장",
+      "en-US": "New Moon Vestment",
+      "ja-JP": "朔月の礼装",
+      "zh-TW": "朔月祭袍",
+      "zh-CN": "朔月祭袍"
+    },
+    "img": "EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "main_stats": [
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      },
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      }
+    ]
+  },
+  {
+    "id": 540720901,
+    "part": 5,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 7,
+    "name": {
+      "ko-KR": "삭월의 샌들",
+      "en-US": "New Moon Sandals",
+      "ja-JP": "朔月のサンダル",
+      "zh-TW": "朔月涼鞋",
+      "zh-CN": "朔月凉鞋"
+    },
+    "img": "EQUIP_COSMO_TIER_2_SHOES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_SHOES.webp",
+    "main_stats": [
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      }
+    ]
+  },
+  {
+    "id": 510820901,
+    "part": 0,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 8,
+    "name": {
+      "ko-KR": "삭월의 활",
+      "en-US": "New Moon Bow",
+      "ja-JP": "朔月の弓",
+      "zh-TW": "朔月之弓",
+      "zh-CN": "朔月之弓"
+    },
+    "img": "EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      },
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      }
+    ]
+  },
+  {
+    "id": 520820901,
+    "part": 1,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 8,
+    "name": {
+      "ko-KR": "삭월의 팔찌",
+      "en-US": "New Moon Bracelet",
+      "ja-JP": "朔月のブレスレット",
+      "zh-TW": "朔月手鐲",
+      "zh-CN": "朔月手镯"
+    },
+    "img": "EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "main_stats": [
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      },
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 530820901,
+    "part": 2,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 8,
+    "name": {
+      "ko-KR": "삭월의 예장",
+      "en-US": "New Moon Vestment",
+      "ja-JP": "朔月の礼装",
+      "zh-TW": "朔月祭袍",
+      "zh-CN": "朔月祭袍"
+    },
+    "img": "EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "main_stats": [
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      },
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      }
+    ]
+  },
+  {
+    "id": 540820901,
+    "part": 5,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 8,
+    "name": {
+      "ko-KR": "삭월의 샌들",
+      "en-US": "New Moon Sandals",
+      "ja-JP": "朔月のサンダル",
+      "zh-TW": "朔月涼鞋",
+      "zh-CN": "朔月凉鞋"
+    },
+    "img": "EQUIP_COSMO_TIER_2_SHOES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_SHOES.webp",
+    "main_stats": [
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      }
+    ]
+  },
+  {
+    "id": 510920901,
+    "part": 0,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 9,
+    "name": {
+      "ko-KR": "삭월의 활",
+      "en-US": "New Moon Bow",
+      "ja-JP": "朔月の弓",
+      "zh-TW": "朔月之弓",
+      "zh-CN": "朔月之弓"
+    },
+    "img": "EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      },
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      }
+    ]
+  },
+  {
+    "id": 520920901,
+    "part": 1,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 9,
+    "name": {
+      "ko-KR": "삭월의 팔찌",
+      "en-US": "New Moon Bracelet",
+      "ja-JP": "朔月のブレスレット",
+      "zh-TW": "朔月手鐲",
+      "zh-CN": "朔月手镯"
+    },
+    "img": "EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "main_stats": [
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      },
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 530920901,
+    "part": 2,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 9,
+    "name": {
+      "ko-KR": "삭월의 예장",
+      "en-US": "New Moon Vestment",
+      "ja-JP": "朔月の礼装",
+      "zh-TW": "朔月祭袍",
+      "zh-CN": "朔月祭袍"
+    },
+    "img": "EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "main_stats": [
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      },
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      }
+    ]
+  },
+  {
+    "id": 540920901,
+    "part": 5,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 9,
+    "name": {
+      "ko-KR": "삭월의 샌들",
+      "en-US": "New Moon Sandals",
+      "ja-JP": "朔月のサンダル",
+      "zh-TW": "朔月涼鞋",
+      "zh-CN": "朔月凉鞋"
+    },
+    "img": "EQUIP_COSMO_TIER_2_SHOES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_SHOES.webp",
+    "main_stats": [
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      }
+    ]
+  },
+  {
+    "id": 511020901,
+    "part": 0,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 10,
+    "name": {
+      "ko-KR": "삭월의 활",
+      "en-US": "New Moon Bow",
+      "ja-JP": "朔月の弓",
+      "zh-TW": "朔月之弓",
+      "zh-CN": "朔月之弓"
+    },
+    "img": "EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      },
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      }
+    ]
+  },
+  {
+    "id": 521020901,
+    "part": 1,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 10,
+    "name": {
+      "ko-KR": "삭월의 팔찌",
+      "en-US": "New Moon Bracelet",
+      "ja-JP": "朔月のブレスレット",
+      "zh-TW": "朔月手鐲",
+      "zh-CN": "朔月手镯"
+    },
+    "img": "EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "main_stats": [
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      },
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 531020901,
+    "part": 2,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 10,
+    "name": {
+      "ko-KR": "삭월의 예장",
+      "en-US": "New Moon Vestment",
+      "ja-JP": "朔月の礼装",
+      "zh-TW": "朔月祭袍",
+      "zh-CN": "朔月祭袍"
+    },
+    "img": "EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "main_stats": [
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      },
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      }
+    ]
+  },
+  {
+    "id": 541020901,
+    "part": 5,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 10,
+    "name": {
+      "ko-KR": "삭월의 샌들",
+      "en-US": "New Moon Sandals",
+      "ja-JP": "朔月のサンダル",
+      "zh-TW": "朔月涼鞋",
+      "zh-CN": "朔月凉鞋"
+    },
+    "img": "EQUIP_COSMO_TIER_2_SHOES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_SHOES.webp",
+    "main_stats": [
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      }
+    ]
+  },
+  {
+    "id": 511120901,
+    "part": 0,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 11,
+    "name": {
+      "ko-KR": "삭월의 활",
+      "en-US": "New Moon Bow",
+      "ja-JP": "朔月の弓",
+      "zh-TW": "朔月之弓",
+      "zh-CN": "朔月之弓"
+    },
+    "img": "EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      },
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      }
+    ]
+  },
+  {
+    "id": 521120901,
+    "part": 1,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 11,
+    "name": {
+      "ko-KR": "삭월의 팔찌",
+      "en-US": "New Moon Bracelet",
+      "ja-JP": "朔月のブレスレット",
+      "zh-TW": "朔月手鐲",
+      "zh-CN": "朔月手镯"
+    },
+    "img": "EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "main_stats": [
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      },
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 531120901,
+    "part": 2,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 11,
+    "name": {
+      "ko-KR": "삭월의 예장",
+      "en-US": "New Moon Vestment",
+      "ja-JP": "朔月の礼装",
+      "zh-TW": "朔月祭袍",
+      "zh-CN": "朔月祭袍"
+    },
+    "img": "EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "main_stats": [
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      },
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      }
+    ]
+  },
+  {
+    "id": 541120901,
+    "part": 5,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 11,
+    "name": {
+      "ko-KR": "삭월의 샌들",
+      "en-US": "New Moon Sandals",
+      "ja-JP": "朔月のサンダル",
+      "zh-TW": "朔月涼鞋",
+      "zh-CN": "朔月凉鞋"
+    },
+    "img": "EQUIP_COSMO_TIER_2_SHOES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_SHOES.webp",
+    "main_stats": [
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      }
+    ]
+  },
+  {
+    "id": 511220901,
+    "part": 0,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 12,
+    "name": {
+      "ko-KR": "삭월의 활",
+      "en-US": "New Moon Bow",
+      "ja-JP": "朔月の弓",
+      "zh-TW": "朔月之弓",
+      "zh-CN": "朔月之弓"
+    },
+    "img": "EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_WEAPON.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      },
+      {
+        "type": "atk",
+        "is_percent": false,
+        "init_value": 150,
+        "gap": 15
+      }
+    ]
+  },
+  {
+    "id": 521220901,
+    "part": 1,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 12,
+    "name": {
+      "ko-KR": "삭월의 팔찌",
+      "en-US": "New Moon Bracelet",
+      "ja-JP": "朔月のブレスレット",
+      "zh-TW": "朔月手鐲",
+      "zh-CN": "朔月手镯"
+    },
+    "img": "EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_GLOVES.webp",
+    "main_stats": [
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      },
+      {
+        "type": "hp",
+        "is_percent": false,
+        "init_value": 600,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 531220901,
+    "part": 2,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 12,
+    "name": {
+      "ko-KR": "삭월의 예장",
+      "en-US": "New Moon Vestment",
+      "ja-JP": "朔月の礼装",
+      "zh-TW": "朔月祭袍",
+      "zh-CN": "朔月祭袍"
+    },
+    "img": "EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_ARMOR.webp",
+    "main_stats": [
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      },
+      {
+        "type": "def",
+        "is_percent": false,
+        "init_value": 60,
+        "gap": 10
+      }
+    ]
+  },
+  {
+    "id": 541220901,
+    "part": 5,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 12,
+    "name": {
+      "ko-KR": "삭월의 샌들",
+      "en-US": "New Moon Sandals",
+      "ja-JP": "朔月のサンダル",
+      "zh-TW": "朔月涼鞋",
+      "zh-CN": "朔月凉鞋"
+    },
+    "img": "EQUIP_COSMO_TIER_2_SHOES.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_SHOES.webp",
+    "main_stats": [
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      }
+    ]
+  },
+  {
+    "id": 550120901,
+    "part": 3,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 1,
+    "name": {
+      "ko-KR": "삭월의 토르크",
+      "en-US": "New Moon Torque",
+      "ja-JP": "朔月のトルク",
+      "zh-TW": "朔月頸環",
+      "zh-CN": "朔月颈环"
+    },
+    "img": "EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 550220901,
+    "part": 3,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 2,
+    "name": {
+      "ko-KR": "삭월의 토르크",
+      "en-US": "New Moon Torque",
+      "ja-JP": "朔月のトルク",
+      "zh-TW": "朔月頸環",
+      "zh-CN": "朔月颈环"
+    },
+    "img": "EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 550320901,
+    "part": 3,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 3,
+    "name": {
+      "ko-KR": "삭월의 토르크",
+      "en-US": "New Moon Torque",
+      "ja-JP": "朔月のトルク",
+      "zh-TW": "朔月頸環",
+      "zh-CN": "朔月颈环"
+    },
+    "img": "EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 550420901,
+    "part": 3,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 4,
+    "name": {
+      "ko-KR": "삭월의 토르크",
+      "en-US": "New Moon Torque",
+      "ja-JP": "朔月のトルク",
+      "zh-TW": "朔月頸環",
+      "zh-CN": "朔月颈环"
+    },
+    "img": "EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 550520901,
+    "part": 3,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 5,
+    "name": {
+      "ko-KR": "삭월의 토르크",
+      "en-US": "New Moon Torque",
+      "ja-JP": "朔月のトルク",
+      "zh-TW": "朔月頸環",
+      "zh-CN": "朔月颈环"
+    },
+    "img": "EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 550620901,
+    "part": 3,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 6,
+    "name": {
+      "ko-KR": "삭월의 토르크",
+      "en-US": "New Moon Torque",
+      "ja-JP": "朔月のトルク",
+      "zh-TW": "朔月頸環",
+      "zh-CN": "朔月颈环"
+    },
+    "img": "EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 550720901,
+    "part": 3,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 7,
+    "name": {
+      "ko-KR": "삭월의 토르크",
+      "en-US": "New Moon Torque",
+      "ja-JP": "朔月のトルク",
+      "zh-TW": "朔月頸環",
+      "zh-CN": "朔月颈环"
+    },
+    "img": "EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 550820901,
+    "part": 3,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 8,
+    "name": {
+      "ko-KR": "삭월의 토르크",
+      "en-US": "New Moon Torque",
+      "ja-JP": "朔月のトルク",
+      "zh-TW": "朔月頸環",
+      "zh-CN": "朔月颈环"
+    },
+    "img": "EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 550920901,
+    "part": 3,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 9,
+    "name": {
+      "ko-KR": "삭월의 토르크",
+      "en-US": "New Moon Torque",
+      "ja-JP": "朔月のトルク",
+      "zh-TW": "朔月頸環",
+      "zh-CN": "朔月颈环"
+    },
+    "img": "EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 551020901,
+    "part": 3,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 10,
+    "name": {
+      "ko-KR": "삭월의 토르크",
+      "en-US": "New Moon Torque",
+      "ja-JP": "朔月のトルク",
+      "zh-TW": "朔月頸環",
+      "zh-CN": "朔月颈环"
+    },
+    "img": "EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 551120901,
+    "part": 3,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 11,
+    "name": {
+      "ko-KR": "삭월의 토르크",
+      "en-US": "New Moon Torque",
+      "ja-JP": "朔月のトルク",
+      "zh-TW": "朔月頸環",
+      "zh-CN": "朔月颈环"
+    },
+    "img": "EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 551220901,
+    "part": 3,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 12,
+    "name": {
+      "ko-KR": "삭월의 토르크",
+      "en-US": "New Moon Torque",
+      "ja-JP": "朔月のトルク",
+      "zh-TW": "朔月頸環",
+      "zh-CN": "朔月颈环"
+    },
+    "img": "EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_NECKLACE.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "spd",
+        "is_percent": false,
+        "init_value": 18,
+        "gap": 1
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_rate",
+        "is_percent": true,
+        "init_value": 300,
+        "gap": 100
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "init_value": 400,
+        "gap": 120
+      }
+    ]
+  },
+  {
+    "id": 560120901,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 1,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      }
+    ]
+  },
+  {
+    "id": 560120911,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 1,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      }
+    ]
+  },
+  {
+    "id": 560220901,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 2,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      }
+    ]
+  },
+  {
+    "id": 560220911,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 2,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      }
+    ]
+  },
+  {
+    "id": 560320901,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 3,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      }
+    ]
+  },
+  {
+    "id": 560320911,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 3,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      }
+    ]
+  },
+  {
+    "id": 560420901,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 4,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      }
+    ]
+  },
+  {
+    "id": 560420911,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 4,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      }
+    ]
+  },
+  {
+    "id": 560520901,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 5,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      }
+    ]
+  },
+  {
+    "id": 560520911,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 5,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      }
+    ]
+  },
+  {
+    "id": 560620901,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 6,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      }
+    ]
+  },
+  {
+    "id": 560620911,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 6,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      }
+    ]
+  },
+  {
+    "id": 560720901,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 7,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      }
+    ]
+  },
+  {
+    "id": 560720911,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 7,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      }
+    ]
+  },
+  {
+    "id": 560820901,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 8,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      }
+    ]
+  },
+  {
+    "id": 560820911,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 8,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      }
+    ]
+  },
+  {
+    "id": 560920901,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 9,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      }
+    ]
+  },
+  {
+    "id": 560920911,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 9,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      }
+    ]
+  },
+  {
+    "id": 561020901,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 10,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      }
+    ]
+  },
+  {
+    "id": 561020911,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 10,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      }
+    ]
+  },
+  {
+    "id": 561120901,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 11,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      }
+    ]
+  },
+  {
+    "id": 561120911,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 11,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      }
+    ]
+  },
+  {
+    "id": 561220901,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 12,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "atk",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "hp",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      },
+      {
+        "type": "def",
+        "is_percent": true,
+        "init_value": 250,
+        "gap": 100
+      }
+    ]
+  },
+  {
+    "id": 561220911,
+    "part": 4,
+    "tier": 2,
+    "grade": 3,
+    "set_id": 12,
+    "name": {
+      "ko-KR": "삭월의 서약 반지",
+      "en-US": "New Moon Oath Ring",
+      "ja-JP": "朔月の誓約リング",
+      "zh-TW": "朔月之誓約戒指",
+      "zh-CN": "朔月之誓约戒指"
+    },
+    "img": "EQUIP_COSMO_TIER_2_RING.webp",
+    "image": "images/equipments/EQUIP_COSMO_TIER_2_RING.webp",
+    "main_stats": [
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_rate",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "init_value": 500,
+        "gap": 150
+      }
+    ]
   }
 ]

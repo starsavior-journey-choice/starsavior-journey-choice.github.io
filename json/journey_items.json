@@ -60,7 +60,7 @@
         {
           "ko-KR": "기본기 피격 시 받는 피해량이 15% 감소합니다.",
           "en-US": "Reduces self DMG Taken by 15% when attacked by a Basic Skill.",
-          "ja-JP": "基本スキルを受ける際の被ダメージが15%減少する。",
+          "ja-JP": "基本スキルの攻撃を受ける時、被ダメージが15%減少する。",
           "zh-TW": "受到普攻攻擊時，所受傷害量減少15%。",
           "zh-CN": "受到普攻攻击时，所受伤害量减少15%。"
         }
@@ -132,7 +132,7 @@
         {
           "ko-KR": "전투 시작 시 자신의 생명력을 회복시킵니다. 회복량은 자신의 <b><color=#DD982C>최대 생명력</color></b>에 비례해 증가합니다.",
           "en-US": "Restores self HP at the start of battle. Recovery is proportional to self <b><color=#DD982C>Max HP</color></b>.",
-          "ja-JP": "戦闘開始時に自身のHPを回復する。回復量は自身の<b><color=#DD982C>最大HP</color></b>に比例して上がる。",
+          "ja-JP": "戦闘開始時、自身のHPを回復する。回復量は自身の<b><color=#DD982C>最大HP</color></b>に比例して上がる。",
           "zh-TW": "戰鬥開始時，恢復自身的生命力。恢復量依自身<b><color=#DD982C>最大生命力</color></b>比例增加。",
           "zh-CN": "战斗开始时，恢复自身的生命力。恢复量依自身<b><color=#DD982C>最大生命力</color></b>比例增加。"
         }
@@ -492,7 +492,7 @@
         {
           "ko-KR": "치명타 피격 시 받는 피해량이 15% 감소합니다.",
           "en-US": "Reduces self DMG Taken by 15% when attacked by a Critical Hit.",
-          "ja-JP": "会心ヒットを受けた時、被ダメージが15%減少する。",
+          "ja-JP": "会心攻撃を受ける時、被ダメージが15%減少する。",
           "zh-TW": "受到暴擊時，承受的傷害量減少15%。",
           "zh-CN": "受到暴击时，承受的伤害量减少15%。"
         }
@@ -672,7 +672,7 @@
         {
           "ko-KR": "궁극기 타격 시 자신이 강화 효과 상태이면 피해량이 30% 증가합니다.",
           "en-US": "Increases self DMG by 30% on attack with an Ultimate Skill if self has a buff.",
-          "ja-JP": "究極スキルでの攻撃時、自分が強化状態であれば、与ダメージが30%上がる。",
+          "ja-JP": "究極スキルの攻撃時、自身が強化状態の場合、ダメージが30%上がる。",
           "zh-TW": "必殺技攻擊時，若自身為強化效果狀態，則傷害量增加30%。",
           "zh-CN": "必杀技攻击时，若自身为强化效果状态，则伤害量增加30%。"
         }
@@ -852,7 +852,7 @@
         {
           "ko-KR": "궁극기 사용 후 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시킵니다. 보호막은 자신의 <b><color=#DD982C>공격력</color></b>에 비례해 증가합니다.",
           "en-US": "Grants self <b><color=#DD982C>Barrier</color></b> for 2 turns after using an Ultimate Skill. Barrier is proportional to self <b><color=#DD982C>ATK</color></b>.",
-          "ja-JP": "究極スキル使用後、自身に2ターン<b><color=#DD982C>バリア</color></b>を発生させる。バリアは自身の<b><color=#DD982C>攻撃力</color></b>に比例して上がる。",
+          "ja-JP": "究極スキル使用後、自身に<b><color=#DD982C>バリア</color></b>を2ターン付与する。バリアは自身の<b><color=#DD982C>攻撃力</color></b>に比例して上がる。",
           "zh-TW": "使用必殺技後，使自身獲得2回合<b><color=#DD982C>護盾</color></b>。護盾依自身<b><color=#DD982C>攻擊力</color></b>比例增加。",
           "zh-CN": "使用必杀技后，使自身获得2回合<b><color=#DD982C>护盾</color></b>。护盾依自身<b><color=#DD982C>攻击力</color></b>比例增加。"
         }
@@ -5950,6 +5950,94 @@
     ]
   },
   {
+    "id": 5011039,
+    "type": "NT_CHARM",
+    "rarity": "IG_LEGENDARY",
+    "name": {
+      "ko-KR": "은제 사탕 케이스",
+      "en-US": "Silver Candy Tin",
+      "ja-JP": "銀製のキャンディーケース",
+      "zh-TW": "銀製糖果盒",
+      "zh-CN": "银制糖果盒"
+    },
+    "description": {
+      "ko-KR": "프로페서M이 상시 소지하고 있는 사탕 케이스. 케이스 한쪽 모서리가 살짝 찌그러져 있다.",
+      "en-US": "A candy case Professor M always carries. One corner is slightly dented.",
+      "ja-JP": "プロフェッサーMがいつも持ち歩いているキャンディーケース。ケースの角が少しへこんでいる。",
+      "zh-TW": "M教授隨身攜帶的糖果盒。盒子的一角微微凹陷。",
+      "zh-CN": "M教授随身携带的糖果盒。盒子的一角微微凹陷。"
+    },
+    "img": "images/items/JOURNEY_ITEM_DETECTIVE_PROFESSOR_CHARM.webp",
+    "image": "images/items/JOURNEY_ITEM_DETECTIVE_PROFESSOR_CHARM.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "턴 시작 시 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 2개 부여합니다. <b><color=#DD982C>악에서 악으로</color></b> 사용 시 자신의 강인도 피해가 1 증가합니다. 아군이 적의 강인도 격파 후 현재 생명력 비율이 가장 낮은 적에게 <b><color=#DD982C>마탄의 사수</color></b>를 발동합니다. 적의 강인도 격파 후 효과는 3턴에 1번만 발생합니다.",
+          "en-US": "Grants self 2 stacks of <b><color=#DD982C>Chill</color></b> at the start of the turn. Increases self Toughness DMG by 1 upon using <b><color=#DD982C>Evil Begets Evil</color></b>. After an ally breaks the enemy's Toughness, triggers <b><color=#DD982C>The Magic Bullet</color></b> on the enemy with the lowest current HP percentage. Effects that trigger after the enemy's Toughness Break can only occur once every 3 turns.",
+          "ja-JP": "ターン開始時、自身に<b><color=#DD982C>冷却</color></b>スタックを2つ付与する。<b><color=#DD982C>悪から悪へ</color></b>使用時、自身の強靭度ダメージが1上がる。味方が敵の強靭度をブレイクした場合、現在HPが最も低い敵に<b><color=#DD982C>魔弾の射手</color></b>を発動する。敵の強靭度ブレイク後の効果は、3ターンに1回のみ発生する。",
+          "zh-TW": "回合開始時，賦予自身2層<b><color=#DD982C>冷凍</color></b>。使用<b><color=#DD982C>以惡制惡</color></b>時，自身的強韌度傷害增加1。當我軍擊破敵人的強韌度後，對生命力比例最低的敵人使用<b><color=#DD982C>魔彈射手</color></b>。此效果每3回合僅觸發1次。",
+          "zh-CN": "回合开始时，赋予自身2层<b><color=#DD982C>冷冻</color></b>。使用<b><color=#DD982C>以恶制恶</color></b>时，自身的强韧度伤害增加1。当我军击破敌人的强韧度后，对生命力比例最低的敌人使用<b><color=#DD982C>魔弹射手</color></b>。此效果每3回合仅触发1次。"
+        }
+      ],
+      "pp": 12,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": [
+      {
+        "ko-KR": "[프로페서M(람파디스)-구원자 이벤트] 첫 만남",
+        "en-US": "[Professor M(Lampadis)-Savior Event] First Encounter",
+        "ja-JP": "[プロフェッサーM(ランパディス)-救援者イベント] 出会い",
+        "zh-TW": "[M教授(蘭帕迪斯)-救援者事件] 初遇",
+        "zh-CN": "[M教授(兰帕迪斯)-救援者事件] 初遇"
+      }
+    ]
+  },
+  {
+    "id": 5011040,
+    "type": "NT_CHARM",
+    "rarity": "IG_LEGENDARY",
+    "name": {
+      "ko-KR": "휴대용 진실 유도기",
+      "en-US": "Portable Truth Inducer",
+      "ja-JP": "携帯型真実誘導器",
+      "zh-TW": "攜帶式真相誘導器",
+      "zh-CN": "携带式真相诱导器"
+    },
+    "description": {
+      "ko-KR": "그웬이 휴대하고 다니는 전기 충격기. 기기 끝에서 번쩍이는 섬광이 터져 나오면, 누구라도 진실을 말하지 않고는 버티지 못할 것이다.",
+      "en-US": "A stun gun Gwen carries with her. Once sparks flash from its tip, no one can resist telling the truth.",
+      "ja-JP": "グウェンが持ち歩いているスタンガン。その先端からまばゆい閃光がほとばしれば、誰であろうと真実を語らずにはいられないだろう。",
+      "zh-TW": "克溫隨身攜帶的電擊器。當裝置前端迸出耀眼的電光時，任誰都無法再隱瞞真相。",
+      "zh-CN": "克温随身携带的电击器。当设备前端迸出耀眼的电光时，任谁都无法再隐瞒真相。"
+    },
+    "img": "images/items/JOURNEY_ITEM_DETECTIVE_SHERIFF_CHARM.webp",
+    "image": "images/items/JOURNEY_ITEM_DETECTIVE_SHERIFF_CHARM.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "타격 시 자신에게 <b><color=#DD982C>전기 충격(해제불가)</color></b>을 1회 발생시킵니다. <b><color=#DD982C>진실을 밝히는 빛!</color></b>을 추가로 발동 시 <b><color=#DD982C>범인은 바로 너!</color></b>의 쿨타임이 1턴 감소합니다. 쿨타임 감소 효과는 1턴에 1번만 발생합니다.",
+          "en-US": "Grants self 1 instance of <b><color=#DD982C>Electric Shock (Undispellable)</color></b> on attack. When <b><color=#DD982C>Light of Truth!</color></b> is triggered additionally, reduces <b><color=#DD982C>The Culprit Is You!</color></b>'s cooldown by 1 turn. The cooldown reduction effect can only occur once per turn.",
+          "ja-JP": "攻撃時、自身に<b><color=#DD982C>電気衝撃(解除不可)</color></b>を1つ付与する。<b><color=#DD982C>真実を暴く光！</color></b>を追加に発動した場合、<b><color=#DD982C>犯人はあなただ！</color></b>のクールタイムを1ターン短縮する。クールタイム短縮効果は1ターンに1回のみ発生する。",
+          "zh-TW": "攻擊時，使自身獲得1次<b><color=#DD982C>電機（無法解除）</color></b>。額外發動<b><color=#DD982C>照亮真相之光！</color></b>時，使<b><color=#DD982C>犯人就是你！</color></b>的冷卻時間縮短1回合。此效果每回合最多觸發1次。",
+          "zh-CN": "攻击时，使自身获得1次<b><color=#DD982C>电机（无法解除）</color></b>。额外发动<b><color=#DD982C>照亮真相之光！</color></b>时，使<b><color=#DD982C>犯人就是你！</color></b>的冷却时间缩短1回合。此效果每回合最多触发1次。"
+        }
+      ],
+      "pp": 12,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": [
+      {
+        "ko-KR": "[그웬(람파디스)-구원자 이벤트] 첫 만남",
+        "en-US": "[Gwen(Lampadis)-Savior Event] First Encounter",
+        "ja-JP": "[グウェン(ランパディス)-救援者イベント] 出会い",
+        "zh-TW": "[克溫(蘭帕迪斯)-救援者事件] 初遇",
+        "zh-CN": "[克温(兰帕迪斯)-救援者事件] 初遇"
+      }
+    ]
+  },
+  {
     "id": 5011041,
     "type": "NT_CHARM",
     "rarity": "IG_LEGENDARY",
@@ -6667,7 +6755,7 @@
     "description": {
       "ko-KR": "안나가 처음 지급받은 제식 수갑. 고지를 잊지 않도록 체포 3원칙을 새겨 두었다.",
       "en-US": "The first standard-issue handcuffs Annah received after joining the Town Guard. Engraved with the three principles of arrest so she can read wrongdoers their rights.",
-      "ja-JP": "アンナに初めて支給された手錠。告知を忘れないように、逮捕3原則が刻印されている。",
+      "ja-JP": "アンナに初めて支給された制式手錠。告知を忘れないように、逮捕3原則が刻印されている。",
       "zh-TW": "安娜最初配發的制式手銬。上頭刻著逮捕三原則，提醒自己勿忘初心。",
       "zh-CN": "安娜最初配发的制式手铐。上头刻着逮捕三原则，提醒自己勿忘初心。"
     },
@@ -7413,7 +7501,7 @@
         {
           "ko-KR": "스킬 사용 후 자신의 속도가 3%씩 증가합니다. 최대 5회 중첩합니다.",
           "en-US": "Increases self SPD by 3% after using a Skill. Stacks up to 5 times.",
-          "ja-JP": "スキル使用後、自身の速度が3%ずつ上がる。最大5回までスタック可能。",
+          "ja-JP": "スキル使用後、自身の速度が3%ずつ上がる。この効果は最大5回までスタックできる。",
           "zh-TW": "使用技能後，自身的速度每次增加3%。最多可疊加5次。",
           "zh-CN": "使用技能后，自身的速度每次增加3%。最多可叠加5次。"
         }
@@ -10563,6 +10651,834 @@
           "ja-JP": "最初の戦闘開始時、自身のHP吸収率が15%上がる。",
           "zh-TW": "首次戰鬥開始時，自身的生命力吸取率增加15%。",
           "zh-CN": "首次战斗开始时，自身的生命力吸取率增加15%。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5371001,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "토벌의 전리품 Case 1",
+      "en-US": "Hunt Trophy: Case 1",
+      "ja-JP": "討伐の戦利品 Case 1",
+      "zh-TW": "討伐的戰利品Case 1",
+      "zh-CN": "讨伐的战利品Case 1"
+    },
+    "description": {
+      "ko-KR": "토벌의 전리품 Case 1 선택지 등장 시 획득하는 인비저블 부적입니다.",
+      "en-US": "An Invisible Talisman obtained when the Hunt Trophy: Case 1 option appears.",
+      "ja-JP": "討伐の戦利品 Case 1を選択した場合、登場するインビジブル呪物です。",
+      "zh-TW": "討伐的戰利品Case 1選項出現時獲得的隱形護符。",
+      "zh-CN": "讨伐的战利品Case 1选项出现时获得的隐形护符。"
+    },
+    "img": "images/items/JOURNEY_ITEM_SAVIOR_TOTEM.webp",
+    "image": "images/items/JOURNEY_ITEM_SAVIOR_TOTEM.webp",
+    "charm_info": {
+      "se_list": [],
+      "pp": 0,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": [
+      {
+        "ko-KR": "[여정 이벤트] 토벌의 전리품",
+        "en-US": "[Journey Event] Spoils of the Hunt",
+        "ja-JP": "[救援の旅イベント] 討伐の戦利品",
+        "zh-TW": "[旅程事件] 討伐的戰利品",
+        "zh-CN": "[旅程事件] 讨伐的战利品"
+      }
+    ]
+  },
+  {
+    "id": 5371002,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "토벌의 전리품 Case 2",
+      "en-US": "Hunt Trophy: Case 2",
+      "ja-JP": "討伐の戦利品 Case 2",
+      "zh-TW": "討伐的戰利品Case 2",
+      "zh-CN": "讨伐的战利品Case 2"
+    },
+    "description": {
+      "ko-KR": "토벌의 전리품 Case 2 선택지 등장 시 획득하는 인비저블 부적입니다.",
+      "en-US": "An Invisible Talisman obtained when the Hunt Trophy: Case 2 option appears.",
+      "ja-JP": "討伐の戦利品 Case 2を選択した場合、登場するインビジブル呪物です。",
+      "zh-TW": "討伐的戰利品Case 2選項出現時獲得的隱形護符。",
+      "zh-CN": "讨伐的战利品Case 2选项出现时获得的隐形护符。"
+    },
+    "img": "images/items/JOURNEY_ITEM_SAVIOR_TOTEM.webp",
+    "image": "images/items/JOURNEY_ITEM_SAVIOR_TOTEM.webp",
+    "charm_info": {
+      "se_list": [],
+      "pp": 0,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": [
+      {
+        "ko-KR": "[여정 이벤트] 토벌의 전리품",
+        "en-US": "[Journey Event] Spoils of the Hunt",
+        "ja-JP": "[救援の旅イベント] 討伐の戦利品",
+        "zh-TW": "[旅程事件] 討伐的戰利品",
+        "zh-CN": "[旅程事件] 讨伐的战利品"
+      }
+    ]
+  },
+  {
+    "id": 5371003,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "토벌의 전리품 Case 3",
+      "en-US": "Hunt Trophy: Case 3",
+      "ja-JP": "討伐の戦利品 Case 3",
+      "zh-TW": "討伐的戰利品Case 3",
+      "zh-CN": "讨伐的战利品Case 3"
+    },
+    "description": {
+      "ko-KR": "토벌의 전리품 Case 3 선택지 등장 시 획득하는 인비저블 부적입니다.",
+      "en-US": "An Invisible Talisman obtained when the Hunt Trophy: Case 3 option appears.",
+      "ja-JP": "討伐の戦利品 Case 3を選択した場合、登場するインビジブル呪物です。",
+      "zh-TW": "討伐的戰利品Case 3選項出現時獲得的隱形護符。",
+      "zh-CN": "讨伐的战利品Case 3选项出现时获得的隐形护符。"
+    },
+    "img": "images/items/JOURNEY_ITEM_SAVIOR_TOTEM.webp",
+    "image": "images/items/JOURNEY_ITEM_SAVIOR_TOTEM.webp",
+    "charm_info": {
+      "se_list": [],
+      "pp": 0,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": [
+      {
+        "ko-KR": "[여정 이벤트] 토벌의 전리품",
+        "en-US": "[Journey Event] Spoils of the Hunt",
+        "ja-JP": "[救援の旅イベント] 討伐の戦利品",
+        "zh-TW": "[旅程事件] 討伐的戰利品",
+        "zh-CN": "[旅程事件] 讨伐的战利品"
+      }
+    ]
+  },
+  {
+    "id": 5400001,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "고용량 충전지",
+      "en-US": "High-Capacity Battery",
+      "ja-JP": "大容量バッテリー",
+      "zh-TW": "大容量充電電池",
+      "zh-CN": "大容量充电电池"
+    },
+    "description": {
+      "ko-KR": "외출할 때 하나쯤 챙겨가면 좋을 충전지. 야외 취사, 조명은 물론 진실을 듣는 데도 유용하다.",
+      "en-US": "A battery worth taking on any outing. Useful for cooking, lighting, and even getting the truth out of someone.",
+      "ja-JP": "外出時に一つ持っていくと便利なバッテリー。野外での調理や照明はもちろん、真実を聞き出すのにも役立つ。",
+      "zh-TW": "外出時帶上的充電電池。不論是戶外烹飪、照明，甚至是聽見真相時都相當實用。",
+      "zh-CN": "外出时带上的充电电池。不论是户外烹饪、照明，甚至是听见真相时都相当实用。"
+    },
+    "img": "images/items/CUBE_ITEM_HIGH_CAPACITY_BATTERY.webp",
+    "image": "images/items/CUBE_ITEM_HIGH_CAPACITY_BATTERY.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "전투 시작 시 자신의 공격력이 6%씩 증가합니다. 최대 5회 중첩됩니다.",
+          "en-US": "Increases self ATK by 6% at the start of battle. Stacks up to 5 times.",
+          "ja-JP": "戦闘開始時、自身の攻撃力が6%ずつ上がる。この効果は最大5回までスタックできる。",
+          "zh-TW": "戰鬥開始時，自身的攻擊力增加6%。最多可疊加5次。",
+          "zh-CN": "战斗开始时，自身的攻击力增加6%。最多可叠加5次。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400002,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "검은방울버섯",
+      "en-US": "Blackbell Mushroom",
+      "ja-JP": "黒鈴キノコ",
+      "zh-TW": "黑鈴菇",
+      "zh-CN": "黑铃菇"
+    },
+    "description": {
+      "ko-KR": "독버섯이라 먹을 순 없지만, 나름의 쓸모가 있다.",
+      "en-US": "A poisonous mushroom that's inedible, but still has its uses.",
+      "ja-JP": "毒キノコなので食べられないが、それなりに使い道はある。",
+      "zh-TW": "雖然是不能食用的毒菇，但也有其用途。",
+      "zh-CN": "虽然是不能食用的毒菇，但也有其用途。"
+    },
+    "img": "images/items/CUBE_ITEM_BLACK_MUSHROOM.webp",
+    "image": "images/items/CUBE_ITEM_BLACK_MUSHROOM.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "기본기 피격 시 받는 피해량이 15% 감소합니다.",
+          "en-US": "Reduces self DMG Taken by 15% when attacked by a Basic Skill.",
+          "ja-JP": "基本スキルの攻撃を受ける時、被ダメージが15%減少する。",
+          "zh-TW": "受到普攻攻擊時，所受傷害量減少15%。",
+          "zh-CN": "受到普攻攻击时，所受伤害量减少15%。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400003,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "단팥빵",
+      "en-US": "Red Bean Bun",
+      "ja-JP": "あんパン",
+      "zh-TW": "紅豆麵包",
+      "zh-CN": "红豆面包"
+    },
+    "description": {
+      "ko-KR": "잠복 근무로 바쁜 조사관들의 인기 메뉴. 싸고 맛있다.",
+      "en-US": "A favorite among investigators busy with stakeouts. Cheap and delicious.",
+      "ja-JP": "張り込みで忙しい調査員たちに人気のメニュー。安くて美味しい。",
+      "zh-TW": "深受忙於埋伏勤務的調查官歡迎的餐點。便宜又好吃。",
+      "zh-CN": "深受忙于埋伏勤务的调查官欢迎的餐点。便宜又好吃。"
+    },
+    "img": "images/items/CUBE_ITEM_RED_BEAN_BREAD.webp",
+    "image": "images/items/CUBE_ITEM_RED_BEAN_BREAD.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "전투 시작 시 자신의 생명력을 회복시킵니다. 회복량은 자신의 <b><color=#DD982C>최대 생명력</color></b>에 비례해 증가합니다.",
+          "en-US": "Restores self HP at the start of battle. Recovery is proportional to self <b><color=#DD982C>Max HP</color></b>.",
+          "ja-JP": "戦闘開始時、自身のHPを回復する。回復量は自身の<b><color=#DD982C>最大HP</color></b>に比例して上がる。",
+          "zh-TW": "戰鬥開始時，恢復自身的生命力。恢復量依自身<b><color=#DD982C>最大生命力</color></b>比例增加。",
+          "zh-CN": "战斗开始时，恢复自身的生命力。恢复量依自身<b><color=#DD982C>最大生命力</color></b>比例增加。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400004,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "달과 들개",
+      "en-US": "The Moon and the Stray Dog",
+      "ja-JP": "月と野良犬",
+      "zh-TW": "月與野犬",
+      "zh-CN": "月与野犬"
+    },
+    "description": {
+      "ko-KR": "뒷세계에서 특별한 거래에 사용되는 주화.",
+      "en-US": "A coin used for special transactions in the underworld.",
+      "ja-JP": "裏社会での特別な取引に使われる鋳貨。",
+      "zh-TW": "在地下世界用於特殊交易的貨幣。",
+      "zh-CN": "在地下世界用于特殊交易的货币。"
+    },
+    "img": "images/items/CUBE_ITEM_MOON_AND_DOG.webp",
+    "image": "images/items/CUBE_ITEM_MOON_AND_DOG.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "기본기 타격 후 적의 생명력이 30% 이하이면 적에게 자신의 공격력에 비례해서 <b><color=#DD982C>연쇄 피해</color></b>를 발생시킵니다. 단일 공격 이외의 스킬로는 발동하지 않습니다. 1턴에 1번만 발생합니다.",
+          "en-US": "After attacking with a Basic Skill, if the enemy's HP is 30% or lower, deals <b><color=#DD982C>Chain DMG</color></b> proportional to self ATK. This effect only triggers from single-target attacks and can only trigger once per turn.",
+          "ja-JP": "基本スキル使用後、敵のHPが30%以下の場合、敵に自身の攻撃力に比例した<b><color=#DD982C>連鎖ダメージ</color></b>を発生させる。単体攻撃以外のスキルでは発動しない。この効果は1ターンに1回のみ発生する。",
+          "zh-TW": "普攻攻擊後，若敵人的生命力低於30%，則對其觸發與自身攻擊力成比例的<b><color=#DD982C>連鎖傷害</color></b>。使用單一攻擊以外的技能則不會發動。每回合僅觸發1次。",
+          "zh-CN": "普攻攻击后，若敌人的生命力低于30%，则对其触发与自身攻击力成比例的<b><color=#DD982C>连锁伤害</color></b>。使用单一攻击以外的技能则不会发动。每回合仅触发1次。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400005,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "일각수의 뿔",
+      "en-US": "Unicorn Horn",
+      "ja-JP": "一角獣の角",
+      "zh-TW": "獨角獸之角",
+      "zh-CN": "独角兽之角"
+    },
+    "description": {
+      "ko-KR": "대부분은 가짜지만, 진품은 마도학뿐 아니라 모든 분야에서 최고급 소재로 귀하게 여겨진다.",
+      "en-US": "Most are fake, but genuine ones are prized as top-grade materials in magic and countless other fields.",
+      "ja-JP": "そのほとんどは偽物だが、本物は魔道学に限らず、あらゆる分野で最高級の素材として珍重される。",
+      "zh-TW": "市面上大多都是贗品，但真品無論在魔導學還是其他領域，都被視為極其珍貴的頂級素材。",
+      "zh-CN": "市面上大多都是赝品，但真品无论在魔导学还是其他领域，都被视为极其珍贵的顶级素材。"
+    },
+    "img": "images/items/CUBE_ITEM_UNICORN_HORN.webp",
+    "image": "images/items/CUBE_ITEM_UNICORN_HORN.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "궁극기 사용 후 자신의 치명타 확률이 10%씩 증가합니다. 최대 5회 중첩됩니다.",
+          "en-US": "Increases self CRIT Rate by 10% after using an Ultimate Skill. Stacks up to 5 times.",
+          "ja-JP": "究極スキル使用後、自身の会心率が10%ずつ上がる。この効果は最大5回までスタックできる。",
+          "zh-TW": "使用必殺技後，自身的暴擊率每次增加10%。最多可疊加5次。",
+          "zh-CN": "使用必杀技后，自身的暴击率每次增加10%。最多可叠加5次。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400006,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "웬디고의 털갈기",
+      "en-US": "Wendigo's Mane",
+      "ja-JP": "ウェンディゴのたてがみ",
+      "zh-TW": "溫迪哥的鬃毛",
+      "zh-CN": "温迪哥的鬃毛"
+    },
+    "description": {
+      "ko-KR": "내구성과 푹신함을 모두 갖추었다. 베개로도 방어구로도 완벽하다.",
+      "en-US": "Both durable and fluffy. Perfect as either a pillow or armor.",
+      "ja-JP": "耐久性とふわふわした感触を兼ね備えている。枕としても防具としても完璧だ。",
+      "zh-TW": "兼具耐用性與柔軟蓬鬆的觸感。無論作為枕頭還是防具都十分完美。",
+      "zh-CN": "兼具耐用性与柔软蓬松的触感。无论作为枕头还是防具都十分完美。"
+    },
+    "img": "images/items/CUBE_ITEM_WENDIGO_MANE.webp",
+    "image": "images/items/CUBE_ITEM_WENDIGO_MANE.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "치명타 피격 시 받는 피해량이 15% 감소합니다.",
+          "en-US": "Reduces self DMG Taken by 15% when attacked by a Critical Hit.",
+          "ja-JP": "会心攻撃を受ける時、被ダメージが15%減少する。",
+          "zh-TW": "受到暴擊時，承受的傷害量減少15%。",
+          "zh-CN": "受到暴击时，承受的伤害量减少15%。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400007,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "정제된 암염",
+      "en-US": "Purified Rock Salt",
+      "ja-JP": "精製された岩塩",
+      "zh-TW": "精製岩鹽",
+      "zh-CN": "精制岩盐"
+    },
+    "description": {
+      "ko-KR": "가장 순수하진 않아도 고전 마도학에서 순수를 상징하는 광물성 재료 중 가장 저렴하다.",
+      "en-US": "Not the purest, but the cheapest mineral material symbolizing purity in classical magic.",
+      "ja-JP": "最も純粋というわけではないが、古典魔道学において純粋さを象徴する鉱物素材の中では最も安価だ。",
+      "zh-TW": "雖然算不上最純粹，但在古典魔導學中象徵「純粹」的礦物素材裡，是最便宜的一種。",
+      "zh-CN": "虽然算不上最纯粹，但在古典魔导学中象征「纯粹」的矿物素材里，是最便宜的一种。"
+    },
+    "img": "images/items/CUBE_ITEM_ROCK_SALT.webp",
+    "image": "images/items/CUBE_ITEM_ROCK_SALT.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "최초 전투 시작 시 자신의 강인도 최대치가 3 증가합니다.",
+          "en-US": "Increases self Max Toughness by 3 at the start of the first battle.",
+          "ja-JP": "戦闘開始時、自身の強靭度最大値が3上がる。",
+          "zh-TW": "首次戰鬥開始時，自身的強韌度上限增加3。",
+          "zh-CN": "首次战斗开始时，自身的强韧度上限增加3。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400008,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "검은 짐승의 송곳니",
+      "en-US": "Black Beast Fang",
+      "ja-JP": "黒き獣の牙",
+      "zh-TW": "黑獸獠牙",
+      "zh-CN": "黑兽獠牙"
+    },
+    "description": {
+      "ko-KR": "한때 모든 이의 공포와 존경의 대상이었던 가문의 상징.",
+      "en-US": "The symbol of a family once feared and respected by all.",
+      "ja-JP": "かつて、あらゆる者から畏怖と敬意を集めた一族の象徴。",
+      "zh-TW": "曾經令人既畏懼又敬仰的家族象徵。",
+      "zh-CN": "曾经令人既畏惧又敬仰的家族象征。"
+    },
+    "img": "images/items/CUBE_ITEM_BEAST_FANG.webp",
+    "image": "images/items/CUBE_ITEM_BEAST_FANG.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "궁극기 타격 시 자신이 강화 효과 상태이면 피해량이 30% 증가합니다.",
+          "en-US": "Increases self DMG by 30% on attack with an Ultimate Skill if self has a buff.",
+          "ja-JP": "究極スキルの攻撃時、自身が強化状態の場合、ダメージが30%上がる。",
+          "zh-TW": "必殺技攻擊時，若自身為強化效果狀態，則傷害量增加30%。",
+          "zh-CN": "必杀技攻击时，若自身为强化效果状态，则伤害量增加30%。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400009,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "헝겊 인형",
+      "en-US": "Rag Doll",
+      "ja-JP": "布人形",
+      "zh-TW": "布偶娃娃",
+      "zh-CN": "布偶娃娃"
+    },
+    "description": {
+      "ko-KR": "서툰 솜씨로 만들어진 인형. 누군가에게는 소중한 보물이다.",
+      "en-US": "A crudely made doll. To someone, it's a precious treasure.",
+      "ja-JP": "拙い手つきで作られた人形。ある誰かにとっては、かけがえのない宝物だ。",
+      "zh-TW": "以略顯生疏的手藝製成的人偶。對某個人而言，卻是無可取代的珍寶。",
+      "zh-CN": "以略显生疏的手艺制成的人偶。对某个人而言，却是无可取代的珍宝。"
+    },
+    "img": "images/items/CUBE_ITEM_CLOTH_DOLL.webp",
+    "image": "images/items/CUBE_ITEM_CLOTH_DOLL.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "전체 공격 피격 시 받는 피해량이 20% 감소합니다.",
+          "en-US": "Reduces self DMG Taken by 20% when attacked by an attack that targets all.",
+          "ja-JP": "全体攻撃を受けた時、被ダメージ量が20%減少する。",
+          "zh-TW": "受到全體攻擊時，所受傷害量減少20%。",
+          "zh-CN": "受到全体攻击时，所受伤害量减少20%。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400010,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "고급스러운 단안경",
+      "en-US": "Elegant Monocle",
+      "ja-JP": "上質な片眼鏡",
+      "zh-TW": "高級單片眼鏡",
+      "zh-CN": "高级单片眼镜"
+    },
+    "description": {
+      "ko-KR": "마도 공학을 응용해 만들어진 단안경. 받침대가 없음에도 눈에서 떨어지지 않는다.",
+      "en-US": "A monocle made with magical engineering. It stays in place despite having no frame.",
+      "ja-JP": "魔道工学を応用して作られた片眼鏡。支えがないにもかかわらず、目から外れることはない。",
+      "zh-TW": "運用魔導工學技術製成的單片眼鏡。即使沒有支架，也能牢牢固定在眼前。",
+      "zh-CN": "运用魔导工学技术制成的单片眼镜。即使没有支架，也能牢牢固定在眼前。"
+    },
+    "img": "images/items/CUBE_ITEM_MONOCULAR.webp",
+    "image": "images/items/CUBE_ITEM_MONOCULAR.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "궁극기 사용 후 자신에게 2턴 간 <b><color=#DD982C>보호막</color></b>을 발생시킵니다. 보호막은 자신의 <b><color=#DD982C>공격력</color></b>에 비례해 증가합니다.",
+          "en-US": "Grants self <b><color=#DD982C>Barrier</color></b> for 2 turns after using an Ultimate Skill. Barrier is proportional to self <b><color=#DD982C>ATK</color></b>.",
+          "ja-JP": "究極スキル使用後、自身に<b><color=#DD982C>バリア</color></b>を2ターン付与する。バリアは自身の<b><color=#DD982C>攻撃力</color></b>に比例して上がる。",
+          "zh-TW": "使用必殺技後，使自身獲得2回合<b><color=#DD982C>護盾</color></b>。護盾依自身<b><color=#DD982C>攻擊力</color></b>比例增加。",
+          "zh-CN": "使用必杀技后，使自身获得2回合<b><color=#DD982C>护盾</color></b>。护盾依自身<b><color=#DD982C>攻击力</color></b>比例增加。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400011,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "비단 주머니",
+      "en-US": "Silken Pouch",
+      "ja-JP": "錦の袋",
+      "zh-TW": "絲綢袋",
+      "zh-CN": "丝绸袋"
+    },
+    "description": {
+      "ko-KR": "동쪽 대륙의 비단 주머니. 위기의 순간에 열어보자.",
+      "en-US": "A silk pouch from the eastern continent. Open it in a moment of crisis.",
+      "ja-JP": "東大陸の錦の袋。いざという時に開けてみよう。",
+      "zh-TW": "來自東方大陸的絲綢袋。遇到危急時刻，不妨打開看看。",
+      "zh-CN": "来自东方大陆的丝绸袋。遇到危急时刻，不妨打开看看。"
+    },
+    "img": "images/items/CUBE_ITEM_SILK_POUCH.webp",
+    "image": "images/items/CUBE_ITEM_SILK_POUCH.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "전투 시작 시 자신에게 <b><color=#DD982C>스킬 피해 무효</color></b>를 1회 발생시킵니다.",
+          "en-US": "Grants self 1 instance of <b><color=#DD982C>Skill Damage Nullification</color></b> at the start of battle.",
+          "ja-JP": "戦闘開始時、自身に<b><color=#DD982C>スキルダメージ無効</color></b>を1回発生させる。",
+          "zh-TW": "戰鬥開始時，自身獲得1次<b><color=#DD982C>技能傷害無效</color></b>效果。",
+          "zh-CN": "战斗开始时，自身获得1次<b><color=#DD982C>技能伤害无效</color></b>效果。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400012,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "귀부인의 초상화",
+      "en-US": "Noblewoman's Portrait",
+      "ja-JP": "貴婦人の肖像画",
+      "zh-TW": "貴婦肖像畫",
+      "zh-CN": "贵妇肖像画"
+    },
+    "description": {
+      "ko-KR": "이 그림을 걸어둔 방에 절대로 혼자 남아 있어서는 안 된다.",
+      "en-US": "Never stay alone in a room where this portrait hangs.",
+      "ja-JP": "この絵が掛けられた部屋に、決して一人で残ってはならない。",
+      "zh-TW": "千萬不要獨自待在掛著這幅畫的房間裡。",
+      "zh-CN": "千万不要独自待在挂着这幅画的房间里。"
+    },
+    "img": "images/items/CUBE_ITEM_NOBLEWOMAN_PORTRAIT.webp",
+    "image": "images/items/CUBE_ITEM_NOBLEWOMAN_PORTRAIT.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "자신을 제외한 아군 누군가 사망 시 자신의 행동 게이지를 100% 증가시키고 궁극기 쿨타임을 초기화시킵니다.",
+          "en-US": "When an ally other than self is defeated, fills self Action Gauge by 100% and resets self Ultimate Skill cooldown.",
+          "ja-JP": "自身を除く味方のいずれが戦闘不能になった場合、自身の行動ゲージを100％増やす。さらに、究極スキルをクールタイムを初期化する。",
+          "zh-TW": "每當除自身外的我軍攻擊敵人時，自身行動條增加100%，並重置必殺技的冷卻時間。",
+          "zh-CN": "每当除自身外的我军攻击敌人时，自身行动条增加100%，并重置必杀技的冷却时间。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400013,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "낡은 파이프",
+      "en-US": "Old Pipe",
+      "ja-JP": "古びたパイプ",
+      "zh-TW": "老舊煙斗",
+      "zh-CN": "老旧烟斗"
+    },
+    "description": {
+      "ko-KR": "주인을 잃은 파이프. 떠난 주인을 그리워하는 누군가가 매일 같은 시간에 불을 붙이고 있다.",
+      "en-US": "A pipe without its owner. Someone who misses them lights it at the same time every day.",
+      "ja-JP": "持ち主を失ったパイプ。去っていった持ち主を恋しく思う誰かが、毎日同じ時刻に火をつけている。",
+      "zh-TW": "失去主人的煙斗。某個思念著離去主人的人，每天都會在相同的時間將它點燃。",
+      "zh-CN": "失去主人的烟斗。某个思念着离去主人的人，每天都会在相同的时间将它点燃。"
+    },
+    "img": "images/items/CUBE_ITEM_OLD_PIPE.webp",
+    "image": "images/items/CUBE_ITEM_OLD_PIPE.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "궁극기 타격 후 적에게 100% 확률로 2턴 간 연소를 발생시킵니다. 명중, 효과 저항, 면역 효과와 관계없이 발생하며 단일 공격 이외의 스킬로는 발동하지 않습니다.",
+          "en-US": "After attacking with an Ultimate Skill, 100% chance to inflict Burn on the enemy for 2 turns. Ignores ACC, Effect RES, and Immunity. Does not trigger from skills other than single-target attacks.",
+          "ja-JP": "究極スキル使用後、敵に100%の確率で燃焼を2ターン付与する。この効果は効果耐性、免疫、命中に関係なく発生し、単体攻撃以外のスキルでは発生しない。",
+          "zh-TW": "必殺技攻擊後，有100%機率使敵人陷入2回合燃燒狀態。此效果不受命中、效果抗性、免疫效果影響，且使用單一攻擊以外的技能則不會發動。",
+          "zh-CN": "必杀技攻击后，有100%概率使敌人陷入2回合燃烧状态。此效果不受命中、效果抗性、免疫效果影响，且使用单一攻击以外的技能则不会发动。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400014,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "흰 새의 깃털",
+      "en-US": "White Bird Feather",
+      "ja-JP": "白い鳥の羽",
+      "zh-TW": "白鳥羽毛",
+      "zh-CN": "白鸟羽毛"
+    },
+    "description": {
+      "ko-KR": "지니고 있으면 행운이 찾아온다는 깃털.",
+      "en-US": "A feather said to bring good luck to whoever carries it.",
+      "ja-JP": "持っていると幸運が訪れると言われている羽。",
+      "zh-TW": "據說只要隨身攜帶，就能招來好運的羽毛。",
+      "zh-CN": "据说只要随身携带，就能招来好运的羽毛。"
+    },
+    "img": "images/items/CUBE_ITEM_WHITE_FEATHER.webp",
+    "image": "images/items/CUBE_ITEM_WHITE_FEATHER.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "궁극기 사용 후 노바 포스를 추가로 1 획득합니다.",
+          "en-US": "Gains 1 additional Nova Force after using an Ultimate Skill.",
+          "ja-JP": "究極スキル使用後、ノヴァフォースをさらに1獲得する。",
+          "zh-TW": "使用必殺技後，額外獲得新星原力1",
+          "zh-CN": "使用必杀技后，额外获得新星原力1"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400015,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "인어의 눈물",
+      "en-US": "Mermaid Tear",
+      "ja-JP": "人魚の涙",
+      "zh-TW": "人魚之淚",
+      "zh-CN": "人鱼之泪"
+    },
+    "description": {
+      "ko-KR": "진짜 인어의 눈물인지는 아무도 모른다.",
+      "en-US": "No one knows whether it's truly a mermaid's tear.",
+      "ja-JP": "本当に人魚の涙なのかは、誰にも分からない。",
+      "zh-TW": "至於這究竟是不是真正的人魚之淚，沒有人知道。",
+      "zh-CN": "至于这究竟是不是真正的人鱼之泪，没有人知道。"
+    },
+    "img": "images/items/CUBE_ITEM_MERMAID_TEAR.webp",
+    "image": "images/items/CUBE_ITEM_MERMAID_TEAR.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "최초 전투 시작 시 자신의 최대 생명력이 30% 증가합니다.",
+          "en-US": "Increases self Max HP by 30% at the start of the first battle.",
+          "ja-JP": "戦闘開始時、自身の最大HPが30%上がる。",
+          "zh-TW": "首次戰鬥開始時，自身的最大生命力增加30%。",
+          "zh-CN": "首次战斗开始时，自身的最大生命力增加30%。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400016,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "H의 사건 수첩",
+      "en-US": "H's Case Notes",
+      "ja-JP": "Hの事件簿",
+      "zh-TW": "H的案件手冊",
+      "zh-CN": "H的案件手册"
+    },
+    "description": {
+      "ko-KR": "명탐정 H의 기록은 그 자체로 흥미진진한 추리 소설이다.",
+      "en-US": "Detective H's case notes read like a thrilling mystery novel.",
+      "ja-JP": "名探偵Hの記録は、それ自体が手に汗握る推理小説だ。",
+      "zh-TW": "名偵探H留下的紀錄，本身就是一部扣人心弦的推理小說。",
+      "zh-CN": "名侦探H留下的纪录，本身就是一部扣人心弦的推理小说。"
+    },
+    "img": "images/items/CUBE_ITEM_H_SCHEDULER.webp",
+    "image": "images/items/CUBE_ITEM_H_SCHEDULER.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "치명타 발생 시 자신의 방어력 관통이 5%씩 증가합니다. 최대 3회 중첩합니다.",
+          "en-US": "Increases self DEF Penetration by 5% on Critical Hit. Stacks up to 3 times.",
+          "ja-JP": "会心発生時、自身の防御力貫通が5%ずつ上がる。この効果は最大3回までスタックできる。",
+          "zh-TW": "發生暴擊時，自身的防禦力貫穿每次增加5%。最多可疊加3次。",
+          "zh-CN": "发生暴击时，自身的防御力贯穿每次增加5%。最多可叠加3次。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400017,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "시계 태엽 기계 새",
+      "en-US": "Clockwork Bird",
+      "ja-JP": "時計仕掛けの機械鳥",
+      "zh-TW": "發條機關鳥",
+      "zh-CN": "发条机关鸟"
+    },
+    "description": {
+      "ko-KR": "정교하게 만들어진 기계 새. 부착된 태엽은 특별한 방법으로만 감을 수 있다.",
+      "en-US": "An intricately crafted mechanical bird. Its key can only be wound in a special way.",
+      "ja-JP": "精巧に作られた機械鳥。取り付けられたぜんまいは、特殊な方法でしか巻けない。",
+      "zh-TW": "一隻製作精巧的機械鳥。身上的發條只有透過特殊方法才能上緊。",
+      "zh-CN": "一只制作精巧的机械鸟。身上的发条只有透过特殊方法才能上紧。"
+    },
+    "img": "images/items/CUBE_ITEM_CLOCKWORK_BIRD.webp",
+    "image": "images/items/CUBE_ITEM_CLOCKWORK_BIRD.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "스킬 사용 후 자신의 속도가 3%씩 증가합니다. 최대 5회 중첩합니다.",
+          "en-US": "Increases self SPD by 3% after using a Skill. Stacks up to 5 times.",
+          "ja-JP": "スキル使用後、自身の速度が3%ずつ上がる。この効果は最大5回までスタックできる。",
+          "zh-TW": "使用技能後，自身的速度每次增加3%。最多可疊加5次。",
+          "zh-CN": "使用技能后，自身的速度每次增加3%。最多可叠加5次。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400018,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "힙 플라스크",
+      "en-US": "Hip Flask",
+      "ja-JP": "スキットル",
+      "zh-TW": "隨身酒壺",
+      "zh-CN": "随身酒壶"
+    },
+    "description": {
+      "ko-KR": "누군가는 이 안에 NOA가 허락한 용기의 물약이 들어있다고 주장한다.",
+      "en-US": "Some claim it contains a Potion of Courage officially approved by NOA.",
+      "ja-JP": "この中には、NOAが許した「勇気のポーション」が入っていると主張する者もいる。",
+      "zh-TW": "有人聲稱，裡面裝的是受到NOA認可的「勇氣藥水」。",
+      "zh-CN": "有人声称，里面装的是受到NOA认可的「勇气药水」。"
+    },
+    "img": "images/items/CUBE_ITEM_HIP_FLASK.webp",
+    "image": "images/items/CUBE_ITEM_HIP_FLASK.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "전투 시작 시 자신의 모든 스킬 쿨타임이 1턴 감소합니다.",
+          "en-US": "At the start of battle, reduces all of self's skill cooldowns by 1 turn.",
+          "ja-JP": "戦闘開始時、自身のすべてのスキルのクールタイムを1ターン短縮する。",
+          "zh-TW": "首次戰鬥開始時，自身所有技能的冷卻時間縮短1回合。",
+          "zh-CN": "首次战斗开始时，自身所有技能的冷却时间缩短1回合。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400019,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "수상한 연금술사의 물약",
+      "en-US": "Suspicious Alchemy Potion",
+      "ja-JP": "怪しい錬金術師の薬液",
+      "zh-TW": "可疑鍊金術士的藥水",
+      "zh-CN": "可疑炼金术士的药水"
+    },
+    "description": {
+      "ko-KR": "마시면 알 수 없는 힘이 샘솟지만 부작용을 주의해야 한다.",
+      "en-US": "Drinking it fills you with an unknown power, but beware of the side effects.",
+      "ja-JP": "飲めば得体の知れない力が湧いてくるが、副作用には注意が必要だ。",
+      "zh-TW": "喝下後會湧現一股神秘的力量，但可得小心它的副作用。",
+      "zh-CN": "喝下后会涌现一股神秘的力量，但可得小心它的副作用。"
+    },
+    "img": "images/items/CUBE_ITEM_ALCHEMIST_WATER.webp",
+    "image": "images/items/CUBE_ITEM_ALCHEMIST_WATER.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "특수기 타격 시 자신이 보유한 강화 효과 하나 당 피해량이 10%씩 증가하며 최대 5개까지 적용됩니다.",
+          "en-US": "Deals 10% increased damage with a Special Skill for each buff on self, up to 5 buffs.",
+          "ja-JP": "特殊スキルの攻撃時、自身が持つ強化効果1つにつき、ダメージが10％ずつ上がる。この効果は最大5回まで適用される。",
+          "zh-TW": "特殊技攻擊時，自身每持有一個強化效果，傷害量增加10%，最多可套用至5個。",
+          "zh-CN": "特殊技攻击时，自身每持有一个强化效果，伤害量增加10%，最多可套用至5个。"
+        }
+      ],
+      "pp": 8,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5400020,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "느림보 회중시계",
+      "en-US": "Slowpoke Pocket Watch",
+      "ja-JP": "のろまな懐中時計",
+      "zh-TW": "慢吞吞懷錶",
+      "zh-CN": "慢吞吞怀表"
+    },
+    "description": {
+      "ko-KR": "아주 느리지만 어떤 동력도 없이 저절로 움직이고 있다.",
+      "en-US": "It moves on its own without any power source, albeit very slowly.",
+      "ja-JP": "進みはとても遅いが、何の動力もないのにひとりでに動いている。",
+      "zh-TW": "雖然走得非常緩慢，卻不需要任何動力就能自行運轉。",
+      "zh-CN": "虽然走得非常缓慢，却不需要任何动力就能自行运转。"
+    },
+    "img": "images/items/CUBE_ITEM_SLOW_POCKET_WATCH.webp",
+    "image": "images/items/CUBE_ITEM_SLOW_POCKET_WATCH.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "15턴 이후 타격 시 자신의 주는 피해량이 20% 증가하고 피격 시 받는 피해량이 10% 감소합니다.",
+          "en-US": "From turn 15 onward, deals 20% increased damage when attacking and takes 10% less damage when attacked.",
+          "ja-JP": "15ターン以後の攻撃時、自身の与ダメージが20％上がり、被ダメージが10％下がる。",
+          "zh-TW": "在第15回合後，攻擊時造成的傷害量增加20%，所受傷害量減少10%。",
+          "zh-CN": "在第15回合后，攻击时造成的伤害量增加20%，所受伤害量减少10%。"
         }
       ],
       "pp": 8,

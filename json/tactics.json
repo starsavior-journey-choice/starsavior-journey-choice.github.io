@@ -51891,5 +51891,3991 @@
         "value": 500
       }
     ]
+  ],
+  "savior_tactics": [
+    {
+      "level": 1,
+      "stats": []
+    },
+    {
+      "level": 2,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 10
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 60
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 5
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 10
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 60
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 5
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 10
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 60
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 5
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 10
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 60
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 5
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 10
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 60
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 5
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 10
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 60
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 5
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 10
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 60
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 5
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 10
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 60
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 5
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 12
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 72
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 6
+        }
+      ]
+    },
+    {
+      "level": 11,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 12
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 72
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 6
+        }
+      ]
+    },
+    {
+      "level": 12,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 12
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 72
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 6
+        }
+      ]
+    },
+    {
+      "level": 13,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 12
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 72
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 6
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 12
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 72
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 6
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 12
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 72
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 6
+        }
+      ]
+    },
+    {
+      "level": 16,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 12
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 72
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 6
+        }
+      ]
+    },
+    {
+      "level": 17,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 12
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 72
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 6
+        }
+      ]
+    },
+    {
+      "level": 18,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 12
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 72
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 6
+        }
+      ]
+    },
+    {
+      "level": 19,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 12
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 72
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 6
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 14
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 84
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 7
+        }
+      ]
+    },
+    {
+      "level": 21,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 14
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 84
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 7
+        }
+      ]
+    },
+    {
+      "level": 22,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 14
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 84
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 7
+        }
+      ]
+    },
+    {
+      "level": 23,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 14
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 84
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 7
+        }
+      ]
+    },
+    {
+      "level": 24,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 14
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 84
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 7
+        }
+      ]
+    },
+    {
+      "level": 25,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 14
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 84
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 7
+        }
+      ]
+    },
+    {
+      "level": 26,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 14
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 84
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 7
+        }
+      ]
+    },
+    {
+      "level": 27,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 14
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 84
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 7
+        }
+      ]
+    },
+    {
+      "level": 28,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 14
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 84
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 7
+        }
+      ]
+    },
+    {
+      "level": 29,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 14
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 84
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 7
+        }
+      ]
+    },
+    {
+      "level": 30,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 16
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 96
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 8
+        }
+      ]
+    },
+    {
+      "level": 31,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 16
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 96
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 8
+        }
+      ]
+    },
+    {
+      "level": 32,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 16
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 96
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 8
+        }
+      ]
+    },
+    {
+      "level": 33,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 16
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 96
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 8
+        }
+      ]
+    },
+    {
+      "level": 34,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 16
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 96
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 8
+        }
+      ]
+    },
+    {
+      "level": 35,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 16
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 96
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 8
+        }
+      ]
+    },
+    {
+      "level": 36,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 16
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 96
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 8
+        }
+      ]
+    },
+    {
+      "level": 37,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 16
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 96
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 8
+        }
+      ]
+    },
+    {
+      "level": 38,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 16
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 96
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 8
+        }
+      ]
+    },
+    {
+      "level": 39,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 16
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 96
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 8
+        }
+      ]
+    },
+    {
+      "level": 40,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 18
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 108
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "level": 41,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 18
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 108
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "level": 42,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 18
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 108
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "level": 43,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 18
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 108
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "level": 44,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 18
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 108
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "level": 45,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 18
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 108
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "level": 46,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 18
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 108
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "level": 47,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 18
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 108
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "level": 48,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 18
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 108
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "level": 49,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 18
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 108
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "level": 50,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 51,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 52,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 53,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 54,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 55,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 56,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 57,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 58,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 59,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 60,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 61,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 62,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 63,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 64,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 65,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 66,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 67,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 68,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 69,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 70,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 71,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 72,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 73,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 74,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 75,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 76,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 77,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 78,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 79,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 80,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 81,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 82,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 83,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 84,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 85,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 86,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 87,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 88,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 89,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 90,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 91,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 92,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 93,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 94,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 95,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 96,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 97,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 98,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 99,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 100,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 101,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 102,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 103,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 104,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 105,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 106,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 107,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 108,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 109,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 110,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 111,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 112,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 113,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 114,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 115,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 116,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 117,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 118,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 119,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 120,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 121,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 122,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 123,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 124,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 125,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 126,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 127,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 128,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 129,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 130,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 131,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 132,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 133,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 134,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 135,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 136,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 137,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 138,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 139,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 140,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 141,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 142,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 143,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 144,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 145,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 146,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 147,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 148,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 149,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 150,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 151,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 152,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 153,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 154,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 155,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 156,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 157,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 158,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 159,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 160,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 161,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 162,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 163,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 164,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 165,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 166,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 167,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 168,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 169,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 170,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 171,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 172,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 173,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 174,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 175,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 176,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 177,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 178,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 179,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 180,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 181,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 182,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 183,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 184,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 185,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 186,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 187,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 188,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 189,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 190,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 191,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 192,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 193,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 194,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 195,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 196,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 197,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 198,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 199,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "level": 200,
+      "stats": [
+        {
+          "type": "atk",
+          "is_percent": false,
+          "value": 20
+        },
+        {
+          "type": "hp",
+          "is_percent": false,
+          "value": 120
+        },
+        {
+          "type": "def",
+          "is_percent": false,
+          "value": 10
+        }
+      ]
+    }
   ]
 }
