@@ -10165,15 +10165,7 @@
       "stat_type": null,
       "stat_value": null
     },
-    "events": [
-      {
-        "ko-KR": "[여정 이벤트] 훈련의 방향성",
-        "en-US": "[Journey Event] Direction of Training",
-        "ja-JP": "[救援の旅イベント] トレーニングの方向性",
-        "zh-TW": "[旅程事件] 訓練的方向性",
-        "zh-CN": "[旅程事件] 训练的方向性"
-      }
-    ]
+    "events": []
   },
   {
     "id": 5270002,
@@ -10209,15 +10201,7 @@
       "stat_type": null,
       "stat_value": null
     },
-    "events": [
-      {
-        "ko-KR": "[여정 이벤트] 훈련의 방향성",
-        "en-US": "[Journey Event] Direction of Training",
-        "ja-JP": "[救援の旅イベント] トレーニングの方向性",
-        "zh-TW": "[旅程事件] 訓練的方向性",
-        "zh-CN": "[旅程事件] 训练的方向性"
-      }
-    ]
+    "events": []
   },
   {
     "id": 5270003,
@@ -10250,6 +10234,142 @@
         }
       ],
       "pp": 4,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5270004,
+    "type": "NT_CHARM",
+    "rarity": "IG_RARE",
+    "name": {
+      "ko-KR": "훈련의 방향성_01",
+      "en-US": "Direction of Training_01",
+      "ja-JP": "トレーニングの方向性_01",
+      "zh-TW": "訓練的方向性_01",
+      "zh-CN": "训练的方向性_01"
+    },
+    "description": {
+      "ko-KR": "훈련의 방향성 이벤트에서 획득 가능한 인비저블 아이템. 고대 구원자의 유물 이벤트와 이어집니다.",
+      "en-US": "An invisible item obtainable from the Direction of Training event. Connects to the Ancient Savior's Relic event.",
+      "ja-JP": "トレーニングの方向性イベントで獲得できるインビジブルアイテム。古代救援者の遺物イベントと繋がります。",
+      "zh-TW": "可於訓練的方向性活動中獲得的隱形道具。與古古代救援者的文物活動相連。",
+      "zh-CN": "可于训练的方向性活动中获得的隐形道具。与古古代救援者的文物活动相连。"
+    },
+    "img": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
+    "image": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
+    "charm_info": {
+      "se_list": [],
+      "pp": 0,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": [
+      {
+        "ko-KR": "[여정 이벤트] 훈련의 방향성",
+        "en-US": "[Journey Event] Direction of Training",
+        "ja-JP": "[救援の旅イベント] トレーニングの方向性",
+        "zh-TW": "[旅程事件] 訓練的方向性",
+        "zh-CN": "[旅程事件] 训练的方向性"
+      }
+    ]
+  },
+  {
+    "id": 5270005,
+    "type": "NT_CHARM",
+    "rarity": "IG_RARE",
+    "name": {
+      "ko-KR": "훈련의 방향성_02",
+      "en-US": "Direction of Training_02",
+      "ja-JP": "トレーニングの方向性_02",
+      "zh-TW": "訓練的方向性_02",
+      "zh-CN": "训练的方向性_02"
+    },
+    "description": {
+      "ko-KR": "훈련의 방향성 이벤트에서 획득 가능한 인비저블 아이템. 고대 구원자의 유물 이벤트와 이어집니다.",
+      "en-US": "An invisible item obtainable from the Direction of Training event. Connects to the Ancient Savior's Relic event.",
+      "ja-JP": "トレーニングの方向性イベントで獲得できるインビジブルアイテム。古代救援者の遺物イベントと繋がります。",
+      "zh-TW": "可於訓練的方向性活動中獲得的隱形道具。與古古代救援者的文物活動相連。",
+      "zh-CN": "可于训练的方向性活动中获得的隐形道具。与古古代救援者的文物活动相连。"
+    },
+    "img": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
+    "image": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
+    "charm_info": {
+      "se_list": [],
+      "pp": 0,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": [
+      {
+        "ko-KR": "[여정 이벤트] 훈련의 방향성",
+        "en-US": "[Journey Event] Direction of Training",
+        "ja-JP": "[救援の旅イベント] トレーニングの方向性",
+        "zh-TW": "[旅程事件] 訓練的方向性",
+        "zh-CN": "[旅程事件] 训练的方向性"
+      }
+    ]
+  },
+  {
+    "id": 5270006,
+    "type": "NT_CHARM",
+    "rarity": "IG_RARE",
+    "name": {
+      "ko-KR": "훈련의 방향성_03",
+      "en-US": "Direction of Training_03",
+      "ja-JP": "トレーニングの方向性_03",
+      "zh-TW": "訓練的方向性_03",
+      "zh-CN": "训练的方向性_03"
+    },
+    "description": {
+      "ko-KR": "훈련의 방향성 이벤트에서 획득 가능한 인비저블 아이템. 고대 구원자의 유물 이벤트와 이어집니다.",
+      "en-US": "An invisible item obtainable from the Direction of Training event. Connects to the Ancient Savior's Relic event.",
+      "ja-JP": "トレーニングの方向性イベントで獲得できるインビジブルアイテム。古代救援者の遺物イベントと繋がります。",
+      "zh-TW": "可於訓練的方向性活動中獲得的隱形道具。與古古代救援者的文物活動相連。",
+      "zh-CN": "可于训练的方向性活动中获得的隐形道具。与古古代救援者的文物活动相连。"
+    },
+    "img": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
+    "image": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
+    "charm_info": {
+      "se_list": [],
+      "pp": 0,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": [
+      {
+        "ko-KR": "[여정 이벤트] 훈련의 방향성",
+        "en-US": "[Journey Event] Direction of Training",
+        "ja-JP": "[救援の旅イベント] トレーニングの方向性",
+        "zh-TW": "[旅程事件] 訓練的方向性",
+        "zh-CN": "[旅程事件] 训练的方向性"
+      }
+    ]
+  },
+  {
+    "id": 5270007,
+    "type": "NT_CHARM",
+    "rarity": "IG_RARE",
+    "name": {
+      "ko-KR": "훈련의 방향성_04",
+      "en-US": "Direction of Training_04",
+      "ja-JP": "トレーニングの方向性_04",
+      "zh-TW": "訓練的方向性_04",
+      "zh-CN": "训练的方向性_04"
+    },
+    "description": {
+      "ko-KR": "훈련의 방향성 이벤트에서 획득 가능한 인비저블 아이템. 고대 구원자의 유물 이벤트와 이어집니다.",
+      "en-US": "An invisible item obtainable from the Direction of Training event. Connects to the Ancient Savior's Relic event.",
+      "ja-JP": "トレーニングの方向性イベントで獲得できるインビジブルアイテム。古代救援者の遺物イベントと繋がります。",
+      "zh-TW": "可於訓練的方向性活動中獲得的隱形道具。與古古代救援者的文物活動相連。",
+      "zh-CN": "可于训练的方向性活动中获得的隐形道具。与古古代救援者的文物活动相连。"
+    },
+    "img": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
+    "image": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
+    "charm_info": {
+      "se_list": [],
+      "pp": 0,
       "stat_type": null,
       "stat_value": null
     },
@@ -10293,7 +10413,7 @@
           "zh-CN": "首次战斗开始时，自身的攻击力增加8%。"
         }
       ],
-      "pp": 8,
+      "pp": 12,
       "stat_type": null,
       "stat_value": null
     },
@@ -10329,7 +10449,7 @@
           "zh-CN": "首次战斗开始时，自身的最大生命力增加8%。"
         }
       ],
-      "pp": 8,
+      "pp": 12,
       "stat_type": null,
       "stat_value": null
     },
@@ -10365,7 +10485,7 @@
           "zh-CN": "首次战斗开始时，自身的防御力增加12%。"
         }
       ],
-      "pp": 8,
+      "pp": 12,
       "stat_type": null,
       "stat_value": null
     },
@@ -10401,7 +10521,7 @@
           "zh-CN": "首次战斗开始时，自身的速度增加8%。"
         }
       ],
-      "pp": 8,
+      "pp": 12,
       "stat_type": null,
       "stat_value": null
     },
@@ -10437,7 +10557,7 @@
           "zh-CN": "首次战斗开始时，自身的暴击率增加10%。"
         }
       ],
-      "pp": 8,
+      "pp": 12,
       "stat_type": null,
       "stat_value": null
     },
@@ -10473,7 +10593,7 @@
           "zh-CN": "首次战斗开始时，自身的暴击伤害增加10%。"
         }
       ],
-      "pp": 8,
+      "pp": 12,
       "stat_type": null,
       "stat_value": null
     },
@@ -10509,7 +10629,7 @@
           "zh-CN": "首次战斗开始时，自身的效果命中增加16%。"
         }
       ],
-      "pp": 8,
+      "pp": 12,
       "stat_type": null,
       "stat_value": null
     },
@@ -10545,7 +10665,7 @@
           "zh-CN": "首次战斗开始时，自身的效果抗性增加16%。"
         }
       ],
-      "pp": 8,
+      "pp": 12,
       "stat_type": null,
       "stat_value": null
     },
@@ -10581,7 +10701,7 @@
           "zh-CN": "首次战斗开始时，自身的强韧度上限增加3。"
         }
       ],
-      "pp": 8,
+      "pp": 12,
       "stat_type": null,
       "stat_value": null
     },
@@ -10617,7 +10737,7 @@
           "zh-CN": "首次战斗开始时，自身的反击率增加20%。"
         }
       ],
-      "pp": 8,
+      "pp": 12,
       "stat_type": null,
       "stat_value": null
     },
@@ -10653,7 +10773,43 @@
           "zh-CN": "首次战斗开始时，自身的生命力吸取率增加15%。"
         }
       ],
-      "pp": 8,
+      "pp": 12,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": []
+  },
+  {
+    "id": 5370012,
+    "type": "NT_CHARM",
+    "rarity": "IG_UNIQUE",
+    "name": {
+      "ko-KR": "고대 구원자의 가면 IX",
+      "en-US": "Ancient Savior's Mask IX",
+      "ja-JP": "古代救援者の仮面IX",
+      "zh-TW": "古代救援者的文物IX",
+      "zh-CN": "古代救援者的文物IX"
+    },
+    "description": {
+      "ko-KR": "이름조차 남지 않은 어느 고대 구원자의 가면. 오래되어 실제로 사용하기는 어렵지만, 지니고 있는 것만으로 유물에 깃든 힘을 일부 계승할 수 있을 것 같다.",
+      "en-US": "A mask belonging to an ancient Savior whose name has been lost to time. Too old for practical use, it nonetheless seems capable of passing on some of the power within simply by being carried.",
+      "ja-JP": "名も伝わらぬ古代救援者の仮面。実際に着用するのは難しいが、持っているだけで遺物に宿った力の一部を受け継げそうだ。",
+      "zh-TW": "一位連名字都未曾留下的古代救援者的圖騰。雖然因年代久遠而難以實際使用，但光是攜帶在身上，似乎就能繼承部分蘊含於文物中的力量。",
+      "zh-CN": "一位连名字都未曾留下的古代救援者的图腾。虽然因年代久远而难以实际使用，但光是携带在身上，似乎就能继承部分蕴含于文物中的力量。"
+    },
+    "img": "images/items/JOURNEY_ITEM_SAVIOR_MASK.webp",
+    "image": "images/items/JOURNEY_ITEM_SAVIOR_MASK.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "최초 전투 시작 시 자신의 효과 적중과 효과 저항이 4% 증가합니다.",
+          "en-US": "Increases self Effect Hit and Effect RES by 4% at the start of the first battle.",
+          "ja-JP": "戦闘開始時、自身の効果命中と効果耐性が4％上がる。",
+          "zh-TW": "首次戰鬥開始時，自身的效果命中與效果抗性增加4%。",
+          "zh-CN": "首次戰鬥開始時，自身的效果命中與效果抗性增加4%。"
+        }
+      ],
+      "pp": 12,
       "stat_type": null,
       "stat_value": null
     },

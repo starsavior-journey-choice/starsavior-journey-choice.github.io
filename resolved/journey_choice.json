@@ -4358,36 +4358,28 @@
           }
         ]
       },
-      "5270001": {
-        "id": 5270001,
+      "5270004": {
+        "id": 5270004,
         "type": "NT_CHARM",
         "rarity": "IG_RARE",
         "name": {
-          "ko-KR": "기초 훈련 교본 - 공격편",
-          "en-US": "Basic Training Manual - Offense",
-          "ja-JP": "基礎トレーニング教本 - 攻撃編",
-          "zh-TW": "基礎訓練教程 - 攻擊篇",
-          "zh-CN": "基础训练教程-攻击篇"
+          "ko-KR": "훈련의 방향성_01",
+          "en-US": "Direction of Training_01",
+          "ja-JP": "トレーニングの方向性_01",
+          "zh-TW": "訓練的方向性_01",
+          "zh-CN": "训练的方向性_01"
         },
         "description": {
-          "ko-KR": "공격의 흐름을 익히기 위한 교본. 단숨에 적의 빈틈을 파고드는 전투법이 정리되어 있다.",
-          "en-US": "A manual for learning the flow of offense. It outlines combat methods for instantly exploiting an enemy's opening.",
-          "ja-JP": "攻撃の流れを身につけるための教本。一気に敵の隙を貫く戦闘法がまとめられている。",
-          "zh-TW": "為掌握攻擊節奏而編寫的教材。整理了能在瞬間抓住敵人破綻的戰鬥方法。",
-          "zh-CN": "为掌握攻击节奏而编写的教材。整理了能在瞬间抓住敌人破绽的战斗方法。"
+          "ko-KR": "훈련의 방향성 이벤트에서 획득 가능한 인비저블 아이템. 고대 구원자의 유물 이벤트와 이어집니다.",
+          "en-US": "An invisible item obtainable from the Direction of Training event. Connects to the Ancient Savior's Relic event.",
+          "ja-JP": "トレーニングの方向性イベントで獲得できるインビジブルアイテム。古代救援者の遺物イベントと繋がります。",
+          "zh-TW": "可於訓練的方向性活動中獲得的隱形道具。與古古代救援者的文物活動相連。",
+          "zh-CN": "可于训练的方向性活动中获得的隐形道具。与古古代救援者的文物活动相连。"
         },
-        "image": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_ATTACK.webp",
+        "image": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
         "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 효과 저항이 1% 증가합니다.",
-              "en-US": "Increases Effect RES by 1% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の効果耐性が1%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的效果抗性增加1%。",
-              "zh-CN": "首次战斗开始时，自身的效果抗性增加1%。"
-            }
-          ],
-          "pp": 4,
+          "se_list": [],
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4401,36 +4393,28 @@
           }
         ]
       },
-      "5270002": {
-        "id": 5270002,
+      "5270005": {
+        "id": 5270005,
         "type": "NT_CHARM",
         "rarity": "IG_RARE",
         "name": {
-          "ko-KR": "기초 훈련 교본 - 생존편",
-          "en-US": "Basic Training Manual - Survival",
-          "ja-JP": "基礎トレーニング教本 - 生存編",
-          "zh-TW": "基礎訓練教程 - 生存篇",
-          "zh-CN": "基础训练教程-生存篇"
+          "ko-KR": "훈련의 방향성_02",
+          "en-US": "Direction of Training_02",
+          "ja-JP": "トレーニングの方向性_02",
+          "zh-TW": "訓練的方向性_02",
+          "zh-CN": "训练的方向性_02"
         },
         "description": {
-          "ko-KR": "위기 상황에서 몸을 지키는 방법을 정리한 교본. 체력 관리와 회피, 장기전에 필요한 기본기가 담겨 있다.",
-          "en-US": "A manual summarizing how to protect oneself in crisis situations. It contains the fundamentals needed for stamina management, evasion, and prolonged battles.",
-          "ja-JP": "危機状況で身を守る方法がまとめられている教本。体力管理、回避、長期戦に必要な基本技が述べられている。",
-          "zh-TW": "整理了在危急情況下保護自身方法的教材。收錄了體力管理、迴避，以及長期戰鬥所需的基本技巧。",
-          "zh-CN": "整理了在危急情况下保护自身方法的教材。收录了体力管理、回避，以及长期战斗所需的基本技巧。"
+          "ko-KR": "훈련의 방향성 이벤트에서 획득 가능한 인비저블 아이템. 고대 구원자의 유물 이벤트와 이어집니다.",
+          "en-US": "An invisible item obtainable from the Direction of Training event. Connects to the Ancient Savior's Relic event.",
+          "ja-JP": "トレーニングの方向性イベントで獲得できるインビジブルアイテム。古代救援者の遺物イベントと繋がります。",
+          "zh-TW": "可於訓練的方向性活動中獲得的隱形道具。與古古代救援者的文物活動相連。",
+          "zh-CN": "可于训练的方向性活动中获得的隐形道具。与古古代救援者的文物活动相连。"
         },
-        "image": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_SURVIVE.webp",
+        "image": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
         "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 효과 저항이 1% 증가합니다.",
-              "en-US": "Increases Effect RES by 1% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の効果耐性が1%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的效果抗性增加1%。",
-              "zh-CN": "首次战斗开始时，自身的效果抗性增加1%。"
-            }
-          ],
-          "pp": 4,
+          "se_list": [],
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4444,36 +4428,63 @@
           }
         ]
       },
-      "5270003": {
-        "id": 5270003,
+      "5270006": {
+        "id": 5270006,
         "type": "NT_CHARM",
         "rarity": "IG_RARE",
         "name": {
-          "ko-KR": "기초 훈련 교본 - 응용전술편",
-          "en-US": "Basic Training Manual - Applied Tactics",
-          "ja-JP": "基礎トレーニング教本 - 応用戦術編",
-          "zh-TW": "基礎訓練教程 - 應用戰術篇",
-          "zh-CN": "基础训练教程-应用战术篇"
+          "ko-KR": "훈련의 방향성_03",
+          "en-US": "Direction of Training_03",
+          "ja-JP": "トレーニングの方向性_03",
+          "zh-TW": "訓練的方向性_03",
+          "zh-CN": "训练的方向性_03"
         },
         "description": {
-          "ko-KR": "전투 시 다양한 상황에서의 대응 방법을 기술한 교본. 각종 사례와 판단 기준이 정리되어 있다.",
-          "en-US": "A manual describing how to respond to various situations during combat. A vast range of cases and decision criteria are organized within it.",
-          "ja-JP": "戦闘時の様々な状況での対応方法を記述した教本。様々な事例と判断基準がまとめられている。",
-          "zh-TW": "記載了戰鬥中在各種情況下的應對方法的教材。整理了各種案例與判斷基準。",
-          "zh-CN": "记载了战斗中在各种情况下的应对方法的教材。整理了各种案例与判断基准。"
+          "ko-KR": "훈련의 방향성 이벤트에서 획득 가능한 인비저블 아이템. 고대 구원자의 유물 이벤트와 이어집니다.",
+          "en-US": "An invisible item obtainable from the Direction of Training event. Connects to the Ancient Savior's Relic event.",
+          "ja-JP": "トレーニングの方向性イベントで獲得できるインビジブルアイテム。古代救援者の遺物イベントと繋がります。",
+          "zh-TW": "可於訓練的方向性活動中獲得的隱形道具。與古古代救援者的文物活動相連。",
+          "zh-CN": "可于训练的方向性活动中获得的隐形道具。与古古代救援者的文物活动相连。"
         },
-        "image": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_TACTICS.webp",
+        "image": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
         "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 효과 저항이 1% 증가합니다.",
-              "en-US": "Increases Effect RES by 1% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の効果耐性が1%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的效果抗性增加1%。",
-              "zh-CN": "首次战斗开始时，自身的效果抗性增加1%。"
-            }
-          ],
-          "pp": 4,
+          "se_list": [],
+          "pp": 0,
+          "stat_type": null,
+          "stat_value": null
+        },
+        "events": [
+          {
+            "ko-KR": "[여정 이벤트] 훈련의 방향성",
+            "en-US": "[Journey Event] Direction of Training",
+            "ja-JP": "[救援の旅イベント] トレーニングの方向性",
+            "zh-TW": "[旅程事件] 訓練的方向性",
+            "zh-CN": "[旅程事件] 训练的方向性"
+          }
+        ]
+      },
+      "5270007": {
+        "id": 5270007,
+        "type": "NT_CHARM",
+        "rarity": "IG_RARE",
+        "name": {
+          "ko-KR": "훈련의 방향성_04",
+          "en-US": "Direction of Training_04",
+          "ja-JP": "トレーニングの方向性_04",
+          "zh-TW": "訓練的方向性_04",
+          "zh-CN": "训练的方向性_04"
+        },
+        "description": {
+          "ko-KR": "훈련의 방향성 이벤트에서 획득 가능한 인비저블 아이템. 고대 구원자의 유물 이벤트와 이어집니다.",
+          "en-US": "An invisible item obtainable from the Direction of Training event. Connects to the Ancient Savior's Relic event.",
+          "ja-JP": "トレーニングの方向性イベントで獲得できるインビジブルアイテム。古代救援者の遺物イベントと繋がります。",
+          "zh-TW": "可於訓練的方向性活動中獲得的隱形道具。與古古代救援者的文物活動相連。",
+          "zh-CN": "可于训练的方向性活动中获得的隐形道具。与古古代救援者的文物活动相连。"
+        },
+        "image": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
+        "charm_info": {
+          "se_list": [],
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4516,7 +4527,7 @@
               "zh-CN": "首次战斗开始时，自身的攻击力增加8%。"
             }
           ],
-          "pp": 8,
+          "pp": 12,
           "stat_type": null,
           "stat_value": null
         },
@@ -4551,7 +4562,7 @@
               "zh-CN": "首次战斗开始时，自身的最大生命力增加8%。"
             }
           ],
-          "pp": 8,
+          "pp": 12,
           "stat_type": null,
           "stat_value": null
         },
@@ -4586,7 +4597,7 @@
               "zh-CN": "首次战斗开始时，自身的防御力增加12%。"
             }
           ],
-          "pp": 8,
+          "pp": 12,
           "stat_type": null,
           "stat_value": null
         },
@@ -4621,7 +4632,7 @@
               "zh-CN": "首次战斗开始时，自身的速度增加8%。"
             }
           ],
-          "pp": 8,
+          "pp": 12,
           "stat_type": null,
           "stat_value": null
         },
@@ -4656,7 +4667,7 @@
               "zh-CN": "首次战斗开始时，自身的暴击率增加10%。"
             }
           ],
-          "pp": 8,
+          "pp": 12,
           "stat_type": null,
           "stat_value": null
         },
@@ -4691,7 +4702,7 @@
               "zh-CN": "首次战斗开始时，自身的暴击伤害增加10%。"
             }
           ],
-          "pp": 8,
+          "pp": 12,
           "stat_type": null,
           "stat_value": null
         },
@@ -4726,7 +4737,7 @@
               "zh-CN": "首次战斗开始时，自身的效果命中增加16%。"
             }
           ],
-          "pp": 8,
+          "pp": 12,
           "stat_type": null,
           "stat_value": null
         },
@@ -4761,7 +4772,7 @@
               "zh-CN": "首次战斗开始时，自身的效果抗性增加16%。"
             }
           ],
-          "pp": 8,
+          "pp": 12,
           "stat_type": null,
           "stat_value": null
         },
@@ -4796,7 +4807,7 @@
               "zh-CN": "首次战斗开始时，自身的强韧度上限增加3。"
             }
           ],
-          "pp": 8,
+          "pp": 12,
           "stat_type": null,
           "stat_value": null
         },
@@ -4831,7 +4842,7 @@
               "zh-CN": "首次战斗开始时，自身的反击率增加20%。"
             }
           ],
-          "pp": 8,
+          "pp": 12,
           "stat_type": null,
           "stat_value": null
         },
@@ -4866,7 +4877,42 @@
               "zh-CN": "首次战斗开始时，自身的生命力吸取率增加15%。"
             }
           ],
-          "pp": 8,
+          "pp": 12,
+          "stat_type": null,
+          "stat_value": null
+        },
+        "events": []
+      },
+      "5370012": {
+        "id": 5370012,
+        "type": "NT_CHARM",
+        "rarity": "IG_UNIQUE",
+        "name": {
+          "ko-KR": "고대 구원자의 가면 IX",
+          "en-US": "Ancient Savior's Mask IX",
+          "ja-JP": "古代救援者の仮面IX",
+          "zh-TW": "古代救援者的文物IX",
+          "zh-CN": "古代救援者的文物IX"
+        },
+        "description": {
+          "ko-KR": "이름조차 남지 않은 어느 고대 구원자의 가면. 오래되어 실제로 사용하기는 어렵지만, 지니고 있는 것만으로 유물에 깃든 힘을 일부 계승할 수 있을 것 같다.",
+          "en-US": "A mask belonging to an ancient Savior whose name has been lost to time. Too old for practical use, it nonetheless seems capable of passing on some of the power within simply by being carried.",
+          "ja-JP": "名も伝わらぬ古代救援者の仮面。実際に着用するのは難しいが、持っているだけで遺物に宿った力の一部を受け継げそうだ。",
+          "zh-TW": "一位連名字都未曾留下的古代救援者的圖騰。雖然因年代久遠而難以實際使用，但光是攜帶在身上，似乎就能繼承部分蘊含於文物中的力量。",
+          "zh-CN": "一位连名字都未曾留下的古代救援者的图腾。虽然因年代久远而难以实际使用，但光是携带在身上，似乎就能继承部分蕴含于文物中的力量。"
+        },
+        "image": "images/items/JOURNEY_ITEM_SAVIOR_MASK.webp",
+        "charm_info": {
+          "se_list": [
+            {
+              "ko-KR": "최초 전투 시작 시 자신의 효과 적중과 효과 저항이 4% 증가합니다.",
+              "en-US": "Increases self Effect Hit and Effect RES by 4% at the start of the first battle.",
+              "ja-JP": "戦闘開始時、自身の効果命中と効果耐性が4％上がる。",
+              "zh-TW": "首次戰鬥開始時，自身的效果命中與效果抗性增加4%。",
+              "zh-CN": "首次戰鬥開始時，自身的效果命中與效果抗性增加4%。"
+            }
+          ],
+          "pp": 12,
           "stat_type": null,
           "stat_value": null
         },
@@ -8738,6 +8784,57 @@
               },
               {
                 "type": "hp",
+                "is_percent": true,
+                "value": 400
+              }
+            ],
+            "se_list": []
+          }
+        ],
+        "frame": "#E8B601",
+        "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_SPECIAL.webp"
+      },
+      "24001": {
+        "id": 24001,
+        "str_id": "POTEN_PASSIVE_24001",
+        "name": {
+          "ko-KR": "별빛의 인도",
+          "en-US": "Starlight Guidance",
+          "ja-JP": "星灯りの導き",
+          "zh-TW": "星光引導",
+          "zh-CN": "星光引导"
+        },
+        "type": "특수 잠재력",
+        "unitId": 0,
+        "class": "",
+        "desc": {
+          "ko-KR": "효과 적중과 효과 저항이 4% 증가합니다.",
+          "en-US": "Increases self Effect Hit and self Effect RES by a certain percentage.",
+          "ja-JP": "効果命中と効果耐性が4%上がる。",
+          "zh-TW": "效果命中與效果抗性增加4%。",
+          "zh-CN": "效果命中与效果抗性增加4%。"
+        },
+        "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+        "levels": [
+          {
+            "level": 1,
+            "desc": {
+              "ko-KR": "효과 적중과 효과 저항이 4% 증가합니다.",
+              "en-US": "Increases self Effect Hit and self Effect RES by a certain percentage.",
+              "ja-JP": "効果命中と効果耐性が4%上がる。",
+              "zh-TW": "效果命中與效果抗性增加4%。",
+              "zh-CN": "效果命中与效果抗性增加4%。"
+            },
+            "req_pp": 200,
+            "bp_check": false,
+            "stats": [
+              {
+                "type": "eff_rate",
+                "is_percent": true,
+                "value": 400
+              },
+              {
+                "type": "eff_resist",
                 "is_percent": true,
                 "value": 400
               }
@@ -17619,7 +17716,8 @@
         20064,
         20065,
         20066,
-        20067
+        20067,
+        20068
       ],
       "name": {
         "ko-KR": "대마녀의 부름",
@@ -20861,6 +20959,54 @@
                 ]
               ],
               "failure_rewards": null
+            },
+            {
+              "condition": null,
+              "success_rewards": [
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "reward_id": 24001,
+                    "ref": {
+                      "kind": "RT_SE_POTEN",
+                      "id": 24001,
+                      "name": {
+                        "ko-KR": "별빛의 인도",
+                        "en-US": "Starlight Guidance",
+                        "ja-JP": "星灯りの導き",
+                        "zh-TW": "星光引導",
+                        "zh-CN": "星光引导"
+                      },
+                      "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                      "frame": "#E8B601",
+                      "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_SPECIAL.webp"
+                    },
+                    "icon": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                    "text": {
+                      "ko-KR": "별빛의 인도",
+                      "en-US": "Starlight Guidance",
+                      "ja-JP": "星灯りの導き",
+                      "zh-TW": "星光引導",
+                      "zh-CN": "星光引导"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_POTEN_POINT",
+                    "min": 5,
+                    "max": 5,
+                    "text": {
+                      "ko-KR": "잠재력 포인트 +5",
+                      "en-US": "Potential Points +5",
+                      "ja-JP": "潜在力ポイント +5",
+                      "zh-TW": "潛力點數 +5",
+                      "zh-CN": "潜质点数 +5"
+                    }
+                  }
+                ]
+              ],
+              "failure_rewards": null
             }
           ]
         }
@@ -20888,11 +21034,11 @@
       "choices": [
         {
           "name": {
-            "ko-KR": "공격에 도움이 되는 훈련 교본",
-            "en-US": "A training manual that helps with offense",
-            "ja-JP": "攻撃に役立つトレーニング教本",
-            "zh-TW": "對攻擊有幫助的訓練教材",
-            "zh-CN": "对攻击有帮助的训练教材"
+            "ko-KR": "공격에 도움이 되는 응원",
+            "en-US": "An encouragement that helps with offense",
+            "ja-JP": "攻撃に役立つ応援",
+            "zh-TW": "",
+            "zh-CN": ""
           },
           "variants": [
             {
@@ -20900,30 +21046,60 @@
               "success_rewards": [
                 [
                   {
+                    "type": "RT_STAT",
+                    "reward_stat": "JST_POWER",
+                    "min": 5,
+                    "max": 5,
+                    "text": {
+                      "ko-KR": "힘 +5",
+                      "en-US": "Strength +5",
+                      "ja-JP": "力 +5",
+                      "zh-TW": "力量 +5",
+                      "zh-CN": "力量 +5"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "reward_stat": "JST_HEALTH",
+                    "min": 5,
+                    "max": 5,
+                    "text": {
+                      "ko-KR": "체력 +5",
+                      "en-US": "Vitality +5",
+                      "ja-JP": "体力 +5",
+                      "zh-TW": "體力 +5",
+                      "zh-CN": "体力 +5"
+                    }
+                  }
+                ],
+                [
+                  {
                     "type": "RT_JOURNEY_ITEM",
-                    "reward_id": 5270001,
+                    "reward_id": 5270004,
                     "min": 1,
                     "max": 1,
                     "ref": {
                       "kind": "RT_JOURNEY_ITEM",
-                      "id": 5270001,
+                      "id": 5270004,
                       "name": {
-                        "ko-KR": "기초 훈련 교본 - 공격편",
-                        "en-US": "Basic Training Manual - Offense",
-                        "ja-JP": "基礎トレーニング教本 - 攻撃編",
-                        "zh-TW": "基礎訓練教程 - 攻擊篇",
-                        "zh-CN": "基础训练教程-攻击篇"
+                        "ko-KR": "훈련의 방향성_01",
+                        "en-US": "Direction of Training_01",
+                        "ja-JP": "トレーニングの方向性_01",
+                        "zh-TW": "訓練的方向性_01",
+                        "zh-CN": "训练的方向性_01"
                       },
-                      "image": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_ATTACK.webp",
+                      "image": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
                       "rarity": "IG_RARE"
                     },
-                    "icon": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_ATTACK.webp",
+                    "icon": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
                     "text": {
-                      "ko-KR": "기초 훈련 교본 - 공격편",
-                      "en-US": "Basic Training Manual - Offense",
-                      "ja-JP": "基礎トレーニング教本 - 攻撃編",
-                      "zh-TW": "基礎訓練教程 - 攻擊篇",
-                      "zh-CN": "基础训练教程-攻击篇"
+                      "ko-KR": "훈련의 방향성_01",
+                      "en-US": "Direction of Training_01",
+                      "ja-JP": "トレーニングの方向性_01",
+                      "zh-TW": "訓練的方向性_01",
+                      "zh-CN": "训练的方向性_01"
                     }
                   }
                 ]
@@ -20934,11 +21110,11 @@
         },
         {
           "name": {
-            "ko-KR": "생존에 도움이 되는 훈련 교본",
-            "en-US": "A training manual that helps with survival",
-            "ja-JP": "生存力を高めるトレーニング教本",
-            "zh-TW": "對生存有幫助的訓練教材",
-            "zh-CN": "对生存有帮助的训练教材"
+            "ko-KR": "생존에 도움이 되는 응원",
+            "en-US": "An encouragement that helps with survival",
+            "ja-JP": "生存に役立つ応援",
+            "zh-TW": "",
+            "zh-CN": ""
           },
           "variants": [
             {
@@ -20946,30 +21122,60 @@
               "success_rewards": [
                 [
                   {
+                    "type": "RT_STAT",
+                    "reward_stat": "JST_HEALTH",
+                    "min": 5,
+                    "max": 5,
+                    "text": {
+                      "ko-KR": "체력 +5",
+                      "en-US": "Vitality +5",
+                      "ja-JP": "体力 +5",
+                      "zh-TW": "體力 +5",
+                      "zh-CN": "体力 +5"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "reward_stat": "JST_ENDURANCE",
+                    "min": 5,
+                    "max": 5,
+                    "text": {
+                      "ko-KR": "인내 +5",
+                      "en-US": "Endurance +5",
+                      "ja-JP": "忍耐 +5",
+                      "zh-TW": "韌性 +5",
+                      "zh-CN": "韧性 +5"
+                    }
+                  }
+                ],
+                [
+                  {
                     "type": "RT_JOURNEY_ITEM",
-                    "reward_id": 5270002,
+                    "reward_id": 5270005,
                     "min": 1,
                     "max": 1,
                     "ref": {
                       "kind": "RT_JOURNEY_ITEM",
-                      "id": 5270002,
+                      "id": 5270005,
                       "name": {
-                        "ko-KR": "기초 훈련 교본 - 생존편",
-                        "en-US": "Basic Training Manual - Survival",
-                        "ja-JP": "基礎トレーニング教本 - 生存編",
-                        "zh-TW": "基礎訓練教程 - 生存篇",
-                        "zh-CN": "基础训练教程-生存篇"
+                        "ko-KR": "훈련의 방향성_02",
+                        "en-US": "Direction of Training_02",
+                        "ja-JP": "トレーニングの方向性_02",
+                        "zh-TW": "訓練的方向性_02",
+                        "zh-CN": "训练的方向性_02"
                       },
-                      "image": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_SURVIVE.webp",
+                      "image": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
                       "rarity": "IG_RARE"
                     },
-                    "icon": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_SURVIVE.webp",
+                    "icon": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
                     "text": {
-                      "ko-KR": "기초 훈련 교본 - 생존편",
-                      "en-US": "Basic Training Manual - Survival",
-                      "ja-JP": "基礎トレーニング教本 - 生存編",
-                      "zh-TW": "基礎訓練教程 - 生存篇",
-                      "zh-CN": "基础训练教程-生存篇"
+                      "ko-KR": "훈련의 방향성_02",
+                      "en-US": "Direction of Training_02",
+                      "ja-JP": "トレーニングの方向性_02",
+                      "zh-TW": "訓練的方向性_02",
+                      "zh-CN": "训练的方向性_02"
                     }
                   }
                 ]
@@ -20980,11 +21186,11 @@
         },
         {
           "name": {
-            "ko-KR": "다양한 상황에 도움이 되는 훈련 교본",
-            "en-US": "A training manual that helps in various situations",
-            "ja-JP": "さまざまな状況に対応するためのトレーニング教本",
-            "zh-TW": "有助於應對各種狀況的訓練教材",
-            "zh-CN": "有助于应对各种状况的训练教材"
+            "ko-KR": "변수 대처에 도움이 되는 응원",
+            "en-US": "An encouragement that helps in various situations",
+            "ja-JP": "変数対処に役立つ応援",
+            "zh-TW": "",
+            "zh-CN": ""
           },
           "variants": [
             {
@@ -20992,30 +21198,120 @@
               "success_rewards": [
                 [
                   {
+                    "type": "RT_STAT",
+                    "reward_stat": "JST_FOCUS",
+                    "min": 5,
+                    "max": 5,
+                    "text": {
+                      "ko-KR": "집중 +5",
+                      "en-US": "Focus +5",
+                      "ja-JP": "集中 +5",
+                      "zh-TW": "專注 +5",
+                      "zh-CN": "专注 +5"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "reward_stat": "JST_PROTECT",
+                    "min": 5,
+                    "max": 5,
+                    "text": {
+                      "ko-KR": "보호 +5",
+                      "en-US": "Protection +5",
+                      "ja-JP": "保護 +5",
+                      "zh-TW": "保護 +5",
+                      "zh-CN": "保护 +5"
+                    }
+                  }
+                ],
+                [
+                  {
                     "type": "RT_JOURNEY_ITEM",
-                    "reward_id": 5270003,
+                    "reward_id": 5270006,
                     "min": 1,
                     "max": 1,
                     "ref": {
                       "kind": "RT_JOURNEY_ITEM",
-                      "id": 5270003,
+                      "id": 5270006,
                       "name": {
-                        "ko-KR": "기초 훈련 교본 - 응용전술편",
-                        "en-US": "Basic Training Manual - Applied Tactics",
-                        "ja-JP": "基礎トレーニング教本 - 応用戦術編",
-                        "zh-TW": "基礎訓練教程 - 應用戰術篇",
-                        "zh-CN": "基础训练教程-应用战术篇"
+                        "ko-KR": "훈련의 방향성_03",
+                        "en-US": "Direction of Training_03",
+                        "ja-JP": "トレーニングの方向性_03",
+                        "zh-TW": "訓練的方向性_03",
+                        "zh-CN": "训练的方向性_03"
                       },
-                      "image": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_TACTICS.webp",
+                      "image": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
                       "rarity": "IG_RARE"
                     },
-                    "icon": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_TACTICS.webp",
+                    "icon": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
                     "text": {
-                      "ko-KR": "기초 훈련 교본 - 응용전술편",
-                      "en-US": "Basic Training Manual - Applied Tactics",
-                      "ja-JP": "基礎トレーニング教本 - 応用戦術編",
-                      "zh-TW": "基礎訓練教程 - 應用戰術篇",
-                      "zh-CN": "基础训练教程-应用战术篇"
+                      "ko-KR": "훈련의 방향성_03",
+                      "en-US": "Direction of Training_03",
+                      "ja-JP": "トレーニングの方向性_03",
+                      "zh-TW": "訓練的方向性_03",
+                      "zh-CN": "训练的方向性_03"
+                    }
+                  }
+                ]
+              ],
+              "failure_rewards": null
+            }
+          ]
+        },
+        {
+          "name": {
+            "ko-KR": "전술 운용에 도움이 되는 응원",
+            "en-US": "An encouragement that helps with tactics operations",
+            "ja-JP": "戦術運用に役立つ応援",
+            "zh-TW": "",
+            "zh-CN": ""
+          },
+          "variants": [
+            {
+              "condition": null,
+              "success_rewards": [
+                [
+                  {
+                    "type": "RT_COIN",
+                    "min": 20,
+                    "max": 20,
+                    "text": {
+                      "ko-KR": "오래된 주화 +20",
+                      "en-US": "Old Coin +20",
+                      "ja-JP": "古のコイン +20",
+                      "zh-TW": "古幣 +20",
+                      "zh-CN": "古币 +20"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_JOURNEY_ITEM",
+                    "reward_id": 5270007,
+                    "min": 1,
+                    "max": 1,
+                    "ref": {
+                      "kind": "RT_JOURNEY_ITEM",
+                      "id": 5270007,
+                      "name": {
+                        "ko-KR": "훈련의 방향성_04",
+                        "en-US": "Direction of Training_04",
+                        "ja-JP": "トレーニングの方向性_04",
+                        "zh-TW": "訓練的方向性_04",
+                        "zh-CN": "训练的方向性_04"
+                      },
+                      "image": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
+                      "rarity": "IG_RARE"
+                    },
+                    "icon": "images/items/JOURNEY_ITEM_DOLL_TOKEN.webp",
+                    "text": {
+                      "ko-KR": "훈련의 방향성_04",
+                      "en-US": "Direction of Training_04",
+                      "ja-JP": "トレーニングの方向性_04",
+                      "zh-TW": "訓練的方向性_04",
+                      "zh-CN": "训练的方向性_04"
                     }
                   }
                 ]
@@ -21032,7 +21328,11 @@
         20103,
         20104,
         20105,
-        20106
+        20106,
+        20107,
+        20108,
+        20109,
+        20110
       ],
       "name": {
         "ko-KR": "고대 구원자의 유물",
@@ -21092,7 +21392,8 @@
                       5370008,
                       5370009,
                       5370010,
-                      5370011
+                      5370011,
+                      5370012
                     ],
                     "option_refs": [
                       {
@@ -21236,6 +21537,19 @@
                           "zh-CN": "古代救援者的图腾 XX2"
                         },
                         "image": "images/items/JOURNEY_ITEM_SAVIOR_TOTEM.webp",
+                        "rarity": "IG_UNIQUE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5370012,
+                        "name": {
+                          "ko-KR": "고대 구원자의 가면 IX",
+                          "en-US": "Ancient Savior's Mask IX",
+                          "ja-JP": "古代救援者の仮面IX",
+                          "zh-TW": "古代救援者的文物IX",
+                          "zh-CN": "古代救援者的文物IX"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SAVIOR_MASK.webp",
                         "rarity": "IG_UNIQUE"
                       }
                     ],

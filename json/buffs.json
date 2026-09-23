@@ -909,18 +909,18 @@
     "id": 1037,
     "str_id": "BI_INVINCIBLE",
     "name": {
-      "ko-KR": "",
-      "en-US": "",
-      "ja-JP": "",
-      "zh-TW": "",
-      "zh-CN": ""
+      "ko-KR": "무적",
+      "en-US": "Invincibility",
+      "ja-JP": "無敵",
+      "zh-TW": "無敵",
+      "zh-CN": "无敌"
     },
     "desc": {
-      "ko-KR": "",
-      "en-US": "",
-      "ja-JP": "",
-      "zh-TW": "",
-      "zh-CN": ""
+      "ko-KR": "지속 턴 동안 생명력 피해를 받지 않습니다.",
+      "en-US": "Will not take HP damage for the duration.",
+      "ja-JP": "効果が続く間、ダメージを受けません。",
+      "zh-TW": "在持續回合期間不受傷害。",
+      "zh-CN": "在持续回合期间不受伤害。"
     },
     "stats": [],
     "image": "images/buffs/BUFF_INVINCIBLE.webp"
@@ -1758,7 +1758,7 @@
     "desc": {
       "ko-KR": "전체 공격에 피격 시 받는 피해량이 20% 증가합니다.",
       "en-US": "Damage taken from all-target attacks increases by 20%.",
-      "ja-JP": "全体攻撃による被ダメージが20%増加する。",
+      "ja-JP": "全体攻撃を受けた時、被ダメージが20％上がる。",
       "zh-TW": "受到全體攻擊時，所受傷害量增加20%。",
       "zh-CN": "受到全体攻击时，所受伤害量增加20%。"
     },
@@ -2995,8 +2995,8 @@
       "ko-KR": "강인도 격파(해제불가)",
       "en-US": "Toughness Broken (Undispellable)",
       "ja-JP": "強靭度ブレイク(解除不可)",
-      "zh-TW": "強韌度突破（無法解除）",
-      "zh-CN": "强韧度突破（无法解除）"
+      "zh-TW": "強韌度擊破（無法解除）",
+      "zh-CN": "强韧度击破（无法解除）"
     },
     "desc": {
       "ko-KR": "강인도 회복 전까지 받는 피해량이 15% 증가합니다.",
@@ -3021,8 +3021,8 @@
       "ko-KR": "강인도 격파(해제불가)",
       "en-US": "Toughness Broken (Undispellable)",
       "ja-JP": "強靭度ブレイク(解除不可)",
-      "zh-TW": "強韌度突破（無法解除）",
-      "zh-CN": "强韧度突破（无法解除）"
+      "zh-TW": "強韌度擊破（無法解除）",
+      "zh-CN": "强韧度击破（无法解除）"
     },
     "desc": {
       "ko-KR": "강인도 회복 전까지 받는 피해량이 15% 증가합니다.",
@@ -3047,8 +3047,8 @@
       "ko-KR": "강인도 격파(해제불가)",
       "en-US": "Toughness Broken (Undispellable)",
       "ja-JP": "強靭度ブレイク(解除不可)",
-      "zh-TW": "強韌度突破（無法解除）",
-      "zh-CN": "强韧度突破（无法解除）"
+      "zh-TW": "強韌度擊破（無法解除）",
+      "zh-CN": "强韧度击破（无法解除）"
     },
     "desc": {
       "ko-KR": "강인도 회복 전까지 받는 피해량이 15% 증가합니다.",
@@ -3073,8 +3073,8 @@
       "ko-KR": "강인도 격파(해제불가)",
       "en-US": "Toughness Broken (Undispellable)",
       "ja-JP": "強靭度ブレイク(解除不可)",
-      "zh-TW": "強韌度突破（無法解除）",
-      "zh-CN": "强韧度突破（无法解除）"
+      "zh-TW": "強韌度擊破（無法解除）",
+      "zh-CN": "强韧度击破（无法解除）"
     },
     "desc": {
       "ko-KR": "강인도 회복 전까지 받는 피해량이 15% 증가합니다.",
@@ -8186,7 +8186,7 @@
     "desc": {
       "ko-KR": "장막 베기 사용 후 치명타 피해가 {0}%씩 증가합니다. 최대 5회 중첩됩니다.",
       "en-US": "CRIT DMG increases by {0}% after using Veil Cleave. Stacks up to 5 times.",
-      "ja-JP": "とばり斬り使用後、会心ダメージが{0}%ずつ上がる。最大5回までスタック可能。",
+      "ja-JP": "とばり斬り使用後、会心ダメージが{0}%ずつ上がる。この効果は最大5回までスタックできる。",
       "zh-TW": "使用帷幕斬擊後，暴擊傷害增加{0}%。最多可疊加5次。",
       "zh-CN": "使用帷幕斩击后，暴击伤害增加{0}%。最多可叠加5次。"
     },
@@ -8238,7 +8238,7 @@
     "desc": {
       "ko-KR": "전체 공격에 피격 시 받는 피해량이 20% 증가합니다.",
       "en-US": "Damage taken from all-target attacks increases by 20%.",
-      "ja-JP": "全体攻撃による被ダメージが20%増加する。",
+      "ja-JP": "全体攻撃を受けた時、被ダメージが20％上がる。",
       "zh-TW": "受到全體攻擊時，所受傷害量增加20%。",
       "zh-CN": "受到全体攻击时，所受伤害量增加20%。"
     },
@@ -8367,7 +8367,7 @@
     "desc": {
       "ko-KR": "꺾이지 않는 일격 사용 후 기본기 피해량이 {0}%씩 증가합니다. 최대 3회 중첩됩니다.",
       "en-US": "Basic Skill DMG increases by {0}% after using Unyielding Strike. Stacks up to 3 times.",
-      "ja-JP": "不屈の一撃使用後、基本スキルダメージが{0}%ずつ上がる。最大3回までスタック可能。",
+      "ja-JP": "不屈の一撃使用後、基本スキルのダメージが{0}%ずつ上がる。この効果は最大3回までスタックできる。",
       "zh-TW": "使用不屈不撓的一擊後，普攻傷害量增加{0}%。最多可疊加3次。",
       "zh-CN": "使用不屈不挠的一击后，普攻伤害量增加{0}%。最多可叠加3次。"
     },
@@ -8410,6 +8410,46 @@
       }
     ],
     "image": "images/buffs/BUFF_MONASTIR_RULES.webp"
+  },
+  {
+    "id": 10131,
+    "str_id": "BI_KINGDOM_PRAY_1",
+    "name": {
+      "ko-KR": "전력지원 생명력 체크용 버프",
+      "en-US": "All-Out Support HP Check Buff",
+      "ja-JP": "全力支援HPチェック用バフ",
+      "zh-TW": "生命力檢查用增益",
+      "zh-CN": "生命力检查用增益"
+    },
+    "desc": {
+      "ko-KR": "모나스티르의 전력지원 사용 시 생명력 체크용 더미 버프입니다.",
+      "en-US": "Dummy buff for HP check when using Monastir's All-Out Support",
+      "ja-JP": "モナスティルの全力支援使用時、HPチェック用ダミーバフです。",
+      "zh-TW": "莫納斯提爾全力支援",
+      "zh-CN": "莫纳斯提尔全力支持"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10132,
+    "str_id": "BI_KINGDOM_PRAY_2",
+    "name": {
+      "ko-KR": "도약 확인용 버프",
+      "en-US": "Leap Check Buff",
+      "ja-JP": "跳躍確認用バフ",
+      "zh-TW": "躍進確認用增益",
+      "zh-CN": "跃进确认用增益"
+    },
+    "desc": {
+      "ko-KR": "도약 확인용 버프입니다.",
+      "en-US": "Leap Check Buff",
+      "ja-JP": "跳躍確認用バフです。",
+      "zh-TW": "躍進確認用增益。",
+      "zh-CN": "跃进确认用增益。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10141,
@@ -8643,7 +8683,7 @@
     "desc": {
       "ko-KR": "피격 시 효과 적중이 {0}%씩 증가합니다. 최대 5회 중첩됩니다.",
       "en-US": "Effect Hit increases by {0}% when attacked. Stacks up to 5 times.",
-      "ja-JP": "攻撃を受けると、効果命中が{0}%ずつ上がる。最大5回までスタック可能。",
+      "ja-JP": "攻撃を受ける時、効果命中が{0}%ずつ上がる。この効果は最大5回までスタックできる。",
       "zh-TW": "受到攻擊時，效果命中增加{0}%。最多可疊加5次。",
       "zh-CN": "受到攻击时，效果命中增加{0}%。最多可叠加5次。"
     },
@@ -8655,6 +8695,37 @@
       }
     ],
     "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10212,
+    "str_id": "BI_MAGICIAN_DRUID_2",
+    "name": {
+      "ko-KR": "로로카!(해제불가)",
+      "en-US": "Roroca! (Undispellable)",
+      "ja-JP": "ロロカ！(解除不可)",
+      "zh-TW": "洛洛卡！（無法解除）",
+      "zh-CN": "洛洛卡！（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "공격력이 15% 증가하고 치명타 피해가 20% 증가합니다.",
+      "en-US": "Increases ATK by 15% and CRIT DMG by 20%.",
+      "ja-JP": "攻撃力が15%上がり、会心ダメージが20%上がる。",
+      "zh-TW": "攻擊力增加15%，暴擊傷害增加20%。",
+      "zh-CN": "攻击力增加15%，暴击伤害增加20%。"
+    },
+    "stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "value": 1500
+      },
+      {
+        "type": "crit_dmg",
+        "is_percent": true,
+        "value": 2000
+      }
+    ],
+    "image": "images/buffs/BUFF_ROROKA.webp"
   },
   {
     "id": 10231,
@@ -8872,7 +8943,7 @@
     "desc": {
       "ko-KR": "턴 시작 시 효과 적중이 {0}%씩 증가합니다. 최대 3회 중첩됩니다.",
       "en-US": "Effect Hit increases by {0}% at the start of the turn. Stacks up to 3 times.",
-      "ja-JP": "ターン開始時、効果命中が{0}%ずつ上がる。最大3回までスタック可能。",
+      "ja-JP": "ターン開始時、効果命中が{0}%ずつ上がる。この効果は最大3回までスタックできる。",
       "zh-TW": "每回合開始時，效果命中增加{0}%。最多可疊加3次。",
       "zh-CN": "每回合开始时，效果命中增加{0}%。最多可叠加3次。"
     },
@@ -8883,6 +8954,26 @@
         "value": 100
       }
     ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10272,
+    "str_id": "BI_RECON_AMULET_2",
+    "name": {
+      "ko-KR": "냉각 확인용 버프",
+      "en-US": "Chill Check Buff",
+      "ja-JP": "冷却確認用バフ",
+      "zh-TW": "冷凍確認用增益",
+      "zh-CN": "冷冻确认用增益"
+    },
+    "desc": {
+      "ko-KR": "냉각 확인용 버프입니다.",
+      "en-US": "Chill Check Buff",
+      "ja-JP": "冷却確認用バフです。",
+      "zh-TW": "冷凍確認用增益。",
+      "zh-CN": "冷冻确认用增益。"
+    },
+    "stats": [],
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
@@ -9081,8 +9172,8 @@
     },
     "desc": {
       "ko-KR": "효과 저항이 20%, 속도가 10% 감소합니다.",
-      "en-US": "Effect RES decreases by 20% and SPD by 10%.",
-      "ja-JP": "効果耐性が20%、速度が10%低下する。",
+      "en-US": "Reduces Effect RES by 20% and SPD by 10%.",
+      "ja-JP": "効果耐性が20%、速度が10%減少する。",
       "zh-TW": "效果抗性減少20%，速度減少10%。",
       "zh-CN": "效果抗性减少20%，速度减少10%。"
     },
@@ -9113,7 +9204,7 @@
     "desc": {
       "ko-KR": "기본기 사용 후 적이 약화 효과 상태이면 자신의 공격력이 {0}%씩 증가합니다. 최대 5회 중첩됩니다.",
       "en-US": "Self ATK increases by {0}% after using a Basic Skill if the target has a debuff. Stacks up to 5 times.",
-      "ja-JP": "基本スキル使用後、敵が弱体化状態の場合、自身の攻撃力が{0}%ずつ上がる。最大5回までスタック可能。",
+      "ja-JP": "基本スキル使用後、敵が弱体化状態の場合、自身の攻撃力が{0}%ずつ上がる。この効果は最大5回までスタックできる。",
       "zh-TW": "使用普攻後，若敵人為弱化效果狀態，則自身的攻擊力增加{0}%。最多可疊加5次。",
       "zh-CN": "使用普攻后，若敌人为弱化效果状态，则自身的攻击力增加{0}%。最多可叠加5次。"
     },
@@ -9124,6 +9215,26 @@
         "value": 100
       }
     ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10343,
+    "str_id": "BI_WEST_ROD_3",
+    "name": {
+      "ko-KR": "게이지 감소 체크용 버프",
+      "en-US": "Action Gauge Down Check Buff",
+      "ja-JP": "ゲージ減少チェック用バフ",
+      "zh-TW": "減少檢查用增益",
+      "zh-CN": "减少检查用增益"
+    },
+    "desc": {
+      "ko-KR": "미지의 주문 상태 판정용 더미 버프입니다.",
+      "en-US": "Unknown Hex Check Dummy Buff",
+      "ja-JP": "未知の呪文状態判定用ダミーバフです。",
+      "zh-TW": "未知咒語受擊虛擬增益。",
+      "zh-CN": "未知咒语受击虚拟增益。"
+    },
+    "stats": [],
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
@@ -9773,8 +9884,8 @@
     },
     "desc": {
       "ko-KR": "공격력이 10% 감소합니다.",
-      "en-US": "ATK decreases by 10%.",
-      "ja-JP": "攻撃力が10%低下する。",
+      "en-US": "Reduces ATK by 10%.",
+      "ja-JP": "攻撃力が10%減少する。",
       "zh-TW": "攻擊力減少10%。",
       "zh-CN": "攻击力减少10%。"
     },
@@ -9786,6 +9897,26 @@
       }
     ],
     "image": "images/buffs/DEBUFF_TWISTED_DREAMY.webp"
+  },
+  {
+    "id": 10492,
+    "str_id": "BI_INDEPENDENT_DRAGON_2",
+    "name": {
+      "ko-KR": "뒤엉킨 꿈결 확인용 버프",
+      "en-US": "Entangled Dream Check Buff",
+      "ja-JP": "絡み合う夢確認用バフ",
+      "zh-TW": "糾纏的夢境確認用增益",
+      "zh-CN": "纠缠的梦境确认用增益"
+    },
+    "desc": {
+      "ko-KR": "피격 시 공격자의 뒤엉킨 꿈결 확인용 더미 버프입니다.",
+      "en-US": "Dummy buff used for attackers' Entangled Dream when attacked",
+      "ja-JP": "攻撃を受けた時、攻撃者の絡み合う夢確認用バフです。",
+      "zh-TW": "糾纏的夢境確認用增益",
+      "zh-CN": "纠缠的梦境确认用增益"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 10511,
@@ -9824,15 +9955,20 @@
       "zh-CN": "兔子先生的调查咨询"
     },
     "desc": {
-      "ko-KR": "치명타 확률이 15% 증가합니다.",
-      "en-US": "CRIT Rate increases by 15%.",
-      "ja-JP": "会心率が15%上がる。",
-      "zh-TW": "暴擊率增加15%。",
-      "zh-CN": "暴击率增加15%。"
+      "ko-KR": "치명타 확률이 20% 증가하고 속도가 15% 증가합니다.",
+      "en-US": "Increases CRIT Rate by 20% and SPD by 15%.",
+      "ja-JP": "会心率が20％上がり、速度が15％上がる。",
+      "zh-TW": "暴擊率增加20%，速度額增加15%。",
+      "zh-CN": "暴击率增加20%，速度额增加15%。"
     },
     "stats": [
       {
         "type": "crit_rate",
+        "is_percent": true,
+        "value": 2000
+      },
+      {
+        "type": "spd",
         "is_percent": true,
         "value": 1500
       }
@@ -10723,7 +10859,7 @@
     "desc": {
       "ko-KR": "공격력이 10%씩 증가합니다. 최대 5회 중첩됩니다.",
       "en-US": "ATK increases by 10%. Stacks up to 5 times.",
-      "ja-JP": "攻撃力が10%ずつ上がる。最大5回までスタック可能。",
+      "ja-JP": "攻撃力が10%ずつ上がる。この効果は最大5回までスタックできる。",
       "zh-TW": "攻擊力增加10%。最多可疊加5次。",
       "zh-CN": "攻击力增加10%。最多可叠加5次。"
     },
@@ -11847,7 +11983,7 @@
     "desc": {
       "ko-KR": "피해량이 {0}%씩 증가합니다. 해당 효과는 중첩됩니다.",
       "en-US": "Increases damage dealt by {0}%. This effect can stack.",
-      "ja-JP": "ダメージが{0}%ずつ上がる。この効果はスタック可能。",
+      "ja-JP": "ダメージが{0}%ずつ上がる。この効果はスタックできる。",
       "zh-TW": "傷害量增加{0}%。該效果可疊加。",
       "zh-CN": "伤害量增加{0}%。该效果可叠加。"
     },
@@ -12340,7 +12476,7 @@
     "desc": {
       "ko-KR": "피해량이 {0}%씩 증가합니다. 해당 효과는 중첩됩니다.",
       "en-US": "Increases damage dealt by {0}%. This effect can stack.",
-      "ja-JP": "ダメージが{0}%ずつ上がる。この効果はスタック可能。",
+      "ja-JP": "ダメージが{0}%ずつ上がる。この効果はスタックできる。",
       "zh-TW": "傷害量增加{0}%。該效果可疊加。",
       "zh-CN": "伤害量增加{0}%。该效果可叠加。"
     },
@@ -12438,7 +12574,7 @@
     "desc": {
       "ko-KR": "공격력이 10%씩 증가합니다. 최대 5회 중첩됩니다.",
       "en-US": "ATK increases by 10%. Stacks up to 5 times.",
-      "ja-JP": "攻撃力が10%ずつ上がる。最大5回までスタック可能。",
+      "ja-JP": "攻撃力が10%ずつ上がる。この効果は最大5回までスタックできる。",
       "zh-TW": "攻擊力增加10%。最多可疊加5次。",
       "zh-CN": "攻击力增加10%。最多可叠加5次。"
     },
@@ -12462,9 +12598,9 @@
       "zh-CN": "烙印"
     },
     "desc": {
-      "ko-KR": "공허징벌자가 해당 유닛을 우선적으로 공격합니다.",
-      "en-US": "The Void Punisher prioritizes attacking this unit.",
-      "ja-JP": "空虚の懲罰者がこのユニットを優先的に攻撃する。",
+      "ko-KR": "공허목도자가 해당 유닛을 우선적으로 공격합니다.",
+      "en-US": "The Void Witness prioritizes attacking this unit.",
+      "ja-JP": "空虚の目撃者がこのユニットを優先的に攻撃する。",
       "zh-TW": "虛空懲罰者會優先攻擊該角色。",
       "zh-CN": "虚空惩罚者会优先攻击该角色。"
     },
@@ -13826,6 +13962,83 @@
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
+    "id": 300455,
+    "str_id": "BI_EXCEED_UNSEAL_6",
+    "name": {
+      "ko-KR": "제행무상 체크용 버프",
+      "en-US": "Impermanent Existence Check Buff",
+      "ja-JP": "諸行無常チェック用バフ",
+      "zh-TW": "諸行無常檢查用增益",
+      "zh-CN": "诸行无常检查用增益"
+    },
+    "desc": {
+      "ko-KR": "제행무상 체크용 버프",
+      "en-US": "Impermanent Existence Check Buff",
+      "ja-JP": "諸行無常チェック用バフ",
+      "zh-TW": "諸行無常檢查用增益",
+      "zh-CN": "诸行无常检查用增益"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 300456,
+    "str_id": "BI_EXCEED_UNSEAL_7",
+    "name": {
+      "ko-KR": "존재의 증명",
+      "en-US": "Proof of Existence",
+      "ja-JP": "存在の証明",
+      "zh-TW": "存在證明",
+      "zh-CN": "存在证明"
+    },
+    "desc": {
+      "ko-KR": "존재의 증명",
+      "en-US": "Proof of Existence",
+      "ja-JP": "存在の証明",
+      "zh-TW": "存在證明",
+      "zh-CN": "存在证明"
+    },
+    "stats": [
+      {
+        "type": "def",
+        "is_percent": true,
+        "value": 100
+      },
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": 100
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 300457,
+    "str_id": "BI_EXCEED_UNSEAL_8",
+    "name": {
+      "ko-KR": "드러나는 시선",
+      "en-US": "Revealing Gaze",
+      "ja-JP": "あらわになる視線",
+      "zh-TW": "顯露的視線",
+      "zh-CN": "显露的视线"
+    },
+    "desc": {
+      "ko-KR": "드러나는 시선",
+      "en-US": "Revealing Gaze",
+      "ja-JP": "あらわになる視線",
+      "zh-TW": "顯露的視線",
+      "zh-CN": "显露的视线"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 500
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
     "id": 300461,
     "str_id": "BI_BELLWETHER_HORN_1",
     "name": {
@@ -14569,7 +14782,7 @@
     "desc": {
       "ko-KR": "피해량이 {0}%씩 증가합니다. 해당 효과는 중첩됩니다.",
       "en-US": "Increases damage dealt by {0}%. This effect can stack.",
-      "ja-JP": "ダメージが{0}%ずつ上がる。この効果はスタック可能。",
+      "ja-JP": "ダメージが{0}%ずつ上がる。この効果はスタックできる。",
       "zh-TW": "傷害量增加{0}%。該效果可疊加。",
       "zh-CN": "伤害量增加{0}%。该效果可叠加。"
     },
@@ -15050,7 +15263,7 @@
     "id": 300721,
     "str_id": "BI_TUNER_CROWN_PURPLE_1",
     "name": {
-      "ko-KR": "악상",
+      "ko-KR": "악상(해제불가)",
       "en-US": "Motif",
       "ja-JP": "楽想",
       "zh-TW": "樂思",
@@ -15650,7 +15863,7 @@
     "desc": {
       "ko-KR": "피해량이 5%씩 증가합니다. 해당 효과는 중첩됩니다.",
       "en-US": "Increases damage dealt by 5%. This effect can stack.",
-      "ja-JP": "ダメージが5%ずつ上がる。この効果はスタック可能。",
+      "ja-JP": "ダメージが5%ずつ上がる。この効果はスタックできる。",
       "zh-TW": "傷害量增加5%。該效果可疊加。",
       "zh-CN": "伤害量增加5%。该效果可叠加。"
     },
@@ -17444,8 +17657,8 @@
     "str_id": "BI_SILVERPLATE_CAPTAIN_WHITE_BOSS_2",
     "name": {
       "ko-KR": "약화효과 비례 피해량 감소 디버프",
-      "en-US": "Debuff-Scaling Damage Reduction",
-      "ja-JP": "弱体効果比例ダメージ減少デバフ",
+      "en-US": "Debuff-Scaling Damage Reduction Debuff",
+      "ja-JP": "弱体化効果比例ダメージ減少デバフ",
       "zh-TW": "依弱化效果比例降低傷害的減益效果",
       "zh-CN": "依弱化效果比例降低伤害的减益效果"
     },
@@ -17478,7 +17691,7 @@
     "desc": {
       "ko-KR": "피해량이 5%씩 증가합니다. 해당 효과는 중첩됩니다.",
       "en-US": "Increases damage dealt by 5%. This effect can stack.",
-      "ja-JP": "ダメージが5%ずつ上がる。この効果はスタック可能。",
+      "ja-JP": "ダメージが5%ずつ上がる。この効果はスタックできる。",
       "zh-TW": "傷害量增加5%。該效果可疊加。",
       "zh-CN": "伤害量增加5%。该效果可叠加。"
     },
@@ -17737,14 +17950,14 @@
     "str_id": "BI_DOOMSDAY_BEAST_BOSS_ANIMSET2",
     "name": {
       "ko-KR": "바스커빌의 괴수 애니메이션 변경용 버프",
-      "en-US": "Monster of the Baskervilles Animation Change Buff",
+      "en-US": "Beast of the Baskervilles Animation Change Buff",
       "ja-JP": "バスカヴィル家の怪獣のアニメーション変更用バフ",
       "zh-TW": "巴斯克維爾巨獸動畫變更用增益",
       "zh-CN": "巴斯克维尔巨兽动画变更用增益"
     },
     "desc": {
       "ko-KR": "바스커빌의 괴수 애니메이션 변경용 버프입니다.",
-      "en-US": "Monster of the Baskervilles Animation change buff",
+      "en-US": "Beast of the Baskervilles Animation change buff",
       "ja-JP": "バスカヴィル家の怪獣のアニメーション変更用バフです。",
       "zh-TW": "巴斯克維爾巨獸動畫變更用增益。",
       "zh-CN": "巴斯克维尔巨兽动画变更用增益。"
@@ -17757,14 +17970,14 @@
     "str_id": "BI_DOOMSDAY_BEAST_COOL_TURN_UP_1",
     "name": {
       "ko-KR": "바스커빌의 괴수 쿨타임 체크용 버프",
-      "en-US": "Monster of the Baskervilles Cooldown Check Buff",
+      "en-US": "Beast of the Baskervilles Cooldown Check Buff",
       "ja-JP": "バスカヴィル家の怪獣のクールタイムチェック用バフ",
       "zh-TW": "巴斯克維爾巨獸冷卻時間檢查用增益",
       "zh-CN": "巴斯克维尔巨兽冷却时间检查用增益"
     },
     "desc": {
       "ko-KR": "바스커빌의 괴수 쿨타임 체크용 버프입니다.",
-      "en-US": "Monster of the Baskervilles Cooldown Check Buff",
+      "en-US": "Beast of the Baskervilles Cooldown Check Buff",
       "ja-JP": "バスカヴィル家の怪獣のクールタイムチェック用バフです。",
       "zh-TW": "巴斯克維爾巨獸冷卻時間檢查用增益。",
       "zh-CN": "巴斯克维尔巨兽冷却时间检查用增益。"
@@ -17777,14 +17990,14 @@
     "str_id": "BI_DOOMSDAY_BEAST_COOL_TURN_UP_2",
     "name": {
       "ko-KR": "바스커빌의 괴수 쿨타임 증가용 버프",
-      "en-US": "Monster of the Baskervilles Cooldown Increase Buff",
+      "en-US": "Beast of the Baskervilles Cooldown Increase Buff",
       "ja-JP": "バスカヴィル家の怪獣のクールタイム増加用バフ",
       "zh-TW": "巴斯克維爾巨獸冷卻時間增加檢查用增益",
       "zh-CN": "巴斯克维尔巨兽冷却时间增加检查用增益"
     },
     "desc": {
       "ko-KR": "바스커빌의 괴수 쿨타임 증가용 버프입니다.",
-      "en-US": "Monster of the Baskervilles Cooldown Increase Buff",
+      "en-US": "Beast of the Baskervilles Cooldown Increase Buff",
       "ja-JP": "バスカヴィル家の怪獣のクールタイム増加用バフです。",
       "zh-TW": "巴斯克維爾巨獸冷卻時間增加檢查用增益",
       "zh-CN": "巴斯克维尔巨兽冷却时间增加检查用增益"
@@ -17816,6 +18029,535 @@
         "value": 500
       }
     ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301091,
+    "str_id": "BI_MAID_LANTERN_BOSS_COSMO_1",
+    "name": {
+      "ko-KR": "안식을 위한 기도(해제불가)",
+      "en-US": "Prayer for Peace (Undispellable)",
+      "ja-JP": "安息のための祈り(解除不可)",
+      "zh-TW": "為安息而祈禱（無法解除）",
+      "zh-CN": "为安息而祈祷（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "중첩 당 주는 피해량이 10% 증가하고, 단일 공격으로 피격 시 받는 피해량이 10% 감소합니다.",
+      "en-US": "Increases damage dealt by 10% and reduces damage taken from single-target attacks by 10% per stack.",
+      "ja-JP": "スタックにつき、ダメージが10％上がり、単体攻撃を受けた時、被ダメージが10％下がる。",
+      "zh-TW": "每層使造成的傷害量增加10%，受到單一攻擊時，所受傷害量減少10%。",
+      "zh-CN": "每层使造成的伤害量增加10%，受到单一攻击时，所受伤害量减少10%。"
+    },
+    "stats": [
+      {
+        "type": "damage_reduce_skill_enemy_one",
+        "is_percent": true,
+        "value": 1000
+      },
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 1000
+      }
+    ],
+    "image": "images/buffs/BUFF_PRAYER_FOR_REST.webp"
+  },
+  {
+    "id": 301092,
+    "str_id": "BI_MAID_LANTERN_BOSS_COSMO_2",
+    "name": {
+      "ko-KR": "운명 부정",
+      "en-US": "Fate Denial",
+      "ja-JP": "運命否定",
+      "zh-TW": "否定命運",
+      "zh-CN": "否定命运"
+    },
+    "desc": {
+      "ko-KR": "방어력이 70% 감소합니다. 전체 공격으로 피격 시 받는 피해량이 200% 증가합니다.",
+      "en-US": "Reduces DEF by 70%. Increases damage taken by 200% when attacked by an AoE attack.",
+      "ja-JP": "防御力が70％下がる。全体攻撃を受けた時、被ダメージが200％上がる。",
+      "zh-TW": "防禦力減少70%。受到全體攻擊時，所受傷害量增加200%。",
+      "zh-CN": "防御力减少70%。受到全体攻击时，所受伤害量增加200%。"
+    },
+    "stats": [
+      {
+        "type": "def",
+        "is_percent": true,
+        "value": -7000
+      },
+      {
+        "type": "damage_reduce_skill_enemy_all",
+        "is_percent": true,
+        "value": -20000
+      }
+    ],
+    "image": "images/buffs/DEBUFF_DEFIANCE_OF_FATE.webp"
+  },
+  {
+    "id": 301093,
+    "str_id": "BI_MAID_LANTERN_BOSS_COSMO_3",
+    "name": {
+      "ko-KR": "뒤틀린 염원(해제불가)",
+      "en-US": "Twisted Desire (Undispellable)",
+      "ja-JP": "捻じれた念願(解除不可)",
+      "zh-TW": "扭曲的願望（無法解除）",
+      "zh-CN": "扭曲的愿望（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "공격력이 10%씩 증가합니다. 최대 5회 중첩됩니다.",
+      "en-US": "ATK increases by 10%. Stacks up to 5 times.",
+      "ja-JP": "攻撃力が10%ずつ上がる。この効果は最大5回までスタックできる。",
+      "zh-TW": "攻擊力增加10%。最多可疊加5次。",
+      "zh-CN": "攻击力增加10%。最多可叠加5次。"
+    },
+    "stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "value": 1000
+      }
+    ],
+    "image": "images/buffs/BUFF_TWISTED_WISH.webp"
+  },
+  {
+    "id": 301094,
+    "str_id": "BI_MAID_LANTERN_BOSS_COSMO_4",
+    "name": {
+      "ko-KR": "끝없는 저주",
+      "en-US": "Endless Curse",
+      "ja-JP": "果てしない呪い",
+      "zh-TW": "無盡的詛咒",
+      "zh-CN": "无尽的诅咒"
+    },
+    "desc": {
+      "ko-KR": "피해량이 {0}%씩 증가합니다. 해당 효과는 중첩됩니다.",
+      "en-US": "Increases damage dealt by {0}%. This effect can stack.",
+      "ja-JP": "ダメージが{0}%ずつ上がる。この効果はスタックできる。",
+      "zh-TW": "傷害量增加{0}%。該效果可疊加。",
+      "zh-CN": "伤害量增加{0}%。该效果可叠加。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 500
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301095,
+    "str_id": "BI_MAID_LANTERN_BOSS_COSMO_5",
+    "name": {
+      "ko-KR": "위선의 가면(해제불가)",
+      "en-US": "Mask of Hypocrisy (Undispellable)",
+      "ja-JP": "偽善の仮面(解除不可)",
+      "zh-TW": "虛偽的面具（無法解除）",
+      "zh-CN": "虚伪的面具（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "속도가 5%씩 증가합니다. 해당 효과는 중첩됩니다.",
+      "en-US": "Increases SPD by 5%. This effect stacks.",
+      "ja-JP": "速度が5%ずつ上がる。この効果はスタックできる。",
+      "zh-TW": "速度增加5%。該效果可疊加。",
+      "zh-CN": "速度增加5%。该效果可叠加。"
+    },
+    "stats": [
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": 500
+      }
+    ],
+    "image": "images/buffs/BUFF_HYPOCRITES_MASK.webp"
+  },
+  {
+    "id": 301101,
+    "str_id": "BI_PUNISHER_ARMOR_RED_1",
+    "name": {
+      "ko-KR": "방어 형태",
+      "en-US": "Defensive Stance",
+      "ja-JP": "防御形態",
+      "zh-TW": "防禦狀態",
+      "zh-CN": "防御状态"
+    },
+    "desc": {
+      "ko-KR": "방어력이 10% 증가하고 효과 저항이 20% 증가합니다.",
+      "en-US": "Increases DEF by 10% and Effect RES by 20%.",
+      "ja-JP": "防御力が10%、効果耐性が20%上がる。",
+      "zh-TW": "防禦力增加10%，效果抗性增加20%。",
+      "zh-CN": "防御力增加10%，效果抗性增加20%。"
+    },
+    "stats": [
+      {
+        "type": "def",
+        "is_percent": true,
+        "value": 1000
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "value": 2000
+      }
+    ],
+    "image": "images/buffs/BUFF_DEFENSIVE_POSTURE.webp"
+  },
+  {
+    "id": 301102,
+    "str_id": "BI_PUNISHER_ARMOR_RED_2",
+    "name": {
+      "ko-KR": "분노(해제불가)",
+      "en-US": "Rage (Undispellable)",
+      "ja-JP": "怒り(解除不可)",
+      "zh-TW": "憤怒（無法解除）",
+      "zh-CN": "愤怒（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "피해량이 8%씩 증가합니다. 최대 10회 중첩됩니다.",
+      "en-US": "Increases damage dealt by 8%. Stacks up to 10 times.",
+      "ja-JP": "ダメージが8％ずつ上がる。この効果は10回までスタックできる。",
+      "zh-TW": "傷害量增加8%。最多可疊加10次。",
+      "zh-CN": "伤害量增加8%。最多可叠加10次。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 800
+      }
+    ],
+    "image": "images/buffs/BUFF_RAGE.webp"
+  },
+  {
+    "id": 301103,
+    "str_id": "BI_PUNISHER_ARMOR_RED_3",
+    "name": {
+      "ko-KR": "전투 모드",
+      "en-US": "Combat Mode",
+      "ja-JP": "戦闘モード",
+      "zh-TW": "戰斗模式",
+      "zh-CN": "战斗模式"
+    },
+    "desc": {
+      "ko-KR": "속도가 60% 증가합니다.",
+      "en-US": "Increases SPD by 60%.",
+      "ja-JP": "速度が60%上がる。",
+      "zh-TW": "速度增加60%。",
+      "zh-CN": "速度增加60%。"
+    },
+    "stats": [
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": 6000
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301104,
+    "str_id": "BI_PUNISHER_ARMOR_RED_4",
+    "name": {
+      "ko-KR": "전투 모드",
+      "en-US": "Combat Mode",
+      "ja-JP": "戦闘モード",
+      "zh-TW": "戰斗模式",
+      "zh-CN": "战斗模式"
+    },
+    "desc": {
+      "ko-KR": "피해량이 5%씩 증가합니다. 해당 효과는 중첩됩니다.",
+      "en-US": "Increases damage dealt by 5%. This effect can stack.",
+      "ja-JP": "ダメージが5%ずつ上がる。この効果はスタックできる。",
+      "zh-TW": "傷害量增加5%。該效果可疊加。",
+      "zh-CN": "伤害量增加5%。该效果可叠加。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 500
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301111,
+    "str_id": "BI_USURPER_CHAIR_RED_1",
+    "name": {
+      "ko-KR": "군림(해제불가)",
+      "en-US": "Dominion (Undispellable)",
+      "ja-JP": "君臨(解除不可)",
+      "zh-TW": "君臨（無法解除）",
+      "zh-CN": "君临（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "왕이 옥좌 위에 군림하니",
+      "en-US": "With the king enthroned above",
+      "ja-JP": "王が玉座に君臨するならば",
+      "zh-TW": "王端坐於王座之上",
+      "zh-CN": "王端坐于王座之上"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_REIGN.webp"
+  },
+  {
+    "id": 301112,
+    "str_id": "BI_USURPER_CHAIR_RED_2",
+    "name": {
+      "ko-KR": "위엄(해제불가)",
+      "en-US": "Grandeur (Undispellable)",
+      "ja-JP": "威厳(解除不可)",
+      "zh-TW": "威嚴（無法解除）",
+      "zh-CN": "威严（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "그 앞에 고개를 숙일지라도",
+      "en-US": "Even should you bow in their presence",
+      "ja-JP": "その御前に頭を垂れようとも",
+      "zh-TW": "縱然在其面前俯首",
+      "zh-CN": "纵然在其面前俯首"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_MAJESTY.webp"
+  },
+  {
+    "id": 301113,
+    "str_id": "BI_USURPER_CHAIR_RED_3",
+    "name": {
+      "ko-KR": "어명(해제불가)",
+      "en-US": "Sovereign (Undispellable)",
+      "ja-JP": "勅命(解除不可)",
+      "zh-TW": "御命（無法解除）",
+      "zh-CN": "御命（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "말씀은 끝내 닿으리",
+      "en-US": "Their words will find you at last",
+      "ja-JP": "その言葉はついに届くだろう",
+      "zh-TW": "此言終將傳至",
+      "zh-CN": "此言终将传至"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_ROYAL_ORDER.webp"
+  },
+  {
+    "id": 301114,
+    "str_id": "BI_USURPER_CHAIR_RED_4",
+    "name": {
+      "ko-KR": "공허 권능",
+      "en-US": "Void Authority",
+      "ja-JP": "空虚権能",
+      "zh-TW": "虛空權能",
+      "zh-CN": "虚空权能"
+    },
+    "desc": {
+      "ko-KR": "공격력이 100% 증가하고 속도가 50% 증가합니다. 명중 시 치명타가 발생합니다.",
+      "en-US": "Increases ATK by 100% and SPD by 50%. Triggers a Critical Hit on hit.",
+      "ja-JP": "攻撃力が100％、速度が50％上がる。命中時、会心が発生する。",
+      "zh-TW": "攻擊力增加100%，速度增加50%。命中時發生暴擊。",
+      "zh-CN": "攻击力增加100%，速度增加50%。命中时发生暴击。"
+    },
+    "stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "value": 10000
+      },
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": 5000
+      }
+    ],
+    "image": "images/buffs/BUFF_VOID_POWER.webp"
+  },
+  {
+    "id": 301115,
+    "str_id": "BI_USURPER_CHAIR_RED_5",
+    "name": {
+      "ko-KR": "약화효과 비례 피해량 감소 디버프",
+      "en-US": "Debuff-Scaling Damage Reduction Debuff",
+      "ja-JP": "弱体化効果比例ダメージ減少デバフ",
+      "zh-TW": "依弱化效果比例降低傷害的減益效果",
+      "zh-CN": "依弱化效果比例降低伤害的减益效果"
+    },
+    "desc": {
+      "ko-KR": "자신이 보유한 약화 효과 하나 당 피해량이 20%씩 감소합니다.",
+      "en-US": "Reduces damage dealt by 20% for each debuff on self.",
+      "ja-JP": "自身が持つ弱体化1つにつき、ダメージが20%ずつ下がる。",
+      "zh-TW": "自身每持有一個弱化效果，傷害量減傷20%。",
+      "zh-CN": "自身每持有一个弱化效果，伤害量减伤20%。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": -2000
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301116,
+    "str_id": "BI_USURPER_CHAIR_RED_6",
+    "name": {
+      "ko-KR": "공허 위엄",
+      "en-US": "Void Grandeur",
+      "ja-JP": "空虚威厳",
+      "zh-TW": "虛空威嚴",
+      "zh-CN": "虚空威严"
+    },
+    "desc": {
+      "ko-KR": "피해량이 5%씩 증가합니다. 해당 효과는 중첩됩니다.",
+      "en-US": "Increases damage dealt by 5%. This effect can stack.",
+      "ja-JP": "ダメージが5%ずつ上がる。この効果はスタックできる。",
+      "zh-TW": "傷害量增加5%。該效果可疊加。",
+      "zh-CN": "伤害量增加5%。该效果可叠加。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 500
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301121,
+    "str_id": "BI_TUNER_CROWN_RED_1",
+    "name": {
+      "ko-KR": "피의 맹약(해제불가)",
+      "en-US": "Bloody Oath (Undispellable)",
+      "ja-JP": "血の盟約(解除不可)",
+      "zh-TW": "血之盟約（無法解除）",
+      "zh-CN": "血之盟约（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "공허맹약자가 해당 유닛을 우선적으로 공격합니다.",
+      "en-US": "The Void Pactkeeper prioritizes attacking this unit.",
+      "ja-JP": "空虚の盟約者がこのユニットを優先的に攻撃する。",
+      "zh-TW": "虛空蔑視者會優先攻擊該角色。",
+      "zh-CN": "虚空蔑视者会优先攻击该角色。"
+    },
+    "stats": [],
+    "image": "images/buffs/DEBUFF_BLOOD_OATH.webp"
+  },
+  {
+    "id": 301122,
+    "str_id": "BI_TUNER_CROWN_RED_2",
+    "name": {
+      "ko-KR": "공허 맹약(해제불가)",
+      "en-US": "Void Oath (Undispellable)",
+      "ja-JP": "空虚盟約(解除不可)",
+      "zh-TW": "虛空盟約（無法解除）",
+      "zh-CN": "虚空盟约（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "궁극기 피해량이 40%씩 증가하고 속도가 6%씩 증가합니다. 최대 5회 중첩됩니다.",
+      "en-US": "Deals 40% increased Ultimate Skill DMG. Increases SPD by 6%. Stacks up to 5 times.",
+      "ja-JP": "究極スキルのダメージが40%ずつ、速度が6％ずつ上がる。この効果は最大5回までスタックできる。",
+      "zh-TW": "必殺技傷害量增加40%，速度增加6%。最多可疊加5次。",
+      "zh-CN": "必杀技伤害量增加40%，速度增加6%。最多可叠加5次。"
+    },
+    "stats": [
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": 600
+      },
+      {
+        "type": "damage_up_skill_hyper",
+        "is_percent": true,
+        "value": 4000
+      }
+    ],
+    "image": "images/buffs/BUFF_VOID_OATH.webp"
+  },
+  {
+    "id": 301123,
+    "str_id": "BI_TUNER_CROWN_RED_3",
+    "name": {
+      "ko-KR": "강화된 갑주",
+      "en-US": "Reinforced Armor",
+      "ja-JP": "強化された甲冑",
+      "zh-TW": "強化甲冑",
+      "zh-CN": "强化甲胄"
+    },
+    "desc": {
+      "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다. 해당 효과는 중첩됩니다.",
+      "en-US": "Increases damage dealt by 5% after using a skill. This effect stacks.",
+      "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。この効果はスタックできる。",
+      "zh-TW": "使用技能後，傷害量增加5%。該效果可疊加。",
+      "zh-CN": "使用技能后，伤害量增加5%。该效果可叠加。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 500
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301124,
+    "str_id": "BI_TUNER_CROWN_RED_4",
+    "name": {
+      "ko-KR": "3회 피격 카운팅용 버프",
+      "en-US": "Attacked 3 Times Counting Buff",
+      "ja-JP": "3回被撃カウント用バフ",
+      "zh-TW": "受到2次攻擊計數用增益",
+      "zh-CN": "受到2次攻击计数用增益"
+    },
+    "desc": {
+      "ko-KR": "3회 피격 카운팅용 버프입니다.",
+      "en-US": "Attacked 3 Times Counting Buff",
+      "ja-JP": "2回被撃カウント用バフです。",
+      "zh-TW": "受到3次攻擊計數用增益。",
+      "zh-CN": "受到3次攻击计数用增益。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301125,
+    "str_id": "BI_TUNER_CROWN_RED_5",
+    "name": {
+      "ko-KR": "맹약결속(해제불가)",
+      "en-US": "Covenant Bond (Undispellable)",
+      "ja-JP": "盟約結束(解除不可)",
+      "zh-TW": "盟約連結（無法解除）",
+      "zh-CN": "盟约链接（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "피할 수 없는 죽음이 다가옵니다. 최대 3회 중첩됩니다.",
+      "en-US": "Death is near. Stacks up to 3 times.",
+      "ja-JP": "避けられない死が近づく。この効果は最大3回までスタックできる。",
+      "zh-TW": "無法逃避的死亡正在逼近。最多可疊加3次。",
+      "zh-CN": "无法逃避的死亡正在逼近。最多可叠加3次。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_BLOOD_OATH.webp"
+  },
+  {
+    "id": 301126,
+    "str_id": "BI_TUNER_CROWN_RED_6",
+    "name": {
+      "ko-KR": "피의 맹약 보유 확인용 버프",
+      "en-US": "Bloody Oath Owned Check Buff",
+      "ja-JP": "血の盟約保有確認用バフ",
+      "zh-TW": "血之盟約確認用增益",
+      "zh-CN": "血之盟约确认用增益"
+    },
+    "desc": {
+      "ko-KR": "피의 맹약 보유 확인용 버프입니다.",
+      "en-US": "Bloody Oath Owned Check Buff",
+      "ja-JP": "血の盟約保有確認用バフです。",
+      "zh-TW": "血之盟約確認用增益",
+      "zh-CN": "血之盟约确认用增益"
+    },
+    "stats": [],
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {

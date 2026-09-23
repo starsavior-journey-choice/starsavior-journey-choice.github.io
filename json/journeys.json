@@ -6665,6 +6665,46 @@
           "failure_rewards": null
         }
       ]
+    },
+    {
+      "id": 20068,
+      "name": {
+        "ko-KR": "대마녀의 부름",
+        "en-US": "The Grand Witch's Call",
+        "ja-JP": "大魔女の招き",
+        "zh-TW": "大魔女的呼喚",
+        "zh-CN": "大魔女的呼唤"
+      },
+      "type": {
+        "ko-KR": "여정 이벤트",
+        "en-US": "Journey Event",
+        "ja-JP": "救援の旅イベント",
+        "zh-TW": "旅程事件",
+        "zh-CN": "旅程事件"
+      },
+      "times": [],
+      "choices": [
+        {
+          "name": "",
+          "condition": null,
+          "success_rewards": [
+            [
+              {
+                "type": "RT_SE_POTEN",
+                "reward_id": 24001
+              }
+            ],
+            [
+              {
+                "type": "RT_POTEN_POINT",
+                "min": 5,
+                "max": 5
+              }
+            ]
+          ],
+          "failure_rewards": null
+        }
+      ]
     }
   ],
   "훈련의 방향성": [
@@ -6688,18 +6728,34 @@
       "choices": [
         {
           "name": {
-            "ko-KR": "공격에 도움이 되는 훈련 교본",
-            "en-US": "A training manual that helps with offense",
-            "ja-JP": "攻撃に役立つトレーニング教本",
-            "zh-TW": "對攻擊有幫助的訓練教材",
-            "zh-CN": "对攻击有帮助的训练教材"
+            "ko-KR": "공격에 도움이 되는 응원",
+            "en-US": "An encouragement that helps with offense",
+            "ja-JP": "攻撃に役立つ応援",
+            "zh-TW": "",
+            "zh-CN": ""
           },
           "condition": null,
           "success_rewards": [
             [
               {
+                "type": "RT_STAT",
+                "reward_stat": "JST_POWER",
+                "min": 5,
+                "max": 5
+              }
+            ],
+            [
+              {
+                "type": "RT_STAT",
+                "reward_stat": "JST_HEALTH",
+                "min": 5,
+                "max": 5
+              }
+            ],
+            [
+              {
                 "type": "RT_JOURNEY_ITEM",
-                "reward_id": 5270001,
+                "reward_id": 5270004,
                 "min": 1,
                 "max": 1
               }
@@ -6709,18 +6765,34 @@
         },
         {
           "name": {
-            "ko-KR": "생존에 도움이 되는 훈련 교본",
-            "en-US": "A training manual that helps with survival",
-            "ja-JP": "生存力を高めるトレーニング教本",
-            "zh-TW": "對生存有幫助的訓練教材",
-            "zh-CN": "对生存有帮助的训练教材"
+            "ko-KR": "생존에 도움이 되는 응원",
+            "en-US": "An encouragement that helps with survival",
+            "ja-JP": "生存に役立つ応援",
+            "zh-TW": "",
+            "zh-CN": ""
           },
           "condition": null,
           "success_rewards": [
             [
               {
+                "type": "RT_STAT",
+                "reward_stat": "JST_HEALTH",
+                "min": 5,
+                "max": 5
+              }
+            ],
+            [
+              {
+                "type": "RT_STAT",
+                "reward_stat": "JST_ENDURANCE",
+                "min": 5,
+                "max": 5
+              }
+            ],
+            [
+              {
                 "type": "RT_JOURNEY_ITEM",
-                "reward_id": 5270002,
+                "reward_id": 5270005,
                 "min": 1,
                 "max": 1
               }
@@ -6730,18 +6802,62 @@
         },
         {
           "name": {
-            "ko-KR": "다양한 상황에 도움이 되는 훈련 교본",
-            "en-US": "A training manual that helps in various situations",
-            "ja-JP": "さまざまな状況に対応するためのトレーニング教本",
-            "zh-TW": "有助於應對各種狀況的訓練教材",
-            "zh-CN": "有助于应对各种状况的训练教材"
+            "ko-KR": "변수 대처에 도움이 되는 응원",
+            "en-US": "An encouragement that helps in various situations",
+            "ja-JP": "変数対処に役立つ応援",
+            "zh-TW": "",
+            "zh-CN": ""
           },
           "condition": null,
           "success_rewards": [
             [
               {
+                "type": "RT_STAT",
+                "reward_stat": "JST_FOCUS",
+                "min": 5,
+                "max": 5
+              }
+            ],
+            [
+              {
+                "type": "RT_STAT",
+                "reward_stat": "JST_PROTECT",
+                "min": 5,
+                "max": 5
+              }
+            ],
+            [
+              {
                 "type": "RT_JOURNEY_ITEM",
-                "reward_id": 5270003,
+                "reward_id": 5270006,
+                "min": 1,
+                "max": 1
+              }
+            ]
+          ],
+          "failure_rewards": null
+        },
+        {
+          "name": {
+            "ko-KR": "전술 운용에 도움이 되는 응원",
+            "en-US": "An encouragement that helps with tactics operations",
+            "ja-JP": "戦術運用に役立つ応援",
+            "zh-TW": "",
+            "zh-CN": ""
+          },
+          "condition": null,
+          "success_rewards": [
+            [
+              {
+                "type": "RT_COIN",
+                "min": 20,
+                "max": 20
+              }
+            ],
+            [
+              {
+                "type": "RT_JOURNEY_ITEM",
+                "reward_id": 5270007,
                 "min": 1,
                 "max": 1
               }
@@ -6975,6 +7091,190 @@
                   5370007,
                   5370008,
                   5370011
+                ]
+              }
+            ]
+          ],
+          "failure_rewards": null
+        }
+      ]
+    },
+    {
+      "id": 20107,
+      "name": {
+        "ko-KR": "고대 구원자의 유물",
+        "en-US": "Relic of an Ancient Savior",
+        "ja-JP": "古代救援者の遺物",
+        "zh-TW": "古代救援者的文物",
+        "zh-CN": "古代救援者的文物"
+      },
+      "type": {
+        "ko-KR": "여정 이벤트",
+        "en-US": "Journey Event",
+        "ja-JP": "救援の旅イベント",
+        "zh-TW": "旅程事件",
+        "zh-CN": "旅程事件"
+      },
+      "times": [],
+      "choices": [
+        {
+          "name": "",
+          "condition": null,
+          "success_rewards": [
+            [
+              {
+                "type": "RT_POTEN_POINT",
+                "min": 10,
+                "max": 10
+              }
+            ],
+            [
+              {
+                "type": "NT_CHARM",
+                "min": 1,
+                "max": 1,
+                "options": [
+                  5370001,
+                  5370005,
+                  5370006
+                ]
+              }
+            ]
+          ],
+          "failure_rewards": null
+        }
+      ]
+    },
+    {
+      "id": 20108,
+      "name": {
+        "ko-KR": "고대 구원자의 유물",
+        "en-US": "Relic of an Ancient Savior",
+        "ja-JP": "古代救援者の遺物",
+        "zh-TW": "古代救援者的文物",
+        "zh-CN": "古代救援者的文物"
+      },
+      "type": {
+        "ko-KR": "여정 이벤트",
+        "en-US": "Journey Event",
+        "ja-JP": "救援の旅イベント",
+        "zh-TW": "旅程事件",
+        "zh-CN": "旅程事件"
+      },
+      "times": [],
+      "choices": [
+        {
+          "name": "",
+          "condition": null,
+          "success_rewards": [
+            [
+              {
+                "type": "RT_POTEN_POINT",
+                "min": 10,
+                "max": 10
+              }
+            ],
+            [
+              {
+                "type": "NT_CHARM",
+                "min": 1,
+                "max": 1,
+                "options": [
+                  5370002,
+                  5370003,
+                  5370004
+                ]
+              }
+            ]
+          ],
+          "failure_rewards": null
+        }
+      ]
+    },
+    {
+      "id": 20109,
+      "name": {
+        "ko-KR": "고대 구원자의 유물",
+        "en-US": "Relic of an Ancient Savior",
+        "ja-JP": "古代救援者の遺物",
+        "zh-TW": "古代救援者的文物",
+        "zh-CN": "古代救援者的文物"
+      },
+      "type": {
+        "ko-KR": "여정 이벤트",
+        "en-US": "Journey Event",
+        "ja-JP": "救援の旅イベント",
+        "zh-TW": "旅程事件",
+        "zh-CN": "旅程事件"
+      },
+      "times": [],
+      "choices": [
+        {
+          "name": "",
+          "condition": null,
+          "success_rewards": [
+            [
+              {
+                "type": "RT_POTEN_POINT",
+                "min": 10,
+                "max": 10
+              }
+            ],
+            [
+              {
+                "type": "NT_CHARM",
+                "min": 1,
+                "max": 1,
+                "options": [
+                  5370007,
+                  5370008,
+                  5370012
+                ]
+              }
+            ]
+          ],
+          "failure_rewards": null
+        }
+      ]
+    },
+    {
+      "id": 20110,
+      "name": {
+        "ko-KR": "고대 구원자의 유물",
+        "en-US": "Relic of an Ancient Savior",
+        "ja-JP": "古代救援者の遺物",
+        "zh-TW": "古代救援者的文物",
+        "zh-CN": "古代救援者的文物"
+      },
+      "type": {
+        "ko-KR": "여정 이벤트",
+        "en-US": "Journey Event",
+        "ja-JP": "救援の旅イベント",
+        "zh-TW": "旅程事件",
+        "zh-CN": "旅程事件"
+      },
+      "times": [],
+      "choices": [
+        {
+          "name": "",
+          "condition": null,
+          "success_rewards": [
+            [
+              {
+                "type": "RT_POTEN_POINT",
+                "min": 10,
+                "max": 10
+              }
+            ],
+            [
+              {
+                "type": "NT_CHARM",
+                "min": 1,
+                "max": 1,
+                "options": [
+                  5370010,
+                  5370011,
+                  5370009
                 ]
               }
             ]

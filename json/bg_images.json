@@ -1480,6 +1480,26 @@
     }
   },
   {
+    "download": "ILLUST_BG_EP_DESK.png",
+    "image": "images/illust/ILLUST_BG_EP_DESK.webp",
+    "tags": [
+      {
+        "type": "ETC",
+        "name": {
+          "ko-KR": "기타",
+          "en-US": "ETC",
+          "ja-JP": "その他",
+          "zh-TW": "其他",
+          "zh-CN": "其他"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_EV_EVENT_CASINO2_01.png",
     "image": "images/illust/ILLUST_BG_EV_EVENT_CASINO2_01.webp",
     "tags": [
@@ -9060,6 +9080,26 @@
     }
   },
   {
+    "download": "ILLUST_BG_SS_EVENT_DETECTIVE_07.png",
+    "image": "images/illust/ILLUST_BG_SS_EVENT_DETECTIVE_07.webp",
+    "tags": [
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_SS_EVENT_LANTERN_01.png",
     "image": "images/illust/ILLUST_BG_SS_EVENT_LANTERN_01.webp",
     "tags": [
@@ -10180,6 +10220,36 @@
     }
   },
   {
+    "download": "ILLUST_LOADING_AGANON_ANCIENT_01.png",
+    "image": "images/illust/ILLUST_LOADING_AGANON_ANCIENT_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "AGANON",
+        "name": {
+          "ko-KR": "아가논",
+          "en-US": "AGANON",
+          "ja-JP": "アガノン",
+          "zh-TW": "阿卡農",
+          "zh-CN": "阿卡农"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
     "download": "ILLUST_LOADING_AGANON_ANCIENT_H_00.png",
     "image": "images/illust/ILLUST_LOADING_AGANON_ANCIENT_H_00.webp",
     "tags": [
@@ -10242,6 +10312,36 @@
   {
     "download": "ILLUST_LOADING_AGANON_H_01.png",
     "image": "images/illust/ILLUST_LOADING_AGANON_H_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "AGANON",
+        "name": {
+          "ko-KR": "아가논",
+          "en-US": "AGANON",
+          "ja-JP": "アガノン",
+          "zh-TW": "阿卡農",
+          "zh-CN": "阿卡农"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_AGANON_H_02.png",
+    "image": "images/illust/ILLUST_LOADING_AGANON_H_02.webp",
     "tags": [
       {
         "type": "LOADING",
@@ -10510,6 +10610,26 @@
     }
   },
   {
+    "download": "ILLUST_LOADING_BRIDGE_H_00.png",
+    "image": "images/illust/ILLUST_LOADING_BRIDGE_H_00.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
     "download": "ILLUST_LOADING_CITY_PATROL_00.png",
     "image": "images/illust/ILLUST_LOADING_CITY_PATROL_00.webp",
     "tags": [
@@ -10740,6 +10860,26 @@
     }
   },
   {
+    "download": "ILLUST_LOADING_EARLDOM_H_01.png",
+    "image": "images/illust/ILLUST_LOADING_EARLDOM_H_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
     "download": "ILLUST_LOADING_FLORA_00.png",
     "image": "images/illust/ILLUST_LOADING_FLORA_00.webp",
     "tags": [
@@ -10830,6 +10970,36 @@
     }
   },
   {
+    "download": "ILLUST_LOADING_FLORA_03.png",
+    "image": "images/illust/ILLUST_LOADING_FLORA_03.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "FLORA",
+        "name": {
+          "ko-KR": "플로라",
+          "en-US": "FLORA",
+          "ja-JP": "フローラ",
+          "zh-TW": "弗洛拉",
+          "zh-CN": "弗洛拉"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
     "download": "ILLUST_LOADING_FLORA_H_00.png",
     "image": "images/illust/ILLUST_LOADING_FLORA_H_00.webp",
     "tags": [
@@ -10862,6 +11032,36 @@
   {
     "download": "ILLUST_LOADING_FLORA_H_01.png",
     "image": "images/illust/ILLUST_LOADING_FLORA_H_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "FLORA",
+        "name": {
+          "ko-KR": "플로라",
+          "en-US": "FLORA",
+          "ja-JP": "フローラ",
+          "zh-TW": "弗洛拉",
+          "zh-CN": "弗洛拉"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_FLORA_H_02.png",
+    "image": "images/illust/ILLUST_LOADING_FLORA_H_02.webp",
     "tags": [
       {
         "type": "LOADING",
@@ -11190,6 +11390,26 @@
     }
   },
   {
+    "download": "ILLUST_LOADING_GRASSLAND_H_05.png",
+    "image": "images/illust/ILLUST_LOADING_GRASSLAND_H_05.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
     "download": "ILLUST_LOADING_KALAID_00.png",
     "image": "images/illust/ILLUST_LOADING_KALAID_00.webp",
     "tags": [
@@ -11280,6 +11500,36 @@
     }
   },
   {
+    "download": "ILLUST_LOADING_KALAID_03.png",
+    "image": "images/illust/ILLUST_LOADING_KALAID_03.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "KALAID",
+        "name": {
+          "ko-KR": "칼라이드",
+          "en-US": "KALAID",
+          "ja-JP": "カライド",
+          "zh-TW": "卡萊德",
+          "zh-CN": "卡莱德"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
     "download": "ILLUST_LOADING_KALAID_H_00.png",
     "image": "images/illust/ILLUST_LOADING_KALAID_H_00.webp",
     "tags": [
@@ -11312,6 +11562,36 @@
   {
     "download": "ILLUST_LOADING_KALAID_H_01.png",
     "image": "images/illust/ILLUST_LOADING_KALAID_H_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "KALAID",
+        "name": {
+          "ko-KR": "칼라이드",
+          "en-US": "KALAID",
+          "ja-JP": "カライド",
+          "zh-TW": "卡萊德",
+          "zh-CN": "卡莱德"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_KALAID_H_02.png",
+    "image": "images/illust/ILLUST_LOADING_KALAID_H_02.webp",
     "tags": [
       {
         "type": "LOADING",
@@ -11840,6 +12120,26 @@
     }
   },
   {
+    "download": "ILLUST_LOADING_MONASTIR_H_01.png",
+    "image": "images/illust/ILLUST_LOADING_MONASTIR_H_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
     "download": "ILLUST_LOADING_NOA_BRIDGE_00.png",
     "image": "images/illust/ILLUST_LOADING_NOA_BRIDGE_00.webp",
     "tags": [
@@ -11867,6 +12167,36 @@
     "size": {
       "width": 2048,
       "height": 948
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_NOA_CENTRAL_00.png",
+    "image": "images/illust/ILLUST_LOADING_NOA_CENTRAL_00.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "NOA",
+        "name": {
+          "ko-KR": "NOA",
+          "en-US": "NOA",
+          "ja-JP": "NOA",
+          "zh-TW": "NOA",
+          "zh-CN": "NOA"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
     }
   },
   {
@@ -12300,6 +12630,26 @@
     }
   },
   {
+    "download": "ILLUST_LOADING_RAID_RUIN_H_03.png",
+    "image": "images/illust/ILLUST_LOADING_RAID_RUIN_H_03.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
     "download": "ILLUST_LOADING_RAVENWALL_00.png",
     "image": "images/illust/ILLUST_LOADING_RAVENWALL_00.webp",
     "tags": [
@@ -12317,6 +12667,46 @@
     "size": {
       "width": 2048,
       "height": 948
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_RAVENWALL_01.png",
+    "image": "images/illust/ILLUST_LOADING_RAVENWALL_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_RAVENWALL_H_00.png",
+    "image": "images/illust/ILLUST_LOADING_RAVENWALL_H_00.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
     }
   },
   {
@@ -13152,6 +13542,26 @@
   {
     "download": "ILLUST_LOADING_STARDUST_FORTRESS_H_02.png",
     "image": "images/illust/ILLUST_LOADING_STARDUST_FORTRESS_H_02.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_STARDUST_FORTRESS_H_03.png",
+    "image": "images/illust/ILLUST_LOADING_STARDUST_FORTRESS_H_03.webp",
     "tags": [
       {
         "type": "LOADING",
