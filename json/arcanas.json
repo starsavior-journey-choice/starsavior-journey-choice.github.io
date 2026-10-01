@@ -7440,6 +7440,372 @@
     }
   },
   {
+    "id": 7104001,
+    "name": {
+      "ko-KR": "자칭 베테랑 탐정의 수사법",
+      "en-US": "[A Self-Proclaimed Veteran Detective] Memory",
+      "ja-JP": "自称ベテラン探偵の捜査法",
+      "zh-TW": "自稱資深偵探的調查手法",
+      "zh-CN": "自称资深侦探的调查手法"
+    },
+    "char_name": {
+      "ko-KR": "그웬",
+      "en-US": "Gwen",
+      "ja-JP": "グウェン",
+      "zh-TW": "克溫",
+      "zh-CN": "克温"
+    },
+    "rarity": "SSR",
+    "main_stat": {
+      "ko-KR": "힘",
+      "en-US": "Strength",
+      "ja-JP": "力",
+      "zh-TW": "力量",
+      "zh-CN": "力量"
+    },
+    "image": "images/cards/ARCANA_DETECTIVE_SHERIFF_SSR_01.webp",
+    "assists": [
+      {
+        "ko-KR": "특수 효과",
+        "en-US": "Special Effects",
+        "ja-JP": "特殊効果",
+        "zh-TW": "特殊效果",
+        "zh-CN": "特殊效果"
+      },
+      {
+        "ko-KR": "스트라이커",
+        "en-US": "Striker",
+        "ja-JP": "ストライカー",
+        "zh-TW": "突擊者",
+        "zh-CN": "突击者"
+      }
+    ],
+    "unique_effect": {
+      "name": {
+        "ko-KR": "어쩐지 순조로운 조사!",
+        "en-US": "A Surprisingly Smooth Investigation!",
+        "ja-JP": "なんだか順調な調査！",
+        "zh-TW": "莫名順利的調查！",
+        "zh-CN": "莫名顺利的调查！"
+      },
+      "desc": {
+        "ko-KR": "인연 포인트 <color=#2A80D8>40</color> 이상일 때 훈련 효과 상승 +9.00%",
+        "en-US": "When Bond Points are at <color=#2A80D8>40</color> or higher Training Effectiveness +9.00%",
+        "ja-JP": "絆ポイントが<color=#2A80D8>40</color>以上の場合 トレーニングの効果上昇 +9.00%",
+        "zh-TW": "羈絆點數<color=#2A80D8>40</color>以上時 訓練效果上升 +9.00%",
+        "zh-CN": "羁绊点数<color=#2A80D8>40</color>以上时 训练效果上升 +9.00%"
+      },
+      "unlock_level": 35,
+      "promote_per_level": 1,
+      "unique_type": "UPAT_ARCANA_POINT",
+      "unique_cond_value": 40,
+      "active_type": "PT_TRAINNING",
+      "value_type": {
+        "ko-KR": "훈련 효과 상승",
+        "en-US": "Training Effectiveness",
+        "ja-JP": "トレーニングの効果上昇",
+        "zh-TW": "訓練效果上升",
+        "zh-CN": "训练效果上升"
+      },
+      "value_int": 0,
+      "value_rate": 900,
+      "value_int_per_promote": 0,
+      "value_rate_per_promote": 0
+    },
+    "journey_start_stats": [
+      {
+        "unlock_level": 20,
+        "promote_per_level": 10,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "힘",
+          "en-US": "Strength",
+          "ja-JP": "力",
+          "zh-TW": "力量",
+          "zh-CN": "力量"
+        },
+        "value_int": 6,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 5,
+        "promote_per_level": 10,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "인연 포인트 증가",
+          "en-US": "Bond Points Gain",
+          "ja-JP": "絆ポイント増加",
+          "zh-TW": "羈絆點數增加",
+          "zh-CN": "羁绊点数增加"
+        },
+        "value_int": 8,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      }
+    ],
+    "training_effects": [
+      {
+        "unlock_level": 35,
+        "promote_per_level": 5,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "컨디션 효과 상승",
+          "en-US": "Condition Effect Increase",
+          "ja-JP": "コンディション効果上昇",
+          "zh-TW": "狀態效果提升",
+          "zh-CN": "状态效果提升"
+        },
+        "value_int": 0,
+        "value_rate": 350,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 350
+      },
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "훈련 효과 상승",
+          "en-US": "Training Effectiveness",
+          "ja-JP": "トレーニングの効果上昇",
+          "zh-TW": "訓練效果上升",
+          "zh-CN": "训练效果上升"
+        },
+        "value_int": 0,
+        "value_rate": 900,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 14
+      }
+    ],
+    "telepathy_effects": [
+      {
+        "unlock_level": 20,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "감응 훈련 발생 확률 상승",
+          "en-US": "Sensory Training Chance",
+          "ja-JP": "感応トレーニングの発生率の上昇",
+          "zh-TW": "發生感應訓練機率提升",
+          "zh-CN": "发生感应训练机率提升"
+        },
+        "value_int": 250,
+        "value_rate": 0,
+        "value_int_per_promote": 5,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "초감응 훈련 효과 상승",
+          "en-US": "Super Sensory Training Effectiveness",
+          "ja-JP": "超感応トレーニングの効果上昇",
+          "zh-TW": "超感應訓練效果提升",
+          "zh-CN": "超感应训练效果提升"
+        },
+        "value_int": 0,
+        "value_rate": 1200,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 22
+      }
+    ],
+    "support_quest_effects": [],
+    "events": [
+      {
+        "id": 710400101,
+        "name": {
+          "ko-KR": "디저트 밀실 실종 사건",
+          "en-US": "The Case of the Locked Room Dessert Disappearance",
+          "ja-JP": "デザート密室失踪事件",
+          "zh-TW": "甜點密室失蹤案",
+          "zh-CN": "甜点密室失踪案"
+        },
+        "choices": [
+          {
+            "name": {
+              "ko-KR": "침묵한다.",
+              "en-US": "Stay silent.",
+              "ja-JP": "沈黙する。",
+              "zh-TW": "保持沉默。",
+              "zh-CN": "保持沉默。"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 20001,
+                  "min": 2,
+                  "max": 2
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAMINA",
+                  "min": 5,
+                  "max": 5
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 10,
+                  "max": 10
+                }
+              ],
+              [
+                {
+                  "type": "RT_POTEN_POINT",
+                  "min": 10,
+                  "max": 10
+                }
+              ]
+            ],
+            "failure_rewards": []
+          },
+          {
+            "name": {
+              "ko-KR": "그웬을 지목한다.",
+              "en-US": "Accuse Gwen.",
+              "ja-JP": "グウェンを指差す。",
+              "zh-TW": "指向克溫。",
+              "zh-CN": "指向克温。"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 21001,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 10,
+                  "max": 10
+                }
+              ],
+              [
+                {
+                  "type": "RT_POTEN_POINT",
+                  "min": 10,
+                  "max": 10
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ]
+      },
+      {
+        "id": 710400102,
+        "name": {
+          "ko-KR": "그웬의 천적",
+          "en-US": "Gwen's Archnemesis",
+          "ja-JP": "グウェンの天敵",
+          "zh-TW": "克溫的剋星",
+          "zh-CN": "克温的克星"
+        },
+        "choices": [
+          {
+            "name": "",
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_JOURNEY_BUFF",
+                  "reward_id": 371
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 12,
+                  "max": 12
+                }
+              ],
+              [
+                {
+                  "type": "RT_POTEN_POINT",
+                  "min": 10,
+                  "max": 10
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ],
+        "req_clear_id": 710400101
+      },
+      {
+        "id": 710400103,
+        "name": {
+          "ko-KR": "특기는 위장 조사",
+          "en-US": "I'm Something of an Undercover Investigator Myself",
+          "ja-JP": "特技は潜入捜査",
+          "zh-TW": "特長是偽裝調查",
+          "zh-CN": "特长是伪装调查"
+        },
+        "choices": [
+          {
+            "name": "",
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 31004
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAMINA",
+                  "min": 15,
+                  "max": 15
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 15,
+                  "max": 15
+                }
+              ],
+              [
+                {
+                  "type": "RT_POTEN_POINT",
+                  "min": 10,
+                  "max": 10
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ],
+        "req_clear_id": 710400102
+      }
+    ],
+    "sp_potential": {
+      "ko-KR": "전투의 열기",
+      "en-US": "Battle Fervor",
+      "ja-JP": "戦闘の熱気",
+      "zh-TW": "戰鬥熱意",
+      "zh-CN": "战斗热意"
+    }
+  },
+  {
     "id": 7104101,
     "name": {
       "ko-KR": "본 투 비 와일드",

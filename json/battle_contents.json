@@ -88473,7 +88473,7 @@
           {
             "id": 10201011,
             "name": {
-              "ko-KR": "뒤틀린 감정 XI",
+              "ko-KR": "뒤틀린 감정 XⅠ",
               "en-US": "Distorted Emotions XI",
               "ja-JP": "ひねくれた感情XI",
               "zh-TW": "扭曲的情感XI",
@@ -88498,7 +88498,7 @@
           {
             "id": 10201012,
             "name": {
-              "ko-KR": "뒤틀린 감정 XII",
+              "ko-KR": "뒤틀린 감정 XⅡ",
               "en-US": "Distorted Emotions XII",
               "ja-JP": "ひねくれた感情XII",
               "zh-TW": "扭曲的情感XII",
@@ -88523,7 +88523,7 @@
           {
             "id": 10201013,
             "name": {
-              "ko-KR": "뒤틀린 감정 XIII",
+              "ko-KR": "뒤틀린 감정 XⅢ",
               "en-US": "Distorted Emotions XIII",
               "ja-JP": "ひねくれた感情XIII",
               "zh-TW": "扭曲的情感XIII",
@@ -88548,7 +88548,7 @@
           {
             "id": 10201014,
             "name": {
-              "ko-KR": "뒤틀린 감정 XIV",
+              "ko-KR": "뒤틀린 감정 XⅣ",
               "en-US": "Distorted Emotions XIV",
               "ja-JP": "ひねくれた感情XIV",
               "zh-TW": "扭曲的情感XIV",
@@ -89020,7 +89020,7 @@
           {
             "id": 10202011,
             "name": {
-              "ko-KR": "혹한의 습격 XI",
+              "ko-KR": "혹한의 습격 XⅠ",
               "en-US": "Arctic Assault XI",
               "ja-JP": "極寒の襲来XI",
               "zh-TW": "酷寒襲擊XI",
@@ -89045,7 +89045,7 @@
           {
             "id": 10202012,
             "name": {
-              "ko-KR": "혹한의 습격 XII",
+              "ko-KR": "혹한의 습격 XⅡ",
               "en-US": "Arctic Assault XII",
               "ja-JP": "極寒の襲来XII",
               "zh-TW": "酷寒襲擊XII",
@@ -89070,7 +89070,7 @@
           {
             "id": 10202013,
             "name": {
-              "ko-KR": "혹한의 습격 XIII",
+              "ko-KR": "혹한의 습격 XⅢ",
               "en-US": "Arctic Assault XIII",
               "ja-JP": "極寒の襲来XIII",
               "zh-TW": "酷寒襲擊XIII",
@@ -89095,7 +89095,7 @@
           {
             "id": 10202014,
             "name": {
-              "ko-KR": "혹한의 습격 XIV",
+              "ko-KR": "혹한의 습격 XⅣ",
               "en-US": "Arctic Assault XIV",
               "ja-JP": "極寒の襲来XIV",
               "zh-TW": "酷寒襲擊XIV",
@@ -89567,7 +89567,7 @@
           {
             "id": 10203011,
             "name": {
-              "ko-KR": "잊혀진 맹세 XI",
+              "ko-KR": "잊혀진 맹세 XⅠ",
               "en-US": "Forgotten Oath XI",
               "ja-JP": "忘れ去られた誓いXI",
               "zh-TW": "被遺忘的誓言XI",
@@ -89592,7 +89592,7 @@
           {
             "id": 10203012,
             "name": {
-              "ko-KR": "잊혀진 맹세 XII",
+              "ko-KR": "잊혀진 맹세 XⅡ",
               "en-US": "Forgotten Oath XII",
               "ja-JP": "忘れ去られた誓いXII",
               "zh-TW": "被遺忘的誓言XII",
@@ -89617,7 +89617,7 @@
           {
             "id": 10203013,
             "name": {
-              "ko-KR": "잊혀진 맹세 XIII",
+              "ko-KR": "잊혀진 맹세 XⅢ",
               "en-US": "Forgotten Oath XIII",
               "ja-JP": "忘れ去られた誓いXIII",
               "zh-TW": "被遺忘的誓言XIII",
@@ -89642,7 +89642,7 @@
           {
             "id": 10203014,
             "name": {
-              "ko-KR": "잊혀진 맹세 XIV",
+              "ko-KR": "잊혀진 맹세 XⅣ",
               "en-US": "Forgotten Oath XIV",
               "ja-JP": "忘れ去られた誓いXIV",
               "zh-TW": "被遺忘的誓言XIV",
@@ -344943,6 +344943,431 @@
                       "value": 5000
                     }
                   ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": 30110,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "길드 방어전",
+          "en-US": "Guild Defense",
+          "ja-JP": "ギルド防衛戦",
+          "zh-TW": "公會防衛戰",
+          "zh-CN": "公会防卫战"
+        },
+        "image": null,
+        "battles": [
+          {
+            "id": 3011001,
+            "name": {
+              "ko-KR": "길드 방어전 1단계",
+              "en-US": "Guild Defense Stage 1",
+              "ja-JP": "ギルド防衛戦1ステージ",
+              "zh-TW": "公會防衛戰第1階段",
+              "zh-CN": "公会防卫战第1阶段"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 8300,
+            "level": 45,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_01",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_STAFF_BLACK_GUILDRAID_01",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_01",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_WHITEDRAGON_WINDFAN_GREEN_BOSS_GUILDRAID_01",
+                  "type": "NUAT_MOON",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "spd",
+                      "is_percent": false,
+                      "value": -15
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_WHITEDRAGON_METEORWHIP_GREEN_BOSS_GUILDRAID_01",
+                  "type": "NUAT_MOON",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "spd",
+                      "is_percent": false,
+                      "value": -15
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 3011002,
+            "name": {
+              "ko-KR": "길드 방어전 2단계",
+              "en-US": "Guild Defense Stage 2",
+              "ja-JP": "ギルド防衛戦2ステージ",
+              "zh-TW": "公會防衛戰第2階段",
+              "zh-CN": "公会防卫战第2阶段"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 21000,
+            "level": 120,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_02",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_STAFF_BLACK_GUILDRAID_02",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_02",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_WHITEDRAGON_WINDFAN_GREEN_BOSS_GUILDRAID_02",
+                  "type": "NUAT_MOON",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_WHITEDRAGON_METEORWHIP_GREEN_BOSS_GUILDRAID_02",
+                  "type": "NUAT_MOON",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 3011003,
+            "name": {
+              "ko-KR": "길드 방어전 3단계",
+              "en-US": "Guild Defense Stage 3",
+              "ja-JP": "ギルド防衛戦3ステージ",
+              "zh-TW": "公會防衛戰第3階段",
+              "zh-CN": "公会防卫战第3阶段"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 29500,
+            "level": 175,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_03",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_STAFF_BLACK_GUILDRAID_03",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_03",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_WHITEDRAGON_WINDFAN_GREEN_BOSS_GUILDRAID_03",
+                  "type": "NUAT_MOON",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_WHITEDRAGON_METEORWHIP_GREEN_BOSS_GUILDRAID_03",
+                  "type": "NUAT_MOON",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 3011004,
+            "name": {
+              "ko-KR": "길드 방어전 4단계",
+              "en-US": "Guild Defense Stage 4",
+              "ja-JP": "ギルド防衛戦4ステージ",
+              "zh-TW": "公會防衛戰第4階段",
+              "zh-CN": "公会防卫战第4阶段"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64500,
+            "level": 400,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_04",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_STAFF_BLACK_GUILDRAID_04",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_04",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_WHITEDRAGON_WINDFAN_GREEN_BOSS_GUILDRAID_04",
+                  "type": "NUAT_MOON",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_WHITEDRAGON_METEORWHIP_GREEN_BOSS_GUILDRAID_04",
+                  "type": "NUAT_MOON",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 3011005,
+            "name": {
+              "ko-KR": "길드 방어전 5단계",
+              "en-US": "Guild Defense Stage 5",
+              "ja-JP": "ギルド防衛戦5ステージ",
+              "zh-TW": "公會防衛戰第5階段",
+              "zh-CN": "公会防卫战第5阶段"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 105500,
+            "level": 665,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_05",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_STAFF_BLACK_GUILDRAID_05",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_05",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_WHITEDRAGON_WINDFAN_GREEN_BOSS_GUILDRAID_05",
+                  "type": "NUAT_MOON",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_WHITEDRAGON_METEORWHIP_GREEN_BOSS_GUILDRAID_05",
+                  "type": "NUAT_MOON",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 3011006,
+            "name": {
+              "ko-KR": "길드 방어전 6단계",
+              "en-US": "Guild Defense Stage 6",
+              "ja-JP": "ギルド防衛戦6ステージ",
+              "zh-TW": "公會防衛戰第6階段",
+              "zh-CN": "公会防卫战第6阶段"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 164800,
+            "level": 1047,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_06",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_STAFF_BLACK_GUILDRAID_06",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_06",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_WHITEDRAGON_WINDFAN_GREEN_BOSS_GUILDRAID_06",
+                  "type": "NUAT_MOON",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_WHITEDRAGON_METEORWHIP_GREEN_BOSS_GUILDRAID_06",
+                  "type": "NUAT_MOON",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 3011007,
+            "name": {
+              "ko-KR": "길드 방어전 EX스테이지",
+              "en-US": "Guild Defense EX Stage",
+              "ja-JP": "ギルド防衛戦 EXステージ",
+              "zh-TW": "公會防衛戰EX關卡",
+              "zh-CN": "公会防卫战EX关卡"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 200075,
+            "level": 1275,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_07",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_STAFF_BLACK_GUILDRAID_07",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_07",
+                  "type": "NUAT_MOON",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_WHITEDRAGON_WINDFAN_GREEN_BOSS_GUILDRAID_07",
+                  "type": "NUAT_MOON",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_WHITEDRAGON_METEORWHIP_GREEN_BOSS_GUILDRAID_07",
+                  "type": "NUAT_MOON",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
                 }
               ]
             ]

@@ -5807,6 +5807,29 @@
         "isBuff": true,
         "image": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp"
       },
+      "371": {
+        "id": 371,
+        "group": 37,
+        "name": {
+          "ko-KR": "특기는 탐문 조사!",
+          "en-US": "My Forte? Asking Around!",
+          "ja-JP": "特技は聞き込み！",
+          "zh-TW": "特長是訪查！",
+          "zh-CN": "特长是访查！"
+        },
+        "desc": {
+          "ko-KR": "끈질긴 탐문으로 새로운 인연을 찾아냅니다. 훈련 중 획득하는 인연 포인트가 증가합니다.",
+          "en-US": "Find new connections by tirelessly asking around. Bond Points gained during training increase.",
+          "ja-JP": "粘り強い聞き込みで、新たな縁を見つけます。トレーニングで獲得する絆ポイントが上がります。",
+          "zh-TW": "透過鍥而不捨的訪查，找出新的羈絆。訓練中獲得的羈絆點數增加。",
+          "zh-CN": "透过锲而不舍的访查，找出新的羁绊。训练中获得的羁绊点数增加。"
+        },
+        "type": "JBT_AP_BONUS",
+        "value": 4,
+        "turn": 0,
+        "isBuff": true,
+        "image": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp"
+      },
       "10101": {
         "id": 10101,
         "group": 10101,
@@ -8862,8 +8885,8 @@
           "ko-KR": "피격 시 자신의 생명력이 25% 이하이면 자신의 생명력을 회복합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다. 2턴에 1번만 발생합니다.",
           "en-US": "Restores self HP if self HP is 25% or below when attacked. Recovery is proportional to self Max HP. Occurs once every 2 turns.",
           "ja-JP": "攻撃を受けた時、自身のHPが25％以下であれば、自身のHPを回復する。回復量は自身の最大HPに比例して上がる。2ターンに1回のみ発生する。",
-          "zh-TW": "回合開始時，若自身的生命力低於25%，則恢復自身的生命力。恢復量依自身最大生命力比例增加。每2回合僅觸發1次。",
-          "zh-CN": "回合开始时，若自身的生命力低于25%，则恢复自身的生命力。恢复量依自身最大生命力比例增加。每2回合仅触发1次。"
+          "zh-TW": "受到攻擊時，若自身的生命力低於25%，則恢復自身的生命力。恢復量依自身最大生命力比例增加。每2回合僅觸發1次。",
+          "zh-CN": "受到攻击时，若自身的生命力低于25%，则恢复自身的生命力。恢复量依自身最大生命力比例增加。每2回合仅触发1次。"
         },
         "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
         "levels": [
@@ -8873,8 +8896,8 @@
               "ko-KR": "피격 시 자신의 생명력이 25% 이하이면 자신의 생명력을 회복합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다. 2턴에 1번만 발생합니다.",
               "en-US": "Restores self HP if self HP is 25% or below when attacked. Recovery is proportional to self Max HP. Occurs once every 2 turns.",
               "ja-JP": "攻撃を受けた時、自身のHPが25％以下であれば、自身のHPを回復する。回復量は自身の最大HPに比例して上がる。2ターンに1回のみ発生する。",
-              "zh-TW": "回合開始時，若自身的生命力低於25%，則恢復自身的生命力。恢復量依自身最大生命力比例增加。每2回合僅觸發1次。",
-              "zh-CN": "回合开始时，若自身的生命力低于25%，则恢复自身的生命力。恢复量依自身最大生命力比例增加。每2回合仅触发1次。"
+              "zh-TW": "受到攻擊時，若自身的生命力低於25%，則恢復自身的生命力。恢復量依自身最大生命力比例增加。每2回合僅觸發1次。",
+              "zh-CN": "受到攻击时，若自身的生命力低于25%，则恢复自身的生命力。恢复量依自身最大生命力比例增加。每2回合仅触发1次。"
             },
             "req_pp": 200,
             "bp_check": true,
@@ -9225,6 +9248,75 @@
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_REDUCE",
                 "buff_value": 1500,
+                "duration": 0,
+                "cooltime": 0,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null,
+                "addDamageStatType": null,
+                "addDamageRate": null
+              }
+            ]
+          }
+        ],
+        "frame": "#21366E",
+        "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_BLUE.webp"
+      },
+      "31004": {
+        "id": 31004,
+        "str_id": "POTEN_PASSIVE_31004",
+        "name": {
+          "ko-KR": "전투의 열기",
+          "en-US": "Battle Fervor",
+          "ja-JP": "戦闘の熱気",
+          "zh-TW": "戰鬥熱意",
+          "zh-CN": "战斗热意"
+        },
+        "type": "특수 잠재력",
+        "unitId": 0,
+        "class": "스트라이커",
+        "desc": {
+          "ko-KR": "타격 시 자신의 피해량이 10%씩 증가합니다. 최대 2회 중첩되며 턴 종료 시 중첩 횟수를 모두 초기화시킵니다.",
+          "en-US": "When attacking, increases self damage dealt by 10%. Stacks up to 2 times. Resets all stacks at the end of the turn.",
+          "ja-JP": "攻撃時、自身のダメージが10％ずつ上がる。この効果は最大2回までスタックできる。ターン終了時、スタックをすべて初期化する。",
+          "zh-TW": "攻擊時，自身傷害量增加10%，最多可疊加2次。回合結束時重置所有疊加數。",
+          "zh-CN": "攻击时，自身伤害量增加10%，最多可叠加2次。回合结束时重置所有叠加数。"
+        },
+        "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+        "levels": [
+          {
+            "level": 1,
+            "desc": {
+              "ko-KR": "타격 시 자신의 피해량이 10%씩 증가합니다. 최대 2회 중첩되며 턴 종료 시 중첩 횟수를 모두 초기화시킵니다.",
+              "en-US": "When attacking, increases self damage dealt by 10%. Stacks up to 2 times. Resets all stacks at the end of the turn.",
+              "ja-JP": "攻撃時、自身のダメージが10％ずつ上がる。この効果は最大2回までスタックできる。ターン終了時、スタックをすべて初期化する。",
+              "zh-TW": "攻擊時，自身傷害量增加10%，最多可疊加2次。回合結束時重置所有疊加數。",
+              "zh-CN": "攻击时，自身伤害量增加10%，最多可叠加2次。回合结束时重置所有叠加数。"
+            },
+            "req_pp": 200,
+            "bp_check": true,
+            "stats": [],
+            "se_list": [
+              {
+                "id": 3100401,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_POTEN_PASSIVE_31004",
+                "buff_value": 0,
+                "duration": 1,
+                "cooltime": 0,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null,
+                "addDamageStatType": null,
+                "addDamageRate": null
+              },
+              {
+                "id": 3100402,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
                 "duration": 0,
                 "cooltime": 0,
                 "healStatType": null,
@@ -21037,8 +21129,8 @@
             "ko-KR": "공격에 도움이 되는 응원",
             "en-US": "An encouragement that helps with offense",
             "ja-JP": "攻撃に役立つ応援",
-            "zh-TW": "",
-            "zh-CN": ""
+            "zh-TW": "對攻擊有幫助的訓練聲援",
+            "zh-CN": "对攻击有帮助的训练声援"
           },
           "variants": [
             {
@@ -21113,8 +21205,8 @@
             "ko-KR": "생존에 도움이 되는 응원",
             "en-US": "An encouragement that helps with survival",
             "ja-JP": "生存に役立つ応援",
-            "zh-TW": "",
-            "zh-CN": ""
+            "zh-TW": "對生存有幫助的訓練聲援",
+            "zh-CN": "对生存有帮助的训练声援"
           },
           "variants": [
             {
@@ -21189,8 +21281,8 @@
             "ko-KR": "변수 대처에 도움이 되는 응원",
             "en-US": "An encouragement that helps in various situations",
             "ja-JP": "変数対処に役立つ応援",
-            "zh-TW": "",
-            "zh-CN": ""
+            "zh-TW": "有助於應對各種狀況的訓練聲援",
+            "zh-CN": "有助于应对各种状况的训练声援"
           },
           "variants": [
             {
@@ -21265,8 +21357,8 @@
             "ko-KR": "전술 운용에 도움이 되는 응원",
             "en-US": "An encouragement that helps with tactics operations",
             "ja-JP": "戦術運用に役立つ応援",
-            "zh-TW": "",
-            "zh-CN": ""
+            "zh-TW": "有助於戰術運用的聲援",
+            "zh-CN": "有助于战术运用的声援"
           },
           "variants": [
             {
@@ -50313,6 +50405,391 @@
                           "ja-JP": "集中 +18",
                           "zh-TW": "專注 +18",
                           "zh-CN": "专注 +18"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7104001,
+      "name": {
+        "ko-KR": "자칭 베테랑 탐정의 수사법",
+        "en-US": "[A Self-Proclaimed Veteran Detective] Memory",
+        "ja-JP": "自称ベテラン探偵の捜査法",
+        "zh-TW": "自稱資深偵探的調查手法",
+        "zh-CN": "自称资深侦探的调查手法"
+      },
+      "char_name": {
+        "ko-KR": "그웬",
+        "en-US": "Gwen",
+        "ja-JP": "グウェン",
+        "zh-TW": "克溫",
+        "zh-CN": "克温"
+      },
+      "rarity": "SSR",
+      "image": "images/cards/ARCANA_DETECTIVE_SHERIFF_SSR_01.webp",
+      "events": [
+        {
+          "id": 710400101,
+          "name": {
+            "ko-KR": "디저트 밀실 실종 사건",
+            "en-US": "The Case of the Locked Room Dessert Disappearance",
+            "ja-JP": "デザート密室失踪事件",
+            "zh-TW": "甜點密室失蹤案",
+            "zh-CN": "甜点密室失踪案"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "침묵한다.",
+                "en-US": "Stay silent.",
+                "ja-JP": "沈黙する。",
+                "zh-TW": "保持沉默。",
+                "zh-CN": "保持沉默。"
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 20001,
+                        "min": 2,
+                        "max": 2,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 20001,
+                          "name": {
+                            "ko-KR": "공격의 감각",
+                            "en-US": "Sense of Attack",
+                            "ja-JP": "攻撃の感覚",
+                            "zh-TW": "攻擊感知",
+                            "zh-CN": "攻击感知"
+                          },
+                          "image": "images/potentials/POTEN_1_RATE_ATK.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_1_RATE_ATK.webp",
+                        "text": {
+                          "ko-KR": "공격의 감각 · 잠재력 할인율 2",
+                          "en-US": "Sense of Attack · Potential Discount Rates 2",
+                          "ja-JP": "攻撃の感覚 · 潜在力割引率 2",
+                          "zh-TW": "攻擊感知 · 潛力折扣率 2",
+                          "zh-CN": "攻击感知 · 潜质折扣率 2"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAMINA",
+                        "min": 5,
+                        "max": 5,
+                        "text": {
+                          "ko-KR": "스태미나 +5",
+                          "en-US": "Stamina +5",
+                          "ja-JP": "スタミナ +5",
+                          "zh-TW": "耐力 +5",
+                          "zh-CN": "耐力 +5"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "힘 +10",
+                          "en-US": "Strength +10",
+                          "ja-JP": "力 +10",
+                          "zh-TW": "力量 +10",
+                          "zh-CN": "力量 +10"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_POTEN_POINT",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "잠재력 포인트 +10",
+                          "en-US": "Potential Points +10",
+                          "ja-JP": "潜在力ポイント +10",
+                          "zh-TW": "潛力點數 +10",
+                          "zh-CN": "潜质点数 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            },
+            {
+              "name": {
+                "ko-KR": "그웬을 지목한다.",
+                "en-US": "Accuse Gwen.",
+                "ja-JP": "グウェンを指差す。",
+                "zh-TW": "指向克溫。",
+                "zh-CN": "指向克温。"
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 21001,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 21001,
+                          "name": {
+                            "ko-KR": "공격의 솜씨",
+                            "en-US": "Skill of Attack",
+                            "ja-JP": "攻撃の腕前",
+                            "zh-TW": "攻擊技巧",
+                            "zh-CN": "攻击技巧"
+                          },
+                          "image": "images/potentials/POTEN_2_RATE_ATK.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_2_RATE_ATK.webp",
+                        "text": {
+                          "ko-KR": "공격의 솜씨 · 잠재력 할인율 1",
+                          "en-US": "Skill of Attack · Potential Discount Rates 1",
+                          "ja-JP": "攻撃の腕前 · 潜在力割引率 1",
+                          "zh-TW": "攻擊技巧 · 潛力折扣率 1",
+                          "zh-CN": "攻击技巧 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "체력 +10",
+                          "en-US": "Vitality +10",
+                          "ja-JP": "体力 +10",
+                          "zh-TW": "體力 +10",
+                          "zh-CN": "体力 +10"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_POTEN_POINT",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "잠재력 포인트 +10",
+                          "en-US": "Potential Points +10",
+                          "ja-JP": "潜在力ポイント +10",
+                          "zh-TW": "潛力點數 +10",
+                          "zh-CN": "潜质点数 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710400102,
+          "name": {
+            "ko-KR": "그웬의 천적",
+            "en-US": "Gwen's Archnemesis",
+            "ja-JP": "グウェンの天敵",
+            "zh-TW": "克溫的剋星",
+            "zh-CN": "克温的克星"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_JOURNEY_BUFF",
+                        "reward_id": 371,
+                        "ref": {
+                          "kind": "RT_JOURNEY_BUFF",
+                          "id": 371,
+                          "name": {
+                            "ko-KR": "특기는 탐문 조사!",
+                            "en-US": "My Forte? Asking Around!",
+                            "ja-JP": "特技は聞き込み！",
+                            "zh-TW": "特長是訪查！",
+                            "zh-CN": "特长是访查！"
+                          },
+                          "image": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
+                          "turn": 0,
+                          "isBuff": true
+                        },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
+                        "text": {
+                          "ko-KR": "이로운 여정 상태 획득 · 특기는 탐문 조사!",
+                          "en-US": "Gain a beneficial Journey status · My Forte? Asking Around!",
+                          "ja-JP": "有利な旅の状態を獲得 · 特技は聞き込み！",
+                          "zh-TW": "獲得增益旅程狀態 · 特長是訪查！",
+                          "zh-CN": "获得增益旅程状态 · 特长是访查！"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 12,
+                        "max": 12,
+                        "text": {
+                          "ko-KR": "힘 +12",
+                          "en-US": "Strength +12",
+                          "ja-JP": "力 +12",
+                          "zh-TW": "力量 +12",
+                          "zh-CN": "力量 +12"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_POTEN_POINT",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "잠재력 포인트 +10",
+                          "en-US": "Potential Points +10",
+                          "ja-JP": "潜在力ポイント +10",
+                          "zh-TW": "潛力點數 +10",
+                          "zh-CN": "潜质点数 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710400103,
+          "name": {
+            "ko-KR": "특기는 위장 조사",
+            "en-US": "I'm Something of an Undercover Investigator Myself",
+            "ja-JP": "特技は潜入捜査",
+            "zh-TW": "特長是偽裝調查",
+            "zh-CN": "特长是伪装调查"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 31004,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 31004,
+                          "name": {
+                            "ko-KR": "전투의 열기",
+                            "en-US": "Battle Fervor",
+                            "ja-JP": "戦闘の熱気",
+                            "zh-TW": "戰鬥熱意",
+                            "zh-CN": "战斗热意"
+                          },
+                          "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                          "frame": "#21366E",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_BLUE.webp"
+                        },
+                        "icon": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                        "text": {
+                          "ko-KR": "전투의 열기",
+                          "en-US": "Battle Fervor",
+                          "ja-JP": "戦闘の熱気",
+                          "zh-TW": "戰鬥熱意",
+                          "zh-CN": "战斗热意"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAMINA",
+                        "min": 15,
+                        "max": 15,
+                        "text": {
+                          "ko-KR": "스태미나 +15",
+                          "en-US": "Stamina +15",
+                          "ja-JP": "スタミナ +15",
+                          "zh-TW": "耐力 +15",
+                          "zh-CN": "耐力 +15"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 15,
+                        "max": 15,
+                        "text": {
+                          "ko-KR": "힘 +15",
+                          "en-US": "Strength +15",
+                          "ja-JP": "力 +15",
+                          "zh-TW": "力量 +15",
+                          "zh-CN": "力量 +15"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_POTEN_POINT",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "잠재력 포인트 +10",
+                          "en-US": "Potential Points +10",
+                          "ja-JP": "潜在力ポイント +10",
+                          "zh-TW": "潛力點數 +10",
+                          "zh-CN": "潜质点数 +10"
                         }
                       }
                     ]

@@ -1128,6 +1128,30 @@
     "image": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp"
   },
   {
+    "id": 371,
+    "group": 37,
+    "name": {
+      "ko-KR": "특기는 탐문 조사!",
+      "en-US": "My Forte? Asking Around!",
+      "ja-JP": "特技は聞き込み！",
+      "zh-TW": "特長是訪查！",
+      "zh-CN": "特长是访查！"
+    },
+    "desc": {
+      "ko-KR": "끈질긴 탐문으로 새로운 인연을 찾아냅니다. 훈련 중 획득하는 인연 포인트가 증가합니다.",
+      "en-US": "Find new connections by tirelessly asking around. Bond Points gained during training increase.",
+      "ja-JP": "粘り強い聞き込みで、新たな縁を見つけます。トレーニングで獲得する絆ポイントが上がります。",
+      "zh-TW": "透過鍥而不捨的訪查，找出新的羈絆。訓練中獲得的羈絆點數增加。",
+      "zh-CN": "透过锲而不舍的访查，找出新的羁绊。训练中获得的羁绊点数增加。"
+    },
+    "type": "JBT_AP_BONUS",
+    "value": 4,
+    "turn": 0,
+    "isBuff": true,
+    "img": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp",
+    "image": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp"
+  },
+  {
     "id": 400011,
     "group": 40001,
     "name": {

@@ -336936,7 +336936,7 @@
           "en-US": "Takes 30% reduced damage from non-Moon Attribute targets when attacked. Triggers <b><color=#DD982C>Twisted Praise</color></b> after being attacked 3 times. Prioritizes attacking the attacker.",
           "ja-JP": "攻撃を受けた時、月属性でない対象から受けるダメージが30％下がる。攻撃を3回受けた後、<b><color=#DD982C>歪んだ賛美</color></b>を発動する。攻撃者を優先的に攻撃する。",
           "zh-TW": "受到攻擊時，對非月亮屬性的目標所受傷害量減少30%。受到3次攻擊後，發動<b><color=#DD982C>扭曲讚美</color></b>。優先攻擊攻擊者。",
-          "zh-CN": "受到攻擊時，對非月亮屬性的目標所受傷害量減少30%。受到3次攻擊後，發動<b><color=#DD982C>扭曲讚美</color></b>。優先攻擊攻擊者。"
+          "zh-CN": "受到攻击时，对非月亮属性的目标所受伤害量减少30%。受到3次攻击后，发动<b><color=#DD982C>扭曲赞美</color></b>。优先攻击攻击者。"
         },
         "type": 0,
         "cooltime": 0,

@@ -6731,8 +6731,8 @@
             "ko-KR": "공격에 도움이 되는 응원",
             "en-US": "An encouragement that helps with offense",
             "ja-JP": "攻撃に役立つ応援",
-            "zh-TW": "",
-            "zh-CN": ""
+            "zh-TW": "對攻擊有幫助的訓練聲援",
+            "zh-CN": "对攻击有帮助的训练声援"
           },
           "condition": null,
           "success_rewards": [
@@ -6768,8 +6768,8 @@
             "ko-KR": "생존에 도움이 되는 응원",
             "en-US": "An encouragement that helps with survival",
             "ja-JP": "生存に役立つ応援",
-            "zh-TW": "",
-            "zh-CN": ""
+            "zh-TW": "對生存有幫助的訓練聲援",
+            "zh-CN": "对生存有帮助的训练声援"
           },
           "condition": null,
           "success_rewards": [
@@ -6805,8 +6805,8 @@
             "ko-KR": "변수 대처에 도움이 되는 응원",
             "en-US": "An encouragement that helps in various situations",
             "ja-JP": "変数対処に役立つ応援",
-            "zh-TW": "",
-            "zh-CN": ""
+            "zh-TW": "有助於應對各種狀況的訓練聲援",
+            "zh-CN": "有助于应对各种状况的训练声援"
           },
           "condition": null,
           "success_rewards": [
@@ -6842,8 +6842,8 @@
             "ko-KR": "전술 운용에 도움이 되는 응원",
             "en-US": "An encouragement that helps with tactics operations",
             "ja-JP": "戦術運用に役立つ応援",
-            "zh-TW": "",
-            "zh-CN": ""
+            "zh-TW": "有助於戰術運用的聲援",
+            "zh-CN": "有助于战术运用的声援"
           },
           "condition": null,
           "success_rewards": [

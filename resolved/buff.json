@@ -2578,7 +2578,7 @@
       "desc": {
         "ko-KR": "다른 아군이 있을 경우 공격 대상으로 선택될 수 없습니다. 피격 시 해제되지 않으며 은신과 관련된 효과에 영향을 받습니다. 은신의 선제 방어 발생 무시 효과는 적용되지 않습니다.",
         "en-US": "Cannot be selected as an attack target while another ally is present. Is not removed when attacked and is affected by effects related to Stealth. The Stealth effect that prevents Preemptive Guard from triggering does not apply.",
-        "ja-JP": "他の味方がいる場合、攻撃対象として選択できない。攻撃を受けても解除されなく、潜伏に関連する効果に影響を受けます。潜伏の先制防御無視効果は適用されない。",
+        "ja-JP": "他の味方がいる場合、攻撃対象として選択できない。攻撃を受けても解除されなく、潜伏に関連する効果に影響を受ける。潜伏の先制防御無視効果は適用されない。",
         "zh-TW": "有其他我軍時，無法被選為攻擊目標。受到攻擊時不會解除，且會受到與隱身相關效果的影響。隱身的無視主動防禦發動效果不適用。",
         "zh-CN": "有其他我军时，无法被选为攻击目标。受到攻击时不会解除，且会受到与隐身相关效果的影响。隐身的无视主动防御发动效果不适用。"
       },
