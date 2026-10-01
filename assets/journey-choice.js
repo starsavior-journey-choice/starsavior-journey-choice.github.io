@@ -288,11 +288,19 @@ function itemDetail(it) {
 }
 
 function buffDetail(bf) {
+  /* JourneyBuffValue 는 만분율이 지배적(200=2% … 3000=30%)이고 JBT_AP_BONUS(2/4)만
+     개수다. desc 문장에는 수치가 없으므로(클라 원문 "훈련 실패율이 증가합니다")
+     이 값이 수치의 유일한 근거 — %로 환산해 배지로 보여준다. 증감 방향은
+     이름·설명이 말하므로 부호는 붙이지 않는다. */
+  const val = !bf.value ? ""
+    : bf.type === "JBT_AP_BONUS" ? `+${bf.value}` : `${bf.value / 100}%`;
   const meta = [
     `<span class="badge">${esc(lb("RT_JOURNEY_BUFF" + (bf.isBuff ? "+" : "-")))}</span>`,
     bf.turn ? `<span class="badge">${esc(tpl("turn", bf.turn))}</span>` : "",
+    val ? `<span class="badge">${esc(val)}</span>` : "",
   ].join("");
-  return { meta, body: "" };
+  const desc = bf.desc ? L(bf.desc) : "";
+  return { meta, body: desc ? `<div>${rich(desc)}</div>` : "" };
 }
 
 function potenDetail(po) {
