@@ -1152,6 +1152,30 @@
     "image": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp"
   },
   {
+    "id": 381,
+    "group": 38,
+    "name": {
+      "ko-KR": "평정심 단련",
+      "en-US": "Cultivating Composure",
+      "ja-JP": "平常心の鍛錬",
+      "zh-TW": "鍛鍊定力",
+      "zh-CN": "锻炼定力"
+    },
+    "desc": {
+      "ko-KR": "부끄러움을 무릅쓰고 흔들리지 않는 마음을 기르기 위해 노력했습니다.\n훈련 중 획득하는 잠재력 포인트가 증가합니다.",
+      "en-US": "Braved the embarrassment and worked to cultivate unwavering composure.\nPotential Points gained during training increase.",
+      "ja-JP": "恥ずかしさを押して、揺れるがない心を養うために努力しました。トレーニングで獲得する潜在力ポイントが上がります。",
+      "zh-TW": "即使感到羞恥，也努力磨練自己，培養出不輕易動搖的心志。\n訓練中獲得的潛力增加。",
+      "zh-CN": "即使感到羞耻，也努力磨练自己，培养出不轻易动摇的心志。\n训练中获得的潜力增加。"
+    },
+    "type": "JBT_TRAINING_PP_RATE_BONUS",
+    "value": 2000,
+    "turn": 4,
+    "isBuff": true,
+    "img": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
+    "image": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp"
+  },
+  {
     "id": 400011,
     "group": 40001,
     "name": {

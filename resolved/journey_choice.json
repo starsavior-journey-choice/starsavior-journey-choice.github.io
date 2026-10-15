@@ -5830,6 +5830,29 @@
         "isBuff": true,
         "image": "images/journey_buffs/ICON_JOURNEY_BUFF_ARCANAPOINT_BONUS.webp"
       },
+      "381": {
+        "id": 381,
+        "group": 38,
+        "name": {
+          "ko-KR": "평정심 단련",
+          "en-US": "Cultivating Composure",
+          "ja-JP": "平常心の鍛錬",
+          "zh-TW": "鍛鍊定力",
+          "zh-CN": "锻炼定力"
+        },
+        "desc": {
+          "ko-KR": "부끄러움을 무릅쓰고 흔들리지 않는 마음을 기르기 위해 노력했습니다.\n훈련 중 획득하는 잠재력 포인트가 증가합니다.",
+          "en-US": "Braved the embarrassment and worked to cultivate unwavering composure.\nPotential Points gained during training increase.",
+          "ja-JP": "恥ずかしさを押して、揺れるがない心を養うために努力しました。トレーニングで獲得する潜在力ポイントが上がります。",
+          "zh-TW": "即使感到羞恥，也努力磨練自己，培養出不輕易動搖的心志。\n訓練中獲得的潛力增加。",
+          "zh-CN": "即使感到羞耻，也努力磨练自己，培养出不轻易动摇的心志。\n训练中获得的潜力增加。"
+        },
+        "type": "JBT_TRAINING_PP_RATE_BONUS",
+        "value": 2000,
+        "turn": 4,
+        "isBuff": true,
+        "image": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp"
+      },
       "10101": {
         "id": 10101,
         "group": 10101,
@@ -6708,6 +6731,67 @@
                 "buff_str_id": "BI_NOVA_FORCE_UP",
                 "buff_value": 0,
                 "duration": 0,
+                "cooltime": 0,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null,
+                "addDamageStatType": null,
+                "addDamageRate": null
+              }
+            ]
+          }
+        ],
+        "frame": "#8B3428",
+        "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_RED.webp"
+      },
+      "11060": {
+        "id": 11060,
+        "str_id": "POTEN_PASSIVE_11060",
+        "name": {
+          "ko-KR": "공허의 손짓",
+          "en-US": "Touch of the Void",
+          "ja-JP": "空虚の手振り",
+          "zh-TW": "虛空之召",
+          "zh-CN": "虚空之召"
+        },
+        "type": "특수 잠재력",
+        "unitId": 1034,
+        "class": "",
+        "desc": {
+          "ko-KR": "치명타 확률이 20% 증가합니다. 타격 후 치명타가 발생한 대상의 수만큼 자신의 공격력이 2%씩 증가합니다. 최대 10회 중첩됩니다.",
+          "en-US": "Increases CRIT Rate by 20%. After attacking, increases self ATK by 2% for each target critically hit. Stacks up to 10 times.",
+          "ja-JP": "会心率が20％上がる。攻撃後、会心が発生した対象の数につき、自身の攻撃力が2％ずつ上がる。この効果は最大10回まで発生する。",
+          "zh-TW": "暴擊率增加20%。攻擊後根據發生暴擊的目標數量，使自身的攻擊力增加2%，最多疊加10次。",
+          "zh-CN": "暴击率增加20%。攻击后根据发生暴击的目标数量，使自身的攻击力增加2%，最多叠加10次。"
+        },
+        "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+        "levels": [
+          {
+            "level": 1,
+            "desc": {
+              "ko-KR": "치명타 확률이 20% 증가합니다. 타격 후 치명타가 발생한 대상의 수만큼 자신의 공격력이 2%씩 증가합니다. 최대 10회 중첩됩니다.",
+              "en-US": "Increases CRIT Rate by 20%. After attacking, increases self ATK by 2% for each target critically hit. Stacks up to 10 times.",
+              "ja-JP": "会心率が20％上がる。攻撃後、会心が発生した対象の数につき、自身の攻撃力が2％ずつ上がる。この効果は最大10回まで発生する。",
+              "zh-TW": "暴擊率增加20%。攻擊後根據發生暴擊的目標數量，使自身的攻擊力增加2%，最多疊加10次。",
+              "zh-CN": "暴击率增加20%。攻击后根据发生暴击的目标数量，使自身的攻击力增加2%，最多叠加10次。"
+            },
+            "req_pp": 200,
+            "bp_check": true,
+            "stats": [
+              {
+                "type": "crit_rate",
+                "is_percent": true,
+                "value": 2000
+              }
+            ],
+            "se_list": [
+              {
+                "id": 1106001,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_POTEN_PASSIVE_110601",
+                "buff_value": 0,
+                "duration": 1,
                 "cooltime": 0,
                 "healStatType": null,
                 "healRate": null,
@@ -56440,6 +56524,403 @@
                           "ja-JP": "集中 +10",
                           "zh-TW": "專注 +10",
                           "zh-CN": "专注 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7106001,
+      "name": {
+        "ko-KR": "이게 옷이라고요?",
+        "en-US": "You Call This an Outfit?!",
+        "ja-JP": "これが…服？",
+        "zh-TW": "這也算衣服嗎？",
+        "zh-CN": "这也算衣服吗？"
+      },
+      "char_name": {
+        "ko-KR": "리디아",
+        "en-US": "Lydia",
+        "ja-JP": "リディア",
+        "zh-TW": "莉迪亞",
+        "zh-CN": "莉迪亚"
+      },
+      "rarity": "SSR",
+      "image": "images/cards/ARCANA_HALLOWEEN_ROD_SSR_01.webp",
+      "events": [
+        {
+          "id": 710600101,
+          "name": {
+            "ko-KR": "동족의 냄새",
+            "en-US": "The Scent of One's Own Kind",
+            "ja-JP": "同族の匂い",
+            "zh-TW": "同類的氣味",
+            "zh-CN": "同类的气味"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_JOURNEY_BUFF",
+                        "reward_id": 381,
+                        "min": 4,
+                        "max": 4,
+                        "ref": {
+                          "kind": "RT_JOURNEY_BUFF",
+                          "id": 381,
+                          "name": {
+                            "ko-KR": "평정심 단련",
+                            "en-US": "Cultivating Composure",
+                            "ja-JP": "平常心の鍛錬",
+                            "zh-TW": "鍛鍊定力",
+                            "zh-CN": "锻炼定力"
+                          },
+                          "image": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
+                          "turn": 4,
+                          "isBuff": true,
+                          "value": 2000,
+                          "type": "JBT_TRAINING_PP_RATE_BONUS",
+                          "desc": {
+                            "ko-KR": "부끄러움을 무릅쓰고 흔들리지 않는 마음을 기르기 위해 노력했습니다.\n훈련 중 획득하는 잠재력 포인트가 증가합니다.",
+                            "en-US": "Braved the embarrassment and worked to cultivate unwavering composure.\nPotential Points gained during training increase.",
+                            "ja-JP": "恥ずかしさを押して、揺れるがない心を養うために努力しました。トレーニングで獲得する潜在力ポイントが上がります。",
+                            "zh-TW": "即使感到羞恥，也努力磨練自己，培養出不輕易動搖的心志。\n訓練中獲得的潛力增加。",
+                            "zh-CN": "即使感到羞耻，也努力磨练自己，培养出不轻易动摇的心志。\n训练中获得的潜力增加。"
+                          }
+                        },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp",
+                        "text": {
+                          "ko-KR": "이로운 여정 상태 획득 · 평정심 단련 4턴",
+                          "en-US": "Gain a beneficial Journey status · Cultivating Composure 4 Turn(s)",
+                          "ja-JP": "有利な旅の状態を獲得 · 平常心の鍛錬 4ターン",
+                          "zh-TW": "獲得增益旅程狀態 · 鍛鍊定力 4回合",
+                          "zh-CN": "获得增益旅程状态 · 锻炼定力 4回合"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "힘 +10",
+                          "en-US": "Strength +10",
+                          "ja-JP": "力 +10",
+                          "zh-TW": "力量 +10",
+                          "zh-CN": "力量 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710600102,
+          "name": {
+            "ko-KR": "망상의 자격 조건",
+            "en-US": "Qualifications for Delusion",
+            "ja-JP": "妄想の資格条件",
+            "zh-TW": "妄想的資格",
+            "zh-CN": "妄想的资格"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 21001,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 21001,
+                          "name": {
+                            "ko-KR": "공격의 솜씨",
+                            "en-US": "Skill of Attack",
+                            "ja-JP": "攻撃の腕前",
+                            "zh-TW": "攻擊技巧",
+                            "zh-CN": "攻击技巧"
+                          },
+                          "image": "images/potentials/POTEN_2_RATE_ATK.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_2_RATE_ATK.webp",
+                        "text": {
+                          "ko-KR": "공격의 솜씨 · 잠재력 할인율 1",
+                          "en-US": "Skill of Attack · Potential Discount Rates 1",
+                          "ja-JP": "攻撃の腕前 · 潜在力割引率 1",
+                          "zh-TW": "攻擊技巧 · 潛力折扣率 1",
+                          "zh-CN": "攻击技巧 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 15,
+                        "max": 15,
+                        "text": {
+                          "ko-KR": "힘 +15",
+                          "en-US": "Strength +15",
+                          "ja-JP": "力 +15",
+                          "zh-TW": "力量 +15",
+                          "zh-CN": "力量 +15"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "체력 +10",
+                          "en-US": "Vitality +10",
+                          "ja-JP": "体力 +10",
+                          "zh-TW": "體力 +10",
+                          "zh-CN": "体力 +10"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_POTEN_POINT",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "잠재력 포인트 +10",
+                          "en-US": "Potential Points +10",
+                          "ja-JP": "潜在力ポイント +10",
+                          "zh-TW": "潛力點數 +10",
+                          "zh-CN": "潜质点数 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710600103,
+          "name": {
+            "ko-KR": "평정심은 메이드복을 타고",
+            "en-US": "Composure in a Maid Outfit",
+            "ja-JP": "平常心はメイド服とともに",
+            "zh-TW": "女僕裝帶來的從容",
+            "zh-CN": "女仆装带来的从容"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "이 정도면 됐어. 이제 그만하자.",
+                "en-US": "That's enough. Let's stop here.",
+                "ja-JP": "もう十分だよ。そこまでにしよう。",
+                "zh-TW": "這樣就夠了，到此為止吧。",
+                "zh-CN": "这样就够了，到此为止吧。"
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 11060,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 11060,
+                          "name": {
+                            "ko-KR": "공허의 손짓",
+                            "en-US": "Touch of the Void",
+                            "ja-JP": "空虚の手振り",
+                            "zh-TW": "虛空之召",
+                            "zh-CN": "虚空之召"
+                          },
+                          "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                          "frame": "#8B3428",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_RED.webp"
+                        },
+                        "icon": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                        "text": {
+                          "ko-KR": "공허의 손짓",
+                          "en-US": "Touch of the Void",
+                          "ja-JP": "空虚の手振り",
+                          "zh-TW": "虛空之召",
+                          "zh-CN": "虚空之召"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 12,
+                        "max": 12,
+                        "text": {
+                          "ko-KR": "힘 +12",
+                          "en-US": "Strength +12",
+                          "ja-JP": "力 +12",
+                          "zh-TW": "力量 +12",
+                          "zh-CN": "力量 +12"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "체력 +8",
+                          "en-US": "Vitality +8",
+                          "ja-JP": "体力 +8",
+                          "zh-TW": "體力 +8",
+                          "zh-CN": "体力 +8"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_POTEN_POINT",
+                        "min": 20,
+                        "max": 20,
+                        "text": {
+                          "ko-KR": "잠재력 포인트 +20",
+                          "en-US": "Potential Points +20",
+                          "ja-JP": "潜在力ポイント +20",
+                          "zh-TW": "潛力點數 +20",
+                          "zh-CN": "潜质点数 +20"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            },
+            {
+              "name": {
+                "ko-KR": "약속은 약속이니까… 조금만 더 해보자.",
+                "en-US": "A promise is a promise... Let's keep going a little longer.",
+                "ja-JP": "約束は約束だから…もう少しだけやってみよう。",
+                "zh-TW": "答應了就是答應了…再堅持一下吧。",
+                "zh-CN": "答应了就是答应了…再坚持一下吧。"
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 11060,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 11060,
+                          "name": {
+                            "ko-KR": "공허의 손짓",
+                            "en-US": "Touch of the Void",
+                            "ja-JP": "空虚の手振り",
+                            "zh-TW": "虛空之召",
+                            "zh-CN": "虚空之召"
+                          },
+                          "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                          "frame": "#8B3428",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_RED.webp"
+                        },
+                        "icon": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                        "text": {
+                          "ko-KR": "공허의 손짓",
+                          "en-US": "Touch of the Void",
+                          "ja-JP": "空虚の手振り",
+                          "zh-TW": "虛空之召",
+                          "zh-CN": "虚空之召"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAMINA",
+                        "min": 15,
+                        "max": 15,
+                        "text": {
+                          "ko-KR": "스태미나 +15",
+                          "en-US": "Stamina +15",
+                          "ja-JP": "スタミナ +15",
+                          "zh-TW": "耐力 +15",
+                          "zh-CN": "耐力 +15"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 12,
+                        "max": 12,
+                        "text": {
+                          "ko-KR": "힘 +12",
+                          "en-US": "Strength +12",
+                          "ja-JP": "力 +12",
+                          "zh-TW": "力量 +12",
+                          "zh-CN": "力量 +12"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "체력 +8",
+                          "en-US": "Vitality +8",
+                          "ja-JP": "体力 +8",
+                          "zh-TW": "體力 +8",
+                          "zh-CN": "体力 +8"
                         }
                       }
                     ]

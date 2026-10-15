@@ -2885,6 +2885,106 @@
       "image": "images/buffs/BUFF_NOCTURNAL_FLOWER.webp"
     },
     {
+      "id": 10591,
+      "str_id": "BI_HALLOWEEN_BEAMSWORD_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "먼지 포착(해제불가)",
+        "en-US": "Dust Detection (Undispellable)",
+        "ja-JP": "ホコリ捕捉(解除不可)",
+        "zh-TW": "捕捉灰塵（無法解除）",
+        "zh-CN": "捕捉灰尘（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 3%씩 증가합니다. 최대 10회 중첩됩니다.",
+        "en-US": "Increases SPD by 3%. Stacks up to 10 times.",
+        "ja-JP": "速度が3％ずつ上がる。この効果は最大10回までスタックできる。",
+        "zh-TW": "速度增加3%。最多可疊加10次。",
+        "zh-CN": "速度增加3%。最多可叠加10次。"
+      },
+      "image": "images/buffs/BUFF_DUST_SPOT.webp"
+    },
+    {
+      "id": 10592,
+      "str_id": "BI_HALLOWEEN_BEAMSWORD_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "상쾌한 기분(해제불가)",
+        "en-US": "Refreshing Mood (Undispellable)",
+        "ja-JP": "爽やかな気分(解除不可)",
+        "zh-TW": "清爽心情（無法解除）",
+        "zh-CN": "清爽心情（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "턴 시작 시 최대 생명력의 5%만큼 회복합니다. 해당 효과는 추가 적용이 가능하며 최대 5개까지 발생합니다.",
+        "en-US": "Recovers HP equal to 5% of Max HP at the start of the turn. This buff can be applied repeatedly, up to 5 stacks.",
+        "ja-JP": "ターン開始時、最大HPの5％ずつ回復する。この効果は追加適用ができる。この効果は最大5回まで発生する。",
+        "zh-TW": "回合開始時，恢復最大生命力的的5%。此效果可額外套用，最多可疊加至5個。",
+        "zh-CN": "回合开始时，恢复最大生命力的的5%。此效果可额外套用，最多可叠加至5个。"
+      },
+      "image": "images/buffs/BUFF_REFRESH.webp"
+    },
+    {
+      "id": 10601,
+      "str_id": "BI_HALLOWEEN_ROD_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "쌓여가는 수치심(해제불가)",
+        "en-US": "Mounting Embarrassment (Undispellable)",
+        "ja-JP": "募る羞恥心(解除不可)",
+        "zh-TW": "累積的羞恥心（無法解除）",
+        "zh-CN": "累积的羞耻心（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "치명타 피해가 1%씩 증가합니다. 최대 30회 중첩됩니다.",
+        "en-US": "Increases CRIT DMG by 1%. Stacks up to 30 times.",
+        "ja-JP": "会心ダメージが1％ずつ上がる。この効果は最大30回までスタックできる。",
+        "zh-TW": "暴擊傷害增加1%。最多可疊加30次。",
+        "zh-CN": "暴击伤害增加1%。最多可叠加30次。"
+      },
+      "image": "images/buffs/BUFF_PILING_UP_SHAME.webp"
+    },
+    {
+      "id": 10602,
+      "str_id": "BI_HALLOWEEN_ROD_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "퇴근 재촉(해제불가)",
+        "en-US": "Clocking Out (Undispellable)",
+        "ja-JP": "退勤催促(解除不可)",
+        "zh-TW": "催促下班（無法解除）",
+        "zh-CN": "催促下班（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "리디아가 퇴근을 재촉합니다. 최대 10회 중첩됩니다.",
+        "en-US": "Urges a quick clock-out. Stacks up to 10 times.",
+        "ja-JP": "リディアが退勤を催促する。この効果は最大10回までスタックできる。",
+        "zh-TW": "莉迪亞催促下班。最多可疊加10次。",
+        "zh-CN": "莉迪亚催促下班。最多可叠加10次。"
+      },
+      "image": "images/buffs/BUFF_HURRY_UP.webp"
+    },
+    {
+      "id": 10603,
+      "str_id": "BI_HALLOWEEN_ROD_3",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "책임 전가(해제불가)",
+        "en-US": "Passing the Buck (Undispellable)",
+        "ja-JP": "責任転嫁(解除不可)",
+        "zh-TW": "責任轉嫁（無法解除）",
+        "zh-CN": "责任转嫁（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력과 치명타 피해가 15% 증가합니다.",
+        "en-US": "Increases ATK and CRIT DMG by 15%.",
+        "ja-JP": "攻撃力と会心ダメージが15％上がる。",
+        "zh-TW": "攻擊力與暴擊傷害增加15%。",
+        "zh-CN": "攻击力与暴击伤害增加15%。"
+      },
+      "image": "images/buffs/BUFF_FINISH_QUICK.webp"
+    },
+    {
       "id": 16061,
       "str_id": "BI_CONSTRUCT_WRENCH_SSR_1",
       "kind": "buff",
@@ -3143,6 +3243,66 @@
         "zh-CN": "以冲击伤害所受的伤害量减少15%。"
       },
       "image": "images/buffs/DEBUFF_MOGULUS_CROWN_1.webp"
+    },
+    {
+      "id": 200201,
+      "str_id": "BI_TOMB_CROSS_COSMO_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "생멸의 씨앗(해제불가)",
+        "en-US": "Seed of Samsara (Undispellable)",
+        "ja-JP": "生滅の種(解除不可)",
+        "zh-TW": "生滅之種（無法解除）",
+        "zh-CN": "生灭之种（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "지속 턴 동안 생명력 피해 및 강인도 피해를 받지 않으며 속도가 0으로 고정됩니다.",
+        "en-US": "Takes no HP or Toughness DMG for the duration. SPD is fixed at 0.",
+        "ja-JP": "効果が続く間、ダメージと強靭度ダメージを受けない。また、速度が0に固定される。",
+        "zh-TW": "在持續回合期間不受生命力傷害及強韌度傷害，且速度固定為0。",
+        "zh-CN": "在持续回合期间不受生命力伤害及强韧度伤害，且速度固定为0。"
+      },
+      "image": "images/buffs/BUFF_LIFE_SEED.webp"
+    },
+    {
+      "id": 200202,
+      "str_id": "BI_TOMB_CROSS_COSMO_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "응집된 생기(해제불가)",
+        "en-US": "Condensed Vitality (Undispellable)",
+        "ja-JP": "凝集された生気(解除不可)",
+        "zh-TW": "凝聚的生氣（無法解除）",
+        "zh-CN": "凝聚的生气（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "주변의 생기를 흡수하였습니다. 최대 5회 중첩됩니다.",
+        "en-US": "Drew in vitality from the surroundings. Stacks up to 5 times.",
+        "ja-JP": "周囲の生気を吸収した。この効果は最大5回までスタックできる。",
+        "zh-TW": "吸收周圍的生氣。最多可疊加5次。",
+        "zh-CN": "吸收周围的生气。最多可叠加5次。"
+      },
+      "image": "images/buffs/BUFF_COLLECT_VITALITY.webp"
+    },
+    {
+      "id": 200203,
+      "str_id": "BI_TOMB_CROSS_COSMO_3",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "영양 과잉",
+        "en-US": "Nutrient Overload",
+        "ja-JP": "栄養過剰",
+        "zh-TW": "營養過剩",
+        "zh-CN": "营养过剩"
+      },
+      "desc": {
+        "ko-KR": "다시 생기를 흡수하기까지 시간이 걸립니다. 누군가 턴 종료 시 턴 수가 차감됩니다.",
+        "en-US": "It will take time to siphon vitality. Turn count is reduced at the end of anyone's turn.",
+        "ja-JP": "再び生気を吸収するには時間がかかる。いずれのターン終了時、ターン数が減少する。",
+        "zh-TW": "再次吸收生氣需要一段時間。每當有人回合結束時，回合數將扣減。",
+        "zh-CN": "再次吸收生气需要一段时间。每当有人回合结束时，回合数将扣减。"
+      },
+      "image": "images/buffs/DEBUFF_NUTRITION_EXCESS.webp"
     },
     {
       "id": 300061,
@@ -5515,6 +5675,112 @@
         "zh-CN": "无法逃避的死亡正在逼近。最多可叠加3次。"
       },
       "image": "images/buffs/BUFF_BLOOD_OATH.webp"
+    },
+    {
+      "id": 301131,
+      "str_id": "BI_CORRUPTED_TREE_BOSS_1",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "잔멸의 가시",
+        "en-US": "Devouring Thorns",
+        "ja-JP": "残滅の棘",
+        "zh-TW": "殘滅棘刺",
+        "zh-CN": "残灭棘刺"
+      },
+      "desc": {
+        "ko-KR": "턴 시작 시 시전자의 공격력에 비례해 피해를 받습니다. 명중, 효과 저항, 면역 효과와 관계없이 발생합니다.",
+        "en-US": "Takes damage proportional to the caster's ATK at the start of the turn. Ignores ACC, Effect RES, and Immunity.",
+        "ja-JP": "ターン開始時、発動者の攻撃力に比例してダメージを受ける。効果耐性および免疫、命中に関係なく発生する。",
+        "zh-TW": "回合開始時，依施展者的攻擊力比例承受傷害。不受命中、效果抗性、免疫效果影響。",
+        "zh-CN": "回合开始时，依施展者的攻击力比例承受伤害。不受命中、效果抗性、免疫效果影响。"
+      },
+      "image": "images/buffs/DEBUFF_REMNANT_THORN.webp",
+      "coeffs": [
+        {
+          "stat": "atk",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": 301132,
+      "str_id": "BI_CORRUPTED_TREE_BOSS_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "침식된 의지(해제불가)",
+        "en-US": "Corrupted Will (Undispellable)",
+        "ja-JP": "侵食された意志(解除不可)",
+        "zh-TW": "被侵蝕的意志（無法解除）",
+        "zh-CN": "被侵蚀的意志（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 1%, 방어력이 5%, 궁극기로 주는 피해량이 5%씩 증가하며 강인도 피해를 받지 않습니다. 최대 35회 중첩됩니다.",
+        "en-US": "Increases SPD by 1%, DEF by 5%, and damage dealt with Ultimate Skills by 5%. Takes no Toughness DMG. Stacks up to 35 times.",
+        "ja-JP": "速度が1％、防御力が5％、究極スキルで与えるダメージが5％ずつ上がる。強靭度ダメージを受けない。この効果は最大35回までスタックできる。",
+        "zh-TW": "速度增加1%、防禦力增加5%、必殺技造成的傷害量增加5%，且不會受到強韌度傷害。最多可疊加35次。",
+        "zh-CN": "速度增加1%、防御力增加5%、必杀技造成的伤害量增加5%，且不会受到强韧度伤害。最多可叠加35次。"
+      },
+      "image": "images/buffs/BUFF_ERODE_WILL.webp"
+    },
+    {
+      "id": 301133,
+      "str_id": "BI_CORRUPTED_TREE_BOSS_3",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "썩은 의지(해제불가)",
+        "en-US": "Festering Will (Undispellable)",
+        "ja-JP": "腐った意志(解除不可)",
+        "zh-TW": "腐朽之意志（無法解除）",
+        "zh-CN": "腐朽之意志（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "방어력이 1%씩 감소합니다. 최대 50회 중첩됩니다.",
+        "en-US": "Reduces DEF by 1% per stack. Stacks up to 50 times.",
+        "ja-JP": "防御力が1%ずつ下がる。この効果は最大50回までスタックできる。",
+        "zh-TW": "防禦力減少1%。最多可疊加50次。",
+        "zh-CN": "防御力减少1%。最多可叠加50次。"
+      },
+      "image": "images/buffs/DEBUFF_ROT_WILL.webp"
+    },
+    {
+      "id": 301135,
+      "str_id": "BI_CORRUPTED_TREE_BOSS_5",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "잠행하는 뿌리(해제불가)",
+        "en-US": "Lurking Roots (Undispellable)",
+        "ja-JP": "潜行する根(解除不可)",
+        "zh-TW": "潛伏之根（無法解除）",
+        "zh-CN": "潜伏之根（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 50% 증가하고 강인도 피해를 받지 않습니다.",
+        "en-US": "Increases SPD by 50%. Takes no Toughness DMG.",
+        "ja-JP": "速度が50％上がり、強靭度ダメージを受けない。",
+        "zh-TW": "速度增加50%，且不會受到強韌度傷害。",
+        "zh-CN": "速度增加50%，且不会受到强韧度伤害。"
+      },
+      "image": "images/buffs/BUFF_HIDE_ROOT.webp"
+    },
+    {
+      "id": 301137,
+      "str_id": "BI_CORRUPTED_TREE_BOSS_7",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "침식된 의지(해제불가)",
+        "en-US": "Corrupted Will (Undispellable)",
+        "ja-JP": "侵食された意志(解除不可)",
+        "zh-TW": "被侵蝕的意志（無法解除）",
+        "zh-CN": "被侵蚀的意志（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 1%, 방어력이 5%, 궁극기로 주는 피해량이 5%씩 증가하며 강인도 피해를 받지 않습니다. 최대 5회 중첩됩니다.",
+        "en-US": "Increases SPD by 1%, DEF by 5%, and damage dealt with Ultimate Skills by 5%. Takes no Toughness DMG. Stacks up to 5 times.",
+        "ja-JP": "速度が1％、防御力が5％、究極スキルで与えるダメージが5％ずつ上がる。強靭度ダメージを受けない。この効果は最大5回までスタックできる。",
+        "zh-TW": "速度增加1%、防禦力增加5%、必殺技造成的傷害量增加5%，且不會受到強韌度傷害。最多可疊加5次。",
+        "zh-CN": "速度增加1%、防御力增加5%、必杀技造成的伤害量增加5%，且不会受到强韧度伤害。最多可叠加5次。"
+      },
+      "image": "images/buffs/BUFF_ERODE_WILL.webp"
     },
     {
       "id": 9999915,

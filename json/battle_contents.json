@@ -340169,6 +340169,534 @@
             ]
           }
         ]
+      },
+      {
+        "id": 10549,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "괴리의 표상",
+          "en-US": "Incarnation of Dissonance",
+          "ja-JP": "乖離の表象",
+          "zh-TW": "乖離的象徵",
+          "zh-CN": "乖离的象征"
+        },
+        "image": "images/battles/UI_COSMO_BOSS_DISPARITY_OF_REPRESENTATION_BLACK_01.webp",
+        "battles": [
+          {
+            "id": 1054901,
+            "name": {
+              "ko-KR": "괴리의 표상",
+              "en-US": "Incarnation of Dissonance",
+              "ja-JP": "乖離の表象",
+              "zh-TW": "乖離的象徵",
+              "zh-CN": "乖离的象征"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 33450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_DISPARITY_WINGS_WHITE_BOSS_COSMO_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8064,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_HP",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "star"
+                }
+              },
+              {
+                "id": 8061,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ONE",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "striker"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1054902,
+            "name": {
+              "ko-KR": "괴리의 표상",
+              "en-US": "Incarnation of Dissonance",
+              "ja-JP": "乖離の表象",
+              "zh-TW": "乖離的象徵",
+              "zh-CN": "乖离的象征"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 48950,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_DISPARITY_WINGS_WHITE_BOSS_COSMO_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "NORMAL",
+            "buffs": [
+              {
+                "id": 8064,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_HP",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "star"
+                }
+              },
+              {
+                "id": 8061,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ONE",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "striker"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1054903,
+            "name": {
+              "ko-KR": "괴리의 표상",
+              "en-US": "Incarnation of Dissonance",
+              "ja-JP": "乖離の表象",
+              "zh-TW": "乖離的象徵",
+              "zh-CN": "乖离的象征"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_DISPARITY_WINGS_WHITE_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "HARD",
+            "buffs": [
+              {
+                "id": 8064,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_HP",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "star"
+                }
+              },
+              {
+                "id": 8061,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ONE",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "striker"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 10550,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "길레",
+          "en-US": "Gille",
+          "ja-JP": "ギーレ",
+          "zh-TW": "吉萊",
+          "zh-CN": "吉莱"
+        },
+        "image": "images/battles/UI_COSMO_BOSS_APOSTLE_GILLE_BLACK_01.webp",
+        "battles": [
+          {
+            "id": 1055001,
+            "name": {
+              "ko-KR": "길레",
+              "en-US": "Gille",
+              "ja-JP": "ギーレ",
+              "zh-TW": "吉萊",
+              "zh-CN": "吉莱"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 33450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_COSMO_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8057,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_ATK",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "sun"
+                }
+              },
+              {
+                "id": 8067,
+                "stats": [
+                  {
+                    "type": "NST_RATE_EFFECT_HIT",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "ranger"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055002,
+            "name": {
+              "ko-KR": "길레",
+              "en-US": "Gille",
+              "ja-JP": "ギーレ",
+              "zh-TW": "吉萊",
+              "zh-CN": "吉莱"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 48950,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_COSMO_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "NORMAL",
+            "buffs": [
+              {
+                "id": 8057,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_ATK",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "sun"
+                }
+              },
+              {
+                "id": 8067,
+                "stats": [
+                  {
+                    "type": "NST_RATE_EFFECT_HIT",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "ranger"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055003,
+            "name": {
+              "ko-KR": "길레",
+              "en-US": "Gille",
+              "ja-JP": "ギーレ",
+              "zh-TW": "吉萊",
+              "zh-CN": "吉莱"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "HARD",
+            "buffs": [
+              {
+                "id": 8057,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_ATK",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "sun"
+                }
+              },
+              {
+                "id": 8067,
+                "stats": [
+                  {
+                    "type": "NST_RATE_EFFECT_HIT",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "ranger"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 10551,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "티리아",
+          "en-US": "Tyria",
+          "ja-JP": "ティリア",
+          "zh-TW": "緹莉雅",
+          "zh-CN": "缇莉雅"
+        },
+        "image": "images/battles/UI_COSMO_BOSS_APOSTLE_TYRIA_BLACK_01.webp",
+        "battles": [
+          {
+            "id": 1055101,
+            "name": {
+              "ko-KR": "티리아",
+              "en-US": "Tyria",
+              "ja-JP": "ティリア",
+              "zh-TW": "緹莉雅",
+              "zh-CN": "缇莉雅"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 33450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_TYRIA_BOSS_COSMO_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8060,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ALL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "moon"
+                }
+              },
+              {
+                "id": 8063,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_DEF",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "defender"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055102,
+            "name": {
+              "ko-KR": "티리아",
+              "en-US": "Tyria",
+              "ja-JP": "ティリア",
+              "zh-TW": "緹莉雅",
+              "zh-CN": "缇莉雅"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 48950,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_TYRIA_BOSS_COSMO_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "NORMAL",
+            "buffs": [
+              {
+                "id": 8060,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ALL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "moon"
+                }
+              },
+              {
+                "id": 8063,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_DEF",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "defender"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055103,
+            "name": {
+              "ko-KR": "티리아",
+              "en-US": "Tyria",
+              "ja-JP": "ティリア",
+              "zh-TW": "緹莉雅",
+              "zh-CN": "缇莉雅"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_TYRIA_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "HARD",
+            "buffs": [
+              {
+                "id": 8060,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ALL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "moon"
+                }
+              },
+              {
+                "id": 8063,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_DEF",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "defender"
+                }
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -345367,7 +345895,13 @@
                   "type": "NUAT_MOON",
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 6000
+                    }
+                  ]
                 }
               ]
             ]
@@ -346799,7 +347333,7 @@
                     {
                       "type": "atk",
                       "is_percent": true,
-                      "value": -1500
+                      "value": -1000
                     }
                   ]
                 },

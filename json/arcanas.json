@@ -13130,6 +13130,391 @@
     }
   },
   {
+    "id": 7106001,
+    "name": {
+      "ko-KR": "이게 옷이라고요?",
+      "en-US": "You Call This an Outfit?!",
+      "ja-JP": "これが…服？",
+      "zh-TW": "這也算衣服嗎？",
+      "zh-CN": "这也算衣服吗？"
+    },
+    "char_name": {
+      "ko-KR": "리디아",
+      "en-US": "Lydia",
+      "ja-JP": "リディア",
+      "zh-TW": "莉迪亞",
+      "zh-CN": "莉迪亚"
+    },
+    "rarity": "SSR",
+    "main_stat": {
+      "ko-KR": "힘",
+      "en-US": "Strength",
+      "ja-JP": "力",
+      "zh-TW": "力量",
+      "zh-CN": "力量"
+    },
+    "image": "images/cards/ARCANA_HALLOWEEN_ROD_SSR_01.webp",
+    "assists": [
+      {
+        "ko-KR": "치명타 확률",
+        "en-US": "CRIT Rate",
+        "ja-JP": "会心率",
+        "zh-TW": "暴擊率",
+        "zh-CN": "暴击率"
+      },
+      {
+        "ko-KR": "구원자",
+        "en-US": "Savior",
+        "ja-JP": "救援者",
+        "zh-TW": "救援者",
+        "zh-CN": "救援者"
+      }
+    ],
+    "unique_effect": {
+      "name": {
+        "ko-KR": "특별한 코디",
+        "en-US": "Dressed to Please",
+        "ja-JP": "特別なコディネート",
+        "zh-TW": "特別的穿搭",
+        "zh-CN": "特别的穿搭"
+      },
+      "desc": {
+        "ko-KR": "인연 포인트 <color=#2A80D8>50</color> 이상일 때 감응 훈련 발생 확률 상승 +140",
+        "en-US": "When Bond Points are at <color=#2A80D8>50</color> or higher Sensory Training Chance +140",
+        "ja-JP": "絆ポイントが<color=#2A80D8>50</color>以上の場合 感応トレーニングの発生率の上昇 +140",
+        "zh-TW": "羈絆點數<color=#2A80D8>50</color>以上時 發生感應訓練機率提升 +140",
+        "zh-CN": "羁绊点数<color=#2A80D8>50</color>以上时 发生感应训练机率提升 +140"
+      },
+      "unlock_level": 35,
+      "promote_per_level": 1,
+      "unique_type": "UPAT_ARCANA_POINT",
+      "unique_cond_value": 50,
+      "active_type": "PT_TRAINNING_TAG",
+      "value_type": {
+        "ko-KR": "감응 훈련 발생 확률 상승",
+        "en-US": "Sensory Training Chance",
+        "ja-JP": "感応トレーニングの発生率の上昇",
+        "zh-TW": "發生感應訓練機率提升",
+        "zh-CN": "发生感应训练机率提升"
+      },
+      "value_int": 140,
+      "value_rate": 0,
+      "value_int_per_promote": 0,
+      "value_rate_per_promote": 0
+    },
+    "journey_start_stats": [
+      {
+        "unlock_level": 5,
+        "promote_per_level": 10,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "인연 포인트 증가",
+          "en-US": "Bond Points Gain",
+          "ja-JP": "絆ポイント増加",
+          "zh-TW": "羈絆點數增加",
+          "zh-CN": "羁绊点数增加"
+        },
+        "value_int": 8,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 25,
+        "promote_per_level": 5,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "잠재력 포인트 증가",
+          "en-US": "Potential Points Gain",
+          "ja-JP": "潜在力ポイント増加",
+          "zh-TW": "潛力點數增加",
+          "zh-CN": "潜质点数增加"
+        },
+        "value_int": 7,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 10,
+        "promote_per_level": 20,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "힘",
+          "en-US": "Strength",
+          "ja-JP": "力",
+          "zh-TW": "力量",
+          "zh-CN": "力量"
+        },
+        "value_int": 4,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      }
+    ],
+    "training_effects": [
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "훈련 효과 상승",
+          "en-US": "Training Effectiveness",
+          "ja-JP": "トレーニングの効果上昇",
+          "zh-TW": "訓練效果上升",
+          "zh-CN": "训练效果上升"
+        },
+        "value_int": 0,
+        "value_rate": 1000,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 16
+      },
+      {
+        "unlock_level": 20,
+        "promote_per_level": 10,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "추가 잠재력 포인트 획득",
+          "en-US": "Additional Potential Points",
+          "ja-JP": "追加潜在力ポイントの獲得",
+          "zh-TW": "獲得額外潛力點數",
+          "zh-CN": "获得额外潜质点数"
+        },
+        "value_int": 1,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      }
+    ],
+    "telepathy_effects": [
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "초감응 훈련 효과 상승",
+          "en-US": "Super Sensory Training Effectiveness",
+          "ja-JP": "超感応トレーニングの効果上昇",
+          "zh-TW": "超感應訓練效果提升",
+          "zh-CN": "超感应训练效果提升"
+        },
+        "value_int": 0,
+        "value_rate": 1200,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 22
+      },
+      {
+        "unlock_level": 35,
+        "promote_per_level": 5,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "감응 훈련 발생 확률 상승",
+          "en-US": "Sensory Training Chance",
+          "ja-JP": "感応トレーニングの発生率の上昇",
+          "zh-TW": "發生感應訓練機率提升",
+          "zh-CN": "发生感应训练机率提升"
+        },
+        "value_int": 80,
+        "value_rate": 0,
+        "value_int_per_promote": 80,
+        "value_rate_per_promote": 0
+      }
+    ],
+    "support_quest_effects": [],
+    "events": [
+      {
+        "id": 710600101,
+        "name": {
+          "ko-KR": "동족의 냄새",
+          "en-US": "The Scent of One's Own Kind",
+          "ja-JP": "同族の匂い",
+          "zh-TW": "同類的氣味",
+          "zh-CN": "同类的气味"
+        },
+        "choices": [
+          {
+            "name": "",
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_JOURNEY_BUFF",
+                  "reward_id": 381,
+                  "min": 4,
+                  "max": 4
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 10,
+                  "max": 10
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ]
+      },
+      {
+        "id": 710600102,
+        "name": {
+          "ko-KR": "망상의 자격 조건",
+          "en-US": "Qualifications for Delusion",
+          "ja-JP": "妄想の資格条件",
+          "zh-TW": "妄想的資格",
+          "zh-CN": "妄想的资格"
+        },
+        "choices": [
+          {
+            "name": "",
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 21001,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 15,
+                  "max": 15
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 10,
+                  "max": 10
+                }
+              ],
+              [
+                {
+                  "type": "RT_POTEN_POINT",
+                  "min": 10,
+                  "max": 10
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ],
+        "req_clear_id": 710600101
+      },
+      {
+        "id": 710600103,
+        "name": {
+          "ko-KR": "평정심은 메이드복을 타고",
+          "en-US": "Composure in a Maid Outfit",
+          "ja-JP": "平常心はメイド服とともに",
+          "zh-TW": "女僕裝帶來的從容",
+          "zh-CN": "女仆装带来的从容"
+        },
+        "choices": [
+          {
+            "name": {
+              "ko-KR": "이 정도면 됐어. 이제 그만하자.",
+              "en-US": "That's enough. Let's stop here.",
+              "ja-JP": "もう十分だよ。そこまでにしよう。",
+              "zh-TW": "這樣就夠了，到此為止吧。",
+              "zh-CN": "这样就够了，到此为止吧。"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 11060
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 12,
+                  "max": 12
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 8,
+                  "max": 8
+                }
+              ],
+              [
+                {
+                  "type": "RT_POTEN_POINT",
+                  "min": 20,
+                  "max": 20
+                }
+              ]
+            ],
+            "failure_rewards": []
+          },
+          {
+            "name": {
+              "ko-KR": "약속은 약속이니까… 조금만 더 해보자.",
+              "en-US": "A promise is a promise... Let's keep going a little longer.",
+              "ja-JP": "約束は約束だから…もう少しだけやってみよう。",
+              "zh-TW": "答應了就是答應了…再堅持一下吧。",
+              "zh-CN": "答应了就是答应了…再坚持一下吧。"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 11060
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAMINA",
+                  "min": 15,
+                  "max": 15
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 12,
+                  "max": 12
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 8,
+                  "max": 8
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ],
+        "req_clear_id": 710600102
+      }
+    ],
+    "sp_potential": {
+      "ko-KR": "공허의 손짓",
+      "en-US": "Touch of the Void",
+      "ja-JP": "空虚の手振り",
+      "zh-TW": "虛空之召",
+      "zh-CN": "虚空之召"
+    }
+  },
+  {
     "id": 7150101,
     "name": {
       "ko-KR": "만족스러운 식사",

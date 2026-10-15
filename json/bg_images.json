@@ -3980,6 +3980,96 @@
     }
   },
   {
+    "download": "ILLUST_BG_JOURNEY_HALLOWEEN_BEAMSWORD_01.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_HALLOWEEN_BEAMSWORD_01.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "세레스(샤프 앤 스위트)",
+          "en-US": "Ceres(Sharp & Sweet)",
+          "ja-JP": "セレス(シャープ＆スイーツ)",
+          "zh-TW": "瑟萊絲(銳利甜心)",
+          "zh-CN": "瑟莱丝(锐利甜心)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_HALLOWEEN_ROD_01.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_HALLOWEEN_ROD_01.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "리디아(레디 메이드 퍼피)",
+          "en-US": "Lydia(Ready-Made Puppy)",
+          "ja-JP": "リディア(レディーメイド・パピー)",
+          "zh-TW": "莉迪亞(乖巧萌犬)",
+          "zh-CN": "莉迪亚(乖巧萌犬)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_HALLOWEEN_ROD_02.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_HALLOWEEN_ROD_02.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "리디아(레디 메이드 퍼피)",
+          "en-US": "Lydia(Ready-Made Puppy)",
+          "ja-JP": "リディア(レディーメイド・パピー)",
+          "zh-TW": "莉迪亞(乖巧萌犬)",
+          "zh-CN": "莉迪亚(乖巧萌犬)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_JOURNEY_INCOGNITA_FLOWER_01.png",
     "image": "images/illust/ILLUST_BG_JOURNEY_INCOGNITA_FLOWER_01.webp",
     "tags": [
@@ -9320,6 +9410,46 @@
     }
   },
   {
+    "download": "ILLUST_BG_SS_EVENT_WESTERN_01.png",
+    "image": "images/illust/ILLUST_BG_SS_EVENT_WESTERN_01.webp",
+    "tags": [
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_SS_EVENT_WESTERN_02.png",
+    "image": "images/illust/ILLUST_BG_SS_EVENT_WESTERN_02.webp",
+    "tags": [
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_STARDUST_FORTRESS_1.png",
     "image": "images/illust/ILLUST_BG_STARDUST_FORTRESS_1.webp",
     "tags": [
@@ -13342,6 +13472,36 @@
   {
     "download": "ILLUST_LOADING_SS_EVENT_WEDDING_01.png",
     "image": "images/illust/ILLUST_LOADING_SS_EVENT_WEDDING_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 948
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_SS_EVENT_WESTERN_01.png",
+    "image": "images/illust/ILLUST_LOADING_SS_EVENT_WESTERN_01.webp",
     "tags": [
       {
         "type": "LOADING",

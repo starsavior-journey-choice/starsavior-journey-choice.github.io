@@ -6698,6 +6698,94 @@
     ]
   },
   {
+    "id": 5011059,
+    "type": "NT_CHARM",
+    "rarity": "IG_LEGENDARY",
+    "name": {
+      "ko-KR": "봉사의 머리띠",
+      "en-US": "Headband of Service",
+      "ja-JP": "ご奉仕のホワイトブリム",
+      "zh-TW": "奉獻髮箍",
+      "zh-CN": "奉献发箍"
+    },
+    "description": {
+      "ko-KR": "세레스가 봉사의 마음가짐을 표현하기 위해 착용한 머리띠. 본인은 내심 디자인이 마음에 든 듯 하다.",
+      "en-US": "A headband Ceres wears to show her dedication to serving others. Though she won't admit it, she seems rather fond of the design itself.",
+      "ja-JP": "セレスが奉仕の心を示すために身に着けたヘッドドレス。本人も内心、そのデザインを気に入っているようだ。",
+      "zh-TW": "瑟萊絲為了展現奉獻之心而戴上的髮箍。雖然沒說出口，但她似乎還挺中意這個設計。",
+      "zh-CN": "瑟莱丝为了展现奉献之心而戴上的发箍。虽然没说出口，但她似乎还挺中意这个设计。"
+    },
+    "img": "images/items/JOURNEY_ITEM_HALLOWEEN_BEAMSWORD_CHARM.webp",
+    "image": "images/items/JOURNEY_ITEM_HALLOWEEN_BEAMSWORD_CHARM.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "턴 시작 시 자신에게 <b><color=#DD982C>먼지 포착(해제불가)</color></b>을 1회 발생시킵니다. <b><color=#DD982C>손님 맞이 청소</color></b> 사용 후 적 전체에게 100% 확률로 2턴 간 <b><color=#DD982C>중독</color></b>을 1개 발생시킵니다. 중독은 자신의 <b><color=#DD982C>최대 생명력</color></b>에 비례해 피해량이 증가합니다.",
+          "en-US": "At the start of the turn, grants self 1 stack of <b><color=#DD982C>Dust Detection (Undispellable)</color></b>. After using <b><color=#DD982C>Pre-Arrival Cleanup</color></b>, has a 100% chance to inflict <b><color=#DD982C>Poison</color></b> on all enemies for 2 turns. Poison damage is proportional to self <b><color=#DD982C>Max HP</color></b>.",
+          "ja-JP": "ターン開始時、自身に<b><color=#DD982C>ホコリ捕捉(解除不可)</color></b>を1つ付与する。<b><color=#DD982C>おもてなしのお掃除</color></b>使用後、敵全体に100％の確率で1つの<b><color=#DD982C>中毒</color></b>を2ターン付与する。中毒は自身の<b><color=#DD982C>最大HP</color></b>に比例してダメージが上がる。",
+          "zh-TW": "回合開始時，自身獲得1層<b><color=#DD982C>捕捉灰塵（無法解除）</color></b>。使用<b><color=#DD982C>迎賓清掃</color></b>後，有100%的機率對全體敵人施加1個持續2回合的<b><color=#DD982C>中毒</color></b>效果。中毒傷害量依自身<b><color=#DD982C>最大生命力</color></b>比例增加。",
+          "zh-CN": "回合开始时，自身获得1层<b><color=#DD982C>捕捉灰尘（无法解除）</color></b>。使用<b><color=#DD982C>迎宾清扫</color></b>后，有100%的概率对全体敌人施加1个持续2回合的<b><color=#DD982C>中毒</color></b>效果。中毒伤害量依自身<b><color=#DD982C>最大生命力</color></b>比例增加。"
+        }
+      ],
+      "pp": 12,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": [
+      {
+        "ko-KR": "[세레스(샤프 앤 스위트)-구원자 이벤트] 첫 만남",
+        "en-US": "[Ceres(Sharp & Sweet)-Savior Event] First Encounter",
+        "ja-JP": "[セレス(シャープ＆スイーツ)-救援者イベント] 出会い",
+        "zh-TW": "[瑟萊絲(銳利甜心)-救援者事件] 初遇",
+        "zh-CN": "[瑟莱丝(锐利甜心)-救援者事件] 初遇"
+      }
+    ]
+  },
+  {
+    "id": 5011060,
+    "type": "NT_CHARM",
+    "rarity": "IG_LEGENDARY",
+    "name": {
+      "ko-KR": "복종의 초커",
+      "en-US": "Choker of Obedience",
+      "ja-JP": "服従のチョーカー",
+      "zh-TW": "服從頸圈",
+      "zh-CN": "服从颈圈"
+    },
+    "description": {
+      "ko-KR": "수상쩍은 경매에서 비싸게 거래되는 초커. 목줄과 강아지 장난감 모양 장식은 구매자의 취향이라고 한다.",
+      "en-US": "A choker that fetches a hefty price at a shady auction. Rumor has it that the leash and dog-toy-shaped charm reflect the buyer's tastes.",
+      "ja-JP": "怪しげなオークションで高値で取引されるチョーカー。首輪と骨の形をした犬用のおもちゃをかたどった飾りは、購入者の好みだという。",
+      "zh-TW": "在某場神祕兮兮的拍賣會上以高價交易的頸圈。聽說搭配的牽繩和狗狗玩具造型吊飾，完全是出自買家的個人喜好。",
+      "zh-CN": "在某场神秘兮兮的拍卖会上以高价交易的颈圈。听说搭配的牵绳和狗狗玩具造型吊饰，完全是出自买家的个人喜好。"
+    },
+    "img": "images/items/JOURNEY_ITEM_HALLOWEEN_ROD_CHARM.webp",
+    "image": "images/items/JOURNEY_ITEM_HALLOWEEN_ROD_CHARM.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "턴 시작 시 자신에게 <b><color=#DD982C>퇴근 재촉(해제불가)</color></b>을 3회 발생시킵니다. 타격 시 자신의 <b><color=#DD982C>퇴근 재촉(해제불가)</color></b> 중첩 횟수가 5회 이상이면 타격 후 최대 생명력이 가장 높은 적에게 <b><color=#DD982C>저리 가라고요!</color></b>를 발동하고 자신의 모든 스킬 쿨타임을 1턴 감소시킵니다.",
+          "en-US": "At the start of the turn, grants self 3 stacks of <b><color=#DD982C>Clocking Out (Undispellable)</color></b>. On attack, if self has 5 or more stacks of <b><color=#DD982C>Clocking Out (Undispellable)</color></b>, uses <b><color=#DD982C>Shoo!</color></b> on the enemy with the highest Max HP after attacking and reduces all self skill cooldowns by 1 turn.",
+          "ja-JP": "ターン開始時、<b><color=#DD982C>退勤催促(解除不可)</color></b>を3つ付与する。攻撃時、自身の<b><color=#DD982C>退勤催促(解除不可)</color></b>スタック数が5つ以上の場合、攻撃後最大HPが最も高い敵に<b><color=#DD982C>来ないでってば！</color></b>を発動し、自身の全スキルのクールタイムを1ターン短縮する。",
+          "zh-TW": "回合開始時，自身獲得3層<b><color=#DD982C>催促下班（無法解除）</color></b>。攻擊時，若自身的<b><color=#DD982C>催促下班（無法解除）</color></b>為5層以上，則在攻擊後對最大生命力最高的敵人發動<b><color=#DD982C>走開啦！</color></b>，並使自身的所有技能冷卻時間減少1回合。",
+          "zh-CN": "回合开始时，自身获得3层<b><color=#DD982C>催促下班（无法解除）</color></b>。攻击时，若自身的<b><color=#DD982C>催促下班（无法解除）</color></b>为5层以上，则在攻击后对最大生命力最高的敌人发动<b><color=#DD982C>走开啦！</color></b>，并使自身的所有技能冷却时间减少1回合。"
+        }
+      ],
+      "pp": 12,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": [
+      {
+        "ko-KR": "[리디아(레디 메이드 퍼피)-구원자 이벤트] 첫 만남",
+        "en-US": "[Lydia(Ready-Made Puppy)-Savior Event] First Encounter",
+        "ja-JP": "[リディア(レディーメイド・パピー)-救援者イベント] 出会い",
+        "zh-TW": "[莉迪亞(乖巧萌犬)-救援者事件] 初遇",
+        "zh-CN": "[莉迪亚(乖巧萌犬)-救援者事件] 初遇"
+      }
+    ]
+  },
+  {
     "id": 5011501,
     "type": "NT_CHARM",
     "rarity": "IG_LEGENDARY",
