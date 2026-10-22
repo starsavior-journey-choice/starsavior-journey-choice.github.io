@@ -41993,12 +41993,12 @@
                     {
                       "type": "atk",
                       "is_percent": true,
-                      "value": 4000
+                      "value": 1500
                     },
                     {
                       "type": "hp",
                       "is_percent": true,
-                      "value": 3000
+                      "value": 1000
                     },
                     {
                       "type": "spd",
@@ -44239,7 +44239,7 @@
                     {
                       "type": "atk",
                       "is_percent": true,
-                      "value": 4000
+                      "value": 2000
                     },
                     {
                       "type": "hp",
@@ -46485,7 +46485,7 @@
                     {
                       "type": "atk",
                       "is_percent": true,
-                      "value": 4000
+                      "value": 2000
                     },
                     {
                       "type": "hp",
@@ -50977,7 +50977,7 @@
                     {
                       "type": "atk",
                       "is_percent": true,
-                      "value": 4000
+                      "value": 2500
                     },
                     {
                       "type": "hp",
@@ -60259,6 +60259,11 @@
                   "hyper_skill_available": false,
                   "stats": [
                     {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -500
+                    },
+                    {
                       "type": "hp",
                       "is_percent": true,
                       "value": -1000
@@ -61989,7 +61994,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -1500
+                    }
+                  ]
                 },
                 {
                   "spawn_index": 4,
@@ -63715,7 +63726,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -1500
+                    }
+                  ]
                 },
                 {
                   "spawn_index": 4,
@@ -88240,7 +88257,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88265,7 +88288,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88290,7 +88319,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88315,7 +88350,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88340,7 +88381,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88365,7 +88412,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88390,7 +88443,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88415,7 +88474,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88440,7 +88505,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88473,7 +88544,7 @@
           {
             "id": 10201011,
             "name": {
-              "ko-KR": "뒤틀린 감정 XⅠ",
+              "ko-KR": "뒤틀린 감정 XI",
               "en-US": "Distorted Emotions XI",
               "ja-JP": "ひねくれた感情XI",
               "zh-TW": "扭曲的情感XI",
@@ -88490,7 +88561,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -3000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88498,7 +88575,7 @@
           {
             "id": 10201012,
             "name": {
-              "ko-KR": "뒤틀린 감정 XⅡ",
+              "ko-KR": "뒤틀린 감정 XII",
               "en-US": "Distorted Emotions XII",
               "ja-JP": "ひねくれた感情XII",
               "zh-TW": "扭曲的情感XII",
@@ -88515,7 +88592,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88523,7 +88606,7 @@
           {
             "id": 10201013,
             "name": {
-              "ko-KR": "뒤틀린 감정 XⅢ",
+              "ko-KR": "뒤틀린 감정 XIII",
               "en-US": "Distorted Emotions XIII",
               "ja-JP": "ひねくれた感情XIII",
               "zh-TW": "扭曲的情感XIII",
@@ -88540,7 +88623,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -1000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88548,7 +88637,7 @@
           {
             "id": 10201014,
             "name": {
-              "ko-KR": "뒤틀린 감정 XⅣ",
+              "ko-KR": "뒤틀린 감정 XIV",
               "en-US": "Distorted Emotions XIV",
               "ja-JP": "ひねくれた感情XIV",
               "zh-TW": "扭曲的情感XIV",
@@ -88787,7 +88876,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88812,7 +88907,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88837,7 +88938,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88862,7 +88969,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88887,7 +89000,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88912,7 +89031,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88937,7 +89062,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88962,7 +89093,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -88987,7 +89124,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -89020,7 +89163,7 @@
           {
             "id": 10202011,
             "name": {
-              "ko-KR": "혹한의 습격 XⅠ",
+              "ko-KR": "혹한의 습격 XI",
               "en-US": "Arctic Assault XI",
               "ja-JP": "極寒の襲来XI",
               "zh-TW": "酷寒襲擊XI",
@@ -89037,7 +89180,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2500
+                    }
+                  ]
                 }
               ]
             ]
@@ -89045,7 +89194,7 @@
           {
             "id": 10202012,
             "name": {
-              "ko-KR": "혹한의 습격 XⅡ",
+              "ko-KR": "혹한의 습격 XII",
               "en-US": "Arctic Assault XII",
               "ja-JP": "極寒の襲来XII",
               "zh-TW": "酷寒襲擊XII",
@@ -89062,7 +89211,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -1500
+                    }
+                  ]
                 }
               ]
             ]
@@ -89070,7 +89225,7 @@
           {
             "id": 10202013,
             "name": {
-              "ko-KR": "혹한의 습격 XⅢ",
+              "ko-KR": "혹한의 습격 XIII",
               "en-US": "Arctic Assault XIII",
               "ja-JP": "極寒の襲来XIII",
               "zh-TW": "酷寒襲擊XIII",
@@ -89087,7 +89242,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -1000
+                    }
+                  ]
                 }
               ]
             ]
@@ -89095,7 +89256,7 @@
           {
             "id": 10202014,
             "name": {
-              "ko-KR": "혹한의 습격 XⅣ",
+              "ko-KR": "혹한의 습격 XIV",
               "en-US": "Arctic Assault XIV",
               "ja-JP": "極寒の襲来XIV",
               "zh-TW": "酷寒襲擊XIV",
@@ -89334,7 +89495,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -89359,7 +89526,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -89384,7 +89557,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -89409,7 +89588,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -89434,7 +89619,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -89459,7 +89650,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -89484,7 +89681,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -89509,7 +89712,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -3000
+                    }
+                  ]
                 }
               ]
             ]
@@ -89534,7 +89743,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -89559,7 +89774,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -1500
+                    }
+                  ]
                 }
               ]
             ]
@@ -89567,7 +89788,7 @@
           {
             "id": 10203011,
             "name": {
-              "ko-KR": "잊혀진 맹세 XⅠ",
+              "ko-KR": "잊혀진 맹세 XI",
               "en-US": "Forgotten Oath XI",
               "ja-JP": "忘れ去られた誓いXI",
               "zh-TW": "被遺忘的誓言XI",
@@ -89584,7 +89805,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2500
+                    }
+                  ]
                 }
               ]
             ]
@@ -89592,7 +89819,7 @@
           {
             "id": 10203012,
             "name": {
-              "ko-KR": "잊혀진 맹세 XⅡ",
+              "ko-KR": "잊혀진 맹세 XII",
               "en-US": "Forgotten Oath XII",
               "ja-JP": "忘れ去られた誓いXII",
               "zh-TW": "被遺忘的誓言XII",
@@ -89609,7 +89836,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -89617,7 +89850,7 @@
           {
             "id": 10203013,
             "name": {
-              "ko-KR": "잊혀진 맹세 XⅢ",
+              "ko-KR": "잊혀진 맹세 XIII",
               "en-US": "Forgotten Oath XIII",
               "ja-JP": "忘れ去られた誓いXIII",
               "zh-TW": "被遺忘的誓言XIII",
@@ -89634,7 +89867,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -1000
+                    }
+                  ]
                 }
               ]
             ]
@@ -89642,7 +89881,7 @@
           {
             "id": 10203014,
             "name": {
-              "ko-KR": "잊혀진 맹세 XⅣ",
+              "ko-KR": "잊혀진 맹세 XIV",
               "en-US": "Forgotten Oath XIV",
               "ja-JP": "忘れ去られた誓いXIV",
               "zh-TW": "被遺忘的誓言XIV",
@@ -340697,6 +340936,606 @@
             ]
           }
         ]
+      },
+      {
+        "id": 10552,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "올베로스",
+          "en-US": "Olberos",
+          "ja-JP": "オルべロス",
+          "zh-TW": "歐貝洛斯",
+          "zh-CN": "欧贝洛斯"
+        },
+        "image": "images/battles/UI_COSMO_BOSS_OLBERS_BLACK_01.webp",
+        "battles": [
+          {
+            "id": 1055201,
+            "name": {
+              "ko-KR": "올베로스",
+              "en-US": "Olberos",
+              "ja-JP": "オルべロス",
+              "zh-TW": "歐貝洛斯",
+              "zh-CN": "欧贝洛斯"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 33450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_01",
+                  "type": "NUAT_ORDER",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_01",
+                  "type": "NUAT_SUN",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_OLBERS_JOUST_BLACK_BOSS_COSMO_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_01",
+                  "type": "NUAT_STAR",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_01",
+                  "type": "NUAT_CHAOS",
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8060,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ALL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "moon"
+                }
+              },
+              {
+                "id": 8057,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_ATK",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "caster"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055202,
+            "name": {
+              "ko-KR": "올베로스",
+              "en-US": "Olberos",
+              "ja-JP": "オルべロス",
+              "zh-TW": "歐貝洛斯",
+              "zh-CN": "欧贝洛斯"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 48950,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_02",
+                  "type": "NUAT_ORDER",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_02",
+                  "type": "NUAT_SUN",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_OLBERS_JOUST_BLACK_BOSS_COSMO_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_02",
+                  "type": "NUAT_STAR",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_02",
+                  "type": "NUAT_CHAOS",
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "NORMAL",
+            "buffs": [
+              {
+                "id": 8060,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ALL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "moon"
+                }
+              },
+              {
+                "id": 8057,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_ATK",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "caster"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055203,
+            "name": {
+              "ko-KR": "올베로스",
+              "en-US": "Olberos",
+              "ja-JP": "オルべロス",
+              "zh-TW": "歐貝洛斯",
+              "zh-CN": "欧贝洛斯"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_03",
+                  "type": "NUAT_ORDER",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_03",
+                  "type": "NUAT_SUN",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_OLBERS_JOUST_BLACK_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_03",
+                  "type": "NUAT_STAR",
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_03",
+                  "type": "NUAT_CHAOS",
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "HARD",
+            "buffs": [
+              {
+                "id": 8060,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ALL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "moon"
+                }
+              },
+              {
+                "id": 8057,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_ATK",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "caster"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 10553,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "오르트로스",
+          "en-US": "Orthros",
+          "ja-JP": "オルトロス",
+          "zh-TW": "雙頭犬",
+          "zh-CN": "双头犬"
+        },
+        "image": "images/battles/UI_COSMO_BOSS_HATCHLING_GUARD_BLACK_01.webp",
+        "battles": [
+          {
+            "id": 1055301,
+            "name": {
+              "ko-KR": "오르트로스",
+              "en-US": "Orthros",
+              "ja-JP": "オルトロス",
+              "zh-TW": "雙頭犬",
+              "zh-CN": "双头犬"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 33450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_HATCHLING_GUARD_BLACK_BOSS_COSMO_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8066,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_TURN_SPEED",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "order"
+                }
+              },
+              {
+                "id": 8059,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_HYPER",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "striker"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055302,
+            "name": {
+              "ko-KR": "오르트로스",
+              "en-US": "Orthros",
+              "ja-JP": "オルトロス",
+              "zh-TW": "雙頭犬",
+              "zh-CN": "双头犬"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 48950,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_HATCHLING_GUARD_BLACK_BOSS_COSMO_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "NORMAL",
+            "buffs": [
+              {
+                "id": 8066,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_TURN_SPEED",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "order"
+                }
+              },
+              {
+                "id": 8059,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_HYPER",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "striker"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055303,
+            "name": {
+              "ko-KR": "오르트로스",
+              "en-US": "Orthros",
+              "ja-JP": "オルトロス",
+              "zh-TW": "雙頭犬",
+              "zh-CN": "双头犬"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_HATCHLING_GUARD_BLACK_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "HARD",
+            "buffs": [
+              {
+                "id": 8066,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_TURN_SPEED",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "order"
+                }
+              },
+              {
+                "id": 8059,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_HYPER",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "striker"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 10554,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "불사왕 모굴루스",
+          "en-US": "Immortal King Mogulus",
+          "ja-JP": "不死王モグルス",
+          "zh-TW": "不死王莫古魯斯",
+          "zh-CN": "不死王莫古鲁斯"
+        },
+        "image": "images/battles/UI_COSMO_BOSS_MOGULUS_CROWN_BLACK_01.webp",
+        "battles": [
+          {
+            "id": 1055401,
+            "name": {
+              "ko-KR": "불사왕 모굴루스",
+              "en-US": "Immortal King Mogulus",
+              "ja-JP": "不死王モグルス",
+              "zh-TW": "不死王莫古魯斯",
+              "zh-CN": "不死王莫古鲁斯"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 33450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MOGULUS_CROWN_BLACK_BOSS_COSMO_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8061,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ONE",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "star"
+                }
+              },
+              {
+                "id": 8064,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_HP",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "supporter"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055402,
+            "name": {
+              "ko-KR": "불사왕 모굴루스",
+              "en-US": "Immortal King Mogulus",
+              "ja-JP": "不死王モグルス",
+              "zh-TW": "不死王莫古魯斯",
+              "zh-CN": "不死王莫古鲁斯"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 48950,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MOGULUS_CROWN_BLACK_BOSS_COSMO_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "NORMAL",
+            "buffs": [
+              {
+                "id": 8061,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ONE",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "star"
+                }
+              },
+              {
+                "id": 8064,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_HP",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "supporter"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055403,
+            "name": {
+              "ko-KR": "불사왕 모굴루스",
+              "en-US": "Immortal King Mogulus",
+              "ja-JP": "不死王モグルス",
+              "zh-TW": "不死王莫古魯斯",
+              "zh-CN": "不死王莫古鲁斯"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MOGULUS_CROWN_BLACK_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "HARD",
+            "buffs": [
+              {
+                "id": 8061,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ONE",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "star"
+                }
+              },
+              {
+                "id": 8064,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_HP",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "supporter"
+                }
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -347333,7 +348172,7 @@
                     {
                       "type": "atk",
                       "is_percent": true,
-                      "value": -1000
+                      "value": -1500
                     }
                   ]
                 },
@@ -348282,6 +349121,254 @@
                       "type": "spd",
                       "is_percent": false,
                       "value": -1000
+                    }
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": 99111,
+        "type": "BOSSRUSH_ARCANA",
+        "name": {
+          "ko-KR": "공허매장자",
+          "en-US": "Void Burier",
+          "ja-JP": "空虚埋葬者",
+          "zh-TW": "虛空埋葬者",
+          "zh-CN": "虚空埋葬者"
+        },
+        "image": null,
+        "battles": [
+          {
+            "id": 9911101,
+            "name": {
+              "ko-KR": "공허매장자 Ⅰ",
+              "en-US": "Void Burier I",
+              "ja-JP": "空虚の埋葬者 Ⅰ",
+              "zh-TW": "虛空埋葬者Ⅰ",
+              "zh-CN": "虚空埋葬者Ⅰ"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 50000,
+            "level": 306,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_SPOTTER_RING_BLACK_BOSS_RUSH_01",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_CLOAKING_CLAW_RED_BOSS_RUSH_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_SPOTTER_RING_BLACK_BOSS_RUSH_01",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 9911102,
+            "name": {
+              "ko-KR": "공허매장자 Ⅱ",
+              "en-US": "Void Burier II",
+              "ja-JP": "空虚の埋葬者 Ⅱ",
+              "zh-TW": "虛空埋葬者Ⅱ",
+              "zh-CN": "虚空埋葬者Ⅱ"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 160000,
+            "level": 1209,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_SPOTTER_RING_BLACK_BOSS_RUSH_02",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_CLOAKING_CLAW_RED_BOSS_RUSH_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_SPOTTER_RING_BLACK_BOSS_RUSH_02",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 9911103,
+            "name": {
+              "ko-KR": "공허매장자 Ⅲ",
+              "en-US": "Void Burier III",
+              "ja-JP": "空虚の埋葬者 Ⅲ",
+              "zh-TW": "虛空埋葬者Ⅲ",
+              "zh-CN": "虚空埋葬者Ⅲ"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 210000,
+            "level": 1597,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_SPOTTER_RING_BLACK_BOSS_RUSH_03",
+                  "all_skill_available": true,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 1200
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 1200
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_CLOAKING_CLAW_RED_BOSS_RUSH_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 500
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 2250
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 2250
+                    },
+                    {
+                      "type": "spd",
+                      "is_percent": false,
+                      "value": 5
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_SPOTTER_RING_BLACK_BOSS_RUSH_03",
+                  "all_skill_available": true,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 1200
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 1200
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 9911104,
+            "name": {
+              "ko-KR": "공허매장자 Ⅳ",
+              "en-US": "Void Burier IV",
+              "ja-JP": "空虚の埋葬者 Ⅳ",
+              "zh-TW": "虛空埋葬者Ⅳ",
+              "zh-CN": "虚空埋葬者Ⅳ"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 220000,
+            "level": 1600,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_SPOTTER_RING_BLACK_BOSS_RUSH_03",
+                  "all_skill_available": true,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 1200
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 1200
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_CLOAKING_CLAW_RED_BOSS_RUSH_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 1000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 2250
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 2250
+                    },
+                    {
+                      "type": "spd",
+                      "is_percent": false,
+                      "value": 5
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_SPOTTER_RING_BLACK_BOSS_RUSH_03",
+                  "all_skill_available": true,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 1200
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": 1200
                     }
                   ]
                 }

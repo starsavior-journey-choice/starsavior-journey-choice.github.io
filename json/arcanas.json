@@ -2470,6 +2470,478 @@
     }
   },
   {
+    "id": 7101401,
+    "name": {
+      "ko-KR": "수마의 나들이",
+      "en-US": "When Slumber Comes Calling",
+      "ja-JP": "睡魔のお出かけ",
+      "zh-TW": "睡魔的出遊",
+      "zh-CN": "睡魔的出游"
+    },
+    "char_name": {
+      "ko-KR": "세이라",
+      "en-US": "Seira",
+      "ja-JP": "セイラ",
+      "zh-TW": "賽拉",
+      "zh-CN": "赛拉"
+    },
+    "rarity": "SSR",
+    "main_stat": {
+      "ko-KR": "체력",
+      "en-US": "Vitality",
+      "ja-JP": "体力",
+      "zh-TW": "體力",
+      "zh-CN": "体力"
+    },
+    "image": "images/cards/ARCANA_NIGHTMARE_REAPER_SSR_01.webp",
+    "assists": [
+      {
+        "ko-KR": "특수 효과",
+        "en-US": "Special Effects",
+        "ja-JP": "特殊効果",
+        "zh-TW": "特殊效果",
+        "zh-CN": "特殊效果"
+      },
+      {
+        "ko-KR": "구원자",
+        "en-US": "Savior",
+        "ja-JP": "救援者",
+        "zh-TW": "救援者",
+        "zh-CN": "救援者"
+      }
+    ],
+    "unique_effect": {
+      "name": {
+        "ko-KR": "푸른 나비의 꿈",
+        "en-US": "Blue Butterfly's Dream",
+        "ja-JP": "青い蝶の夢",
+        "zh-TW": "藍蝴蝶的夢",
+        "zh-CN": "蓝蝴蝶的梦"
+      },
+      "desc": {
+        "ko-KR": "인연 포인트 <color=#2A80D8>40</color> 이상일 때 추가 체력 능력치 획득 +1",
+        "en-US": "When Bond Points are at <color=#2A80D8>40</color> or higher Additional Vitality Stat Gain +1",
+        "ja-JP": "絆ポイントが<color=#2A80D8>40</color>以上の場合 追加体力ステータス獲得 +1",
+        "zh-TW": "羈絆點數<color=#2A80D8>40</color>以上時 額外獲得體力能力值 +1",
+        "zh-CN": "羁绊点数<color=#2A80D8>40</color>以上时 额外获得体力能力值 +1"
+      },
+      "unlock_level": 35,
+      "promote_per_level": 1,
+      "unique_type": "UPAT_ARCANA_POINT",
+      "unique_cond_value": 40,
+      "active_type": "PT_TRAINNING",
+      "value_type": {
+        "ko-KR": "추가 체력 능력치 획득",
+        "en-US": "Additional Vitality Stat Gain",
+        "ja-JP": "追加体力ステータス獲得",
+        "zh-TW": "額外獲得體力能力值",
+        "zh-CN": "额外获得体力能力值"
+      },
+      "value_int": 1,
+      "value_rate": 0,
+      "value_int_per_promote": 0,
+      "value_rate_per_promote": 0
+    },
+    "journey_start_stats": [
+      {
+        "unlock_level": 35,
+        "promote_per_level": 5,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "인연 포인트 증가",
+          "en-US": "Bond Points Gain",
+          "ja-JP": "絆ポイント増加",
+          "zh-TW": "羈絆點數增加",
+          "zh-CN": "羁绊点数增加"
+        },
+        "value_int": 3,
+        "value_rate": 0,
+        "value_int_per_promote": 3,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 20,
+        "promote_per_level": 5,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "잠재력 포인트 증가",
+          "en-US": "Potential Points Gain",
+          "ja-JP": "潜在力ポイント増加",
+          "zh-TW": "潛力點數增加",
+          "zh-CN": "潜质点数增加"
+        },
+        "value_int": 8,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 20,
+        "promote_per_level": 10,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "힘",
+          "en-US": "Strength",
+          "ja-JP": "力",
+          "zh-TW": "力量",
+          "zh-CN": "力量"
+        },
+        "value_int": 6,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 15,
+        "promote_per_level": 10,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "힘",
+          "en-US": "Strength",
+          "ja-JP": "力",
+          "zh-TW": "力量",
+          "zh-CN": "力量"
+        },
+        "value_int": 7,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 10,
+        "promote_per_level": 10,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "인연 포인트 증가",
+          "en-US": "Bond Points Gain",
+          "ja-JP": "絆ポイント増加",
+          "zh-TW": "羈絆點數增加",
+          "zh-CN": "羁绊点数增加"
+        },
+        "value_int": 7,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      }
+    ],
+    "training_effects": [
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "훈련 효과 상승",
+          "en-US": "Training Effectiveness",
+          "ja-JP": "トレーニングの効果上昇",
+          "zh-TW": "訓練效果上升",
+          "zh-CN": "训练效果上升"
+        },
+        "value_int": 0,
+        "value_rate": 800,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 12
+      },
+      {
+        "unlock_level": 25,
+        "promote_per_level": 20,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "추가 인내 능력치 획득",
+          "en-US": "Additional Endurance Stat Gain",
+          "ja-JP": "追加忍耐ステータス獲得",
+          "zh-TW": "額外獲得韌性能力值",
+          "zh-CN": "额外获得韧性能力值"
+        },
+        "value_int": 1,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "훈련 효과 상승",
+          "en-US": "Training Effectiveness",
+          "ja-JP": "トレーニングの効果上昇",
+          "zh-TW": "訓練效果上升",
+          "zh-CN": "训练效果上升"
+        },
+        "value_int": 0,
+        "value_rate": 1000,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 16
+      },
+      {
+        "unlock_level": 15,
+        "promote_per_level": 2,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "힘 훈련 경험치 획득량 상승",
+          "en-US": "Training EXP Gain +Strength",
+          "ja-JP": "力トレーニング経験値の獲得量アップ",
+          "zh-TW": "力量訓練經驗值獲得量上升",
+          "zh-CN": "力量训练经验值获得量上升"
+        },
+        "value_int": 0,
+        "value_rate": 900,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 20
+      }
+    ],
+    "telepathy_effects": [
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "초감응 훈련 효과 상승",
+          "en-US": "Super Sensory Training Effectiveness",
+          "ja-JP": "超感応トレーニングの効果上昇",
+          "zh-TW": "超感應訓練效果提升",
+          "zh-CN": "超感应训练效果提升"
+        },
+        "value_int": 0,
+        "value_rate": 1200,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 22
+      },
+      {
+        "unlock_level": 10,
+        "promote_per_level": 2,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "감응 훈련 발생 확률 상승",
+          "en-US": "Sensory Training Chance",
+          "ja-JP": "感応トレーニングの発生率の上昇",
+          "zh-TW": "發生感應訓練機率提升",
+          "zh-CN": "发生感应训练机率提升"
+        },
+        "value_int": 200,
+        "value_rate": 0,
+        "value_int_per_promote": 5,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 35,
+        "promote_per_level": 5,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "감응 훈련 효과 상승",
+          "en-US": "Sensory Training Effectiveness",
+          "ja-JP": "感応トレーニングの効果上昇",
+          "zh-TW": "感應訓練效果提升",
+          "zh-CN": "感应训练效果提升"
+        },
+        "value_int": 0,
+        "value_rate": 200,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 200
+      },
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "초감응 훈련 효과 상승",
+          "en-US": "Super Sensory Training Effectiveness",
+          "ja-JP": "超感応トレーニングの効果上昇",
+          "zh-TW": "超感應訓練效果提升",
+          "zh-CN": "超感应训练效果提升"
+        },
+        "value_int": 0,
+        "value_rate": 800,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 18
+      }
+    ],
+    "support_quest_effects": [],
+    "events": [
+      {
+        "id": 710140101,
+        "name": {
+          "ko-KR": "가위",
+          "en-US": "Sleep Paralysis",
+          "ja-JP": "金縛り",
+          "zh-TW": "鬼壓床",
+          "zh-CN": "鬼压床"
+        },
+        "choices": [
+          {
+            "name": "",
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 21005,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAMINA",
+                  "min": 10,
+                  "max": 10
+                }
+              ],
+              [
+                {
+                  "type": "RT_POTEN_POINT",
+                  "min": 10,
+                  "max": 10
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ]
+      },
+      {
+        "id": 710140102,
+        "name": {
+          "ko-KR": "꿈보다 해몽",
+          "en-US": "A Dream Is What You Make of It",
+          "ja-JP": "夢は感じるもの",
+          "zh-TW": "解夢勝於作夢",
+          "zh-CN": "解梦胜于作梦"
+        },
+        "choices": [
+          {
+            "name": "",
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 20006,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 15,
+                  "max": 15
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_ENDURANCE",
+                  "min": 8,
+                  "max": 8
+                }
+              ],
+              [
+                {
+                  "type": "RT_POTEN_POINT",
+                  "min": 10,
+                  "max": 10
+                }
+              ]
+            ],
+            "failure_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 20006,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 15,
+                  "max": 15
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_ENDURANCE",
+                  "min": 8,
+                  "max": 8
+                }
+              ]
+            ]
+          }
+        ],
+        "req_clear_id": 710140101
+      },
+      {
+        "id": 710140103,
+        "name": {
+          "ko-KR": "고양이의 꿈",
+          "en-US": "A Cat's Dream",
+          "ja-JP": "猫の夢",
+          "zh-TW": "貓咪的夢",
+          "zh-CN": "猫咪的梦"
+        },
+        "choices": [
+          {
+            "name": "",
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 21004,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 11014
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAMINA",
+                  "min": 10,
+                  "max": 10
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 10,
+                  "max": 10
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 5,
+                  "max": 5
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ],
+        "req_clear_id": 710140102
+      }
+    ],
+    "sp_potential": {
+      "ko-KR": "나비의 자장가",
+      "en-US": "Butterfly's Lullaby",
+      "ja-JP": "蝶のララバイ",
+      "zh-TW": "蝴蝶的搖籃曲",
+      "zh-CN": "蝴蝶的摇篮曲"
+    }
+  },
+  {
     "id": 7101601,
     "name": {
       "ko-KR": "누각 위, 유리달 맞이",
@@ -7544,6 +8016,54 @@
         "value_rate": 0,
         "value_int_per_promote": 1,
         "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 25,
+        "promote_per_level": 5,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "잠재력 포인트 증가",
+          "en-US": "Potential Points Gain",
+          "ja-JP": "潜在力ポイント増加",
+          "zh-TW": "潛力點數增加",
+          "zh-CN": "潜质点数增加"
+        },
+        "value_int": 7,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 10,
+        "promote_per_level": 20,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "집중",
+          "en-US": "Focus",
+          "ja-JP": "集中",
+          "zh-TW": "專注",
+          "zh-CN": "专注"
+        },
+        "value_int": 4,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 10,
+        "promote_per_level": 10,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "인연 포인트 증가",
+          "en-US": "Bond Points Gain",
+          "ja-JP": "絆ポイント増加",
+          "zh-TW": "羈絆點數增加",
+          "zh-CN": "羁绊点数增加"
+        },
+        "value_int": 7,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
       }
     ],
     "training_effects": [
@@ -7578,6 +8098,38 @@
         "value_rate": 900,
         "value_int_per_promote": 0,
         "value_rate_per_promote": 14
+      },
+      {
+        "unlock_level": 15,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "컨디션 효과 상승",
+          "en-US": "Condition Effect Increase",
+          "ja-JP": "コンディション効果上昇",
+          "zh-TW": "狀態效果提升",
+          "zh-CN": "状态效果提升"
+        },
+        "value_int": 0,
+        "value_rate": 400,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 18
+      },
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "훈련 효과 상승",
+          "en-US": "Training Effectiveness",
+          "ja-JP": "トレーニングの効果上昇",
+          "zh-TW": "訓練效果上升",
+          "zh-CN": "训练效果上升"
+        },
+        "value_int": 0,
+        "value_rate": 800,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 12
       }
     ],
     "telepathy_effects": [

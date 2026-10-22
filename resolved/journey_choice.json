@@ -2289,7 +2289,7 @@
             {
               "ko-KR": "스킬 사용 후 자신의 속도가 3%씩 증가합니다. 최대 5회 중첩합니다.",
               "en-US": "Increases self SPD by 3% after using a Skill. Stacks up to 5 times.",
-              "ja-JP": "スキル使用後、自身の速度が3%ずつ上がる。この効果は最大5回までスタックできる。",
+              "ja-JP": "スキル使用後、自身の速度が3%ずつ上がる。最大5回までスタック可能。",
               "zh-TW": "使用技能後，自身的速度每次增加3%。最多可疊加5次。",
               "zh-CN": "使用技能后，自身的速度每次增加3%。最多可叠加5次。"
             }
@@ -4358,6 +4358,135 @@
           }
         ]
       },
+      "5270001": {
+        "id": 5270001,
+        "type": "NT_CHARM",
+        "rarity": "IG_RARE",
+        "name": {
+          "ko-KR": "기초 훈련 교본 - 공격편",
+          "en-US": "Basic Training Manual - Offense",
+          "ja-JP": "基礎トレーニング教本 - 攻撃編",
+          "zh-TW": "基礎訓練教程 - 攻擊篇",
+          "zh-CN": "基础训练教程-攻击篇"
+        },
+        "description": {
+          "ko-KR": "공격의 흐름을 익히기 위한 교본. 단숨에 적의 빈틈을 파고드는 전투법이 정리되어 있다.",
+          "en-US": "A manual for learning the flow of offense. It outlines combat methods for instantly exploiting an enemy's opening.",
+          "ja-JP": "攻撃の流れを身につけるための教本。一気に敵の隙を貫く戦闘法がまとめられている。",
+          "zh-TW": "為掌握攻擊節奏而編寫的教材。整理了能在瞬間抓住敵人破綻的戰鬥方法。",
+          "zh-CN": "为掌握攻击节奏而编写的教材。整理了能在瞬间抓住敌人破绽的战斗方法。"
+        },
+        "image": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_ATTACK.webp",
+        "charm_info": {
+          "se_list": [
+            {
+              "ko-KR": "최초 전투 시작 시 자신의 효과 저항이 1% 증가합니다.",
+              "en-US": "Increases Effect RES by 1% at the start of the first battle.",
+              "ja-JP": "最初の戦闘開始時、自身の効果耐性が1%上がる。",
+              "zh-TW": "首次戰鬥開始時，自身的效果抗性增加1%。",
+              "zh-CN": "首次战斗开始时，自身的效果抗性增加1%。"
+            }
+          ],
+          "pp": 4,
+          "stat_type": null,
+          "stat_value": null
+        },
+        "events": [
+          {
+            "ko-KR": "[여정 이벤트] 훈련의 방향성",
+            "en-US": "[Journey Event] Direction of Training",
+            "ja-JP": "[救援の旅イベント] トレーニングの方向性",
+            "zh-TW": "[旅程事件] 訓練的方向性",
+            "zh-CN": "[旅程事件] 训练的方向性"
+          }
+        ]
+      },
+      "5270002": {
+        "id": 5270002,
+        "type": "NT_CHARM",
+        "rarity": "IG_RARE",
+        "name": {
+          "ko-KR": "기초 훈련 교본 - 생존편",
+          "en-US": "Basic Training Manual - Survival",
+          "ja-JP": "基礎トレーニング教本 - 生存編",
+          "zh-TW": "基礎訓練教程 - 生存篇",
+          "zh-CN": "基础训练教程-生存篇"
+        },
+        "description": {
+          "ko-KR": "위기 상황에서 몸을 지키는 방법을 정리한 교본. 체력 관리와 회피, 장기전에 필요한 기본기가 담겨 있다.",
+          "en-US": "A manual summarizing how to protect oneself in crisis situations. It contains the fundamentals needed for stamina management, evasion, and prolonged battles.",
+          "ja-JP": "危機状況で身を守る方法がまとめられている教本。体力管理、回避、長期戦に必要な基本技が述べられている。",
+          "zh-TW": "整理了在危急情況下保護自身方法的教材。收錄了體力管理、迴避，以及長期戰鬥所需的基本技巧。",
+          "zh-CN": "整理了在危急情况下保护自身方法的教材。收录了体力管理、回避，以及长期战斗所需的基本技巧。"
+        },
+        "image": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_SURVIVE.webp",
+        "charm_info": {
+          "se_list": [
+            {
+              "ko-KR": "최초 전투 시작 시 자신의 효과 저항이 1% 증가합니다.",
+              "en-US": "Increases Effect RES by 1% at the start of the first battle.",
+              "ja-JP": "最初の戦闘開始時、自身の効果耐性が1%上がる。",
+              "zh-TW": "首次戰鬥開始時，自身的效果抗性增加1%。",
+              "zh-CN": "首次战斗开始时，自身的效果抗性增加1%。"
+            }
+          ],
+          "pp": 4,
+          "stat_type": null,
+          "stat_value": null
+        },
+        "events": [
+          {
+            "ko-KR": "[여정 이벤트] 훈련의 방향성",
+            "en-US": "[Journey Event] Direction of Training",
+            "ja-JP": "[救援の旅イベント] トレーニングの方向性",
+            "zh-TW": "[旅程事件] 訓練的方向性",
+            "zh-CN": "[旅程事件] 训练的方向性"
+          }
+        ]
+      },
+      "5270003": {
+        "id": 5270003,
+        "type": "NT_CHARM",
+        "rarity": "IG_RARE",
+        "name": {
+          "ko-KR": "기초 훈련 교본 - 응용전술편",
+          "en-US": "Basic Training Manual - Applied Tactics",
+          "ja-JP": "基礎トレーニング教本 - 応用戦術編",
+          "zh-TW": "基礎訓練教程 - 應用戰術篇",
+          "zh-CN": "基础训练教程-应用战术篇"
+        },
+        "description": {
+          "ko-KR": "전투 시 다양한 상황에서의 대응 방법을 기술한 교본. 각종 사례와 판단 기준이 정리되어 있다.",
+          "en-US": "A manual describing how to respond to various situations during combat. A vast range of cases and decision criteria are organized within it.",
+          "ja-JP": "戦闘時の様々な状況での対応方法を記述した教本。様々な事例と判断基準がまとめられている。",
+          "zh-TW": "記載了戰鬥中在各種情況下的應對方法的教材。整理了各種案例與判斷基準。",
+          "zh-CN": "记载了战斗中在各种情况下的应对方法的教材。整理了各种案例与判断基准。"
+        },
+        "image": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_TACTICS.webp",
+        "charm_info": {
+          "se_list": [
+            {
+              "ko-KR": "최초 전투 시작 시 자신의 효과 저항이 1% 증가합니다.",
+              "en-US": "Increases Effect RES by 1% at the start of the first battle.",
+              "ja-JP": "最初の戦闘開始時、自身の効果耐性が1%上がる。",
+              "zh-TW": "首次戰鬥開始時，自身的效果抗性增加1%。",
+              "zh-CN": "首次战斗开始时，自身的效果抗性增加1%。"
+            }
+          ],
+          "pp": 4,
+          "stat_type": null,
+          "stat_value": null
+        },
+        "events": [
+          {
+            "ko-KR": "[여정 이벤트] 훈련의 방향성",
+            "en-US": "[Journey Event] Direction of Training",
+            "ja-JP": "[救援の旅イベント] トレーニングの方向性",
+            "zh-TW": "[旅程事件] 訓練的方向性",
+            "zh-CN": "[旅程事件] 训练的方向性"
+          }
+        ]
+      },
       "5270004": {
         "id": 5270004,
         "type": "NT_CHARM",
@@ -6215,6 +6344,146 @@
                 "buff_str_id": "BI_POTEN_PASSIVE_110111",
                 "buff_value": 0,
                 "duration": 1,
+                "cooltime": 0,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null,
+                "addDamageStatType": null,
+                "addDamageRate": null
+              },
+              {
+                "id": 1101104,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_POTEN_PASSIVE_110112",
+                "buff_value": 0,
+                "duration": 0,
+                "cooltime": 0,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null,
+                "addDamageStatType": null,
+                "addDamageRate": null
+              }
+            ]
+          },
+          {
+            "level": 1,
+            "desc": {
+              "ko-KR": "적에게 피격 시 자신이 <b><color=#DD982C>모나스티르의 규율</color></b> 상태이면 25% 확률로 반격하고 <b><color=#DD982C>도발</color></b> 상태인 적에게 피격 시 100% 확률로 반격합니다.",
+              "en-US": "Counterattacks with a 25% chance when attacked by an enemy if self has <b><color=#DD982C>Rule of Monastir</color></b>, and counterattacks with a 100% chance when attacked by an enemy affected by <b><color=#DD982C>Taunt</color></b>.",
+              "ja-JP": "敵から攻撃を受けた時、自身が<b><color=#DD982C>モナスティルの規律</color></b>状態であれば25%で反撃し、<b><color=#DD982C>挑発</color></b> 状態の敵から攻撃を受けた際は100％で反撃する。",
+              "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>莫納斯提爾規律</color></b>狀態，則有25%的機率反擊；若受到<b><color=#DD982C>挑釁狀態</color></b>的敵人攻擊時，則有100%的機率反擊。",
+              "zh-CN": "受到攻击时，若自身为<b><color=#DD982C>莫纳斯提尔规律</color></b>状态，则有25%的机率反击；若受到<b><color=#DD982C>挑衅状态</color></b>的敌人攻击时，则有100%的机率反击。"
+            },
+            "req_pp": 200,
+            "bp_check": true,
+            "stats": [],
+            "se_list": [
+              {
+                "id": 1101101,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_POTEN_PASSIVE_110111",
+                "buff_value": 0,
+                "duration": 1,
+                "cooltime": 0,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null,
+                "addDamageStatType": null,
+                "addDamageRate": null
+              },
+              {
+                "id": 1101102,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_POTEN_PASSIVE_110112",
+                "buff_value": 0,
+                "duration": 0,
+                "cooltime": 0,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null,
+                "addDamageStatType": null,
+                "addDamageRate": null
+              },
+              {
+                "id": 1101103,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_POTEN_PASSIVE_110111",
+                "buff_value": 0,
+                "duration": 1,
+                "cooltime": 0,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null,
+                "addDamageStatType": null,
+                "addDamageRate": null
+              }
+            ]
+          }
+        ],
+        "frame": "#8B3428",
+        "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_RED.webp"
+      },
+      "11014": {
+        "id": 11014,
+        "str_id": "POTEN_PASSIVE_11014",
+        "name": {
+          "ko-KR": "나비의 자장가",
+          "en-US": "Butterfly's Lullaby",
+          "ja-JP": "蝶のララバイ",
+          "zh-TW": "蝴蝶的搖籃曲",
+          "zh-CN": "蝴蝶的摇篮曲"
+        },
+        "type": "특수 잠재력",
+        "unitId": 1014,
+        "class": "",
+        "desc": {
+          "ko-KR": "공격이 아닌 스킬 사용 후 자신에게 3턴 간 <b><color=#DD982C>달콤한 꿈(해제불가)</color></b>을 발생시키고 노바 포스를 2 획득합니다.",
+          "en-US": "After using a non-attack skill, grants self <b><color=#DD982C>Sweet Dream (Undispellable)</color></b> for 3 turns, then gains 2 Nova Force.",
+          "ja-JP": "攻撃ではないスキルの使用後、自身に<b><color=#DD982C>甘い夢(解除不可)</color></b>を3ターン付与し、ノヴァフォースを2獲得する。",
+          "zh-TW": "使用非攻擊類技能後，自身獲得3回合<b><color=#DD982C>甜蜜之夢（無法解除）</color></b>效果，並獲得新星原力2。",
+          "zh-CN": "使用非攻击类技能后，自身获得3回合<b><color=#DD982C>甜蜜之梦（无法解除）</color></b>效果，并获得新星原力2。"
+        },
+        "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+        "levels": [
+          {
+            "level": 1,
+            "desc": {
+              "ko-KR": "공격이 아닌 스킬 사용 후 자신에게 3턴 간 <b><color=#DD982C>달콤한 꿈(해제불가)</color></b>을 발생시키고 노바 포스를 2 획득합니다.",
+              "en-US": "After using a non-attack skill, grants self <b><color=#DD982C>Sweet Dream (Undispellable)</color></b> for 3 turns, then gains 2 Nova Force.",
+              "ja-JP": "攻撃ではないスキルの使用後、自身に<b><color=#DD982C>甘い夢(解除不可)</color></b>を3ターン付与し、ノヴァフォースを2獲得する。",
+              "zh-TW": "使用非攻擊類技能後，自身獲得3回合<b><color=#DD982C>甜蜜之夢（無法解除）</color></b>效果，並獲得新星原力2。",
+              "zh-CN": "使用非攻击类技能后，自身获得3回合<b><color=#DD982C>甜蜜之梦（无法解除）</color></b>效果，并获得新星原力2。"
+            },
+            "req_pp": 200,
+            "bp_check": true,
+            "stats": [],
+            "se_list": [
+              {
+                "id": 1101401,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_POTEN_PASSIVE_110141",
+                "buff_value": 0,
+                "duration": 3,
+                "cooltime": 0,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null,
+                "addDamageStatType": null,
+                "addDamageRate": null
+              },
+              {
+                "id": 1101402,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_NOVA_FORCE_UP",
+                "buff_value": 0,
+                "duration": 0,
                 "cooltime": 0,
                 "healStatType": null,
                 "healRate": null,
@@ -8969,8 +9238,8 @@
           "ko-KR": "피격 시 자신의 생명력이 25% 이하이면 자신의 생명력을 회복합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다. 2턴에 1번만 발생합니다.",
           "en-US": "Restores self HP if self HP is 25% or below when attacked. Recovery is proportional to self Max HP. Occurs once every 2 turns.",
           "ja-JP": "攻撃を受けた時、自身のHPが25％以下であれば、自身のHPを回復する。回復量は自身の最大HPに比例して上がる。2ターンに1回のみ発生する。",
-          "zh-TW": "受到攻擊時，若自身的生命力低於25%，則恢復自身的生命力。恢復量依自身最大生命力比例增加。每2回合僅觸發1次。",
-          "zh-CN": "受到攻击时，若自身的生命力低于25%，则恢复自身的生命力。恢复量依自身最大生命力比例增加。每2回合仅触发1次。"
+          "zh-TW": "回合開始時，若自身的生命力低於25%，則恢復自身的生命力。恢復量依自身最大生命力比例增加。每2回合僅觸發1次。",
+          "zh-CN": "回合开始时，若自身的生命力低于25%，则恢复自身的生命力。恢复量依自身最大生命力比例增加。每2回合仅触发1次。"
         },
         "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
         "levels": [
@@ -8980,8 +9249,8 @@
               "ko-KR": "피격 시 자신의 생명력이 25% 이하이면 자신의 생명력을 회복합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다. 2턴에 1번만 발생합니다.",
               "en-US": "Restores self HP if self HP is 25% or below when attacked. Recovery is proportional to self Max HP. Occurs once every 2 turns.",
               "ja-JP": "攻撃を受けた時、自身のHPが25％以下であれば、自身のHPを回復する。回復量は自身の最大HPに比例して上がる。2ターンに1回のみ発生する。",
-              "zh-TW": "受到攻擊時，若自身的生命力低於25%，則恢復自身的生命力。恢復量依自身最大生命力比例增加。每2回合僅觸發1次。",
-              "zh-CN": "受到攻击时，若自身的生命力低于25%，则恢复自身的生命力。恢复量依自身最大生命力比例增加。每2回合仅触发1次。"
+              "zh-TW": "回合開始時，若自身的生命力低於25%，則恢復自身的生命力。恢復量依自身最大生命力比例增加。每2回合僅觸發1次。",
+              "zh-CN": "回合开始时，若自身的生命力低于25%，则恢复自身的生命力。恢复量依自身最大生命力比例增加。每2回合仅触发1次。"
             },
             "req_pp": 200,
             "bp_check": true,
@@ -12379,22 +12648,22 @@
         "unitId": 0,
         "class": "",
         "desc": {
-          "ko-KR": "치명타 확률이 10% 증가하고 공격력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self ATK by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-          "ja-JP": "会心率が10%上がり、攻撃力が4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-          "zh-TW": "暴擊率增加10%，攻擊力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-          "zh-CN": "暴擊率增加10%，攻擊力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+          "ko-KR": "치명타 확률이 10% 증가하고 공격력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+          "en-US": "Increases CRIT Rate by 10% and self ATK by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+          "ja-JP": "会心率が10%上がり、攻撃力が4%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+          "zh-TW": "暴擊率增加10%，攻擊力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+          "zh-CN": "暴击率增加10%，攻击力增加4%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
         },
         "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
         "levels": [
           {
             "level": 1,
             "desc": {
-              "ko-KR": "치명타 확률이 10% 증가하고 공격력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-              "en-US": "Increases CRIT Rate by 10% and self ATK by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-              "ja-JP": "会心率が10%上がり、攻撃力が4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-              "zh-TW": "暴擊率增加10%，攻擊力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-              "zh-CN": "暴擊率增加10%，攻擊力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+              "ko-KR": "치명타 확률이 10% 증가하고 공격력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+              "en-US": "Increases CRIT Rate by 10% and self ATK by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+              "ja-JP": "会心率が10%上がり、攻撃力が4%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+              "zh-TW": "暴擊率增加10%，攻擊力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+              "zh-CN": "暴击率增加10%，攻击力增加4%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
             },
             "req_pp": 200,
             "bp_check": false,
@@ -12445,22 +12714,22 @@
         "unitId": 0,
         "class": "",
         "desc": {
-          "ko-KR": "치명타 확률이 10% 증가하고 최대 생명력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self max HP by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-          "ja-JP": "会心率が10%上がり、最大HPが4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-          "zh-TW": "暴擊率增加10%，最大生命力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-          "zh-CN": "暴擊率增加10%，最大生命力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+          "ko-KR": "치명타 확률이 10% 증가하고 최대 생명력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+          "en-US": "Increases CRIT Rate by 10% and self Max HP by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+          "ja-JP": "会心率が10%上がり、最大HPが4%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+          "zh-TW": "暴擊率增加10%，最大生命力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+          "zh-CN": "暴击率增加10%，最大生命力增加4%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
         },
         "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
         "levels": [
           {
             "level": 1,
             "desc": {
-              "ko-KR": "치명타 확률이 10% 증가하고 최대 생명력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-              "en-US": "Increases CRIT Rate by 10% and self max HP by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-              "ja-JP": "会心率が10%上がり、最大HPが4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-              "zh-TW": "暴擊率增加10%，最大生命力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-              "zh-CN": "暴擊率增加10%，最大生命力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+              "ko-KR": "치명타 확률이 10% 증가하고 최대 생명력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+              "en-US": "Increases CRIT Rate by 10% and self Max HP by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+              "ja-JP": "会心率が10%上がり、最大HPが4%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+              "zh-TW": "暴擊率增加10%，最大生命力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+              "zh-CN": "暴击率增加10%，最大生命力增加4%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
             },
             "req_pp": 200,
             "bp_check": false,
@@ -12511,22 +12780,22 @@
         "unitId": 0,
         "class": "",
         "desc": {
-          "ko-KR": "치명타 확률이 10% 증가하고 방어력이 6% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self DEF by 6%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-          "ja-JP": "会心率が10%上がり、防御力が6%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-          "zh-TW": "暴擊率增加10%，防禦力增加6%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-          "zh-CN": "暴擊率增加10%，防禦力增加6%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+          "ko-KR": "치명타 확률이 10% 증가하고 방어력이 6% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+          "en-US": "Increases CRIT Rate by 10% and self DEF by 6%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+          "ja-JP": "会心率が10%上がり、防御力が6%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+          "zh-TW": "暴擊率增加10%，防禦力增加6%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+          "zh-CN": "暴击率增加10%，防御力增加6%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
         },
         "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
         "levels": [
           {
             "level": 1,
             "desc": {
-              "ko-KR": "치명타 확률이 10% 증가하고 방어력이 6% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-              "en-US": "Increases CRIT Rate by 10% and self DEF by 6%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-              "ja-JP": "会心率が10%上がり、防御力が6%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-              "zh-TW": "暴擊率增加10%，防禦力增加6%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-              "zh-CN": "暴擊率增加10%，防禦力增加6%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+              "ko-KR": "치명타 확률이 10% 증가하고 방어력이 6% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+              "en-US": "Increases CRIT Rate by 10% and self DEF by 6%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+              "ja-JP": "会心率が10%上がり、防御力が6%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+              "zh-TW": "暴擊率增加10%，防禦力增加6%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+              "zh-CN": "暴击率增加10%，防御力增加6%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
             },
             "req_pp": 200,
             "bp_check": false,
@@ -12577,22 +12846,22 @@
         "unitId": 0,
         "class": "",
         "desc": {
-          "ko-KR": "치명타 확률이 10% 증가하고 속도가 4 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self SPD by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-          "ja-JP": "会心率が10%上がり、速度が4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-          "zh-TW": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-          "zh-CN": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+          "ko-KR": "치명타 확률이 10% 증가하고 속도가 4 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+          "en-US": "Increases CRIT Rate by 10% and self SPD by 4. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+          "ja-JP": "会心率が10%上がり、速度が4アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+          "zh-TW": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+          "zh-CN": "暴击率增加10%，速度增加4。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
         },
         "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
         "levels": [
           {
             "level": 1,
             "desc": {
-              "ko-KR": "치명타 확률이 10% 증가하고 속도가 4 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-              "en-US": "Increases CRIT Rate by 10% and self SPD by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-              "ja-JP": "会心率が10%上がり、速度が4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-              "zh-TW": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-              "zh-CN": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+              "ko-KR": "치명타 확률이 10% 증가하고 속도가 4 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+              "en-US": "Increases CRIT Rate by 10% and self SPD by 4. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+              "ja-JP": "会心率が10%上がり、速度が4アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+              "zh-TW": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+              "zh-CN": "暴击率增加10%，速度增加4。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
             },
             "req_pp": 200,
             "bp_check": false,
@@ -12643,22 +12912,22 @@
         "unitId": 0,
         "class": "",
         "desc": {
-          "ko-KR": "치명타 확률이 15% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-          "en-US": "Increases CRIT Rate by 15%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-          "ja-JP": "会心率が15%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-          "zh-TW": "暴擊率增加15%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-          "zh-CN": "暴擊率增加15%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+          "ko-KR": "치명타 확률이 15% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+          "en-US": "Increases CRIT Rate by 15%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+          "ja-JP": "会心率が15%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+          "zh-TW": "暴擊率增加15%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+          "zh-CN": "暴击率增加15%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
         },
         "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
         "levels": [
           {
             "level": 1,
             "desc": {
-              "ko-KR": "치명타 확률이 15% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-              "en-US": "Increases CRIT Rate by 15%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-              "ja-JP": "会心率が15%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-              "zh-TW": "暴擊率增加15%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-              "zh-CN": "暴擊率增加15%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+              "ko-KR": "치명타 확률이 15% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+              "en-US": "Increases CRIT Rate by 15%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+              "ja-JP": "会心率が15%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+              "zh-TW": "暴擊率增加15%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+              "zh-CN": "暴击率增加15%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
             },
             "req_pp": 200,
             "bp_check": false,
@@ -12704,22 +12973,22 @@
         "unitId": 0,
         "class": "",
         "desc": {
-          "ko-KR": "치명타 확률이 10% 증가하고 치명타 피해가 5% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self CRIT DMG by 5%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-          "ja-JP": "会心率が10%上がり、会心ダメージが5%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-          "zh-TW": "暴擊率增加10%，暴擊傷害增加5%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-          "zh-CN": "暴擊率增加10%，暴擊傷害增加5%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+          "ko-KR": "치명타 확률이 10% 증가하고 치명타 피해가 5% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+          "en-US": "Increases CRIT Rate by 10% and self CRIT DMG by 5%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+          "ja-JP": "会心率が10%上がり、会心ダメージが5%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+          "zh-TW": "暴擊率增加10%，暴擊傷害增加5%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+          "zh-CN": "暴击率增加10%，暴击伤害增加5%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
         },
         "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
         "levels": [
           {
             "level": 1,
             "desc": {
-              "ko-KR": "치명타 확률이 10% 증가하고 치명타 피해가 5% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-              "en-US": "Increases CRIT Rate by 10% and self CRIT DMG by 5%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-              "ja-JP": "会心率が10%上がり、会心ダメージが5%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-              "zh-TW": "暴擊率增加10%，暴擊傷害增加5%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-              "zh-CN": "暴擊率增加10%，暴擊傷害增加5%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+              "ko-KR": "치명타 확률이 10% 증가하고 치명타 피해가 5% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+              "en-US": "Increases CRIT Rate by 10% and self CRIT DMG by 5%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+              "ja-JP": "会心率が10%上がり、会心ダメージが5%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+              "zh-TW": "暴擊率增加10%，暴擊傷害增加5%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+              "zh-CN": "暴击率增加10%，暴击伤害增加5%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
             },
             "req_pp": 200,
             "bp_check": false,
@@ -12770,22 +13039,22 @@
         "unitId": 0,
         "class": "",
         "desc": {
-          "ko-KR": "치명타 확률이 10% 증가하고 효과 적중이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self Effect Hit by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-          "ja-JP": "会心率が10%上がり、効果命中が8%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-          "zh-TW": "暴擊率增加10%，效果命中增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-          "zh-CN": "暴擊率增加10%，效果命中增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+          "ko-KR": "치명타 확률이 10% 증가하고 효과 적중이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+          "en-US": "Increases CRIT Rate by 10% and self Effect Hit by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+          "ja-JP": "会心率が10%上がり、効果命中が8%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+          "zh-TW": "暴擊率增加10%，效果命中增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+          "zh-CN": "暴击率增加10%，效果命中增加8%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
         },
         "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
         "levels": [
           {
             "level": 1,
             "desc": {
-              "ko-KR": "치명타 확률이 10% 증가하고 효과 적중이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-              "en-US": "Increases CRIT Rate by 10% and self Effect Hit by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-              "ja-JP": "会心率が10%上がり、効果命中が8%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-              "zh-TW": "暴擊率增加10%，效果命中增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-              "zh-CN": "暴擊率增加10%，效果命中增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+              "ko-KR": "치명타 확률이 10% 증가하고 효과 적중이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+              "en-US": "Increases CRIT Rate by 10% and self Effect Hit by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+              "ja-JP": "会心率が10%上がり、効果命中が8%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+              "zh-TW": "暴擊率增加10%，效果命中增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+              "zh-CN": "暴击率增加10%，效果命中增加8%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
             },
             "req_pp": 200,
             "bp_check": false,
@@ -12836,22 +13105,22 @@
         "unitId": 0,
         "class": "",
         "desc": {
-          "ko-KR": "치명타 확률이 10% 증가하고 효과 저항이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self Effect RES by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-          "ja-JP": "会心率が10%上がり、効果耐性が8%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-          "zh-TW": "暴擊率增加10%，效果抗性增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-          "zh-CN": "暴擊率增加10%，效果抗性增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+          "ko-KR": "치명타 확률이 10% 증가하고 효과 저항이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+          "en-US": "Increases CRIT Rate by 10% and self Effect RES by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+          "ja-JP": "会心率が10%上がり、効果耐性が8%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+          "zh-TW": "暴擊率增加10%，效果抗性增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+          "zh-CN": "暴击率增加10%，效果抗性增加8%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
         },
         "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
         "levels": [
           {
             "level": 1,
             "desc": {
-              "ko-KR": "치명타 확률이 10% 증가하고 효과 저항이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-              "en-US": "Increases CRIT Rate by 10% and self Effect RES by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
-              "ja-JP": "会心率が10%上がり、効果耐性が8%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
-              "zh-TW": "暴擊率增加10%，效果抗性增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
-              "zh-CN": "暴擊率增加10%，效果抗性增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
+              "ko-KR": "치명타 확률이 10% 증가하고 효과 저항이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
+              "en-US": "Increases CRIT Rate by 10% and self Effect RES by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
+              "ja-JP": "会心率が10%上がり、効果耐性が8%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
+              "zh-TW": "暴擊率增加10%，效果抗性增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
+              "zh-CN": "暴击率增加10%，效果抗性增加8%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
             },
             "req_pp": 200,
             "bp_check": false,
@@ -21244,6 +21513,7 @@
     },
     "훈련의 방향성": {
       "ids": [
+        20101,
         20101
       ],
       "name": {
@@ -21271,6 +21541,41 @@
             "zh-CN": "对攻击有帮助的训练声援"
           },
           "variants": [
+            {
+              "condition": null,
+              "success_rewards": [
+                [
+                  {
+                    "type": "RT_JOURNEY_ITEM",
+                    "reward_id": 5270001,
+                    "min": 1,
+                    "max": 1,
+                    "ref": {
+                      "kind": "RT_JOURNEY_ITEM",
+                      "id": 5270001,
+                      "name": {
+                        "ko-KR": "기초 훈련 교본 - 공격편",
+                        "en-US": "Basic Training Manual - Offense",
+                        "ja-JP": "基礎トレーニング教本 - 攻撃編",
+                        "zh-TW": "基礎訓練教程 - 攻擊篇",
+                        "zh-CN": "基础训练教程-攻击篇"
+                      },
+                      "image": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_ATTACK.webp",
+                      "rarity": "IG_RARE"
+                    },
+                    "icon": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_ATTACK.webp",
+                    "text": {
+                      "ko-KR": "기초 훈련 교본 - 공격편",
+                      "en-US": "Basic Training Manual - Offense",
+                      "ja-JP": "基礎トレーニング教本 - 攻撃編",
+                      "zh-TW": "基礎訓練教程 - 攻擊篇",
+                      "zh-CN": "基础训练教程-攻击篇"
+                    }
+                  }
+                ]
+              ],
+              "failure_rewards": null
+            },
             {
               "condition": null,
               "success_rewards": [
@@ -21352,6 +21657,41 @@
               "success_rewards": [
                 [
                   {
+                    "type": "RT_JOURNEY_ITEM",
+                    "reward_id": 5270002,
+                    "min": 1,
+                    "max": 1,
+                    "ref": {
+                      "kind": "RT_JOURNEY_ITEM",
+                      "id": 5270002,
+                      "name": {
+                        "ko-KR": "기초 훈련 교본 - 생존편",
+                        "en-US": "Basic Training Manual - Survival",
+                        "ja-JP": "基礎トレーニング教本 - 生存編",
+                        "zh-TW": "基礎訓練教程 - 生存篇",
+                        "zh-CN": "基础训练教程-生存篇"
+                      },
+                      "image": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_SURVIVE.webp",
+                      "rarity": "IG_RARE"
+                    },
+                    "icon": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_SURVIVE.webp",
+                    "text": {
+                      "ko-KR": "기초 훈련 교본 - 생존편",
+                      "en-US": "Basic Training Manual - Survival",
+                      "ja-JP": "基礎トレーニング教本 - 生存編",
+                      "zh-TW": "基礎訓練教程 - 生存篇",
+                      "zh-CN": "基础训练教程-生存篇"
+                    }
+                  }
+                ]
+              ],
+              "failure_rewards": null
+            },
+            {
+              "condition": null,
+              "success_rewards": [
+                [
+                  {
                     "type": "RT_STAT",
                     "reward_stat": "JST_HEALTH",
                     "min": 5,
@@ -21428,6 +21768,41 @@
               "success_rewards": [
                 [
                   {
+                    "type": "RT_JOURNEY_ITEM",
+                    "reward_id": 5270003,
+                    "min": 1,
+                    "max": 1,
+                    "ref": {
+                      "kind": "RT_JOURNEY_ITEM",
+                      "id": 5270003,
+                      "name": {
+                        "ko-KR": "기초 훈련 교본 - 응용전술편",
+                        "en-US": "Basic Training Manual - Applied Tactics",
+                        "ja-JP": "基礎トレーニング教本 - 応用戦術編",
+                        "zh-TW": "基礎訓練教程 - 應用戰術篇",
+                        "zh-CN": "基础训练教程-应用战术篇"
+                      },
+                      "image": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_TACTICS.webp",
+                      "rarity": "IG_RARE"
+                    },
+                    "icon": "images/items/JOURNEY_ITEM_TRAINING_GUIDE_TACTICS.webp",
+                    "text": {
+                      "ko-KR": "기초 훈련 교본 - 응용전술편",
+                      "en-US": "Basic Training Manual - Applied Tactics",
+                      "ja-JP": "基礎トレーニング教本 - 応用戦術編",
+                      "zh-TW": "基礎訓練教程 - 應用戰術篇",
+                      "zh-CN": "基础训练教程-应用战术篇"
+                    }
+                  }
+                ]
+              ],
+              "failure_rewards": null
+            },
+            {
+              "condition": null,
+              "success_rewards": [
+                [
+                  {
                     "type": "RT_STAT",
                     "reward_stat": "JST_FOCUS",
                     "min": 5,
@@ -21499,6 +21874,11 @@
             "zh-CN": "有助于战术运用的声援"
           },
           "variants": [
+            {
+              "condition": null,
+              "success_rewards": [],
+              "failure_rewards": null
+            },
             {
               "condition": null,
               "success_rewards": [
@@ -39469,15 +39849,740 @@
         18201,
         18202,
         18203,
+        18204,
+        18205,
+        18206,
+        18207,
+        18208,
+        18209,
+        18210,
+        18211,
+        18212,
+        18213,
+        18214,
+        18215,
+        18216,
+        18217,
+        18218,
+        18219,
+        18220,
+        18221,
+        18222,
+        18223,
+        18224,
+        18225,
+        18226,
+        18227,
+        18228,
+        18229,
+        18230,
+        18231,
+        18232,
+        18233,
+        18234,
+        18235,
+        18236,
+        18237,
+        18238,
+        18239,
+        18240,
+        18241,
+        18242,
+        18243,
+        18244,
+        18245,
+        18246,
+        18247,
+        18248,
+        18249,
+        18250,
+        18251,
+        18252,
+        18253,
+        18254,
+        18255,
+        18256,
         18501,
         18502,
         18503,
         18504,
         18505,
         18506,
+        18507,
+        18508,
+        18509,
+        18510,
+        18511,
+        18512,
+        18513,
+        18514,
+        18515,
+        18516,
+        18517,
+        18518,
+        18519,
+        18520,
+        18521,
+        18522,
+        18523,
+        18524,
+        18525,
+        18526,
+        18527,
+        18528,
+        18529,
+        18530,
+        18531,
+        18532,
+        18533,
+        18534,
+        18535,
+        18536,
+        18537,
+        18538,
+        18539,
+        18540,
+        18541,
+        18542,
+        18543,
+        18544,
+        18545,
+        18546,
+        18547,
+        18548,
+        18549,
+        18550,
+        18551,
+        18552,
+        18553,
+        18554,
+        18555,
+        18556,
+        18557,
+        18558,
+        18559,
+        18560,
+        18561,
+        18562,
+        18563,
+        18564,
+        18565,
+        18566,
+        18567,
+        18568,
+        18569,
+        18570,
+        18571,
+        18572,
+        18573,
+        18574,
+        18575,
+        18576,
+        18577,
+        18578,
+        18579,
+        18580,
+        18581,
+        18582,
+        18583,
+        18584,
+        18585,
+        18586,
+        18587,
+        18588,
+        18589,
+        18590,
+        18591,
+        18592,
+        18593,
+        18594,
+        18595,
+        18596,
+        18597,
+        18598,
+        18599,
+        18600,
+        18601,
+        18602,
+        18603,
+        18604,
+        18605,
+        18606,
+        18607,
+        18608,
+        18609,
+        18610,
+        18611,
+        18612,
+        18613,
+        18614,
+        18615,
+        18616,
+        18617,
+        18618,
+        18619,
+        18620,
+        18621,
+        18622,
+        18623,
+        18624,
+        18625,
+        18626,
+        18627,
+        18628,
+        18629,
+        18630,
+        18631,
+        18632,
+        18633,
+        18634,
+        18635,
+        18636,
+        18637,
+        18638,
+        18639,
+        18640,
+        18641,
+        18642,
+        18643,
+        18644,
+        18645,
+        18646,
+        18647,
+        18648,
+        18649,
+        18650,
+        18651,
+        18652,
+        18653,
+        18654,
+        18655,
+        18656,
+        18657,
+        18658,
+        18659,
+        18660,
+        18661,
+        18662,
+        18663,
+        18664,
+        18665,
+        18666,
+        18667,
+        18668,
+        18669,
+        18670,
+        18671,
+        18672,
+        18673,
+        18674,
+        18675,
+        18676,
+        18677,
+        18678,
+        18679,
+        18680,
+        18681,
+        18682,
+        18683,
+        18684,
+        18685,
+        18686,
+        18687,
+        18688,
+        18689,
+        18690,
+        18691,
+        18692,
+        18693,
+        18694,
+        18695,
+        18696,
+        18697,
+        18698,
+        18699,
+        18700,
+        18701,
+        18702,
+        18703,
+        18704,
+        18705,
+        18706,
+        18707,
+        18708,
+        18709,
+        18710,
+        18711,
+        18712,
+        18713,
+        18714,
+        18715,
+        18716,
+        18717,
+        18718,
+        18719,
+        18720,
+        18721,
+        18722,
+        18723,
+        18724,
+        18725,
+        18726,
+        18727,
+        18728,
+        18729,
+        18730,
+        18731,
+        18732,
+        18733,
+        18734,
+        18735,
+        18736,
+        18737,
+        18738,
+        18739,
+        18740,
+        18741,
+        18742,
+        18743,
+        18744,
+        18745,
+        18746,
+        18747,
+        18748,
+        18749,
+        18750,
+        18751,
+        18752,
+        18753,
+        18754,
+        18755,
+        18756,
+        18757,
+        18758,
+        18759,
+        18760,
+        18761,
+        18762,
+        18763,
+        18764,
+        18765,
+        18766,
+        18767,
+        18768,
+        18769,
+        18770,
+        18771,
+        18772,
+        18773,
+        18774,
+        18775,
+        18776,
+        18777,
+        18778,
+        18779,
+        18780,
+        18781,
+        18782,
+        18783,
+        18784,
+        18785,
+        18786,
+        18787,
+        18788,
+        18789,
+        18790,
+        18791,
+        18792,
+        18793,
+        18794,
+        18795,
+        18796,
+        18797,
+        18798,
+        18799,
+        18800,
+        18801,
+        18802,
+        18803,
+        18804,
+        18805,
+        18806,
+        18807,
+        18808,
+        18809,
+        18810,
+        18811,
+        18812,
+        18813,
+        18814,
+        18815,
+        18816,
+        18817,
+        18818,
+        18819,
+        18820,
+        18821,
+        18822,
+        18823,
+        18824,
+        18825,
+        18826,
+        18827,
+        18828,
+        18829,
+        18830,
+        18831,
+        18832,
+        18833,
+        18834,
+        18835,
+        18836,
         19001,
         19002,
-        19003
+        19003,
+        19004,
+        19005,
+        19006,
+        19007,
+        19008,
+        19009,
+        19010,
+        19011,
+        19012,
+        19013,
+        19014,
+        19015,
+        19016,
+        19017,
+        19018,
+        19019,
+        19020,
+        19021,
+        19022,
+        19023,
+        19024,
+        19025,
+        19026,
+        19027,
+        19028,
+        19029,
+        19030,
+        19031,
+        19032,
+        19033,
+        19034,
+        19035,
+        19036,
+        19037,
+        19038,
+        19039,
+        19040,
+        19041,
+        19042,
+        19043,
+        19044,
+        19045,
+        19046,
+        19047,
+        19048,
+        19049,
+        19050,
+        19051,
+        19052,
+        19053,
+        19054,
+        19055,
+        19056,
+        19057,
+        19058,
+        19059,
+        19060,
+        19061,
+        19062,
+        19063,
+        19064,
+        19065,
+        19066,
+        19067,
+        19068,
+        19069,
+        19070,
+        19071,
+        19072,
+        19073,
+        19074,
+        19075,
+        19076,
+        19077,
+        19078,
+        19079,
+        19080,
+        19081,
+        19082,
+        19083,
+        19084,
+        19085,
+        19086,
+        19087,
+        19088,
+        19089,
+        19090,
+        19091,
+        19092,
+        19093,
+        19094,
+        19095,
+        19096,
+        19097,
+        19098,
+        19099,
+        19100,
+        19101,
+        19102,
+        19103,
+        19104,
+        19105,
+        19106,
+        19107,
+        19108,
+        19109,
+        19110,
+        19111,
+        19112,
+        19113,
+        19114,
+        19115,
+        19116,
+        19117,
+        19118,
+        19119,
+        19120,
+        19121,
+        19122,
+        19123,
+        19124,
+        19125,
+        19126,
+        19127,
+        19128,
+        19129,
+        19130,
+        19131,
+        19132,
+        19133,
+        19134,
+        19135,
+        19136,
+        19137,
+        19138,
+        19139,
+        19140,
+        19141,
+        19142,
+        19143,
+        19144,
+        19145,
+        19146,
+        19147,
+        19148,
+        19149,
+        19150,
+        19151,
+        19152,
+        19153,
+        19154,
+        19155,
+        19156,
+        19157,
+        19158,
+        19159,
+        19160,
+        19161,
+        19162,
+        19163,
+        19164,
+        19165,
+        19166,
+        19167,
+        19168,
+        19169,
+        19170,
+        19171,
+        19172,
+        19173,
+        19174,
+        19175,
+        19176,
+        19177,
+        19178,
+        19179,
+        19180,
+        19181,
+        19182,
+        19183,
+        19184,
+        19185,
+        19186,
+        19187,
+        19188,
+        19189,
+        19190,
+        19191,
+        19192,
+        19193,
+        19194,
+        19195,
+        19196,
+        19197,
+        19198,
+        19199,
+        19200,
+        19201,
+        19202,
+        19203,
+        19204,
+        19205,
+        19206,
+        19207,
+        19208,
+        19209,
+        19210,
+        19211,
+        19212,
+        19213,
+        19214,
+        19215,
+        19216,
+        19217,
+        19218,
+        19219,
+        19220,
+        19221,
+        19222,
+        19223,
+        19224,
+        19225,
+        19226,
+        19227,
+        19228,
+        19229,
+        19230,
+        19231,
+        19232,
+        19233,
+        19234,
+        19235,
+        19236,
+        19237,
+        19238,
+        19239,
+        19240,
+        19241,
+        19242,
+        19243,
+        19244,
+        19245,
+        19246,
+        19247,
+        19248,
+        19249,
+        19250,
+        19251,
+        19252,
+        19253,
+        19254,
+        19255,
+        19256,
+        19257,
+        19258,
+        19259,
+        19260,
+        19261,
+        19262,
+        19263,
+        19264,
+        19265,
+        19266,
+        19267,
+        19268,
+        19269,
+        19270,
+        19271,
+        19272,
+        19273,
+        19274,
+        19275,
+        19276,
+        19277,
+        19278,
+        19279,
+        19280,
+        19281,
+        19282,
+        19283,
+        19284,
+        19285,
+        19286,
+        19287,
+        19288,
+        19289,
+        19290,
+        19291,
+        19292,
+        19293,
+        19294,
+        19295,
+        19296,
+        19297,
+        19298,
+        19299,
+        19300,
+        19301,
+        19302,
+        19303,
+        19304,
+        19305,
+        19306,
+        19307,
+        19308,
+        19309,
+        19310,
+        19311,
+        19312,
+        19313,
+        19314,
+        19315,
+        19316,
+        19317,
+        19318,
+        19319,
+        19320,
+        19321,
+        19322,
+        19323,
+        19324,
+        19325,
+        19326,
+        19327,
+        19328,
+        19329,
+        19330,
+        19331,
+        19332,
+        19333,
+        19334,
+        19335,
+        19336,
+        18201,
+        18202,
+        18203,
+        18501,
+        18502,
+        18503,
+        18504,
+        18505,
+        18506
       ],
       "name": {
         "ko-KR": "토벌의 전리품",
@@ -39504,6 +40609,380 @@
             "zh-CN": ""
           },
           "variants": [
+            {
+              "condition": null,
+              "success_rewards": [
+                [
+                  {
+                    "type": "RT_POTEN_POINT",
+                    "min": 10,
+                    "max": 10,
+                    "text": {
+                      "ko-KR": "잠재력 포인트 +10",
+                      "en-US": "Potential Points +10",
+                      "ja-JP": "潜在力ポイント +10",
+                      "zh-TW": "潛力點數 +10",
+                      "zh-CN": "潜质点数 +10"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "type": "NT_CHARM",
+                    "min": 1,
+                    "max": 1,
+                    "options": [
+                      5070001,
+                      5070002,
+                      5070003,
+                      5070004,
+                      5070005,
+                      5070006,
+                      5070007,
+                      5070008,
+                      5071001,
+                      5071002,
+                      5071003,
+                      5071004,
+                      5071005,
+                      5071006,
+                      5071007,
+                      5071008,
+                      5072001,
+                      5072002,
+                      5072003,
+                      5072004,
+                      5072005,
+                      5072006,
+                      5072007,
+                      5072008
+                    ],
+                    "option_refs": [
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5070001,
+                        "name": {
+                          "ko-KR": "증거품 1호 : 슬라임 장갑",
+                          "en-US": "Exhibit No. 1: Slime Gloves",
+                          "ja-JP": "証拠品1号：スライムグローブ",
+                          "zh-TW": "證物1號：史萊姆手套",
+                          "zh-CN": "证物1号：史莱姆手套"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SLIME_GLOVE.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5070002,
+                        "name": {
+                          "ko-KR": "증거품 2호 : 슬라임 갑옷",
+                          "en-US": "Exhibit No. 2: Slime Armor",
+                          "ja-JP": "証拠品2号：スライムアーマー",
+                          "zh-TW": "證物2號：史萊姆鎧甲",
+                          "zh-CN": "证物2号：史莱姆铠甲"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SLIME_ARMOR.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5070003,
+                        "name": {
+                          "ko-KR": "증거품 3호 : 슬라임 바지",
+                          "en-US": "Exhibit No. 3: Slime Pants",
+                          "ja-JP": "証拠品3号：スライムグリーヴ",
+                          "zh-TW": "證物3號：史萊姆褲子",
+                          "zh-CN": "证物3号：史莱姆裤子"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SLIME_PANTS.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5070004,
+                        "name": {
+                          "ko-KR": "증거품 4호 : 슬라임 신발",
+                          "en-US": "Exhibit No. 4: Slime Boots",
+                          "ja-JP": "証拠品4号：スライムブーツ",
+                          "zh-TW": "證物4號：史萊姆鞋子",
+                          "zh-CN": "证物4号：史莱姆鞋子"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SLIME_SHOES.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5070005,
+                        "name": {
+                          "ko-KR": "증거품 5호 : 슬라임 모자",
+                          "en-US": "Exhibit No. 5: Slime Hat",
+                          "ja-JP": "証拠品5号：スライムヘルム",
+                          "zh-TW": "證物5號：史萊姆帽子",
+                          "zh-CN": "证物5号：史莱姆帽子"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SLIME_HAT.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5070006,
+                        "name": {
+                          "ko-KR": "증거품 6호 : 슬라임 목걸이",
+                          "en-US": "Exhibit No. 6: Slime Necklace",
+                          "ja-JP": "証拠品6号：スライムネックレス",
+                          "zh-TW": "證物6號：史萊姆項鍊",
+                          "zh-CN": "证物6号：史莱姆项炼"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SLIME_NECKLACE.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5070007,
+                        "name": {
+                          "ko-KR": "증거품 7호 : 슬라임 안경",
+                          "en-US": "Exhibit No. 7: Slime Glasses",
+                          "ja-JP": "証拠品7号：スライムアイガード",
+                          "zh-TW": "證物7號：史萊姆眼鏡",
+                          "zh-CN": "证物7号：史莱姆眼镜"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SLIME_GLASSES.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5070008,
+                        "name": {
+                          "ko-KR": "증거품 8호 : 슬라임 망토",
+                          "en-US": "Exhibit No. 8: Slime Cloak",
+                          "ja-JP": "証拠品8号：スライムマント",
+                          "zh-TW": "證物8號：史萊姆披風",
+                          "zh-CN": "证物8号：史莱姆披风"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SLIME_CLOAK.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5071001,
+                        "name": {
+                          "ko-KR": "증거품 1호 : 아포칼립스 장갑",
+                          "en-US": "Exhibit No. 1: Apocalypse Gloves",
+                          "ja-JP": "証拠品1号：アポカリプスグローブ",
+                          "zh-TW": "證物1號：啟示錄手套",
+                          "zh-CN": "证物1号：启示录手套"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_GLOVE.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5071002,
+                        "name": {
+                          "ko-KR": "증거품 2호 : 아포칼립스 갑옷",
+                          "en-US": "Exhibit No. 2: Apocalypse Armor",
+                          "ja-JP": "証拠品2号：アポカリプスアーマー",
+                          "zh-TW": "證物2號：啟示錄鎧甲",
+                          "zh-CN": "证物2号：启示录铠甲"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_ARMOR.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5071003,
+                        "name": {
+                          "ko-KR": "증거품 3호 : 아포칼립스 바지",
+                          "en-US": "Exhibit No. 3: Apocalypse Pants",
+                          "ja-JP": "証拠品3号：アポカリプスグリーヴ",
+                          "zh-TW": "證物3號：啟示錄褲子",
+                          "zh-CN": "证物3号：启示录裤子"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_PANTS.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5071004,
+                        "name": {
+                          "ko-KR": "증거품 4호 : 아포칼립스 신발",
+                          "en-US": "Exhibit No. 4: Apocalypse Boots",
+                          "ja-JP": "証拠品4号：アポカリプスブーツ",
+                          "zh-TW": "證物4號：啟示錄鞋子",
+                          "zh-CN": "证物4号：启示录鞋子"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_SHOES.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5071005,
+                        "name": {
+                          "ko-KR": "증거품 5호 : 아포칼립스 모자",
+                          "en-US": "Exhibit No. 5: Apocalypse Hat",
+                          "ja-JP": "証拠品5号：アポカリプスヘルム",
+                          "zh-TW": "證物5號：啟示錄帽子",
+                          "zh-CN": "证物5号：启示录帽子"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_HAT.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5071006,
+                        "name": {
+                          "ko-KR": "증거품 6호 : 아포칼립스 목걸이",
+                          "en-US": "Exhibit No. 6: Apocalypse Necklace",
+                          "ja-JP": "証拠品6号：アポカリプスネックレス",
+                          "zh-TW": "證物6號：啟示錄項鍊",
+                          "zh-CN": "证物6号：启示录项炼"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_NECKLACE.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5071007,
+                        "name": {
+                          "ko-KR": "증거품 7호 : 아포칼립스 안경",
+                          "en-US": "Exhibit No. 7: Apocalypse Glasses",
+                          "ja-JP": "証拠品7号：アポカリプスアイガード",
+                          "zh-TW": "證物7號：啟示錄眼鏡",
+                          "zh-CN": "证物7号：启示录眼镜"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_GLASSES.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5071008,
+                        "name": {
+                          "ko-KR": "증거품 8호 : 아포칼립스 망토",
+                          "en-US": "Exhibit No. 8: Apocalypse Cloak",
+                          "ja-JP": "証拠品8号：アポカリプスマント",
+                          "zh-TW": "證物8號：啟示錄披風",
+                          "zh-CN": "证物8号：启示录披风"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_CLOAK.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5072001,
+                        "name": {
+                          "ko-KR": "증거품 1호 : 인형 장갑",
+                          "en-US": "Exhibit No. 1: Doll Gloves",
+                          "ja-JP": "証拠品1号：人形グローブ",
+                          "zh-TW": "證物1號：玩偶手套",
+                          "zh-CN": "证物1号：玩偶手套"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_DOLL_GLOVE.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5072002,
+                        "name": {
+                          "ko-KR": "증거품 2호 : 인형 갑옷",
+                          "en-US": "Exhibit No. 2: Doll Armor",
+                          "ja-JP": "証拠品2号：人形アーマー",
+                          "zh-TW": "證物2號：玩偶鎧甲",
+                          "zh-CN": "证物2号：玩偶铠甲"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_DOLL_ARMOR.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5072003,
+                        "name": {
+                          "ko-KR": "증거품 3호 : 인형 바지",
+                          "en-US": "Exhibit No. 3: Doll Pants",
+                          "ja-JP": "証拠品3号：人形グリーヴ",
+                          "zh-TW": "證物3號：玩偶褲子",
+                          "zh-CN": "证物3号：玩偶裤子"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_DOLL_PANTS.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5072004,
+                        "name": {
+                          "ko-KR": "증거품 4호 : 인형 신발",
+                          "en-US": "Exhibit No. 4: Doll Boots",
+                          "ja-JP": "証拠品4号：人形ブーツ",
+                          "zh-TW": "證物4號：玩偶鞋子",
+                          "zh-CN": "证物4号：玩偶鞋子"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_DOLL_SHOES.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5072005,
+                        "name": {
+                          "ko-KR": "증거품 5호 : 인형 모자",
+                          "en-US": "Exhibit No. 5: Doll Hat",
+                          "ja-JP": "証拠品5号：人形ヘルム",
+                          "zh-TW": "證物5號：玩偶帽子",
+                          "zh-CN": "证物5号：玩偶帽子"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_DOLL_HAT.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5072006,
+                        "name": {
+                          "ko-KR": "증거품 6호 : 인형 목걸이",
+                          "en-US": "Exhibit No. 6: Doll Necklace",
+                          "ja-JP": "証拠品6号：人形ネックレス",
+                          "zh-TW": "證物6號：玩偶項鍊",
+                          "zh-CN": "证物6号：玩偶项炼"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_DOLL_NECKLACE.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5072007,
+                        "name": {
+                          "ko-KR": "증거품 7호 : 인형 안경",
+                          "en-US": "Exhibit No. 7: Doll Glasses",
+                          "ja-JP": "証拠品7号：人形アイガード",
+                          "zh-TW": "證物7號：玩偶眼鏡",
+                          "zh-CN": "证物7号：玩偶眼镜"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_DOLL_GLASSES.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5072008,
+                        "name": {
+                          "ko-KR": "증거품 8호 : 인형 망토",
+                          "en-US": "Exhibit No. 8: Doll Cloak",
+                          "ja-JP": "証拠品8号：人形マント",
+                          "zh-TW": "證物8號：玩偶披風",
+                          "zh-CN": "证物8号：玩偶披风"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_DOLL_CLOAK.webp",
+                        "rarity": "IG_RARE"
+                      }
+                    ],
+                    "text": {
+                      "ko-KR": "보상 선택 +1",
+                      "en-US": "Select Reward +1",
+                      "ja-JP": "報酬選択 +1",
+                      "zh-TW": "選擇獎勵 +1",
+                      "zh-CN": "选择奖励 +1"
+                    }
+                  }
+                ]
+              ],
+              "failure_rewards": null
+            },
             {
               "condition": null,
               "success_rewards": [
@@ -39561,7 +41040,8 @@
                       5070003,
                       5071001,
                       5071002,
-                      5071003
+                      5071005,
+                      5071007
                     ],
                     "option_refs": [
                       {
@@ -39631,15 +41111,28 @@
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071003,
+                        "id": 5071005,
                         "name": {
-                          "ko-KR": "증거품 3호 : 아포칼립스 바지",
-                          "en-US": "Exhibit No. 3: Apocalypse Pants",
-                          "ja-JP": "証拠品3号：アポカリプスグリーヴ",
-                          "zh-TW": "證物3號：啟示錄褲子",
-                          "zh-CN": "证物3号：启示录裤子"
+                          "ko-KR": "증거품 5호 : 아포칼립스 모자",
+                          "en-US": "Exhibit No. 5: Apocalypse Hat",
+                          "ja-JP": "証拠品5号：アポカリプスヘルム",
+                          "zh-TW": "證物5號：啟示錄帽子",
+                          "zh-CN": "证物5号：启示录帽子"
                         },
-                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_PANTS.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_HAT.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5071007,
+                        "name": {
+                          "ko-KR": "증거품 7호 : 아포칼립스 안경",
+                          "en-US": "Exhibit No. 7: Apocalypse Glasses",
+                          "ja-JP": "証拠品7号：アポカリプスアイガード",
+                          "zh-TW": "證物7號：啟示錄眼鏡",
+                          "zh-CN": "证物7号：启示录眼镜"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_GLASSES.webp",
                         "rarity": "IG_RARE"
                       }
                     ],
@@ -39707,14 +41200,41 @@
                     "min": 1,
                     "max": 1,
                     "options": [
+                      5070001,
+                      5070002,
                       5070004,
-                      5070005,
-                      5070006,
-                      5071004,
-                      5071005,
-                      5071006
+                      5071001,
+                      5071002,
+                      5071003,
+                      5071008
                     ],
                     "option_refs": [
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5070001,
+                        "name": {
+                          "ko-KR": "증거품 1호 : 슬라임 장갑",
+                          "en-US": "Exhibit No. 1: Slime Gloves",
+                          "ja-JP": "証拠品1号：スライムグローブ",
+                          "zh-TW": "證物1號：史萊姆手套",
+                          "zh-CN": "证物1号：史莱姆手套"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SLIME_GLOVE.webp",
+                        "rarity": "IG_RARE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5070002,
+                        "name": {
+                          "ko-KR": "증거품 2호 : 슬라임 갑옷",
+                          "en-US": "Exhibit No. 2: Slime Armor",
+                          "ja-JP": "証拠品2号：スライムアーマー",
+                          "zh-TW": "證物2號：史萊姆鎧甲",
+                          "zh-CN": "证物2号：史莱姆铠甲"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SLIME_ARMOR.webp",
+                        "rarity": "IG_RARE"
+                      },
                       {
                         "kind": "RT_JOURNEY_ITEM",
                         "id": 5070004,
@@ -39730,67 +41250,54 @@
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5070005,
+                        "id": 5071001,
                         "name": {
-                          "ko-KR": "증거품 5호 : 슬라임 모자",
-                          "en-US": "Exhibit No. 5: Slime Hat",
-                          "ja-JP": "証拠品5号：スライムヘルム",
-                          "zh-TW": "證物5號：史萊姆帽子",
-                          "zh-CN": "证物5号：史莱姆帽子"
+                          "ko-KR": "증거품 1호 : 아포칼립스 장갑",
+                          "en-US": "Exhibit No. 1: Apocalypse Gloves",
+                          "ja-JP": "証拠品1号：アポカリプスグローブ",
+                          "zh-TW": "證物1號：啟示錄手套",
+                          "zh-CN": "证物1号：启示录手套"
                         },
-                        "image": "images/items/JOURNEY_ITEM_SLIME_HAT.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_GLOVE.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5070006,
+                        "id": 5071002,
                         "name": {
-                          "ko-KR": "증거품 6호 : 슬라임 목걸이",
-                          "en-US": "Exhibit No. 6: Slime Necklace",
-                          "ja-JP": "証拠品6号：スライムネックレス",
-                          "zh-TW": "證物6號：史萊姆項鍊",
-                          "zh-CN": "证物6号：史莱姆项炼"
+                          "ko-KR": "증거품 2호 : 아포칼립스 갑옷",
+                          "en-US": "Exhibit No. 2: Apocalypse Armor",
+                          "ja-JP": "証拠品2号：アポカリプスアーマー",
+                          "zh-TW": "證物2號：啟示錄鎧甲",
+                          "zh-CN": "证物2号：启示录铠甲"
                         },
-                        "image": "images/items/JOURNEY_ITEM_SLIME_NECKLACE.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_ARMOR.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071004,
+                        "id": 5071003,
                         "name": {
-                          "ko-KR": "증거품 4호 : 아포칼립스 신발",
-                          "en-US": "Exhibit No. 4: Apocalypse Boots",
-                          "ja-JP": "証拠品4号：アポカリプスブーツ",
-                          "zh-TW": "證物4號：啟示錄鞋子",
-                          "zh-CN": "证物4号：启示录鞋子"
+                          "ko-KR": "증거품 3호 : 아포칼립스 바지",
+                          "en-US": "Exhibit No. 3: Apocalypse Pants",
+                          "ja-JP": "証拠品3号：アポカリプスグリーヴ",
+                          "zh-TW": "證物3號：啟示錄褲子",
+                          "zh-CN": "证物3号：启示录裤子"
                         },
-                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_SHOES.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_PANTS.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071005,
+                        "id": 5071008,
                         "name": {
-                          "ko-KR": "증거품 5호 : 아포칼립스 모자",
-                          "en-US": "Exhibit No. 5: Apocalypse Hat",
-                          "ja-JP": "証拠品5号：アポカリプスヘルム",
-                          "zh-TW": "證物5號：啟示錄帽子",
-                          "zh-CN": "证物5号：启示录帽子"
+                          "ko-KR": "증거품 8호 : 아포칼립스 망토",
+                          "en-US": "Exhibit No. 8: Apocalypse Cloak",
+                          "ja-JP": "証拠品8号：アポカリプスマント",
+                          "zh-TW": "證物8號：啟示錄披風",
+                          "zh-CN": "证物8号：启示录披风"
                         },
-                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_HAT.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071006,
-                        "name": {
-                          "ko-KR": "증거품 6호 : 아포칼립스 목걸이",
-                          "en-US": "Exhibit No. 6: Apocalypse Necklace",
-                          "ja-JP": "証拠品6号：アポカリプスネックレス",
-                          "zh-TW": "證物6號：啟示錄項鍊",
-                          "zh-CN": "证物6号：启示录项炼"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_NECKLACE.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_CLOAK.webp",
                         "rarity": "IG_RARE"
                       }
                     ],
@@ -39858,77 +41365,78 @@
                     "min": 1,
                     "max": 1,
                     "options": [
-                      5070007,
-                      5070008,
-                      5070004,
-                      5071007,
-                      5071008,
-                      5071004
+                      5070001,
+                      5070002,
+                      5070005,
+                      5071001,
+                      5071002,
+                      5071004,
+                      5071006
                     ],
                     "option_refs": [
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5070007,
+                        "id": 5070001,
                         "name": {
-                          "ko-KR": "증거품 7호 : 슬라임 안경",
-                          "en-US": "Exhibit No. 7: Slime Glasses",
-                          "ja-JP": "証拠品7号：スライムアイガード",
-                          "zh-TW": "證物7號：史萊姆眼鏡",
-                          "zh-CN": "证物7号：史莱姆眼镜"
+                          "ko-KR": "증거품 1호 : 슬라임 장갑",
+                          "en-US": "Exhibit No. 1: Slime Gloves",
+                          "ja-JP": "証拠品1号：スライムグローブ",
+                          "zh-TW": "證物1號：史萊姆手套",
+                          "zh-CN": "证物1号：史莱姆手套"
                         },
-                        "image": "images/items/JOURNEY_ITEM_SLIME_GLASSES.webp",
+                        "image": "images/items/JOURNEY_ITEM_SLIME_GLOVE.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5070008,
+                        "id": 5070002,
                         "name": {
-                          "ko-KR": "증거품 8호 : 슬라임 망토",
-                          "en-US": "Exhibit No. 8: Slime Cloak",
-                          "ja-JP": "証拠品8号：スライムマント",
-                          "zh-TW": "證物8號：史萊姆披風",
-                          "zh-CN": "证物8号：史莱姆披风"
+                          "ko-KR": "증거품 2호 : 슬라임 갑옷",
+                          "en-US": "Exhibit No. 2: Slime Armor",
+                          "ja-JP": "証拠品2号：スライムアーマー",
+                          "zh-TW": "證物2號：史萊姆鎧甲",
+                          "zh-CN": "证物2号：史莱姆铠甲"
                         },
-                        "image": "images/items/JOURNEY_ITEM_SLIME_CLOAK.webp",
+                        "image": "images/items/JOURNEY_ITEM_SLIME_ARMOR.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5070004,
+                        "id": 5070005,
                         "name": {
-                          "ko-KR": "증거품 4호 : 슬라임 신발",
-                          "en-US": "Exhibit No. 4: Slime Boots",
-                          "ja-JP": "証拠品4号：スライムブーツ",
-                          "zh-TW": "證物4號：史萊姆鞋子",
-                          "zh-CN": "证物4号：史莱姆鞋子"
+                          "ko-KR": "증거품 5호 : 슬라임 모자",
+                          "en-US": "Exhibit No. 5: Slime Hat",
+                          "ja-JP": "証拠品5号：スライムヘルム",
+                          "zh-TW": "證物5號：史萊姆帽子",
+                          "zh-CN": "证物5号：史莱姆帽子"
                         },
-                        "image": "images/items/JOURNEY_ITEM_SLIME_SHOES.webp",
+                        "image": "images/items/JOURNEY_ITEM_SLIME_HAT.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071007,
+                        "id": 5071001,
                         "name": {
-                          "ko-KR": "증거품 7호 : 아포칼립스 안경",
-                          "en-US": "Exhibit No. 7: Apocalypse Glasses",
-                          "ja-JP": "証拠品7号：アポカリプスアイガード",
-                          "zh-TW": "證物7號：啟示錄眼鏡",
-                          "zh-CN": "证物7号：启示录眼镜"
+                          "ko-KR": "증거품 1호 : 아포칼립스 장갑",
+                          "en-US": "Exhibit No. 1: Apocalypse Gloves",
+                          "ja-JP": "証拠品1号：アポカリプスグローブ",
+                          "zh-TW": "證物1號：啟示錄手套",
+                          "zh-CN": "证物1号：启示录手套"
                         },
-                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_GLASSES.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_GLOVE.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071008,
+                        "id": 5071002,
                         "name": {
-                          "ko-KR": "증거품 8호 : 아포칼립스 망토",
-                          "en-US": "Exhibit No. 8: Apocalypse Cloak",
-                          "ja-JP": "証拠品8号：アポカリプスマント",
-                          "zh-TW": "證物8號：啟示錄披風",
-                          "zh-CN": "证物8号：启示录披风"
+                          "ko-KR": "증거품 2호 : 아포칼립스 갑옷",
+                          "en-US": "Exhibit No. 2: Apocalypse Armor",
+                          "ja-JP": "証拠品2号：アポカリプスアーマー",
+                          "zh-TW": "證物2號：啟示錄鎧甲",
+                          "zh-CN": "证物2号：启示录铠甲"
                         },
-                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_CLOAK.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_ARMOR.webp",
                         "rarity": "IG_RARE"
                       },
                       {
@@ -39943,155 +41451,18 @@
                         },
                         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_SHOES.webp",
                         "rarity": "IG_RARE"
-                      }
-                    ],
-                    "text": {
-                      "ko-KR": "보상 선택 +1",
-                      "en-US": "Select Reward +1",
-                      "ja-JP": "報酬選択 +1",
-                      "zh-TW": "選擇獎勵 +1",
-                      "zh-CN": "选择奖励 +1"
-                    }
-                  }
-                ]
-              ],
-              "failure_rewards": null
-            },
-            {
-              "condition": null,
-              "success_rewards": [
-                [
-                  {
-                    "type": "RT_POTEN_POINT",
-                    "min": 10,
-                    "max": 10,
-                    "text": {
-                      "ko-KR": "잠재력 포인트 +10",
-                      "en-US": "Potential Points +10",
-                      "ja-JP": "潜在力ポイント +10",
-                      "zh-TW": "潛力點數 +10",
-                      "zh-CN": "潜质点数 +10"
-                    }
-                  }
-                ],
-                [
-                  {
-                    "type": "NT_CHARM",
-                    "min": 1,
-                    "max": 1,
-                    "options": [
-                      5072007,
-                      5072008,
-                      5072004,
-                      5072005,
-                      5072006,
-                      5072001,
-                      5072002,
-                      5072003
-                    ],
-                    "option_refs": [
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072007,
-                        "name": {
-                          "ko-KR": "증거품 7호 : 인형 안경",
-                          "en-US": "Exhibit No. 7: Doll Glasses",
-                          "ja-JP": "証拠品7号：人形アイガード",
-                          "zh-TW": "證物7號：玩偶眼鏡",
-                          "zh-CN": "证物7号：玩偶眼镜"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_GLASSES.webp",
-                        "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072008,
+                        "id": 5071006,
                         "name": {
-                          "ko-KR": "증거품 8호 : 인형 망토",
-                          "en-US": "Exhibit No. 8: Doll Cloak",
-                          "ja-JP": "証拠品8号：人形マント",
-                          "zh-TW": "證物8號：玩偶披風",
-                          "zh-CN": "证物8号：玩偶披风"
+                          "ko-KR": "증거품 6호 : 아포칼립스 목걸이",
+                          "en-US": "Exhibit No. 6: Apocalypse Necklace",
+                          "ja-JP": "証拠品6号：アポカリプスネックレス",
+                          "zh-TW": "證物6號：啟示錄項鍊",
+                          "zh-CN": "证物6号：启示录项炼"
                         },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_CLOAK.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072004,
-                        "name": {
-                          "ko-KR": "증거품 4호 : 인형 신발",
-                          "en-US": "Exhibit No. 4: Doll Boots",
-                          "ja-JP": "証拠品4号：人形ブーツ",
-                          "zh-TW": "證物4號：玩偶鞋子",
-                          "zh-CN": "证物4号：玩偶鞋子"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_SHOES.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072005,
-                        "name": {
-                          "ko-KR": "증거품 5호 : 인형 모자",
-                          "en-US": "Exhibit No. 5: Doll Hat",
-                          "ja-JP": "証拠品5号：人形ヘルム",
-                          "zh-TW": "證物5號：玩偶帽子",
-                          "zh-CN": "证物5号：玩偶帽子"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_HAT.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072006,
-                        "name": {
-                          "ko-KR": "증거품 6호 : 인형 목걸이",
-                          "en-US": "Exhibit No. 6: Doll Necklace",
-                          "ja-JP": "証拠品6号：人形ネックレス",
-                          "zh-TW": "證物6號：玩偶項鍊",
-                          "zh-CN": "证物6号：玩偶项炼"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_NECKLACE.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072001,
-                        "name": {
-                          "ko-KR": "증거품 1호 : 인형 장갑",
-                          "en-US": "Exhibit No. 1: Doll Gloves",
-                          "ja-JP": "証拠品1号：人形グローブ",
-                          "zh-TW": "證物1號：玩偶手套",
-                          "zh-CN": "证物1号：玩偶手套"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_GLOVE.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072002,
-                        "name": {
-                          "ko-KR": "증거품 2호 : 인형 갑옷",
-                          "en-US": "Exhibit No. 2: Doll Armor",
-                          "ja-JP": "証拠品2号：人形アーマー",
-                          "zh-TW": "證物2號：玩偶鎧甲",
-                          "zh-CN": "证物2号：玩偶铠甲"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_ARMOR.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072003,
-                        "name": {
-                          "ko-KR": "증거품 3호 : 인형 바지",
-                          "en-US": "Exhibit No. 3: Doll Pants",
-                          "ja-JP": "証拠品3号：人形グリーヴ",
-                          "zh-TW": "證物3號：玩偶褲子",
-                          "zh-CN": "证物3号：玩偶裤子"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_PANTS.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_NECKLACE.webp",
                         "rarity": "IG_RARE"
                       }
                     ],
@@ -46143,6 +47514,409 @@
                           "ja-JP": "忍耐 +8",
                           "zh-TW": "韌性 +8",
                           "zh-CN": "韧性 +8"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7101401,
+      "name": {
+        "ko-KR": "수마의 나들이",
+        "en-US": "When Slumber Comes Calling",
+        "ja-JP": "睡魔のお出かけ",
+        "zh-TW": "睡魔的出遊",
+        "zh-CN": "睡魔的出游"
+      },
+      "char_name": {
+        "ko-KR": "세이라",
+        "en-US": "Seira",
+        "ja-JP": "セイラ",
+        "zh-TW": "賽拉",
+        "zh-CN": "赛拉"
+      },
+      "rarity": "SSR",
+      "image": "images/cards/ARCANA_NIGHTMARE_REAPER_SSR_01.webp",
+      "events": [
+        {
+          "id": 710140101,
+          "name": {
+            "ko-KR": "가위",
+            "en-US": "Sleep Paralysis",
+            "ja-JP": "金縛り",
+            "zh-TW": "鬼壓床",
+            "zh-CN": "鬼压床"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 21005,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 21005,
+                          "name": {
+                            "ko-KR": "통찰의 솜씨",
+                            "en-US": "Skill of Insight",
+                            "ja-JP": "洞察の腕前",
+                            "zh-TW": "洞察技巧",
+                            "zh-CN": "洞察技巧"
+                          },
+                          "image": "images/potentials/POTEN_2_RATE_CRITICAL.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_2_RATE_CRITICAL.webp",
+                        "text": {
+                          "ko-KR": "통찰의 솜씨 · 잠재력 할인율 1",
+                          "en-US": "Skill of Insight · Potential Discount Rates 1",
+                          "ja-JP": "洞察の腕前 · 潜在力割引率 1",
+                          "zh-TW": "洞察技巧 · 潛力折扣率 1",
+                          "zh-CN": "洞察技巧 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAMINA",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "스태미나 +10",
+                          "en-US": "Stamina +10",
+                          "ja-JP": "スタミナ +10",
+                          "zh-TW": "耐力 +10",
+                          "zh-CN": "耐力 +10"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_POTEN_POINT",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "잠재력 포인트 +10",
+                          "en-US": "Potential Points +10",
+                          "ja-JP": "潜在力ポイント +10",
+                          "zh-TW": "潛力點數 +10",
+                          "zh-CN": "潜质点数 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710140102,
+          "name": {
+            "ko-KR": "꿈보다 해몽",
+            "en-US": "A Dream Is What You Make of It",
+            "ja-JP": "夢は感じるもの",
+            "zh-TW": "解夢勝於作夢",
+            "zh-CN": "解梦胜于作梦"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 20006,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 20006,
+                          "name": {
+                            "ko-KR": "파괴의 감각",
+                            "en-US": "Sense of Destruction",
+                            "ja-JP": "破壊の感覚",
+                            "zh-TW": "破壞感知",
+                            "zh-CN": "破坏感知"
+                          },
+                          "image": "images/potentials/POTEN_1_RATE_CRITICAL_DAMAGE.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_1_RATE_CRITICAL_DAMAGE.webp",
+                        "text": {
+                          "ko-KR": "파괴의 감각 · 잠재력 할인율 1",
+                          "en-US": "Sense of Destruction · Potential Discount Rates 1",
+                          "ja-JP": "破壊の感覚 · 潜在力割引率 1",
+                          "zh-TW": "破壞感知 · 潛力折扣率 1",
+                          "zh-CN": "破坏感知 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 15,
+                        "max": 15,
+                        "text": {
+                          "ko-KR": "체력 +15",
+                          "en-US": "Vitality +15",
+                          "ja-JP": "体力 +15",
+                          "zh-TW": "體力 +15",
+                          "zh-CN": "体力 +15"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_ENDURANCE",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "인내 +8",
+                          "en-US": "Endurance +8",
+                          "ja-JP": "忍耐 +8",
+                          "zh-TW": "韌性 +8",
+                          "zh-CN": "韧性 +8"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_POTEN_POINT",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "잠재력 포인트 +10",
+                          "en-US": "Potential Points +10",
+                          "ja-JP": "潜在力ポイント +10",
+                          "zh-TW": "潛力點數 +10",
+                          "zh-CN": "潜质点数 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 20006,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 20006,
+                          "name": {
+                            "ko-KR": "파괴의 감각",
+                            "en-US": "Sense of Destruction",
+                            "ja-JP": "破壊の感覚",
+                            "zh-TW": "破壞感知",
+                            "zh-CN": "破坏感知"
+                          },
+                          "image": "images/potentials/POTEN_1_RATE_CRITICAL_DAMAGE.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_1_RATE_CRITICAL_DAMAGE.webp",
+                        "text": {
+                          "ko-KR": "파괴의 감각 · 잠재력 할인율 1",
+                          "en-US": "Sense of Destruction · Potential Discount Rates 1",
+                          "ja-JP": "破壊の感覚 · 潜在力割引率 1",
+                          "zh-TW": "破壞感知 · 潛力折扣率 1",
+                          "zh-CN": "破坏感知 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 15,
+                        "max": 15,
+                        "text": {
+                          "ko-KR": "체력 +15",
+                          "en-US": "Vitality +15",
+                          "ja-JP": "体力 +15",
+                          "zh-TW": "體力 +15",
+                          "zh-CN": "体力 +15"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_ENDURANCE",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "인내 +8",
+                          "en-US": "Endurance +8",
+                          "ja-JP": "忍耐 +8",
+                          "zh-TW": "韌性 +8",
+                          "zh-CN": "韧性 +8"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710140103,
+          "name": {
+            "ko-KR": "고양이의 꿈",
+            "en-US": "A Cat's Dream",
+            "ja-JP": "猫の夢",
+            "zh-TW": "貓咪的夢",
+            "zh-CN": "猫咪的梦"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 21004,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 21004,
+                          "name": {
+                            "ko-KR": "속도의 솜씨",
+                            "en-US": "Skill of Speed",
+                            "ja-JP": "速度の腕前",
+                            "zh-TW": "速度技巧",
+                            "zh-CN": "速度技巧"
+                          },
+                          "image": "images/potentials/POTEN_2_TRUN_SPEED.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_2_TRUN_SPEED.webp",
+                        "text": {
+                          "ko-KR": "속도의 솜씨 · 잠재력 할인율 1",
+                          "en-US": "Skill of Speed · Potential Discount Rates 1",
+                          "ja-JP": "速度の腕前 · 潜在力割引率 1",
+                          "zh-TW": "速度技巧 · 潛力折扣率 1",
+                          "zh-CN": "速度技巧 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 11014,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 11014,
+                          "name": {
+                            "ko-KR": "나비의 자장가",
+                            "en-US": "Butterfly's Lullaby",
+                            "ja-JP": "蝶のララバイ",
+                            "zh-TW": "蝴蝶的搖籃曲",
+                            "zh-CN": "蝴蝶的摇篮曲"
+                          },
+                          "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                          "frame": "#8B3428",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_RED.webp"
+                        },
+                        "icon": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                        "text": {
+                          "ko-KR": "나비의 자장가",
+                          "en-US": "Butterfly's Lullaby",
+                          "ja-JP": "蝶のララバイ",
+                          "zh-TW": "蝴蝶的搖籃曲",
+                          "zh-CN": "蝴蝶的摇篮曲"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAMINA",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "스태미나 +10",
+                          "en-US": "Stamina +10",
+                          "ja-JP": "スタミナ +10",
+                          "zh-TW": "耐力 +10",
+                          "zh-CN": "耐力 +10"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "체력 +10",
+                          "en-US": "Vitality +10",
+                          "ja-JP": "体力 +10",
+                          "zh-TW": "體力 +10",
+                          "zh-CN": "体力 +10"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 5,
+                        "max": 5,
+                        "text": {
+                          "ko-KR": "힘 +5",
+                          "en-US": "Strength +5",
+                          "ja-JP": "力 +5",
+                          "zh-TW": "力量 +5",
+                          "zh-CN": "力量 +5"
                         }
                       }
                     ]

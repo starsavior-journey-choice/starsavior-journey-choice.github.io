@@ -350,7 +350,7 @@
     "desc": {
       "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
       "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
-      "ja-JP": "味方がダメージを受けると、そのダメージの30％を代わりに受ける。ダメージの分配効果は最も高い効果のみ適用される。",
+      "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
       "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
       "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
     },
@@ -376,7 +376,7 @@
     "desc": {
       "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
       "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
-      "ja-JP": "味方がダメージを受けると、そのダメージの30％を代わりに受ける。ダメージの分配効果は最も高い効果のみ適用される。",
+      "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
       "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
       "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
     },
@@ -916,8 +916,8 @@
       "zh-CN": "无敌"
     },
     "desc": {
-      "ko-KR": "지속 턴 동안 생명력 피해를 받지 않습니다.",
-      "en-US": "Will not take HP damage for the duration.",
+      "ko-KR": "지속 턴 동안 피해를 받지 않습니다.",
+      "en-US": "Will not take damage for the duration.",
       "ja-JP": "効果が続く間、ダメージを受けません。",
       "zh-TW": "在持續回合期間不受傷害。",
       "zh-CN": "在持续回合期间不受伤害。"
@@ -1758,7 +1758,7 @@
     "desc": {
       "ko-KR": "전체 공격에 피격 시 받는 피해량이 20% 증가합니다.",
       "en-US": "Damage taken from all-target attacks increases by 20%.",
-      "ja-JP": "全体攻撃を受けた時、被ダメージが20％上がる。",
+      "ja-JP": "全体攻撃による被ダメージが20%増加する。",
       "zh-TW": "受到全體攻擊時，所受傷害量增加20%。",
       "zh-CN": "受到全体攻击时，所受伤害量增加20%。"
     },
@@ -2614,7 +2614,7 @@
     },
     "desc": {
       "ko-KR": "쿨 타임이 존재하는 모든 스킬의 쿨 타임이 증가합니다.",
-      "en-US": "Increases the cooldown of all skills.",
+      "en-US": "Increases the Cooldowns of all Skills.",
       "ja-JP": "クールタイムがあるすべてのスキルのクールタイムが延長する。",
       "zh-TW": "具有冷卻時間的所有技能，其冷卻時間增加。",
       "zh-CN": "具有冷却时间的所有技能，其冷却时间增加。"
@@ -2634,7 +2634,7 @@
     },
     "desc": {
       "ko-KR": "쿨 타임이 존재하는 궁극기 스킬의 쿨 타임이 증가합니다..",
-      "en-US": "Increases the cooldown of Ultimate Skills that have cooldowns.",
+      "en-US": "Increases the Cooldown of Ultimate Skill.",
       "ja-JP": "クールタイムがある究極スキルのクールタイムが延長する。",
       "zh-TW": "具有冷卻時間的必殺技，其冷卻時間增加。",
       "zh-CN": "具有冷却时间的必杀技，其冷却时间增加。"
@@ -2654,7 +2654,7 @@
     },
     "desc": {
       "ko-KR": "쿨 타임이 존재하는 특수기 스킬의 쿨 타임이 증가합니다.",
-      "en-US": "Increases the cooldown of Special Skills that have cooldowns.",
+      "en-US": "Increases the Cooldown of Special Skill.",
       "ja-JP": "クールタイムがある特殊スキルのクールタイムが延長する。",
       "zh-TW": "具有冷卻時間的特殊技，其冷卻時間增加。",
       "zh-CN": "具有冷却时间的特殊技，其冷却时间增加。"
@@ -2956,8 +2956,8 @@
       "ko-KR": "최대 생명력이 15%씩 감소합니다. 최대 6회 중첩됩니다.",
       "en-US": "Decreases Max HP by 15%. Stacks up to 6 times.",
       "ja-JP": "最大HPが15%ずつ減る。最大6回までスタック可能。",
-      "zh-TW": "最大生命力減少15%。最多可疊加6次。",
-      "zh-CN": "最大生命力减少15%。最多可叠加6次"
+      "zh-TW": "最大生命力增加15%。最多可疊加6次。",
+      "zh-CN": "最大生命力增加15%。最多可叠加6次。"
     },
     "stats": [
       {
@@ -3049,14 +3049,34 @@
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
+    "id": 2531,
+    "str_id": "BI_DELETEBUFF_NONEFFECTHIT",
+    "name": {
+      "ko-KR": "효과 저항 무시 버프 해제",
+      "en-US": "Effect RES Ignoring Buff Removal",
+      "ja-JP": "効果耐性無視バフ解除",
+      "zh-TW": "解除無視效果抗性增益",
+      "zh-CN": "解除无视效果抗性增益"
+    },
+    "desc": {
+      "ko-KR": "효과 저항을 무시하고 강화 효과를 해제합니다.",
+      "en-US": "Removes buffs, ignoring Effect RES.",
+      "ja-JP": "効果耐性を無視し、強化効果を解除する。",
+      "zh-TW": "無視效果抗性並解除強化效果。",
+      "zh-CN": "无视效果抗性并解除强化效果。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
     "id": 3001,
     "str_id": "BI_ARMOR_BREAK_UNIT_EFFECT",
     "name": {
       "ko-KR": "강인도 격파(해제불가)",
       "en-US": "Toughness Broken (Undispellable)",
       "ja-JP": "強靭度ブレイク(解除不可)",
-      "zh-TW": "強韌度擊破（無法解除）",
-      "zh-CN": "强韧度击破（无法解除）"
+      "zh-TW": "強韌度突破（無法解除）",
+      "zh-CN": "强韧度突破（无法解除）"
     },
     "desc": {
       "ko-KR": "강인도 회복 전까지 받는 피해량이 15% 증가합니다.",
@@ -3081,8 +3101,8 @@
       "ko-KR": "강인도 격파(해제불가)",
       "en-US": "Toughness Broken (Undispellable)",
       "ja-JP": "強靭度ブレイク(解除不可)",
-      "zh-TW": "強韌度擊破（無法解除）",
-      "zh-CN": "强韧度击破（无法解除）"
+      "zh-TW": "強韌度突破（無法解除）",
+      "zh-CN": "强韧度突破（无法解除）"
     },
     "desc": {
       "ko-KR": "강인도 회복 전까지 받는 피해량이 15% 증가합니다.",
@@ -3107,8 +3127,8 @@
       "ko-KR": "강인도 격파(해제불가)",
       "en-US": "Toughness Broken (Undispellable)",
       "ja-JP": "強靭度ブレイク(解除不可)",
-      "zh-TW": "強韌度擊破（無法解除）",
-      "zh-CN": "强韧度击破（无法解除）"
+      "zh-TW": "強韌度突破（無法解除）",
+      "zh-CN": "强韧度突破（无法解除）"
     },
     "desc": {
       "ko-KR": "강인도 회복 전까지 받는 피해량이 15% 증가합니다.",
@@ -3133,8 +3153,8 @@
       "ko-KR": "강인도 격파(해제불가)",
       "en-US": "Toughness Broken (Undispellable)",
       "ja-JP": "強靭度ブレイク(解除不可)",
-      "zh-TW": "強韌度擊破（無法解除）",
-      "zh-CN": "强韧度击破（无法解除）"
+      "zh-TW": "強韌度突破（無法解除）",
+      "zh-CN": "强韧度突破（无法解除）"
     },
     "desc": {
       "ko-KR": "강인도 회복 전까지 받는 피해량이 15% 증가합니다.",
@@ -7164,6 +7184,78 @@
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
+    "id": 8605,
+    "str_id": "BI_STAR_CHALLENGE_EX_5",
+    "name": {
+      "ko-KR": "폭주 : 평정",
+      "en-US": "Rampage: Composure",
+      "ja-JP": "暴走：平静",
+      "zh-TW": "暴走：平靜",
+      "zh-CN": "暴走：平静"
+    },
+    "desc": {
+      "ko-KR": "피격 횟수 카운트 더미 버프입니다.",
+      "en-US": "Dummy buff used to count hits taken.",
+      "ja-JP": "攻撃受けチェック用ダミーバフです。",
+      "zh-TW": "我軍受擊虛擬增益。",
+      "zh-CN": "我军受击虚拟增益。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 8606,
+    "str_id": "BI_STAR_CHALLENGE_EX_6",
+    "name": {
+      "ko-KR": "폭주 : 격분",
+      "en-US": "Rampage: Indignation",
+      "ja-JP": "暴走：激憤",
+      "zh-TW": "暴走：狂怒",
+      "zh-CN": "暴走：狂怒"
+    },
+    "desc": {
+      "ko-KR": "적 보스가 아군 하수인이 사망할 때마다 피해량이 5%씩 증가합니다. 최대 10회 중첩합니다.",
+      "en-US": "The enemy boss deals 5% increased damage each time an allied Minion is defeated. Stacks up to 10 times.",
+      "ja-JP": "敵ボスは、手先が倒された度に、ダメージが5％ずつ上がる。この効果は最大10回までスタックできる。",
+      "zh-TW": "每敵軍首領的手下死亡時，傷害量增加5%。最多可疊加10次。",
+      "zh-CN": "每敌军首领的手下死亡时，伤害量增加5%。最多可叠加10次。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 500
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 8607,
+    "str_id": "BI_STAR_CHALLENGE_EX_7",
+    "name": {
+      "ko-KR": "폭주 : 해방",
+      "en-US": "Rampage: Extrication",
+      "ja-JP": "暴走：解放",
+      "zh-TW": "暴走：解放",
+      "zh-CN": "暴走：解放"
+    },
+    "desc": {
+      "ko-KR": "적 보스가 혼의 균열 상태가 아닐 때 속도가 40% 증가합니다. 영웅의 혼 중첩 1개당 속도 증가량이 10% 감소합니다.",
+      "en-US": "The enemy boss's SPD increases by 40% if they do not have Fractured Soul. This SPD increase is reduced by 10% for each stack of Souls of the Heroes.",
+      "ja-JP": "敵ボスは、魂の亀裂状態でない場合、速度が40％上がる。英雄の魂のスタック数につき、速度の増加量が10％ずつ下がる。",
+      "zh-TW": "當敵軍首領為處於魂之裂痕狀態時，速度增加40%。每有1層英雄之魂，速度增加量減少10%。",
+      "zh-CN": "当敌军首领为处于魂之裂痕状态时，速度增加40%。每有1层英雄之魂，速度增加量减少10%。"
+    },
+    "stats": [
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": 4000
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
     "id": 9001,
     "str_id": "BI_POTEN_PASSIVE_24001",
     "name": {
@@ -7968,6 +8060,32 @@
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
+    "id": 9034,
+    "str_id": "BI_POTEN_PASSIVE_110141",
+    "name": {
+      "ko-KR": "달콤한 꿈(해제불가)",
+      "en-US": "Sweet Dream (Undispellable)",
+      "ja-JP": "甘い夢(解除不可)",
+      "zh-TW": "甜蜜之夢（無法解除）",
+      "zh-CN": "甜蜜之梦（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "강인도 피해가 1 증가합니다.",
+      "en-US": "Increases Toughness DMG by 1.",
+      "ja-JP": "強靭度ダメージが1上がる。",
+      "zh-TW": "強韌度傷害增加1。",
+      "zh-CN": "强韧度伤害增加1。"
+    },
+    "stats": [
+      {
+        "type": "super_armor_damage",
+        "is_percent": true,
+        "value": 1
+      }
+    ],
+    "image": "images/buffs/BUFF_CRUSH.webp"
+  },
+  {
     "id": 9501,
     "str_id": "BI_DECK_RATE_ATK",
     "name": {
@@ -8292,7 +8410,7 @@
     "desc": {
       "ko-KR": "장막 베기 사용 후 치명타 피해가 {0}%씩 증가합니다. 최대 5회 중첩됩니다.",
       "en-US": "CRIT DMG increases by {0}% after using Veil Cleave. Stacks up to 5 times.",
-      "ja-JP": "とばり斬り使用後、会心ダメージが{0}%ずつ上がる。この効果は最大5回までスタックできる。",
+      "ja-JP": "とばり斬り使用後、会心ダメージが{0}%ずつ上がる。最大5回までスタック可能。",
       "zh-TW": "使用帷幕斬擊後，暴擊傷害增加{0}%。最多可疊加5次。",
       "zh-CN": "使用帷幕斩击后，暴击伤害增加{0}%。最多可叠加5次。"
     },
@@ -8344,7 +8462,7 @@
     "desc": {
       "ko-KR": "전체 공격에 피격 시 받는 피해량이 20% 증가합니다.",
       "en-US": "Damage taken from all-target attacks increases by 20%.",
-      "ja-JP": "全体攻撃を受けた時、被ダメージが20％上がる。",
+      "ja-JP": "全体攻撃による被ダメージが20%増加する。",
       "zh-TW": "受到全體攻擊時，所受傷害量增加20%。",
       "zh-CN": "受到全体攻击时，所受伤害量增加20%。"
     },
@@ -8473,7 +8591,7 @@
     "desc": {
       "ko-KR": "꺾이지 않는 일격 사용 후 기본기 피해량이 {0}%씩 증가합니다. 최대 3회 중첩됩니다.",
       "en-US": "Basic Skill DMG increases by {0}% after using Unyielding Strike. Stacks up to 3 times.",
-      "ja-JP": "不屈の一撃使用後、基本スキルのダメージが{0}%ずつ上がる。この効果は最大3回までスタックできる。",
+      "ja-JP": "不屈の一撃使用後、基本スキルダメージが{0}%ずつ上がる。最大3回までスタック可能。",
       "zh-TW": "使用不屈不撓的一擊後，普攻傷害量增加{0}%。最多可疊加3次。",
       "zh-CN": "使用不屈不挠的一击后，普攻伤害量增加{0}%。最多可叠加3次。"
     },
@@ -8789,7 +8907,7 @@
     "desc": {
       "ko-KR": "피격 시 효과 적중이 {0}%씩 증가합니다. 최대 5회 중첩됩니다.",
       "en-US": "Effect Hit increases by {0}% when attacked. Stacks up to 5 times.",
-      "ja-JP": "攻撃を受ける時、効果命中が{0}%ずつ上がる。この効果は最大5回までスタックできる。",
+      "ja-JP": "攻撃を受けると、効果命中が{0}%ずつ上がる。最大5回までスタック可能。",
       "zh-TW": "受到攻擊時，效果命中增加{0}%。最多可疊加5次。",
       "zh-CN": "受到攻击时，效果命中增加{0}%。最多可叠加5次。"
     },
@@ -9049,7 +9167,7 @@
     "desc": {
       "ko-KR": "턴 시작 시 효과 적중이 {0}%씩 증가합니다. 최대 3회 중첩됩니다.",
       "en-US": "Effect Hit increases by {0}% at the start of the turn. Stacks up to 3 times.",
-      "ja-JP": "ターン開始時、効果命中が{0}%ずつ上がる。この効果は最大3回までスタックできる。",
+      "ja-JP": "ターン開始時、効果命中が{0}%ずつ上がる。最大3回までスタック可能。",
       "zh-TW": "每回合開始時，效果命中增加{0}%。最多可疊加3次。",
       "zh-CN": "每回合开始时，效果命中增加{0}%。最多可叠加3次。"
     },
@@ -9278,8 +9396,8 @@
     },
     "desc": {
       "ko-KR": "효과 저항이 20%, 속도가 10% 감소합니다.",
-      "en-US": "Reduces Effect RES by 20% and SPD by 10%.",
-      "ja-JP": "効果耐性が20%、速度が10%減少する。",
+      "en-US": "Effect RES decreases by 20% and SPD by 10%.",
+      "ja-JP": "効果耐性が20%、速度が10%低下する。",
       "zh-TW": "效果抗性減少20%，速度減少10%。",
       "zh-CN": "效果抗性减少20%，速度减少10%。"
     },
@@ -9310,7 +9428,7 @@
     "desc": {
       "ko-KR": "기본기 사용 후 적이 약화 효과 상태이면 자신의 공격력이 {0}%씩 증가합니다. 최대 5회 중첩됩니다.",
       "en-US": "Self ATK increases by {0}% after using a Basic Skill if the target has a debuff. Stacks up to 5 times.",
-      "ja-JP": "基本スキル使用後、敵が弱体化状態の場合、自身の攻撃力が{0}%ずつ上がる。この効果は最大5回までスタックできる。",
+      "ja-JP": "基本スキル使用後、敵が弱体化状態の場合、自身の攻撃力が{0}%ずつ上がる。最大5回までスタック可能。",
       "zh-TW": "使用普攻後，若敵人為弱化效果狀態，則自身的攻擊力增加{0}%。最多可疊加5次。",
       "zh-CN": "使用普攻后，若敌人为弱化效果状态，则自身的攻击力增加{0}%。最多可叠加5次。"
     },
@@ -9428,7 +9546,7 @@
     "desc": {
       "ko-KR": "다른 아군이 있을 경우 공격 대상으로 선택될 수 없습니다. 피격 시 해제되지 않으며 은신과 관련된 효과에 영향을 받습니다. 은신의 선제 방어 발생 무시 효과는 적용되지 않습니다.",
       "en-US": "Cannot be selected as an attack target while another ally is present. Is not removed when attacked and is affected by effects related to Stealth. The Stealth effect that prevents Preemptive Guard from triggering does not apply.",
-      "ja-JP": "他の味方がいる場合、攻撃対象として選択できない。攻撃を受けても解除されなく、潜伏に関連する効果に影響を受ける。潜伏の先制防御無視効果は適用されない。",
+      "ja-JP": "他の味方がいる場合、攻撃対象として選択できない。攻撃を受けても解除されなく、潜伏に関連する効果に影響を受けます。潜伏の先制防御無視効果は適用されない。",
       "zh-TW": "有其他我軍時，無法被選為攻擊目標。受到攻擊時不會解除，且會受到與隱身相關效果的影響。隱身的無視主動防禦發動效果不適用。",
       "zh-CN": "有其他我军时，无法被选为攻击目标。受到攻击时不会解除，且会受到与隐身相关效果的影响。隐身的无视主动防御发动效果不适用。"
     },
@@ -9990,8 +10108,8 @@
     },
     "desc": {
       "ko-KR": "공격력이 10% 감소합니다.",
-      "en-US": "Reduces ATK by 10%.",
-      "ja-JP": "攻撃力が10%減少する。",
+      "en-US": "ATK decreases by 10%.",
+      "ja-JP": "攻撃力が10%低下する。",
       "zh-TW": "攻擊力減少10%。",
       "zh-CN": "攻击力减少10%。"
     },
@@ -10061,11 +10179,11 @@
       "zh-CN": "兔子先生的调查咨询"
     },
     "desc": {
-      "ko-KR": "치명타 확률이 20% 증가하고 속도가 15% 증가합니다.",
-      "en-US": "Increases CRIT Rate by 20% and SPD by 15%.",
-      "ja-JP": "会心率が20％上がり、速度が15％上がる。",
-      "zh-TW": "暴擊率增加20%，速度額增加15%。",
-      "zh-CN": "暴击率增加20%，速度额增加15%。"
+      "ko-KR": "치명타 확률이 15% 증가합니다.",
+      "en-US": "CRIT Rate increases by 15%.",
+      "ja-JP": "会心率が15%上がる。",
+      "zh-TW": "暴擊率增加15%。",
+      "zh-CN": "暴击率增加15%。"
     },
     "stats": [
       {
@@ -11168,7 +11286,7 @@
     "desc": {
       "ko-KR": "공격력이 10%씩 증가합니다. 최대 5회 중첩됩니다.",
       "en-US": "ATK increases by 10%. Stacks up to 5 times.",
-      "ja-JP": "攻撃力が10%ずつ上がる。この効果は最大5回までスタックできる。",
+      "ja-JP": "攻撃力が10%ずつ上がる。最大5回までスタック可能。",
       "zh-TW": "攻擊力增加10%。最多可疊加5次。",
       "zh-CN": "攻击力增加10%。最多可叠加5次。"
     },
@@ -12352,7 +12470,7 @@
     "desc": {
       "ko-KR": "피해량이 {0}%씩 증가합니다. 해당 효과는 중첩됩니다.",
       "en-US": "Increases damage dealt by {0}%. This effect can stack.",
-      "ja-JP": "ダメージが{0}%ずつ上がる。この効果はスタックできる。",
+      "ja-JP": "ダメージが{0}%ずつ上がる。この効果はスタック可能。",
       "zh-TW": "傷害量增加{0}%。該效果可疊加。",
       "zh-CN": "伤害量增加{0}%。该效果可叠加。"
     },
@@ -12845,7 +12963,7 @@
     "desc": {
       "ko-KR": "피해량이 {0}%씩 증가합니다. 해당 효과는 중첩됩니다.",
       "en-US": "Increases damage dealt by {0}%. This effect can stack.",
-      "ja-JP": "ダメージが{0}%ずつ上がる。この効果はスタックできる。",
+      "ja-JP": "ダメージが{0}%ずつ上がる。この効果はスタック可能。",
       "zh-TW": "傷害量增加{0}%。該效果可疊加。",
       "zh-CN": "伤害量增加{0}%。该效果可叠加。"
     },
@@ -12943,7 +13061,7 @@
     "desc": {
       "ko-KR": "공격력이 10%씩 증가합니다. 최대 5회 중첩됩니다.",
       "en-US": "ATK increases by 10%. Stacks up to 5 times.",
-      "ja-JP": "攻撃力が10%ずつ上がる。この効果は最大5回までスタックできる。",
+      "ja-JP": "攻撃力が10%ずつ上がる。最大5回までスタック可能。",
       "zh-TW": "攻擊力增加10%。最多可疊加5次。",
       "zh-CN": "攻击力增加10%。最多可叠加5次。"
     },
@@ -12967,9 +13085,9 @@
       "zh-CN": "烙印"
     },
     "desc": {
-      "ko-KR": "공허목도자가 해당 유닛을 우선적으로 공격합니다.",
-      "en-US": "The Void Witness prioritizes attacking this unit.",
-      "ja-JP": "空虚の目撃者がこのユニットを優先的に攻撃する。",
+      "ko-KR": "공허징벌자가 해당 유닛을 우선적으로 공격합니다.",
+      "en-US": "The Void Punisher prioritizes attacking this unit.",
+      "ja-JP": "空虚の懲罰者がこのユニットを優先的に攻撃する。",
       "zh-TW": "虛空懲罰者會優先攻擊該角色。",
       "zh-CN": "虚空惩罚者会优先攻击该角色。"
     },
@@ -15151,7 +15269,7 @@
     "desc": {
       "ko-KR": "피해량이 {0}%씩 증가합니다. 해당 효과는 중첩됩니다.",
       "en-US": "Increases damage dealt by {0}%. This effect can stack.",
-      "ja-JP": "ダメージが{0}%ずつ上がる。この効果はスタックできる。",
+      "ja-JP": "ダメージが{0}%ずつ上がる。この効果はスタック可能。",
       "zh-TW": "傷害量增加{0}%。該效果可疊加。",
       "zh-CN": "伤害量增加{0}%。该效果可叠加。"
     },
@@ -15345,7 +15463,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"
@@ -15574,7 +15692,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"
@@ -15632,7 +15750,7 @@
     "id": 300721,
     "str_id": "BI_TUNER_CROWN_PURPLE_1",
     "name": {
-      "ko-KR": "악상(해제불가)",
+      "ko-KR": "악상",
       "en-US": "Motif",
       "ja-JP": "楽想",
       "zh-TW": "樂思",
@@ -15743,7 +15861,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"
@@ -15795,7 +15913,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"
@@ -15980,7 +16098,7 @@
     "desc": {
       "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
       "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
-      "ja-JP": "味方がダメージを受けると、そのダメージの30％を代わりに受ける。ダメージの分配効果は最も高い効果のみ適用される。",
+      "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
       "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
       "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
     },
@@ -16232,7 +16350,7 @@
     "desc": {
       "ko-KR": "피해량이 5%씩 증가합니다. 해당 효과는 중첩됩니다.",
       "en-US": "Increases damage dealt by 5%. This effect can stack.",
-      "ja-JP": "ダメージが5%ずつ上がる。この効果はスタックできる。",
+      "ja-JP": "ダメージが5%ずつ上がる。この効果はスタック可能。",
       "zh-TW": "傷害量增加5%。該效果可疊加。",
       "zh-CN": "伤害量增加5%。该效果可叠加。"
     },
@@ -16422,7 +16540,7 @@
     "desc": {
       "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
       "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
-      "ja-JP": "味方がダメージを受けると、そのダメージの30％を代わりに受ける。ダメージの分配効果は最も高い効果のみ適用される。",
+      "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
       "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
       "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
     },
@@ -16447,7 +16565,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"
@@ -16473,7 +16591,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"
@@ -16499,7 +16617,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"
@@ -16525,7 +16643,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"
@@ -16888,7 +17006,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"
@@ -17006,7 +17124,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"
@@ -17149,7 +17267,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"
@@ -17388,7 +17506,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"
@@ -17628,7 +17746,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"
@@ -18052,8 +18170,8 @@
     "str_id": "BI_SILVERPLATE_CAPTAIN_WHITE_BOSS_2",
     "name": {
       "ko-KR": "약화효과 비례 피해량 감소 디버프",
-      "en-US": "Debuff-Scaling Damage Reduction Debuff",
-      "ja-JP": "弱体化効果比例ダメージ減少デバフ",
+      "en-US": "Debuff-Scaling Damage Reduction",
+      "ja-JP": "弱体効果比例ダメージ減少デバフ",
       "zh-TW": "依弱化效果比例降低傷害的減益效果",
       "zh-CN": "依弱化效果比例降低伤害的减益效果"
     },
@@ -18086,7 +18204,7 @@
     "desc": {
       "ko-KR": "피해량이 5%씩 증가합니다. 해당 효과는 중첩됩니다.",
       "en-US": "Increases damage dealt by 5%. This effect can stack.",
-      "ja-JP": "ダメージが5%ずつ上がる。この効果はスタックできる。",
+      "ja-JP": "ダメージが5%ずつ上がる。この効果はスタック可能。",
       "zh-TW": "傷害量增加5%。該效果可疊加。",
       "zh-CN": "伤害量增加5%。该效果可叠加。"
     },
@@ -18111,7 +18229,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"
@@ -18345,14 +18463,14 @@
     "str_id": "BI_DOOMSDAY_BEAST_BOSS_ANIMSET2",
     "name": {
       "ko-KR": "바스커빌의 괴수 애니메이션 변경용 버프",
-      "en-US": "Beast of the Baskervilles Animation Change Buff",
+      "en-US": "Monster of the Baskervilles Animation Change Buff",
       "ja-JP": "バスカヴィル家の怪獣のアニメーション変更用バフ",
       "zh-TW": "巴斯克維爾巨獸動畫變更用增益",
       "zh-CN": "巴斯克维尔巨兽动画变更用增益"
     },
     "desc": {
       "ko-KR": "바스커빌의 괴수 애니메이션 변경용 버프입니다.",
-      "en-US": "Beast of the Baskervilles Animation change buff",
+      "en-US": "Monster of the Baskervilles Animation change buff",
       "ja-JP": "バスカヴィル家の怪獣のアニメーション変更用バフです。",
       "zh-TW": "巴斯克維爾巨獸動畫變更用增益。",
       "zh-CN": "巴斯克维尔巨兽动画变更用增益。"
@@ -18365,14 +18483,14 @@
     "str_id": "BI_DOOMSDAY_BEAST_COOL_TURN_UP_1",
     "name": {
       "ko-KR": "바스커빌의 괴수 쿨타임 체크용 버프",
-      "en-US": "Beast of the Baskervilles Cooldown Check Buff",
+      "en-US": "Monster of the Baskervilles Cooldown Check Buff",
       "ja-JP": "バスカヴィル家の怪獣のクールタイムチェック用バフ",
       "zh-TW": "巴斯克維爾巨獸冷卻時間檢查用增益",
       "zh-CN": "巴斯克维尔巨兽冷却时间检查用增益"
     },
     "desc": {
       "ko-KR": "바스커빌의 괴수 쿨타임 체크용 버프입니다.",
-      "en-US": "Beast of the Baskervilles Cooldown Check Buff",
+      "en-US": "Monster of the Baskervilles Cooldown Check Buff",
       "ja-JP": "バスカヴィル家の怪獣のクールタイムチェック用バフです。",
       "zh-TW": "巴斯克維爾巨獸冷卻時間檢查用增益。",
       "zh-CN": "巴斯克维尔巨兽冷却时间检查用增益。"
@@ -18385,14 +18503,14 @@
     "str_id": "BI_DOOMSDAY_BEAST_COOL_TURN_UP_2",
     "name": {
       "ko-KR": "바스커빌의 괴수 쿨타임 증가용 버프",
-      "en-US": "Beast of the Baskervilles Cooldown Increase Buff",
+      "en-US": "Monster of the Baskervilles Cooldown Increase Buff",
       "ja-JP": "バスカヴィル家の怪獣のクールタイム増加用バフ",
       "zh-TW": "巴斯克維爾巨獸冷卻時間增加檢查用增益",
       "zh-CN": "巴斯克维尔巨兽冷却时间增加检查用增益"
     },
     "desc": {
       "ko-KR": "바스커빌의 괴수 쿨타임 증가용 버프입니다.",
-      "en-US": "Beast of the Baskervilles Cooldown Increase Buff",
+      "en-US": "Monster of the Baskervilles Cooldown Increase Buff",
       "ja-JP": "バスカヴィル家の怪獣のクールタイム増加用バフです。",
       "zh-TW": "巴斯克維爾巨獸冷卻時間增加檢查用增益",
       "zh-CN": "巴斯克维尔巨兽冷却时间增加检查用增益"
@@ -19312,7 +19430,7 @@
     },
     "desc": {
       "ko-KR": "스킬 사용 후 피해량이 5%씩 증가합니다.",
-      "en-US": "Increases damage dealt by 5% after using a skill.",
+      "en-US": "Increases damage dealt by 5% after using a Skill. This effect can stack.",
       "ja-JP": "スキル使用後、ダメージが5%ずつ上がる。",
       "zh-TW": "使用技能後，傷害量增加5%。",
       "zh-CN": "使用技能后，伤害量增加5%。"

@@ -2700,6 +2700,26 @@
     }
   },
   {
+    "download": "ILLUST_BG_HOTEL_3_NIGHT.png",
+    "image": "images/illust/ILLUST_BG_HOTEL_3_NIGHT.webp",
+    "tags": [
+      {
+        "type": "HOTEL",
+        "name": {
+          "ko-KR": "호텔",
+          "en-US": "HOTEL",
+          "ja-JP": "ホテル",
+          "zh-TW": "飯店",
+          "zh-CN": "酒店"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_INFINITE_CORRIDOR_01.png",
     "image": "images/illust/ILLUST_BG_INFINITE_CORRIDOR_01.webp",
     "tags": [
@@ -7762,6 +7782,26 @@
   {
     "download": "ILLUST_BG_NOA_DOWNTOWN_DESTROYED.png",
     "image": "images/illust/ILLUST_BG_NOA_DOWNTOWN_DESTROYED.webp",
+    "tags": [
+      {
+        "type": "NOA",
+        "name": {
+          "ko-KR": "NOA",
+          "en-US": "NOA",
+          "ja-JP": "NOA",
+          "zh-TW": "NOA",
+          "zh-CN": "NOA"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_NOA_DOWNTOWN_DESTROYED_CRACKED.png",
+    "image": "images/illust/ILLUST_BG_NOA_DOWNTOWN_DESTROYED_CRACKED.webp",
     "tags": [
       {
         "type": "NOA",
