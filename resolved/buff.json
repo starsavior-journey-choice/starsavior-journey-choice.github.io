@@ -2465,6 +2465,66 @@
       "image": "images/buffs/DEBUFF_TRAGEDY_THORN.webp"
     },
     {
+      "id": 10273,
+      "str_id": "BI_RECON_AMULET_3",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "급급여율령(해제불가)",
+        "en-US": "Swift Decree (Undispellable)",
+        "ja-JP": "急々如律令(解除不可)",
+        "zh-TW": "急急如律令（無法解除）",
+        "zh-CN": "急急如律令（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력이 15% 증가합니다.",
+        "en-US": "Increases ATK by 15%.",
+        "ja-JP": "攻撃力が15%上がる。",
+        "zh-TW": "攻擊力增加15%。",
+        "zh-CN": "攻击力增加15%。"
+      },
+      "image": "images/buffs/BUFF_RECON_AMULET_1.webp"
+    },
+    {
+      "id": 10274,
+      "str_id": "BI_RECON_AMULET_4",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "설중화(해제불가)",
+        "en-US": "Snow Blossom (Undispellable)",
+        "ja-JP": "雪中花(解除不可)",
+        "zh-TW": "雪中花（無法解除）",
+        "zh-CN": "雪中花（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "루그가 악을 멸하는 꽃을 피워냅니다. 최대 3회 중첩됩니다.",
+        "en-US": "Summons a flower that purges evil. Stacks up to 3 times.",
+        "ja-JP": "ルーが悪を滅する花を咲かせる。この効果は最大3回までスタックできる。",
+        "zh-TW": "盧格使斬除邪祟之花綻放。最多可疊加3次。",
+        "zh-CN": "卢格使斩除邪祟之花绽放。最多可叠加3次。"
+      },
+      "image": "images/buffs/BUFF_RECON_AMULET_2.webp"
+    },
+    {
+      "id": 10275,
+      "str_id": "BI_RECON_AMULET_5",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "파사인",
+        "en-US": "Banishing Mark",
+        "ja-JP": "破邪印",
+        "zh-TW": "破邪印",
+        "zh-CN": "破邪印"
+      },
+      "desc": {
+        "ko-KR": "기본기로 받는 피해량이 5% 증가합니다. 해당 효과는 추가 적용이 가능하며 최대 3개까지 발생합니다.",
+        "en-US": "Takes 5% increased Basic Skill DMG. This debuff can be applied repeatedly, up to 3 times.",
+        "ja-JP": "基本スキルの攻撃で受けるダメージが5％上がる。この効果は追加適用ができ、最大3つまで発生する。",
+        "zh-TW": "普攻所受傷害量增加5%。此效果可額外套用，最多可疊加至3個。",
+        "zh-CN": "普攻所受伤害量增加5%。此效果可额外套用，最多可叠加至3个。"
+      },
+      "image": "images/buffs/DEBUFF_RECON_AMULET_3.webp"
+    },
+    {
       "id": 10311,
       "str_id": "BI_STARPIERCER_OMEGA_1",
       "kind": "buff",
@@ -5801,6 +5861,66 @@
         "zh-CN": "速度增加1%、防御力增加5%、必杀技造成的伤害量增加5%，且不会受到强韧度伤害。最多可叠加5次。"
       },
       "image": "images/buffs/BUFF_ERODE_WILL.webp"
+    },
+    {
+      "id": 301141,
+      "str_id": "BI_DERANGEMENT",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "착란",
+        "en-US": "Delirium",
+        "ja-JP": "錯乱",
+        "zh-TW": "錯亂",
+        "zh-CN": "错乱"
+      },
+      "desc": {
+        "ko-KR": "방어력과 속도가 10% 감소합니다.",
+        "en-US": "Reduces DEF and SPD by 10% each.",
+        "ja-JP": "防御力と速度が10％減少する。",
+        "zh-TW": "防禦力與速度減少10%。",
+        "zh-CN": "防御力与速度减少10%。"
+      },
+      "image": "images/buffs/DEBUFF_DERANGEMENT.webp"
+    },
+    {
+      "id": 301142,
+      "str_id": "BI_ILLUSION",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "환상(해제불가)",
+        "en-US": "Illusion (Undispellable)",
+        "ja-JP": "幻想(解除不可)",
+        "zh-TW": "幻象（無法解除）",
+        "zh-CN": "幻象（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "방어력과 속도가 30% 감소합니다. 받는 피해량이 20% 증가합니다. 명중, 효과 저항, 면역 효과와 관계없이 발생합니다.",
+        "en-US": "Reduces DEF and SPD by 30% each. Increases damage taken by 20%. Ignores ACC, Effect RES, and Immunity.",
+        "ja-JP": "防御力と速度が30％減少する。被ダメージが20％上がる。この効果は効果耐性、免疫、命中に関係なく発生する。",
+        "zh-TW": "防禦力與速度減少30%。所受傷害量增加20%。此效果將無視命中、效果抗性與免疫狀態。",
+        "zh-CN": "防御力与速度减少30%。所受伤害量增加20%。此效果将无视命中、效果抗性与免疫状态。"
+      },
+      "image": "images/buffs/DEBUFF_ILLUSION.webp"
+    },
+    {
+      "id": 301144,
+      "str_id": "BI_DETAINMENT",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "억류(해제불가)",
+        "en-US": "Detainment (Undispellable)",
+        "ja-JP": "抑留(解除不可)",
+        "zh-TW": "禁錮（無法解除）",
+        "zh-CN": "禁锢（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "행동 게이지 증가 효과가 적용되지 않습니다. 명중, 효과 저항, 면역 효과와 관계없이 발생합니다.",
+        "en-US": "Action Gauge increase effects do not apply. Ignores ACC, Effect RES, and Immunity.",
+        "ja-JP": "行動ゲージ増加効果が適用されない。この効果は効果耐性、免疫、命中に関係なく発生する。",
+        "zh-TW": "不會套用行動條增加效果。此效果將無視命中、效果抗性與免疫狀態。",
+        "zh-CN": "不会套用行动条增加效果。此效果将无视命中、效果抗性与免疫状态。"
+      },
+      "image": "images/buffs/DEBUFF_DETAINMENT.webp"
     },
     {
       "id": 9999915,

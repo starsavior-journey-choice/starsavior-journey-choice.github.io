@@ -13682,6 +13682,480 @@
     }
   },
   {
+    "id": 7105901,
+    "name": {
+      "ko-KR": "가혹한 시련",
+      "en-US": "Maid for Hardship",
+      "ja-JP": "過酷な試練",
+      "zh-TW": "嚴酷的試煉",
+      "zh-CN": "严酷的试炼"
+    },
+    "char_name": {
+      "ko-KR": "세레스",
+      "en-US": "Ceres",
+      "ja-JP": "セレス",
+      "zh-TW": "瑟萊絲",
+      "zh-CN": "瑟莱丝"
+    },
+    "rarity": "SSR",
+    "main_stat": {
+      "ko-KR": "체력",
+      "en-US": "Vitality",
+      "ja-JP": "体力",
+      "zh-TW": "體力",
+      "zh-CN": "体力"
+    },
+    "image": "images/cards/ARCANA_HALLOWEEN_BEAMSWORD_SSR_01.webp",
+    "assists": [
+      {
+        "ko-KR": "속도",
+        "en-US": "SPD",
+        "ja-JP": "速度",
+        "zh-TW": "速度",
+        "zh-CN": "速度"
+      },
+      {
+        "ko-KR": "서포터",
+        "en-US": "Supporter",
+        "ja-JP": "サポーター",
+        "zh-TW": "輔助",
+        "zh-CN": "辅助"
+      }
+    ],
+    "unique_effect": {
+      "name": {
+        "ko-KR": "메이드의 의욕",
+        "en-US": "A Maid's Motivation",
+        "ja-JP": "メイドの意欲",
+        "zh-TW": "女僕的幹勁",
+        "zh-CN": "女仆的干劲"
+      },
+      "desc": {
+        "ko-KR": "인연 포인트 <color=#2A80D8>30</color> 이상일 때 추가 체력 능력치 획득 +1",
+        "en-US": "When Bond Points are at <color=#2A80D8>30</color> or higher Additional Vitality Stat Gain +1",
+        "ja-JP": "絆ポイントが<color=#2A80D8>30</color>以上の場合 追加体力ステータス獲得 +1",
+        "zh-TW": "羈絆點數<color=#2A80D8>30</color>以上時 額外獲得體力能力值 +1",
+        "zh-CN": "羁绊点数<color=#2A80D8>30</color>以上时 额外获得体力能力值 +1"
+      },
+      "unlock_level": 35,
+      "promote_per_level": 1,
+      "unique_type": "UPAT_ARCANA_POINT",
+      "unique_cond_value": 30,
+      "active_type": "PT_TRAINNING",
+      "value_type": {
+        "ko-KR": "추가 체력 능력치 획득",
+        "en-US": "Additional Vitality Stat Gain",
+        "ja-JP": "追加体力ステータス獲得",
+        "zh-TW": "額外獲得體力能力值",
+        "zh-CN": "额外获得体力能力值"
+      },
+      "value_int": 1,
+      "value_rate": 0,
+      "value_int_per_promote": 0,
+      "value_rate_per_promote": 0
+    },
+    "journey_start_stats": [
+      {
+        "unlock_level": 35,
+        "promote_per_level": 5,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "잠재력 포인트 증가",
+          "en-US": "Potential Points Gain",
+          "ja-JP": "潜在力ポイント増加",
+          "zh-TW": "潛力點數增加",
+          "zh-CN": "潜质点数增加"
+        },
+        "value_int": 4,
+        "value_rate": 0,
+        "value_int_per_promote": 4,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 20,
+        "promote_per_level": 5,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "인연 포인트 증가",
+          "en-US": "Bond Points Gain",
+          "ja-JP": "絆ポイント増加",
+          "zh-TW": "羈絆點數增加",
+          "zh-CN": "羁绊点数增加"
+        },
+        "value_int": 9,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 35,
+        "promote_per_level": 5,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "체력",
+          "en-US": "Vitality",
+          "ja-JP": "体力",
+          "zh-TW": "體力",
+          "zh-CN": "体力"
+        },
+        "value_int": 3,
+        "value_rate": 0,
+        "value_int_per_promote": 3,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 10,
+        "promote_per_level": 10,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "인연 포인트 증가",
+          "en-US": "Bond Points Gain",
+          "ja-JP": "絆ポイント増加",
+          "zh-TW": "羈絆點數增加",
+          "zh-CN": "羁绊点数增加"
+        },
+        "value_int": 7,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      }
+    ],
+    "training_effects": [
+      {
+        "unlock_level": 10,
+        "promote_per_level": 10,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "추가 잠재력 포인트 획득",
+          "en-US": "Additional Potential Points",
+          "ja-JP": "追加潜在力ポイントの獲得",
+          "zh-TW": "獲得額外潛力點數",
+          "zh-CN": "获得额外潜质点数"
+        },
+        "value_int": 1,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "훈련 효과 상승",
+          "en-US": "Training Effectiveness",
+          "ja-JP": "トレーニングの効果上昇",
+          "zh-TW": "訓練效果上升",
+          "zh-CN": "训练效果上升"
+        },
+        "value_int": 0,
+        "value_rate": 900,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 14
+      },
+      {
+        "unlock_level": 25,
+        "promote_per_level": 20,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "추가 인내 능력치 획득",
+          "en-US": "Additional Endurance Stat Gain",
+          "ja-JP": "追加忍耐ステータス獲得",
+          "zh-TW": "額外獲得韌性能力值",
+          "zh-CN": "额外获得韧性能力值"
+        },
+        "value_int": 1,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 10,
+        "promote_per_level": 20,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "추가 체력 능력치 획득",
+          "en-US": "Additional Vitality Stat Gain",
+          "ja-JP": "追加体力ステータス獲得",
+          "zh-TW": "額外獲得體力能力值",
+          "zh-CN": "额外获得体力能力值"
+        },
+        "value_int": 1,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "훈련 효과 상승",
+          "en-US": "Training Effectiveness",
+          "ja-JP": "トレーニングの効果上昇",
+          "zh-TW": "訓練效果上升",
+          "zh-CN": "训练效果上升"
+        },
+        "value_int": 0,
+        "value_rate": 1000,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 16
+      }
+    ],
+    "telepathy_effects": [
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "초감응 훈련 효과 상승",
+          "en-US": "Super Sensory Training Effectiveness",
+          "ja-JP": "超感応トレーニングの効果上昇",
+          "zh-TW": "超感應訓練效果提升",
+          "zh-CN": "超感应训练效果提升"
+        },
+        "value_int": 0,
+        "value_rate": 1200,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 22
+      },
+      {
+        "unlock_level": 20,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "감응 훈련 발생 확률 상승",
+          "en-US": "Sensory Training Chance",
+          "ja-JP": "感応トレーニングの発生率の上昇",
+          "zh-TW": "發生感應訓練機率提升",
+          "zh-CN": "发生感应训练机率提升"
+        },
+        "value_int": 250,
+        "value_rate": 0,
+        "value_int_per_promote": 5,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "초감응 훈련 효과 상승",
+          "en-US": "Super Sensory Training Effectiveness",
+          "ja-JP": "超感応トレーニングの効果上昇",
+          "zh-TW": "超感應訓練效果提升",
+          "zh-CN": "超感应训练效果提升"
+        },
+        "value_int": 0,
+        "value_rate": 1400,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 24
+      }
+    ],
+    "support_quest_effects": [],
+    "events": [
+      {
+        "id": 710590101,
+        "name": {
+          "ko-KR": "힘을 원하는가",
+          "en-US": "Do You Seek Power?",
+          "ja-JP": "力を得たいか",
+          "zh-TW": "渴望力量嗎",
+          "zh-CN": "渴望力量吗"
+        },
+        "choices": [
+          {
+            "name": "",
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 21004,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_CONDITION",
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 5,
+                  "max": 5
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_ENDURANCE",
+                  "min": 5,
+                  "max": 5
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ]
+      },
+      {
+        "id": 710590102,
+        "name": {
+          "ko-KR": "기준의 차이",
+          "en-US": "Different Standards",
+          "ja-JP": "基準の違い",
+          "zh-TW": "基準的差異",
+          "zh-CN": "基准的差异"
+        },
+        "choices": [
+          {
+            "name": "",
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_STAMINA",
+                  "min": 10,
+                  "max": 10
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 12,
+                  "max": 12
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_ENDURANCE",
+                  "min": 8,
+                  "max": 8
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ],
+        "req_clear_id": 710590101
+      },
+      {
+        "id": 710590103,
+        "name": {
+          "ko-KR": "메이드의 온기",
+          "en-US": "A Maid's Warmth",
+          "ja-JP": "メイドの温もり",
+          "zh-TW": "女僕的暖意",
+          "zh-CN": "女仆的暖意"
+        },
+        "choices": [
+          {
+            "name": {
+              "ko-KR": "괜찮아. 이제 나 혼자 있어도 돼.",
+              "en-US": "Look, it's okay. I'll be fine on my own now.",
+              "ja-JP": "大丈夫。もう一人でも平気だよ。",
+              "zh-TW": "沒關係，現在我自己一個人也可以了。",
+              "zh-CN": "没关系，现在我自己一个人也可以了。"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 35004
+                }
+              ],
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 21002,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 12,
+                  "max": 12
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_ENDURANCE",
+                  "min": 8,
+                  "max": 8
+                }
+              ]
+            ],
+            "failure_rewards": []
+          },
+          {
+            "name": {
+              "ko-KR": "응, 고마워.",
+              "en-US": "Yeah, thanks.",
+              "ja-JP": "うん、ありがとう。",
+              "zh-TW": "嗯，謝謝妳。",
+              "zh-CN": "嗯，谢谢妳。"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 35004
+                }
+              ],
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 21003,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 8,
+                  "max": 8
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_ENDURANCE",
+                  "min": 12,
+                  "max": 12
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ],
+        "req_clear_id": 710590102
+      }
+    ],
+    "sp_potential": {
+      "ko-KR": "숙련 가속",
+      "en-US": "Skilled Acceleration",
+      "ja-JP": "熟練加速",
+      "zh-TW": "熟練加速",
+      "zh-CN": "熟练加速"
+    }
+  },
+  {
     "id": 7106001,
     "name": {
       "ko-KR": "이게 옷이라고요?",

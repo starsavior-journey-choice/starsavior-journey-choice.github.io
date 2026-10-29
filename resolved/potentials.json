@@ -8097,6 +8097,64 @@
       "buffs": []
     },
     {
+      "id": 35004,
+      "str_id": "POTEN_PASSIVE_35004",
+      "name": {
+        "ko-KR": "숙련 가속",
+        "en-US": "Skilled Acceleration",
+        "ja-JP": "熟練加速",
+        "zh-TW": "熟練加速",
+        "zh-CN": "熟练加速"
+      },
+      "type": "특수 잠재력",
+      "unitId": 0,
+      "class": "서포터",
+      "desc": {
+        "ko-KR": "공격이 아닌 특수기 사용 후 자신의 속도가 4씩 증가합니다. 최대 5회 중첩됩니다.",
+        "en-US": "After using a non-attack Special Skill, increases self SPD by 4. Stacks up to 5 times.",
+        "ja-JP": "攻撃ではない特殊スキル使用後、自身の速度が4上がる。この効果は最大5回までスタックできる。",
+        "zh-TW": "使用後非攻擊類特殊技後，自身的速度增加4。最多可疊加5次。",
+        "zh-CN": "使用后非攻击类特殊技后，自身的速度增加4。最多可叠加5次。"
+      },
+      "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
+      "levels": [
+        {
+          "level": 1,
+          "desc": {
+            "ko-KR": "공격이 아닌 특수기 사용 후 자신의 속도가 4씩 증가합니다. 최대 5회 중첩됩니다.",
+            "en-US": "After using a non-attack Special Skill, increases self SPD by 4. Stacks up to 5 times.",
+            "ja-JP": "攻撃ではない特殊スキル使用後、自身の速度が4上がる。この効果は最大5回までスタックできる。",
+            "zh-TW": "使用後非攻擊類特殊技後，自身的速度增加4。最多可疊加5次。",
+            "zh-CN": "使用后非攻击类特殊技后，自身的速度增加4。最多可叠加5次。"
+          },
+          "req_pp": 200,
+          "bp_check": true,
+          "stats": [],
+          "se_list": [
+            {
+              "id": 3500401,
+              "target": "NSETT_SELF",
+              "buff_str_id": "BI_POTEN_PASSIVE_35004",
+              "buff_value": 0,
+              "duration": 1,
+              "cooltime": 0,
+              "healStatType": null,
+              "healRate": null,
+              "barrierStatType": null,
+              "barrierRate": null,
+              "addDamageStatType": null,
+              "addDamageRate": null
+            }
+          ],
+          "coeffs": []
+        }
+      ],
+      "kind": "special",
+      "frame": "#21366E",
+      "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_BLUE.webp",
+      "buffs": []
+    },
+    {
       "id": 40001,
       "str_id": "POTEN_PASSIVE_40001",
       "name": {

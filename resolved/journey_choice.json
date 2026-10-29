@@ -10318,6 +10318,61 @@
         "frame": "#21366E",
         "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_BLUE.webp"
       },
+      "35004": {
+        "id": 35004,
+        "str_id": "POTEN_PASSIVE_35004",
+        "name": {
+          "ko-KR": "숙련 가속",
+          "en-US": "Skilled Acceleration",
+          "ja-JP": "熟練加速",
+          "zh-TW": "熟練加速",
+          "zh-CN": "熟练加速"
+        },
+        "type": "특수 잠재력",
+        "unitId": 0,
+        "class": "서포터",
+        "desc": {
+          "ko-KR": "공격이 아닌 특수기 사용 후 자신의 속도가 4씩 증가합니다. 최대 5회 중첩됩니다.",
+          "en-US": "After using a non-attack Special Skill, increases self SPD by 4. Stacks up to 5 times.",
+          "ja-JP": "攻撃ではない特殊スキル使用後、自身の速度が4上がる。この効果は最大5回までスタックできる。",
+          "zh-TW": "使用後非攻擊類特殊技後，自身的速度增加4。最多可疊加5次。",
+          "zh-CN": "使用后非攻击类特殊技后，自身的速度增加4。最多可叠加5次。"
+        },
+        "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
+        "levels": [
+          {
+            "level": 1,
+            "desc": {
+              "ko-KR": "공격이 아닌 특수기 사용 후 자신의 속도가 4씩 증가합니다. 최대 5회 중첩됩니다.",
+              "en-US": "After using a non-attack Special Skill, increases self SPD by 4. Stacks up to 5 times.",
+              "ja-JP": "攻撃ではない特殊スキル使用後、自身の速度が4上がる。この効果は最大5回までスタックできる。",
+              "zh-TW": "使用後非攻擊類特殊技後，自身的速度增加4。最多可疊加5次。",
+              "zh-CN": "使用后非攻击类特殊技后，自身的速度增加4。最多可叠加5次。"
+            },
+            "req_pp": 200,
+            "bp_check": true,
+            "stats": [],
+            "se_list": [
+              {
+                "id": 3500401,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_POTEN_PASSIVE_35004",
+                "buff_value": 0,
+                "duration": 1,
+                "cooltime": 0,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null,
+                "addDamageStatType": null,
+                "addDamageRate": null
+              }
+            ]
+          }
+        ],
+        "frame": "#21366E",
+        "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_BLUE.webp"
+      },
       "40001": {
         "id": 40001,
         "str_id": "POTEN_PASSIVE_40001",
@@ -58298,6 +58353,425 @@
                           "ja-JP": "集中 +10",
                           "zh-TW": "專注 +10",
                           "zh-CN": "专注 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7105901,
+      "name": {
+        "ko-KR": "가혹한 시련",
+        "en-US": "Maid for Hardship",
+        "ja-JP": "過酷な試練",
+        "zh-TW": "嚴酷的試煉",
+        "zh-CN": "严酷的试炼"
+      },
+      "char_name": {
+        "ko-KR": "세레스",
+        "en-US": "Ceres",
+        "ja-JP": "セレス",
+        "zh-TW": "瑟萊絲",
+        "zh-CN": "瑟莱丝"
+      },
+      "rarity": "SSR",
+      "image": "images/cards/ARCANA_HALLOWEEN_BEAMSWORD_SSR_01.webp",
+      "events": [
+        {
+          "id": 710590101,
+          "name": {
+            "ko-KR": "힘을 원하는가",
+            "en-US": "Do You Seek Power?",
+            "ja-JP": "力を得たいか",
+            "zh-TW": "渴望力量嗎",
+            "zh-CN": "渴望力量吗"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 21004,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 21004,
+                          "name": {
+                            "ko-KR": "속도의 솜씨",
+                            "en-US": "Skill of Speed",
+                            "ja-JP": "速度の腕前",
+                            "zh-TW": "速度技巧",
+                            "zh-CN": "速度技巧"
+                          },
+                          "image": "images/potentials/POTEN_2_TRUN_SPEED.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_2_TRUN_SPEED.webp",
+                        "text": {
+                          "ko-KR": "속도의 솜씨 · 잠재력 할인율 1",
+                          "en-US": "Skill of Speed · Potential Discount Rates 1",
+                          "ja-JP": "速度の腕前 · 潜在力割引率 1",
+                          "zh-TW": "速度技巧 · 潛力折扣率 1",
+                          "zh-CN": "速度技巧 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_CONDITION",
+                        "min": 1,
+                        "max": 1,
+                        "text": {
+                          "ko-KR": "컨디션 +1",
+                          "en-US": "Condition +1",
+                          "ja-JP": "コンディション +1",
+                          "zh-TW": "狀態 +1",
+                          "zh-CN": "状态 +1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 5,
+                        "max": 5,
+                        "text": {
+                          "ko-KR": "체력 +5",
+                          "en-US": "Vitality +5",
+                          "ja-JP": "体力 +5",
+                          "zh-TW": "體力 +5",
+                          "zh-CN": "体力 +5"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_ENDURANCE",
+                        "min": 5,
+                        "max": 5,
+                        "text": {
+                          "ko-KR": "인내 +5",
+                          "en-US": "Endurance +5",
+                          "ja-JP": "忍耐 +5",
+                          "zh-TW": "韌性 +5",
+                          "zh-CN": "韧性 +5"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710590102,
+          "name": {
+            "ko-KR": "기준의 차이",
+            "en-US": "Different Standards",
+            "ja-JP": "基準の違い",
+            "zh-TW": "基準的差異",
+            "zh-CN": "基准的差异"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_STAMINA",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "스태미나 +10",
+                          "en-US": "Stamina +10",
+                          "ja-JP": "スタミナ +10",
+                          "zh-TW": "耐力 +10",
+                          "zh-CN": "耐力 +10"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 12,
+                        "max": 12,
+                        "text": {
+                          "ko-KR": "체력 +12",
+                          "en-US": "Vitality +12",
+                          "ja-JP": "体力 +12",
+                          "zh-TW": "體力 +12",
+                          "zh-CN": "体力 +12"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_ENDURANCE",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "인내 +8",
+                          "en-US": "Endurance +8",
+                          "ja-JP": "忍耐 +8",
+                          "zh-TW": "韌性 +8",
+                          "zh-CN": "韧性 +8"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710590103,
+          "name": {
+            "ko-KR": "메이드의 온기",
+            "en-US": "A Maid's Warmth",
+            "ja-JP": "メイドの温もり",
+            "zh-TW": "女僕的暖意",
+            "zh-CN": "女仆的暖意"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "괜찮아. 이제 나 혼자 있어도 돼.",
+                "en-US": "Look, it's okay. I'll be fine on my own now.",
+                "ja-JP": "大丈夫。もう一人でも平気だよ。",
+                "zh-TW": "沒關係，現在我自己一個人也可以了。",
+                "zh-CN": "没关系，现在我自己一个人也可以了。"
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 35004,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 35004,
+                          "name": {
+                            "ko-KR": "숙련 가속",
+                            "en-US": "Skilled Acceleration",
+                            "ja-JP": "熟練加速",
+                            "zh-TW": "熟練加速",
+                            "zh-CN": "熟练加速"
+                          },
+                          "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
+                          "frame": "#21366E",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_BLUE.webp"
+                        },
+                        "icon": "images/potentials/POTEN_UTILITY_BUFF.webp",
+                        "text": {
+                          "ko-KR": "숙련 가속",
+                          "en-US": "Skilled Acceleration",
+                          "ja-JP": "熟練加速",
+                          "zh-TW": "熟練加速",
+                          "zh-CN": "熟练加速"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 21002,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 21002,
+                          "name": {
+                            "ko-KR": "생명의 솜씨",
+                            "en-US": "Skill of Life",
+                            "ja-JP": "生命の腕前",
+                            "zh-TW": "生命技巧",
+                            "zh-CN": "生命技巧"
+                          },
+                          "image": "images/potentials/POTEN_2_RATE_HP.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_2_RATE_HP.webp",
+                        "text": {
+                          "ko-KR": "생명의 솜씨 · 잠재력 할인율 1",
+                          "en-US": "Skill of Life · Potential Discount Rates 1",
+                          "ja-JP": "生命の腕前 · 潜在力割引率 1",
+                          "zh-TW": "生命技巧 · 潛力折扣率 1",
+                          "zh-CN": "生命技巧 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 12,
+                        "max": 12,
+                        "text": {
+                          "ko-KR": "체력 +12",
+                          "en-US": "Vitality +12",
+                          "ja-JP": "体力 +12",
+                          "zh-TW": "體力 +12",
+                          "zh-CN": "体力 +12"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_ENDURANCE",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "인내 +8",
+                          "en-US": "Endurance +8",
+                          "ja-JP": "忍耐 +8",
+                          "zh-TW": "韌性 +8",
+                          "zh-CN": "韧性 +8"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            },
+            {
+              "name": {
+                "ko-KR": "응, 고마워.",
+                "en-US": "Yeah, thanks.",
+                "ja-JP": "うん、ありがとう。",
+                "zh-TW": "嗯，謝謝妳。",
+                "zh-CN": "嗯，谢谢妳。"
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 35004,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 35004,
+                          "name": {
+                            "ko-KR": "숙련 가속",
+                            "en-US": "Skilled Acceleration",
+                            "ja-JP": "熟練加速",
+                            "zh-TW": "熟練加速",
+                            "zh-CN": "熟练加速"
+                          },
+                          "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
+                          "frame": "#21366E",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_BLUE.webp"
+                        },
+                        "icon": "images/potentials/POTEN_UTILITY_BUFF.webp",
+                        "text": {
+                          "ko-KR": "숙련 가속",
+                          "en-US": "Skilled Acceleration",
+                          "ja-JP": "熟練加速",
+                          "zh-TW": "熟練加速",
+                          "zh-CN": "熟练加速"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 21003,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 21003,
+                          "name": {
+                            "ko-KR": "방어의 솜씨",
+                            "en-US": "Skill of Defense",
+                            "ja-JP": "防御の腕前",
+                            "zh-TW": "防禦技巧",
+                            "zh-CN": "防御技巧"
+                          },
+                          "image": "images/potentials/POTEN_2_RATE_DEF.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_2_RATE_DEF.webp",
+                        "text": {
+                          "ko-KR": "방어의 솜씨 · 잠재력 할인율 1",
+                          "en-US": "Skill of Defense · Potential Discount Rates 1",
+                          "ja-JP": "防御の腕前 · 潜在力割引率 1",
+                          "zh-TW": "防禦技巧 · 潛力折扣率 1",
+                          "zh-CN": "防御技巧 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "체력 +8",
+                          "en-US": "Vitality +8",
+                          "ja-JP": "体力 +8",
+                          "zh-TW": "體力 +8",
+                          "zh-CN": "体力 +8"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_ENDURANCE",
+                        "min": 12,
+                        "max": 12,
+                        "text": {
+                          "ko-KR": "인내 +12",
+                          "en-US": "Endurance +12",
+                          "ja-JP": "忍耐 +12",
+                          "zh-TW": "韌性 +12",
+                          "zh-CN": "韧性 +12"
                         }
                       }
                     ]

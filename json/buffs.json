@@ -8086,6 +8086,32 @@
     "image": "images/buffs/BUFF_CRUSH.webp"
   },
   {
+    "id": 9035,
+    "str_id": "BI_POTEN_PASSIVE_35004",
+    "name": {
+      "ko-KR": "숙련 가속",
+      "en-US": "Skilled Acceleration",
+      "ja-JP": "熟練加速",
+      "zh-TW": "熟練加速",
+      "zh-CN": "熟练加速"
+    },
+    "desc": {
+      "ko-KR": "공격이 아닌 특수기 사용 후 자신의 속도가 4씩 증가합니다. 최대 5회 중첩됩니다.",
+      "en-US": "After using a non-attack Special Skill, increases self SPD by 4. Stacks up to 5 times.",
+      "ja-JP": "攻撃ではない特殊スキル使用後、自身の速度が4上がる。この効果は最大5回までスタックできる。",
+      "zh-TW": "使用後非攻擊類特殊技後，自身的速度增加4。最多可疊加5次。",
+      "zh-CN": "使用后非攻击类特殊技后，自身的速度增加4。最多可叠加5次。"
+    },
+    "stats": [
+      {
+        "type": "spd",
+        "is_percent": false,
+        "value": 4
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
     "id": 9501,
     "str_id": "BI_DECK_RATE_ATK",
     "name": {
@@ -9196,6 +9222,138 @@
       "ja-JP": "冷却確認用バフです。",
       "zh-TW": "冷凍確認用增益。",
       "zh-CN": "冷冻确认用增益。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10273,
+    "str_id": "BI_RECON_AMULET_3",
+    "name": {
+      "ko-KR": "급급여율령(해제불가)",
+      "en-US": "Swift Decree (Undispellable)",
+      "ja-JP": "急々如律令(解除不可)",
+      "zh-TW": "急急如律令（無法解除）",
+      "zh-CN": "急急如律令（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "공격력이 15% 증가합니다.",
+      "en-US": "Increases ATK by 15%.",
+      "ja-JP": "攻撃力が15%上がる。",
+      "zh-TW": "攻擊力增加15%。",
+      "zh-CN": "攻击力增加15%。"
+    },
+    "stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "value": 1500
+      }
+    ],
+    "image": "images/buffs/BUFF_RECON_AMULET_1.webp"
+  },
+  {
+    "id": 10274,
+    "str_id": "BI_RECON_AMULET_4",
+    "name": {
+      "ko-KR": "설중화(해제불가)",
+      "en-US": "Snow Blossom (Undispellable)",
+      "ja-JP": "雪中花(解除不可)",
+      "zh-TW": "雪中花（無法解除）",
+      "zh-CN": "雪中花（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "루그가 악을 멸하는 꽃을 피워냅니다. 최대 3회 중첩됩니다.",
+      "en-US": "Summons a flower that purges evil. Stacks up to 3 times.",
+      "ja-JP": "ルーが悪を滅する花を咲かせる。この効果は最大3回までスタックできる。",
+      "zh-TW": "盧格使斬除邪祟之花綻放。最多可疊加3次。",
+      "zh-CN": "卢格使斩除邪祟之花绽放。最多可叠加3次。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_RECON_AMULET_2.webp"
+  },
+  {
+    "id": 10275,
+    "str_id": "BI_RECON_AMULET_5",
+    "name": {
+      "ko-KR": "파사인",
+      "en-US": "Banishing Mark",
+      "ja-JP": "破邪印",
+      "zh-TW": "破邪印",
+      "zh-CN": "破邪印"
+    },
+    "desc": {
+      "ko-KR": "기본기로 받는 피해량이 5% 증가합니다. 해당 효과는 추가 적용이 가능하며 최대 3개까지 발생합니다.",
+      "en-US": "Takes 5% increased Basic Skill DMG. This debuff can be applied repeatedly, up to 3 times.",
+      "ja-JP": "基本スキルの攻撃で受けるダメージが5％上がる。この効果は追加適用ができ、最大3つまで発生する。",
+      "zh-TW": "普攻所受傷害量增加5%。此效果可額外套用，最多可疊加至3個。",
+      "zh-CN": "普攻所受伤害量增加5%。此效果可额外套用，最多可叠加至3个。"
+    },
+    "stats": [
+      {
+        "type": "damage_reduce_skill_attack",
+        "is_percent": true,
+        "value": -500
+      }
+    ],
+    "image": "images/buffs/DEBUFF_RECON_AMULET_3.webp"
+  },
+  {
+    "id": 10276,
+    "str_id": "BI_RECON_AMULET_6",
+    "name": {
+      "ko-KR": "기본기2 피해 증가 중첩",
+      "en-US": "Basic Skill #2 DMG Increase Stack",
+      "ja-JP": "基本スキル2ダメージ増加スタック",
+      "zh-TW": "普攻2傷害增加疊加",
+      "zh-CN": "普攻2伤害增加叠加"
+    },
+    "desc": {
+      "ko-KR": "기본기2의 피해량 증가 중첩 횟수 체크용 버프입니다.",
+      "en-US": "Basic Skill #2 DMG Increase Stack Buff",
+      "ja-JP": "基本スキル2のダメージ増加スタック回数チェック用バフです。",
+      "zh-TW": "普攻檢查用增益。",
+      "zh-CN": "普攻检查用增益。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10277,
+    "str_id": "BI_RECON_AMULET_7",
+    "name": {
+      "ko-KR": "아군 공격 확인용 버프",
+      "en-US": "Ally Attack Check Buff",
+      "ja-JP": "味方攻撃確認用バフ",
+      "zh-TW": "霏確認用增益",
+      "zh-CN": "霏确认用增益"
+    },
+    "desc": {
+      "ko-KR": "아군의 스킬이 공격인지 확인하는 체크용 버프입니다.",
+      "en-US": "Ally: Attack/Non-Attack Check Buff",
+      "ja-JP": "味方のスキルが攻撃かを確認するチェック用バフです。",
+      "zh-TW": "普攻檢查用增益",
+      "zh-CN": "普攻检查用增益"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10278,
+    "str_id": "BI_RECON_AMULET_8",
+    "name": {
+      "ko-KR": "노바 버스트 발동 확인용 버프",
+      "en-US": "Nova Burst Activation Check Buff",
+      "ja-JP": "ノヴァバースト発動確認用バフ",
+      "zh-TW": "新星爆發確認用增益",
+      "zh-CN": "新星爆发确认用增益"
+    },
+    "desc": {
+      "ko-KR": "이번 행동에 노바 버스트를 발동했는지 확인하는 체크용 버프입니다.",
+      "en-US": "Nova Burst Activation Check Buff",
+      "ja-JP": "今回の行動でノヴァバーストを発動したかを確認するチェック用バフです。",
+      "zh-TW": "普攻檢查用增益",
+      "zh-CN": "普攻检查用增益"
     },
     "stats": [],
     "image": "images/buffs/BUFF_DUMMY.webp"
@@ -10776,6 +10934,26 @@
       "ja-JP": "メイド・リディア行動ゲージカウント用バフです。",
       "zh-TW": "女僕 莉迪亞 行動條計數增益。",
       "zh-CN": "女仆 莉迪亚 行动条计数增益。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10608,
+    "str_id": "BI_HALLOWEEN_ROD_6",
+    "name": {
+      "ko-KR": "대상 수 체크용 버프",
+      "en-US": "Target Count Check Buff",
+      "ja-JP": "対象数チェック用バフ",
+      "zh-TW": "目標檢查用增益",
+      "zh-CN": "目标检查用增益"
+    },
+    "desc": {
+      "ko-KR": "타격한 대상의 수를 체크합니다.",
+      "en-US": "Checks the number of targets attacked.",
+      "ja-JP": "攻撃した対象の数をチェックします。",
+      "zh-TW": "計算命中的目標數量。",
+      "zh-CN": "计算命中的目标数量。"
     },
     "stats": [],
     "image": "images/buffs/BUFF_DUMMY.webp"
@@ -19262,6 +19440,295 @@
       }
     ],
     "image": "images/buffs/BUFF_ERODE_WILL.webp"
+  },
+  {
+    "id": 301141,
+    "str_id": "BI_DERANGEMENT",
+    "name": {
+      "ko-KR": "착란",
+      "en-US": "Delirium",
+      "ja-JP": "錯乱",
+      "zh-TW": "錯亂",
+      "zh-CN": "错乱"
+    },
+    "desc": {
+      "ko-KR": "방어력과 속도가 10% 감소합니다.",
+      "en-US": "Reduces DEF and SPD by 10% each.",
+      "ja-JP": "防御力と速度が10％減少する。",
+      "zh-TW": "防禦力與速度減少10%。",
+      "zh-CN": "防御力与速度减少10%。"
+    },
+    "stats": [
+      {
+        "type": "def",
+        "is_percent": true,
+        "value": -1000
+      },
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": -1000
+      }
+    ],
+    "image": "images/buffs/DEBUFF_DERANGEMENT.webp"
+  },
+  {
+    "id": 301142,
+    "str_id": "BI_ILLUSION",
+    "name": {
+      "ko-KR": "환상(해제불가)",
+      "en-US": "Illusion (Undispellable)",
+      "ja-JP": "幻想(解除不可)",
+      "zh-TW": "幻象（無法解除）",
+      "zh-CN": "幻象（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "방어력과 속도가 30% 감소합니다. 받는 피해량이 20% 증가합니다. 명중, 효과 저항, 면역 효과와 관계없이 발생합니다.",
+      "en-US": "Reduces DEF and SPD by 30% each. Increases damage taken by 20%. Ignores ACC, Effect RES, and Immunity.",
+      "ja-JP": "防御力と速度が30％減少する。被ダメージが20％上がる。この効果は効果耐性、免疫、命中に関係なく発生する。",
+      "zh-TW": "防禦力與速度減少30%。所受傷害量增加20%。此效果將無視命中、效果抗性與免疫狀態。",
+      "zh-CN": "防御力与速度减少30%。所受伤害量增加20%。此效果将无视命中、效果抗性与免疫状态。"
+    },
+    "stats": [
+      {
+        "type": "def",
+        "is_percent": true,
+        "value": -3000
+      },
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": -3000
+      },
+      {
+        "type": "damage_reduce",
+        "is_percent": true,
+        "value": -2000
+      }
+    ],
+    "image": "images/buffs/DEBUFF_ILLUSION.webp"
+  },
+  {
+    "id": 301143,
+    "str_id": "BI_BELLWETHER_HORN_RED_1",
+    "name": {
+      "ko-KR": "고양",
+      "en-US": "Elation",
+      "ja-JP": "高揚",
+      "zh-TW": "高揚",
+      "zh-CN": "高扬"
+    },
+    "desc": {
+      "ko-KR": "공격력과 속도가 5%씩 증가합니다. 최대 10회 중첩됩니다.",
+      "en-US": "Increases ATK and SPD by 5% each. Stacks up to 10 times.",
+      "ja-JP": "攻撃力と速度が5%ずつ上がる。この効果は最大10回までスタックできる。",
+      "zh-TW": "攻擊力與速度增加3%。最多可疊加10次。",
+      "zh-CN": "攻击力与速度增加3%。最多可叠加10次。"
+    },
+    "stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "value": 500
+      },
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": 500
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301144,
+    "str_id": "BI_DETAINMENT",
+    "name": {
+      "ko-KR": "억류(해제불가)",
+      "en-US": "Detainment (Undispellable)",
+      "ja-JP": "抑留(解除不可)",
+      "zh-TW": "禁錮（無法解除）",
+      "zh-CN": "禁锢（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "행동 게이지 증가 효과가 적용되지 않습니다. 명중, 효과 저항, 면역 효과와 관계없이 발생합니다.",
+      "en-US": "Action Gauge increase effects do not apply. Ignores ACC, Effect RES, and Immunity.",
+      "ja-JP": "行動ゲージ増加効果が適用されない。この効果は効果耐性、免疫、命中に関係なく発生する。",
+      "zh-TW": "不會套用行動條增加效果。此效果將無視命中、效果抗性與免疫狀態。",
+      "zh-CN": "不会套用行动条增加效果。此效果将无视命中、效果抗性与免疫状态。"
+    },
+    "stats": [],
+    "image": "images/buffs/DEBUFF_DETAINMENT.webp"
+  },
+  {
+    "id": 301145,
+    "str_id": "BI_BELLWETHER_HORN_RED_3",
+    "name": {
+      "ko-KR": "투영자 특수기 카운트 버프",
+      "en-US": "Void Projector Special Skill Count Buff",
+      "ja-JP": "投影者特殊スキルカウントバフ",
+      "zh-TW": "特殊技計數增益",
+      "zh-CN": "特殊技计数增益"
+    },
+    "desc": {
+      "ko-KR": "투영자 특수기 피격 횟수 카운트용 버프입니다.",
+      "en-US": "Void Projector Special Skill Count Buff",
+      "ja-JP": "投影者が特殊スキルを受けた回数をカウントするためのバフです。",
+      "zh-TW": "我軍受擊虛擬增益。",
+      "zh-CN": "我军受击虚拟增益。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301146,
+    "str_id": "BI_BELLWETHER_HORN_RED_4",
+    "name": {
+      "ko-KR": "착란 체크용 버프",
+      "en-US": "Delirium Check Buff",
+      "ja-JP": "錯乱チェック用バフ",
+      "zh-TW": "錯亂檢查用增益",
+      "zh-CN": "错乱检查用增益"
+    },
+    "desc": {
+      "ko-KR": "착란 체크용 버프입니다.",
+      "en-US": "Delirium Check Buff",
+      "ja-JP": "錯乱チェック用バフです。",
+      "zh-TW": "錯亂檢查用增益。",
+      "zh-CN": "错乱检查用增益。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301151,
+    "str_id": "BI_COHESION_FUSION_RED_1",
+    "name": {
+      "ko-KR": "포자 폭발",
+      "en-US": "Spore Burst",
+      "ja-JP": "胞子爆発",
+      "zh-TW": "孢子爆發",
+      "zh-CN": "孢子爆发"
+    },
+    "desc": {
+      "ko-KR": "연쇄 피해를 입힙니다.",
+      "en-US": "Deals Chain DMG.",
+      "ja-JP": "連鎖ダメージを与える。",
+      "zh-TW": "造成連鎖傷害。",
+      "zh-CN": "造成连锁伤害。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301152,
+    "str_id": "BI_COHESION_FUSION_RED_2",
+    "name": {
+      "ko-KR": "포자 폭발",
+      "en-US": "Spore Burst",
+      "ja-JP": "胞子爆発",
+      "zh-TW": "孢子爆發",
+      "zh-CN": "孢子爆发"
+    },
+    "desc": {
+      "ko-KR": "연쇄 피해를 입힙니다.",
+      "en-US": "Deals Chain DMG.",
+      "ja-JP": "連鎖ダメージを与える。",
+      "zh-TW": "造成連鎖傷害。",
+      "zh-CN": "造成连锁伤害。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301153,
+    "str_id": "BI_COHESION_FUSION_RED_3",
+    "name": {
+      "ko-KR": "포자 폭발",
+      "en-US": "Spore Burst",
+      "ja-JP": "胞子爆発",
+      "zh-TW": "孢子爆發",
+      "zh-CN": "孢子爆发"
+    },
+    "desc": {
+      "ko-KR": "연쇄 피해를 입힙니다.",
+      "en-US": "Deals Chain DMG.",
+      "ja-JP": "連鎖ダメージを与える。",
+      "zh-TW": "造成連鎖傷害。",
+      "zh-CN": "造成连锁伤害。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301154,
+    "str_id": "BI_COHESION_FUSION_RED_4",
+    "name": {
+      "ko-KR": "포자 폭발",
+      "en-US": "Spore Burst",
+      "ja-JP": "胞子爆発",
+      "zh-TW": "孢子爆發",
+      "zh-CN": "孢子爆发"
+    },
+    "desc": {
+      "ko-KR": "연쇄 피해를 입힙니다.",
+      "en-US": "Deals Chain DMG.",
+      "ja-JP": "連鎖ダメージを与える。",
+      "zh-TW": "造成連鎖傷害。",
+      "zh-CN": "造成连锁伤害。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301155,
+    "str_id": "BI_COHESION_FUSION_RED_5",
+    "name": {
+      "ko-KR": "포자 폭발",
+      "en-US": "Spore Burst",
+      "ja-JP": "胞子爆発",
+      "zh-TW": "孢子爆發",
+      "zh-CN": "孢子爆发"
+    },
+    "desc": {
+      "ko-KR": "연쇄 피해를 입힙니다.",
+      "en-US": "Deals Chain DMG.",
+      "ja-JP": "連鎖ダメージを与える。",
+      "zh-TW": "造成連鎖傷害。",
+      "zh-CN": "造成连锁伤害。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301156,
+    "str_id": "BI_COHESION_FUSION_RED_6",
+    "name": {
+      "ko-KR": "포자 결집",
+      "en-US": "Spore Coalescence",
+      "ja-JP": "胞子結集",
+      "zh-TW": "孢子凝聚",
+      "zh-CN": "孢子凝聚"
+    },
+    "desc": {
+      "ko-KR": "속도와 효과 저항이 4%씩 증가합니다. 최대 5회 중첩됩니다.",
+      "en-US": "Increases SPD and Effect RES by 4% each. Stacks up to 5 times.",
+      "ja-JP": "速度と効果耐性が4%ずつ上がる。この効果は最大5回までスタックできる。",
+      "zh-TW": "速度與效果抗性增加4%。最多可疊加5次。",
+      "zh-CN": "速度与效果抗性增加4%。最多可叠加5次。"
+    },
+    "stats": [
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": 400
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "value": 400
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
     "id": 1000101,

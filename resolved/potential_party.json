@@ -8906,6 +8906,298 @@
       ]
     },
     {
+      "id": 7105901,
+      "name": {
+        "ko-KR": "가혹한 시련",
+        "en-US": "Maid for Hardship",
+        "ja-JP": "過酷な試練",
+        "zh-TW": "嚴酷的試煉",
+        "zh-CN": "严酷的试炼"
+      },
+      "char_name": {
+        "ko-KR": "세레스",
+        "en-US": "Ceres",
+        "ja-JP": "セレス",
+        "zh-TW": "瑟萊絲",
+        "zh-CN": "瑟莱丝"
+      },
+      "rarity": "SSR",
+      "image": "images/cards/ARCANA_HALLOWEEN_BEAMSWORD_SSR_01.webp",
+      "main_stat": "JST_HEALTH",
+      "potentials": [
+        {
+          "id": 35004,
+          "str_id": "POTEN_PASSIVE_35004",
+          "name": {
+            "ko-KR": "숙련 가속",
+            "en-US": "Skilled Acceleration",
+            "ja-JP": "熟練加速",
+            "zh-TW": "熟練加速",
+            "zh-CN": "熟练加速"
+          },
+          "type": "특수 잠재력",
+          "unitId": 0,
+          "class": "서포터",
+          "desc": {
+            "ko-KR": "공격이 아닌 특수기 사용 후 자신의 속도가 4씩 증가합니다. 최대 5회 중첩됩니다.",
+            "en-US": "After using a non-attack Special Skill, increases self SPD by 4. Stacks up to 5 times.",
+            "ja-JP": "攻撃ではない特殊スキル使用後、自身の速度が4上がる。この効果は最大5回までスタックできる。",
+            "zh-TW": "使用後非攻擊類特殊技後，自身的速度增加4。最多可疊加5次。",
+            "zh-CN": "使用后非攻击类特殊技后，自身的速度增加4。最多可叠加5次。"
+          },
+          "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
+          "levels": [
+            {
+              "level": 1,
+              "desc": {
+                "ko-KR": "공격이 아닌 특수기 사용 후 자신의 속도가 4씩 증가합니다. 최대 5회 중첩됩니다.",
+                "en-US": "After using a non-attack Special Skill, increases self SPD by 4. Stacks up to 5 times.",
+                "ja-JP": "攻撃ではない特殊スキル使用後、自身の速度が4上がる。この効果は最大5回までスタックできる。",
+                "zh-TW": "使用後非攻擊類特殊技後，自身的速度增加4。最多可疊加5次。",
+                "zh-CN": "使用后非攻击类特殊技后，自身的速度增加4。最多可叠加5次。"
+              },
+              "req_pp": 200,
+              "bp_check": true,
+              "stats": [],
+              "se_list": [
+                {
+                  "id": 3500401,
+                  "target": "NSETT_SELF",
+                  "buff_str_id": "BI_POTEN_PASSIVE_35004",
+                  "buff_value": 0,
+                  "duration": 1,
+                  "cooltime": 0,
+                  "healStatType": null,
+                  "healRate": null,
+                  "barrierStatType": null,
+                  "barrierRate": null,
+                  "addDamageStatType": null,
+                  "addDamageRate": null
+                }
+              ]
+            }
+          ],
+          "kind": "special",
+          "frame": "#21366E",
+          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_BLUE.webp"
+        },
+        {
+          "id": 21004,
+          "str_id": "POTEN_PASSIVE_1004",
+          "name": {
+            "ko-KR": "속도의 솜씨",
+            "en-US": "Skill of Speed",
+            "ja-JP": "速度の腕前",
+            "zh-TW": "速度技巧",
+            "zh-CN": "速度技巧"
+          },
+          "type": "일반 잠재력",
+          "unitId": 0,
+          "class": "",
+          "desc": {
+            "ko-KR": "속도가 2 증가합니다.",
+            "en-US": "Increases SPD by 2.",
+            "ja-JP": "速度が2上がる。",
+            "zh-TW": "速度增加2。",
+            "zh-CN": "速度增加2。"
+          },
+          "image": "images/potentials/POTEN_2_TRUN_SPEED.webp",
+          "levels": [
+            {
+              "level": 1,
+              "desc": {
+                "ko-KR": "속도가 2 증가합니다.",
+                "en-US": "Increases SPD by 2.",
+                "ja-JP": "速度が2上がる。",
+                "zh-TW": "速度增加2。",
+                "zh-CN": "速度增加2。"
+              },
+              "req_pp": 200,
+              "bp_check": false,
+              "stats": [
+                {
+                  "type": "spd",
+                  "is_percent": false,
+                  "value": 2
+                }
+              ],
+              "se_list": []
+            }
+          ],
+          "kind": "normal",
+          "frame": "#D29A4C",
+          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+        },
+        {
+          "id": 21002,
+          "str_id": "POTEN_PASSIVE_1002",
+          "name": {
+            "ko-KR": "생명의 솜씨",
+            "en-US": "Skill of Life",
+            "ja-JP": "生命の腕前",
+            "zh-TW": "生命技巧",
+            "zh-CN": "生命技巧"
+          },
+          "type": "일반 잠재력",
+          "unitId": 0,
+          "class": "",
+          "desc": {
+            "ko-KR": "최대 생명력이 2% 증가합니다.",
+            "en-US": "Increases Max HP by 2%.",
+            "ja-JP": "最大HPが2%上がる。",
+            "zh-TW": "最大生命力增加2%。",
+            "zh-CN": "最大生命力增加2%。"
+          },
+          "image": "images/potentials/POTEN_2_RATE_HP.webp",
+          "levels": [
+            {
+              "level": 1,
+              "desc": {
+                "ko-KR": "최대 생명력이 2% 증가합니다.",
+                "en-US": "Increases Max HP by 2%.",
+                "ja-JP": "最大HPが2%上がる。",
+                "zh-TW": "最大生命力增加2%。",
+                "zh-CN": "最大生命力增加2%。"
+              },
+              "req_pp": 200,
+              "bp_check": false,
+              "stats": [
+                {
+                  "type": "hp",
+                  "is_percent": true,
+                  "value": 200
+                }
+              ],
+              "se_list": []
+            }
+          ],
+          "kind": "normal",
+          "frame": "#D29A4C",
+          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+        },
+        {
+          "id": 21003,
+          "str_id": "POTEN_PASSIVE_1003",
+          "name": {
+            "ko-KR": "방어의 솜씨",
+            "en-US": "Skill of Defense",
+            "ja-JP": "防御の腕前",
+            "zh-TW": "防禦技巧",
+            "zh-CN": "防御技巧"
+          },
+          "type": "일반 잠재력",
+          "unitId": 0,
+          "class": "",
+          "desc": {
+            "ko-KR": "방어력이 2% 증가합니다.",
+            "en-US": "Increases DEF by 2%.",
+            "ja-JP": "防御力が2%上がる。",
+            "zh-TW": "防禦力增加2%。",
+            "zh-CN": "防御力增加2%。"
+          },
+          "image": "images/potentials/POTEN_2_RATE_DEF.webp",
+          "levels": [
+            {
+              "level": 1,
+              "desc": {
+                "ko-KR": "방어력이 2% 증가합니다.",
+                "en-US": "Increases DEF by 2%.",
+                "ja-JP": "防御力が2%上がる。",
+                "zh-TW": "防禦力增加2%。",
+                "zh-CN": "防御力增加2%。"
+              },
+              "req_pp": 200,
+              "bp_check": false,
+              "stats": [
+                {
+                  "type": "def",
+                  "is_percent": true,
+                  "value": 200
+                }
+              ],
+              "se_list": []
+            }
+          ],
+          "kind": "normal",
+          "frame": "#D29A4C",
+          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+        }
+      ],
+      "potential_sets": [
+        {
+          "event_id": 710590101,
+          "event_name": {
+            "ko-KR": "힘을 원하는가",
+            "en-US": "Do You Seek Power?",
+            "ja-JP": "力を得たいか",
+            "zh-TW": "渴望力量嗎",
+            "zh-CN": "渴望力量吗"
+          },
+          "options": [
+            {
+              "id": 21004,
+              "choices": []
+            }
+          ]
+        },
+        {
+          "event_id": 710590103,
+          "event_name": {
+            "ko-KR": "메이드의 온기",
+            "en-US": "A Maid's Warmth",
+            "ja-JP": "メイドの温もり",
+            "zh-TW": "女僕的暖意",
+            "zh-CN": "女仆的暖意"
+          },
+          "options": [
+            {
+              "id": 35004,
+              "choices": [
+                {
+                  "ko-KR": "괜찮아. 이제 나 혼자 있어도 돼.",
+                  "en-US": "Look, it's okay. I'll be fine on my own now.",
+                  "ja-JP": "大丈夫。もう一人でも平気だよ。",
+                  "zh-TW": "沒關係，現在我自己一個人也可以了。",
+                  "zh-CN": "没关系，现在我自己一个人也可以了。"
+                },
+                {
+                  "ko-KR": "응, 고마워.",
+                  "en-US": "Yeah, thanks.",
+                  "ja-JP": "うん、ありがとう。",
+                  "zh-TW": "嗯，謝謝妳。",
+                  "zh-CN": "嗯，谢谢妳。"
+                }
+              ]
+            },
+            {
+              "id": 21002,
+              "choices": [
+                {
+                  "ko-KR": "괜찮아. 이제 나 혼자 있어도 돼.",
+                  "en-US": "Look, it's okay. I'll be fine on my own now.",
+                  "ja-JP": "大丈夫。もう一人でも平気だよ。",
+                  "zh-TW": "沒關係，現在我自己一個人也可以了。",
+                  "zh-CN": "没关系，现在我自己一个人也可以了。"
+                }
+              ]
+            },
+            {
+              "id": 21003,
+              "choices": [
+                {
+                  "ko-KR": "응, 고마워.",
+                  "en-US": "Yeah, thanks.",
+                  "ja-JP": "うん、ありがとう。",
+                  "zh-TW": "嗯，謝謝妳。",
+                  "zh-CN": "嗯，谢谢妳。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 7106001,
       "name": {
         "ko-KR": "이게 옷이라고요?",

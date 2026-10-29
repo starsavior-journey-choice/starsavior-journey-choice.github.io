@@ -65379,7 +65379,7 @@
               {
                 "id": 10274011,
                 "target": "NSETT_SELF",
-                "buff_str_id": "BI_RECON_AMULET_2",
+                "buff_str_id": "BI_NOVA_FORCE_UP",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -65389,10 +65389,10 @@
               },
               {
                 "id": 10274012,
-                "target": "NSETT_TARGET",
-                "buff_str_id": "BI_FREEZING",
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
                 "buff_value": 0,
-                "buff_active_rate": 5000,
+                "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
                 "barrierStatType": null,
@@ -65400,10 +65400,175 @@
               },
               {
                 "id": 10274013,
-                "target": "NSETT_TARGET",
-                "buff_str_id": "BI_FREEZING",
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_RECON_AMULET_7",
                 "buff_value": 0,
-                "buff_active_rate": 5000,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274014,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_RECON_AMULET_4",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274015,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274016,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274017,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274018,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_RECON_AMULET_3",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274019,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 400,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274020,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 800,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274021,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1200,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274022,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1600,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274023,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 2000,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274024,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_CHANGE_SKILL",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274025,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_CHANGE_SKILL",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274026,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_CHANGE_SKILL",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274027,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_CHANGE_SKILL",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274028,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
                 "barrierStatType": null,
@@ -65462,10 +65627,10 @@
             "se_list": [
               {
                 "id": 10274031,
-                "target": "NSETT_TARGET",
-                "buff_str_id": "BI_FREEZING",
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
                 "buff_value": 0,
-                "buff_active_rate": 7500,
+                "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
                 "barrierStatType": null,
@@ -65473,10 +65638,21 @@
               },
               {
                 "id": 10274032,
-                "target": "NSETT_TARGET",
-                "buff_str_id": "BI_FREEZING",
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
                 "buff_value": 0,
-                "buff_active_rate": 7500,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274033,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
                 "barrierStatType": null,
@@ -65510,8 +65686,8 @@
             "se_list": [
               {
                 "id": 10274041,
-                "target": "NSETT_TARGET",
-                "buff_str_id": "BI_FREEZING",
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -65521,8 +65697,19 @@
               },
               {
                 "id": 10274042,
-                "target": "NSETT_TARGET",
-                "buff_str_id": "BI_FREEZING",
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274043,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -65554,7 +65741,157 @@
               {
                 "id": 10274011,
                 "target": "NSETT_SELF",
-                "buff_str_id": "BI_RECON_AMULET_2",
+                "buff_str_id": "BI_NOVA_FORCE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274012,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274013,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_RECON_AMULET_7",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "skill_desc": {
+              "ko-KR": "루그의 공격력이 <b><color=#2A80D8>10%</color></b> 증가합니다. 루그가 <b><color=#DD982C>제압부</color></b> 사용 후 적에게 <b><color=#2A80D8>75%</color></b> 확률로 1턴 간 <b><color=#DD982C>빙결</color></b>을 발생시킵니다.",
+              "en-US": "Increases Lugh's ATK by <b><color=#2A80D8>10%</color></b>. Inflicts the enemy with <b><color=#2A80D8>Freeze</color></b> for 1 turn with a <b><color=#DD982C>75%</color></b> chance after Lugh uses <b><color=#DD982C>Subdual Charm</color></b>.",
+              "ja-JP": "ルーの攻撃力が<b><color=#2A80D8>10%</color></b>上がる。ルーが<b><color=#DD982C>制圧符</color></b>使用後、敵に<b><color=#2A80D8>75%</color></b>で1ターン<b><color=#DD982C>凍結</color></b>を発生させる。",
+              "zh-TW": "盧格的攻擊力增加<b><color=#2A80D8>10%</color></b>。盧格使用<b><color=#DD982C>壓制符</color></b>後，有<b><color=#2A80D8>75%</color></b>的機率對敵人造成1回合<b><color=#DD982C>凍結</color></b>效果。",
+              "zh-CN": "卢格的攻击力增加<b><color=#2A80D8>10%</color></b>。卢格使用<b><color=#DD982C>压制符</color></b>后，有<b><color=#2A80D8>75%</color></b>的机率对敌人造成1回合<b><color=#DD982C>冻结</color></b>效果。"
+            },
+            "level_desc": {
+              "ko-KR": "기본 효과",
+              "en-US": "Base Effect",
+              "ja-JP": "基本効果",
+              "zh-TW": "基本效果",
+              "zh-CN": "基本效果"
+            },
+            "stat": [
+              {
+                "type": "atk_rate",
+                "value": 1000
+              }
+            ],
+            "req_items": [],
+            "se_list": [
+              {
+                "id": 10274031,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274032,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 4,
+            "skill_desc": {
+              "ko-KR": "루그의 공격력이 <b><color=#2A80D8>15%</color></b> 증가합니다. 루그가 <b><color=#DD982C>제압부</color></b> 사용 후 적에게 <b><color=#2A80D8>100%</color></b> 확률로 1턴 간 <b><color=#DD982C>빙결</color></b>을 발생시킵니다.",
+              "en-US": "Increases Lugh's ATK by <b><color=#2A80D8>15%</color></b>. Inflicts the enemy with <b><color=#2A80D8>Freeze</color></b> for 1 turn with a <b><color=#DD982C>100%</color></b> chance after Lugh uses <b><color=#DD982C>Subdual Charm</color></b>.",
+              "ja-JP": "ルーの攻撃力が<b><color=#2A80D8>15%</color></b>上がる。ルーが<b><color=#DD982C>制圧符</color></b>使用後、敵に<b><color=#2A80D8>100%</color></b>で1ターン<b><color=#DD982C>凍結</color></b>を発生させる。",
+              "zh-TW": "盧格的攻擊力增加<b><color=#2A80D8>15%</color></b>。盧格使用<b><color=#DD982C>壓制符</color></b>後，有<b><color=#2A80D8>100%</color></b>的機率對敵人造成1回合<b><color=#DD982C>凍結</color></b>效果。",
+              "zh-CN": "卢格的攻击力增加<b><color=#2A80D8>15%</color></b>。卢格使用<b><color=#DD982C>压制符</color></b>后，有<b><color=#2A80D8>100%</color></b>的机率对敌人造成1回合<b><color=#DD982C>冻结</color></b>效果。"
+            },
+            "level_desc": {
+              "ko-KR": "기본 효과",
+              "en-US": "Base Effect",
+              "ja-JP": "基本効果",
+              "zh-TW": "基本效果",
+              "zh-CN": "基本效果"
+            },
+            "stat": [
+              {
+                "type": "atk_rate",
+                "value": 1500
+              }
+            ],
+            "req_items": [],
+            "se_list": [
+              {
+                "id": 10274041,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10274042,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 1,
+            "skill_desc": {
+              "ko-KR": "루그가 <b><color=#DD982C>제압부</color></b> 사용 후 적에게 <b><color=#2A80D8>50%</color></b> 확률로 1턴 간 <b><color=#DD982C>빙결</color></b>을 발생시킵니다.",
+              "en-US": "Inflicts the enemy with <b><color=#DD982C>Freeze</color></b> for 1 turn with a <b><color=#2A80D8>50%</color></b> chance after Lugh uses <b><color=#DD982C>Subdual Charm</color></b>.",
+              "ja-JP": "ルーが<b><color=#DD982C>制圧符</color></b>使用後、敵に<b><color=#2A80D8>50%</color></b>で1ターン<b><color=#DD982C>凍結</color></b>を発生させる。",
+              "zh-TW": "盧格使用<b><color=#DD982C>壓制符</color></b>後，有<b><color=#2A80D8>50%</color></b>的機率對敵人造成1回合<b><color=#DD982C>凍結</color></b>效果。",
+              "zh-CN": "卢格使用<b><color=#DD982C>压制符</color></b>后，有<b><color=#2A80D8>50%</color></b>的机率对敌人造成1回合<b><color=#DD982C>冻结</color></b>效果。"
+            },
+            "level_desc": {
+              "ko-KR": "기본 효과",
+              "en-US": "Base Effect",
+              "ja-JP": "基本効果",
+              "zh-TW": "基本效果",
+              "zh-CN": "基本效果"
+            },
+            "stat": null,
+            "req_items": [],
+            "se_list": [
+              {
+                "id": 10274011,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_NOVA_FORCE_UP",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -65615,10 +65952,10 @@
             "se_list": [
               {
                 "id": 10274031,
-                "target": "NSETT_TARGET",
-                "buff_str_id": "BI_FREEZING",
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
                 "buff_value": 0,
-                "buff_active_rate": 7500,
+                "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
                 "barrierStatType": null,
@@ -65652,8 +65989,8 @@
             "se_list": [
               {
                 "id": 10274041,
-                "target": "NSETT_TARGET",
-                "buff_str_id": "BI_FREEZING",
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -65682,11 +66019,11 @@
         "break": 0,
         "nova": 0,
         "nova_desc": {
-          "ko-KR": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가합니다.",
-          "en-US": "Self Toughness Fixed DMG temporarily increases by 1 on attack.",
-          "ja-JP": "攻撃時、一時的に自身の強靭度固定ダメージが1上がる。",
-          "zh-TW": "攻擊時，自身的強韌度固定傷害暫時增加1。",
-          "zh-CN": "攻击时，自身的强韧度固定伤害暂时增加1。"
+          "ko-KR": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가하고 타격 후 자신이 <b><color=#DD982C>급급여율령(해제불가)</color></b> 상태이면서 <b><color=#DD982C>설중화(해제불가)</color></b> 상태이면 추가 턴이 발생합니다.",
+          "en-US": "Temporarily deals 1 more Toughness Fixed DMG on attack. After attacking, if self has both <b><color=#DD982C>Swift Decree (Undispellable)</color></b> and <b><color=#DD982C>Snow Blossom (Undispellable)</color></b>, grants self an extra turn.",
+          "ja-JP": "攻撃時、一時的に自身の強靭度固定ダメージが1上がり、攻撃後、自身が<b><color=#DD982C>急々如律令(解除不可)</color></b>状態、かつ<b><color=#DD982C>雪中花(解除不可)</color></b>状態の場合、追加ターンが発生する。",
+          "zh-TW": "攻擊時，短時間內自身的強韌度固定傷害增加1。攻擊後，若自身同時處於<b><color=#DD982C>急急如律令（無法解除）</color></b>與<b><color=#DD982C>雪中花（無法解除）</color></b>狀態，則獲得額外回合。",
+          "zh-CN": "攻击时，短时间内自身的强韧度固定伤害增加1。攻击后，若自身同时处于<b><color=#DD982C>急急如律令（无法解除）</color></b>与<b><color=#DD982C>雪中花（无法解除）</color></b>状态，则获得额外回合。"
         },
         "img": "images/skills/SKILL_RECON_AMULET_ATTACK.webp",
         "image": "images/skills/SKILL_RECON_AMULET_ATTACK.webp",
@@ -65862,11 +66199,11 @@
               "zh-CN": "向敌人投射符咒进行攻击。赋予自身1层<b><color=#DD982C>冷冻</color></b>。"
             },
             "level_desc": {
-              "ko-KR": "피해량 1% 증가",
-              "en-US": "DMG +1%",
-              "ja-JP": "与ダメージ1%上昇",
-              "zh-TW": "傷害量增加1%",
-              "zh-CN": "伤害量增加1%"
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
             },
             "stat": null,
             "req_items": [
@@ -65884,7 +66221,7 @@
                 "id": 10271051,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
-                "buff_value": 400,
+                "buff_value": 500,
                 "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
@@ -65929,7 +66266,7 @@
                 "id": 10271061,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
-                "buff_value": 600,
+                "buff_value": 700,
                 "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
@@ -65974,7 +66311,183 @@
                 "id": 10271071,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
-                "buff_value": 800,
+                "buff_value": 900,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 8,
+            "skill_desc": {
+              "ko-KR": "적에게 부적을 날려 공격합니다. 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 1개 부여합니다.",
+              "en-US": "Throws a charm to attack the enemy. Grants self 1 stack of <b><color=#DD982C>Chill</color></b>.",
+              "ja-JP": "敵にお札を飛ばして攻撃する。自身に<b><color=#DD982C>冷却</color></b>スタックを1つ付与する。",
+              "zh-TW": "向敵人投射符咒進行攻擊。賦予自身1層<b><color=#DD982C>冷凍</color></b>。",
+              "zh-CN": "向敌人投射符咒进行攻击。赋予自身1层<b><color=#DD982C>冷冻</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 3% 증가",
+              "en-US": "DMG +3%",
+              "ja-JP": "与ダメージ3%上昇",
+              "zh-TW": "傷害量增加3%",
+              "zh-CN": "伤害量增加3%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 204,
+                "count": 74
+              },
+              {
+                "item_id": 205,
+                "count": 48
+              },
+              {
+                "item_id": 207,
+                "count": 3
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10271081,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1200,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 9,
+            "skill_desc": {
+              "ko-KR": "적에게 부적을 날려 공격합니다. 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 1개 부여합니다.",
+              "en-US": "Throws a charm to attack the enemy. Grants self 1 stack of <b><color=#DD982C>Chill</color></b>.",
+              "ja-JP": "敵にお札を飛ばして攻撃する。自身に<b><color=#DD982C>冷却</color></b>スタックを1つ付与する。",
+              "zh-TW": "向敵人投射符咒進行攻擊。賦予自身1層<b><color=#DD982C>冷凍</color></b>。",
+              "zh-CN": "向敌人投射符咒进行攻击。赋予自身1层<b><color=#DD982C>冷冻</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 3% 증가",
+              "en-US": "DMG +3%",
+              "ja-JP": "与ダメージ3%上昇",
+              "zh-TW": "傷害量增加3%",
+              "zh-CN": "伤害量增加3%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 204,
+                "count": 92
+              },
+              {
+                "item_id": 205,
+                "count": 76
+              },
+              {
+                "item_id": 207,
+                "count": 6
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10271091,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1500,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 10,
+            "skill_desc": {
+              "ko-KR": "적에게 부적을 날려 공격합니다. 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 1개 부여합니다.",
+              "en-US": "Throws a charm to attack the enemy. Grants self 1 stack of <b><color=#DD982C>Chill</color></b>.",
+              "ja-JP": "敵にお札を飛ばして攻撃する。自身に<b><color=#DD982C>冷却</color></b>スタックを1つ付与する。",
+              "zh-TW": "向敵人投射符咒進行攻擊。賦予自身1層<b><color=#DD982C>冷凍</color></b>。",
+              "zh-CN": "向敌人投射符咒进行攻击。赋予自身1层<b><color=#DD982C>冷冻</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 5% 증가",
+              "en-US": "DMG +5%",
+              "ja-JP": "与ダメージ5%上昇",
+              "zh-TW": "傷害量增加5%",
+              "zh-CN": "伤害量增加5%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 204,
+                "count": 110
+              },
+              {
+                "item_id": 205,
+                "count": 110
+              },
+              {
+                "item_id": 207,
+                "count": 9
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10271101,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 2000,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 5,
+            "skill_desc": {
+              "ko-KR": "적에게 부적을 날려 공격합니다. 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 1개 부여합니다.",
+              "en-US": "Throws a charm to attack the enemy. Grants self 1 stack of <b><color=#DD982C>Chill</color></b>.",
+              "ja-JP": "敵にお札を飛ばして攻撃する。自身に<b><color=#DD982C>冷却</color></b>スタックを1つ付与する。",
+              "zh-TW": "向敵人投射符咒進行攻擊。賦予自身1層<b><color=#DD982C>冷凍</color></b>。",
+              "zh-CN": "向敌人投射符咒进行攻击。赋予自身1层<b><color=#DD982C>冷冻</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 1% 증가",
+              "en-US": "DMG +1%",
+              "ja-JP": "与ダメージ1%上昇",
+              "zh-TW": "傷害量增加1%",
+              "zh-CN": "伤害量增加1%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 20
+              },
+              {
+                "item_id": 204,
+                "count": 20
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10271051,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 500,
                 "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
@@ -66019,7 +66532,7 @@
                 "id": 10271081,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
-                "buff_value": 1000,
+                "buff_value": 1200,
                 "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
@@ -66064,7 +66577,7 @@
                 "id": 10271091,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
-                "buff_value": 1200,
+                "buff_value": 1500,
                 "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
@@ -66109,7 +66622,7 @@
                 "id": 10271101,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
-                "buff_value": 1500,
+                "buff_value": 2000,
                 "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
@@ -66130,6 +66643,17 @@
             "healRate": null,
             "barrierStatType": null,
             "barrierRate": null
+          },
+          {
+            "id": 10270001,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_EXTRA_TURN",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
           }
         ]
       },
@@ -66145,9 +66669,9 @@
         "type": 2,
         "atk_type": "UAT_SPIRIT",
         "target": "NSTT_ENEMY_ONE",
-        "cooltime": 4,
+        "cooltime": 5,
         "break": 1,
-        "nova": 1,
+        "nova": 0,
         "nova_desc": {
           "ko-KR": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가합니다.",
           "en-US": "Self Toughness Fixed DMG temporarily increases by 1 on attack.",
@@ -66159,7 +66683,7 @@
         "image": "images/skills/SKILL_RECON_AMULET_SPECIAL.webp",
         "factors": {
           "damage_factor": {
-            "atk_factor": 9000,
+            "atk_factor": 5500,
             "hp_factor": 0,
             "def_factor": 0,
             "spd_factor": 0
@@ -66194,31 +66718,9 @@
               {
                 "id": 10272011,
                 "target": "NSETT_TARGET",
-                "buff_str_id": "BI_FREEZING",
+                "buff_str_id": "BI_RECON_AMULET_5",
                 "buff_value": 0,
                 "buff_active_rate": 7500,
-                "healStatType": null,
-                "healRate": null,
-                "barrierStatType": null,
-                "barrierRate": null
-              },
-              {
-                "id": 10272012,
-                "target": "NSETT_TARGET",
-                "buff_str_id": "BI_SPEED_DECREASE",
-                "buff_value": 0,
-                "buff_active_rate": 10000,
-                "healStatType": null,
-                "healRate": null,
-                "barrierStatType": null,
-                "barrierRate": null
-              },
-              {
-                "id": 10272013,
-                "target": "NSETT_SELF",
-                "buff_str_id": "BI_ADJUSTTYPE_RESOURCE_MOON",
-                "buff_value": 0,
-                "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
                 "barrierStatType": null,
@@ -66273,11 +66775,11 @@
               "zh-CN": "以符咒引发寒气攻击敌人。有<b><color=#2A80D8>75%</color></b>的机率对敌人造成2回合<b><color=#DD982C>冻结</color></b>效果，且自身获得1回合<b><color=#DD982C>速度增加</color></b>效果。"
             },
             "level_desc": {
-              "ko-KR": "피해량 2% 증가",
-              "en-US": "DMG +2%",
-              "ja-JP": "与ダメージ2%上昇",
-              "zh-TW": "傷害量增加2%",
-              "zh-CN": "伤害量增加2%"
+              "ko-KR": "피해량 1% 증가",
+              "en-US": "DMG +1%",
+              "ja-JP": "与ダメージ1%上昇",
+              "zh-TW": "傷害量增加1%",
+              "zh-CN": "伤害量增加1%"
             },
             "stat": null,
             "req_items": [
@@ -66291,7 +66793,7 @@
                 "id": 10272031,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
-                "buff_value": 300,
+                "buff_value": 200,
                 "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
@@ -66310,11 +66812,11 @@
               "zh-CN": "以符咒引发寒气攻击敌人。有<b><color=#2A80D8>85%</color></b>的机率对敌人造成2回合<b><color=#DD982C>冻结</color></b>效果，且自身获得1回合<b><color=#DD982C>速度增加</color></b>效果。"
             },
             "level_desc": {
-              "ko-KR": "빙결 발생 확률 10% 증가",
-              "en-US": "Freeze chance +10%",
-              "ja-JP": "凍結の発生率10%上昇",
-              "zh-TW": "凍結發生機率增加10%",
-              "zh-CN": "冻结发生机率增加10%"
+              "ko-KR": "파사인 발생 확률 10% 증가",
+              "en-US": "Banishing Mark chance +10%",
+              "ja-JP": "破邪印の発生率 10％増加",
+              "zh-TW": "破邪印發生機率增加10%",
+              "zh-CN": "破邪印发生概率增加10%"
             },
             "stat": null,
             "req_items": [
@@ -66331,7 +66833,7 @@
               {
                 "id": 10272041,
                 "target": "NSETT_TARGET",
-                "buff_str_id": "BI_FREEZING",
+                "buff_str_id": "BI_RECON_AMULET_5",
                 "buff_value": 0,
                 "buff_active_rate": 8500,
                 "healStatType": null,
@@ -66351,11 +66853,11 @@
               "zh-CN": "以符咒引发寒气攻击敌人。有<b><color=#2A80D8>85%</color></b>的机率对敌人造成2回合<b><color=#DD982C>冻结</color></b>效果，且自身获得1回合<b><color=#DD982C>速度增加</color></b>效果。"
             },
             "level_desc": {
-              "ko-KR": "피해량 2% 증가",
-              "en-US": "DMG +2%",
-              "ja-JP": "与ダメージ2%上昇",
-              "zh-TW": "傷害量增加2%",
-              "zh-CN": "伤害量增加2%"
+              "ko-KR": "피해량 1% 증가",
+              "en-US": "DMG +1%",
+              "ja-JP": "与ダメージ1%上昇",
+              "zh-TW": "傷害量增加1%",
+              "zh-CN": "伤害量增加1%"
             },
             "stat": null,
             "req_items": [
@@ -66373,7 +66875,7 @@
                 "id": 10272051,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
-                "buff_value": 500,
+                "buff_value": 300,
                 "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
@@ -66392,11 +66894,11 @@
               "zh-CN": "以符咒引发寒气攻击敌人。有<b><color=#2A80D8>85%</color></b>的机率对敌人造成2回合<b><color=#DD982C>冻结</color></b>效果，且自身获得1回合<b><color=#DD982C>速度增加</color></b>效果。"
             },
             "level_desc": {
-              "ko-KR": "쿨타임 1턴 감소",
-              "en-US": "Cooldown decreases by 1 turn(s)",
-              "ja-JP": "クールタイム1ターン短縮",
-              "zh-TW": "冷卻時間1回合縮短",
-              "zh-CN": "冷却时间1回合缩短"
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
             },
             "stat": null,
             "req_items": [
@@ -66413,8 +66915,19 @@
                 "count": 10
               }
             ],
-            "se_list": [],
-            "cooltimeReduce": 1
+            "se_list": [
+              {
+                "id": 10272061,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 500,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
           },
           {
             "level": 7,
@@ -66471,11 +66984,11 @@
               "zh-CN": "以符咒引发寒气攻击敌人。有<b><color=#2A80D8>100%</color></b>的机率对敌人造成2回合<b><color=#DD982C>冻结</color></b>效果，且自身获得1回合<b><color=#DD982C>速度增加</color></b>效果。"
             },
             "level_desc": {
-              "ko-KR": "빙결 발생 확률 15% 증가",
-              "en-US": "Freeze chance +15%",
-              "ja-JP": "凍結の発生率15%上昇",
-              "zh-TW": "凍結發生機率增加15%",
-              "zh-CN": "冻结发生机率增加15%"
+              "ko-KR": "파사인 발생 확률 15% 증가",
+              "en-US": "Banishing Mark chance +15%",
+              "ja-JP": "破邪印の発生率 15％増加",
+              "zh-TW": "破邪印發生機率增加15%",
+              "zh-CN": "破邪印发生概率增加15%"
             },
             "stat": null,
             "req_items": [
@@ -66496,7 +67009,7 @@
               {
                 "id": 10272081,
                 "target": "NSETT_TARGET",
-                "buff_str_id": "BI_FREEZING",
+                "buff_str_id": "BI_RECON_AMULET_5",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -66618,7 +67131,259 @@
               {
                 "id": 10272011,
                 "target": "NSETT_TARGET",
-                "buff_str_id": "BI_FREEZING",
+                "buff_str_id": "BI_RECON_AMULET_5",
+                "buff_value": 0,
+                "buff_active_rate": 7500,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10272012,
+                "target": "NSETT_TARGET",
+                "buff_str_id": "BI_SPEED_DECREASE",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10272013,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_ADJUSTTYPE_RESOURCE_MOON",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "skill_desc": {
+              "ko-KR": "부적으로 냉기를 일으켜 적을 공격합니다. 적에게 <b><color=#2A80D8>75%</color></b> 확률로 2턴 간 <b><color=#DD982C>빙결</color></b>을 발생시키고 자신에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시킵니다.",
+              "en-US": "Conjures cold air with a charm to attack the enemy. Inflicts the enemy with <b><color=#DD982C>Freeze</color></b> for 2 turns with a <b><color=#2A80D8>75%</color></b> chance, and grants self <b><color=#DD982C>SPD Up</color></b> for 1 turn.",
+              "ja-JP": "お札で冷気を起こして敵を攻撃する。敵に<b><color=#2A80D8>75%</color></b>で2ターン<b><color=#DD982C>凍結</color></b>を発生させ、自身に1ターン<b><color=#DD982C>速度アップ</color></b>を発生させる。",
+              "zh-TW": "以符咒引發寒氣攻擊敵人。有<b><color=#2A80D8>75%</color></b>的機率對敵人造成2回合<b><color=#DD982C>凍結</color></b>效果，且自身獲得1回合<b><color=#DD982C>速度增加</color></b>效果。",
+              "zh-CN": "以符咒引发寒气攻击敌人。有<b><color=#2A80D8>75%</color></b>的机率对敌人造成2回合<b><color=#DD982C>冻结</color></b>效果，且自身获得1回合<b><color=#DD982C>速度增加</color></b>效果。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 8
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10272031,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 200,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 4,
+            "skill_desc": {
+              "ko-KR": "부적으로 냉기를 일으켜 적을 공격합니다. 적에게 <b><color=#2A80D8>85%</color></b> 확률로 2턴 간 <b><color=#DD982C>빙결</color></b>을 발생시키고 자신에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시킵니다.",
+              "en-US": "Conjures cold air with a charm to attack the enemy. Inflicts the enemy with <b><color=#DD982C>Freeze</color></b> for 2 turns with an <b><color=#2A80D8>85%</color></b> chance, and grants self <b><color=#DD982C>SPD Up</color></b> for 1 turn.",
+              "ja-JP": "お札で冷気を起こして敵を攻撃する。敵に<b><color=#2A80D8>85%</color></b>で2ターン<b><color=#DD982C>凍結</color></b>を発生させ、自身に1ターン<b><color=#DD982C>速度アップ</color></b>を発生させる。",
+              "zh-TW": "以符咒引發寒氣攻擊敵人。有<b><color=#2A80D8>85%</color></b>的機率對敵人造成2回合<b><color=#DD982C>凍結</color></b>效果，且自身獲得1回合<b><color=#DD982C>速度增加</color></b>效果。",
+              "zh-CN": "以符咒引发寒气攻击敌人。有<b><color=#2A80D8>85%</color></b>的机率对敌人造成2回合<b><color=#DD982C>冻结</color></b>效果，且自身获得1回合<b><color=#DD982C>速度增加</color></b>效果。"
+            },
+            "level_desc": {
+              "ko-KR": "빙결 발생 확률 10% 증가",
+              "en-US": "Freeze chance +10%",
+              "ja-JP": "凍結の発生率10%上昇",
+              "zh-TW": "凍結發生機率增加10%",
+              "zh-CN": "冻结发生机率增加10%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 14
+              },
+              {
+                "item_id": 204,
+                "count": 8
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10272041,
+                "target": "NSETT_TARGET",
+                "buff_str_id": "BI_RECON_AMULET_5",
+                "buff_value": 0,
+                "buff_active_rate": 8500,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 5,
+            "skill_desc": {
+              "ko-KR": "부적으로 냉기를 일으켜 적을 공격합니다. 적에게 <b><color=#2A80D8>85%</color></b> 확률로 2턴 간 <b><color=#DD982C>빙결</color></b>을 발생시키고 자신에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시킵니다.",
+              "en-US": "Conjures cold air with a charm to attack the enemy. Inflicts the enemy with <b><color=#DD982C>Freeze</color></b> for 2 turns with an <b><color=#2A80D8>85%</color></b> chance, and grants self <b><color=#DD982C>SPD Up</color></b> for 1 turn.",
+              "ja-JP": "お札で冷気を起こして敵を攻撃する。敵に<b><color=#2A80D8>85%</color></b>で2ターン<b><color=#DD982C>凍結</color></b>を発生させ、自身に1ターン<b><color=#DD982C>速度アップ</color></b>を発生させる。",
+              "zh-TW": "以符咒引發寒氣攻擊敵人。有<b><color=#2A80D8>85%</color></b>的機率對敵人造成2回合<b><color=#DD982C>凍結</color></b>效果，且自身獲得1回合<b><color=#DD982C>速度增加</color></b>效果。",
+              "zh-CN": "以符咒引发寒气攻击敌人。有<b><color=#2A80D8>85%</color></b>的机率对敌人造成2回合<b><color=#DD982C>冻结</color></b>效果，且自身获得1回合<b><color=#DD982C>速度增加</color></b>效果。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 20
+              },
+              {
+                "item_id": 204,
+                "count": 20
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10272051,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 300,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 6,
+            "skill_desc": {
+              "ko-KR": "부적으로 냉기를 일으켜 적을 공격합니다. 적에게 <b><color=#2A80D8>85%</color></b> 확률로 2턴 간 <b><color=#DD982C>빙결</color></b>을 발생시키고 자신에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시킵니다.",
+              "en-US": "Conjures cold air with a charm to attack the enemy. Inflicts the enemy with <b><color=#DD982C>Freeze</color></b> for 2 turns with an <b><color=#2A80D8>85%</color></b> chance, and grants self <b><color=#DD982C>SPD Up</color></b> for 1 turn.",
+              "ja-JP": "お札で冷気を起こして敵を攻撃する。敵に<b><color=#2A80D8>85%</color></b>で2ターン<b><color=#DD982C>凍結</color></b>を発生させ、自身に1ターン<b><color=#DD982C>速度アップ</color></b>を発生させる。",
+              "zh-TW": "以符咒引發寒氣攻擊敵人。有<b><color=#2A80D8>85%</color></b>的機率對敵人造成2回合<b><color=#DD982C>凍結</color></b>效果，且自身獲得1回合<b><color=#DD982C>速度增加</color></b>效果。",
+              "zh-CN": "以符咒引发寒气攻击敌人。有<b><color=#2A80D8>85%</color></b>的机率对敌人造成2回合<b><color=#DD982C>冻结</color></b>效果，且自身获得1回合<b><color=#DD982C>速度增加</color></b>效果。"
+            },
+            "level_desc": {
+              "ko-KR": "쿨타임 1턴 감소",
+              "en-US": "Cooldown decreases by 1 turn(s)",
+              "ja-JP": "クールタイム1ターン短縮",
+              "zh-TW": "冷卻時間1回合縮短",
+              "zh-CN": "冷却时间1回合缩短"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 28
+              },
+              {
+                "item_id": 204,
+                "count": 38
+              },
+              {
+                "item_id": 205,
+                "count": 10
+              }
+            ],
+            "se_list": [],
+            "cooltimeReduce": 1
+          },
+          {
+            "level": 8,
+            "skill_desc": {
+              "ko-KR": "부적으로 냉기를 일으켜 적을 공격합니다. 적에게 <b><color=#2A80D8>100%</color></b> 확률로 2턴 간 <b><color=#DD982C>빙결</color></b>을 발생시키고 자신에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시킵니다.",
+              "en-US": "Conjures cold air with a charm to attack the enemy. Inflicts the enemy with <b><color=#DD982C>Freeze</color></b> for 2 turns with an <b><color=#2A80D8>100%</color></b> chance, and grants self <b><color=#DD982C>SPD Up</color></b> for 1 turn.",
+              "ja-JP": "お札で冷気を起こして敵を攻撃する。敵に<b><color=#2A80D8>100%</color></b>で2ターン<b><color=#DD982C>凍結</color></b>を発生させ、自身に1ターン<b><color=#DD982C>速度アップ</color></b>を発生させる。",
+              "zh-TW": "以符咒引發寒氣攻擊敵人。有<b><color=#2A80D8>100%</color></b>的機率對敵人造成2回合<b><color=#DD982C>凍結</color></b>效果，且自身獲得1回合<b><color=#DD982C>速度增加</color></b>效果。",
+              "zh-CN": "以符咒引发寒气攻击敌人。有<b><color=#2A80D8>100%</color></b>的机率对敌人造成2回合<b><color=#DD982C>冻结</color></b>效果，且自身获得1回合<b><color=#DD982C>速度增加</color></b>效果。"
+            },
+            "level_desc": {
+              "ko-KR": "빙결 발생 확률 15% 증가",
+              "en-US": "Freeze chance +15%",
+              "ja-JP": "凍結の発生率15%上昇",
+              "zh-TW": "凍結發生機率增加15%",
+              "zh-CN": "冻结发生机率增加15%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 204,
+                "count": 74
+              },
+              {
+                "item_id": 205,
+                "count": 48
+              },
+              {
+                "item_id": 207,
+                "count": 3
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10272081,
+                "target": "NSETT_TARGET",
+                "buff_str_id": "BI_RECON_AMULET_5",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 1,
+            "skill_desc": {
+              "ko-KR": "부적으로 냉기를 일으켜 적을 공격합니다. 적에게 <b><color=#2A80D8>75%</color></b> 확률로 2턴 간 <b><color=#DD982C>빙결</color></b>을 발생시키고 자신에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시킵니다.",
+              "en-US": "Conjures cold air with a charm to attack the enemy. Inflicts the enemy with <b><color=#DD982C>Freeze</color></b> for 2 turns with a <b><color=#2A80D8>75%</color></b> chance, and grants self <b><color=#DD982C>SPD Up</color></b> for 1 turn.",
+              "ja-JP": "お札で冷気を起こして敵を攻撃する。敵に<b><color=#2A80D8>75%</color></b>で2ターン<b><color=#DD982C>凍結</color></b>を発生させ、自身に1ターン<b><color=#DD982C>速度アップ</color></b>を発生させる。",
+              "zh-TW": "以符咒引發寒氣攻擊敵人。有<b><color=#2A80D8>75%</color></b>的機率對敵人造成2回合<b><color=#DD982C>凍結</color></b>效果，且自身獲得1回合<b><color=#DD982C>速度增加</color></b>效果。",
+              "zh-CN": "以符咒引发寒气攻击敌人。有<b><color=#2A80D8>75%</color></b>的机率对敌人造成2回合<b><color=#DD982C>冻结</color></b>效果，且自身获得1回合<b><color=#DD982C>速度增加</color></b>效果。"
+            },
+            "level_desc": {
+              "ko-KR": "기본 효과",
+              "en-US": "Base Effect",
+              "ja-JP": "基本効果",
+              "zh-TW": "基本效果",
+              "zh-CN": "基本效果"
+            },
+            "stat": null,
+            "req_items": [],
+            "se_list": [
+              {
+                "id": 10272011,
+                "target": "NSETT_TARGET",
+                "buff_str_id": "BI_RECON_AMULET_5",
                 "buff_value": 0,
                 "buff_active_rate": 7500,
                 "healStatType": null,
@@ -66666,21 +67431,21 @@
         "type": 3,
         "atk_type": "UAT_SPIRIT",
         "target": "NSTT_ENEMY_ONE",
-        "cooltime": 6,
+        "cooltime": 10,
         "break": 2,
         "nova": 1,
         "nova_desc": {
-          "ko-KR": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가하고 <b><color=#DD982C>속도 증가</color></b>의 턴 수가 1턴 증가합니다.",
-          "en-US": "Temporarily deals 1 more Toughness Fixed DMG and extends <b><color=#DD982C>SPD Up</color></b> by 1 turn on attack.",
-          "ja-JP": "攻撃時、一時的に自身の強靭度固定ダメージが1上がり、<b><color=#DD982C>速度アップ</color></b>のターン数が1ターン上がる。",
-          "zh-TW": "攻擊時，短時間內自身的強韌度固定傷害增加1，並且<b><color=#DD982C>速度增加</color></b>的回合數增加1回合。",
-          "zh-CN": "攻击时，短时间内自身的强韧度固定伤害增加1，并且<b><color=#DD982C>速度增加</color></b>的回合数增加1回合。"
+          "ko-KR": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가합니다.",
+          "en-US": "Self Toughness Fixed DMG temporarily increases by 1 on attack.",
+          "ja-JP": "攻撃時、一時的に自身の強靭度固定ダメージが1上がる。",
+          "zh-TW": "攻擊時，自身的強韌度固定傷害暫時增加1。",
+          "zh-CN": "攻击时，自身的强韧度固定伤害暂时增加1。"
         },
         "img": "images/skills/SKILL_RECON_AMULET_HYPER.webp",
         "image": "images/skills/SKILL_RECON_AMULET_HYPER.webp",
         "factors": {
           "damage_factor": {
-            "atk_factor": 11500,
+            "atk_factor": 7000,
             "hp_factor": 0,
             "def_factor": 0,
             "spd_factor": 0
@@ -66714,8 +67479,8 @@
             "se_list": [
               {
                 "id": 10273011,
-                "target": "NSETT_SELF",
-                "buff_str_id": "BI_SPEED_INCREASE",
+                "target": "NSETT_TARGET",
+                "buff_str_id": "BI_HYPER_COOL_TURN_UP",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -66725,17 +67490,6 @@
               },
               {
                 "id": 10273012,
-                "target": "NSETT_SELF",
-                "buff_str_id": "BI_ADJUSTTYPE_RESOURCE_MOON",
-                "buff_value": 0,
-                "buff_active_rate": 10000,
-                "healStatType": null,
-                "healRate": null,
-                "barrierStatType": null,
-                "barrierRate": null
-              },
-              {
-                "id": 10273013,
                 "target": "NSETT_TARGET",
                 "buff_str_id": "BI_DEFENSE_DECREASE",
                 "buff_value": 0,
@@ -66746,9 +67500,31 @@
                 "barrierRate": null
               },
               {
+                "id": 10273013,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_NOVA_FORCE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
                 "id": 10273014,
-                "target": "NSETT_TARGET",
-                "buff_str_id": "BI_HYPER_COOL_TURN_UP",
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_RECON_AMULET_4",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10273015,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_EXTRA_TURN",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -66805,11 +67581,11 @@
               "zh-CN": "以符咒制成的剑斩除邪秽。有<b><color=#2A80D8>75%</color></b>的机率对敌人造成2回合<b><color=#DD982C>防御力减少</color></b>效果，并有100%的机率使其必杀技冷却时间增加1回合。"
             },
             "level_desc": {
-              "ko-KR": "피해량 2% 증가",
-              "en-US": "DMG +2%",
-              "ja-JP": "与ダメージ2%上昇",
-              "zh-TW": "傷害量增加2%",
-              "zh-CN": "伤害量增加2%"
+              "ko-KR": "피해량 1% 증가",
+              "en-US": "DMG +1%",
+              "ja-JP": "与ダメージ1%上昇",
+              "zh-TW": "傷害量增加1%",
+              "zh-CN": "伤害量增加1%"
             },
             "stat": null,
             "req_items": [
@@ -66823,7 +67599,7 @@
                 "id": 10273031,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
-                "buff_value": 300,
+                "buff_value": 200,
                 "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
@@ -66883,11 +67659,11 @@
               "zh-CN": "以符咒制成的剑斩除邪秽。有<b><color=#2A80D8>85%</color></b>的机率对敌人造成2回合<b><color=#DD982C>防御力减少</color></b>效果，并有100%的机率使其必杀技冷却时间增加1回合。"
             },
             "level_desc": {
-              "ko-KR": "피해량 2% 증가",
-              "en-US": "DMG +2%",
-              "ja-JP": "与ダメージ2%上昇",
-              "zh-TW": "傷害量增加2%",
-              "zh-CN": "伤害量增加2%"
+              "ko-KR": "피해량 1% 증가",
+              "en-US": "DMG +1%",
+              "ja-JP": "与ダメージ1%上昇",
+              "zh-TW": "傷害量增加1%",
+              "zh-CN": "伤害量增加1%"
             },
             "stat": null,
             "req_items": [
@@ -66905,7 +67681,7 @@
                 "id": 10273051,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
-                "buff_value": 500,
+                "buff_value": 400,
                 "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
@@ -66924,11 +67700,11 @@
               "zh-CN": "以符咒制成的剑斩除邪秽。有<b><color=#2A80D8>85%</color></b>的机率对敌人造成2回合<b><color=#DD982C>防御力减少</color></b>效果，并有100%的机率使其必杀技冷却时间增加1回合。"
             },
             "level_desc": {
-              "ko-KR": "쿨타임 1턴 감소",
-              "en-US": "Cooldown decreases by 1 turn(s)",
-              "ja-JP": "クールタイム1ターン短縮",
-              "zh-TW": "冷卻時間1回合縮短",
-              "zh-CN": "冷却时间1回合缩短"
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
             },
             "stat": null,
             "req_items": [
@@ -66945,8 +67721,19 @@
                 "count": 10
               }
             ],
-            "se_list": [],
-            "cooltimeReduce": 1
+            "se_list": [
+              {
+                "id": 10273061,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 600,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
           },
           {
             "level": 7,
@@ -66984,7 +67771,7 @@
                 "id": 10273071,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
-                "buff_value": 700,
+                "buff_value": 800,
                 "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
@@ -67074,7 +67861,7 @@
                 "id": 10273091,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
-                "buff_value": 1000,
+                "buff_value": 1200,
                 "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
@@ -67149,8 +67936,8 @@
             "se_list": [
               {
                 "id": 10273011,
-                "target": "NSETT_SELF",
-                "buff_str_id": "BI_SPEED_INCREASE",
+                "target": "NSETT_TARGET",
+                "buff_str_id": "BI_HYPER_COOL_TURN_UP",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -67160,10 +67947,187 @@
               },
               {
                 "id": 10273012,
+                "target": "NSETT_TARGET",
+                "buff_str_id": "BI_DEFENSE_DECREASE",
+                "buff_value": 0,
+                "buff_active_rate": 7500,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10273013,
                 "target": "NSETT_SELF",
-                "buff_str_id": "BI_ADJUSTTYPE_RESOURCE_MOON",
+                "buff_str_id": "BI_NOVA_FORCE_UP",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10273014,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_RECON_AMULET_4",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "skill_desc": {
+              "ko-KR": "부적으로 만들어낸 검으로 삿된 것을 베어냅니다. 적에게 <b><color=#2A80D8>75%</color></b> 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 100% 확률로 궁극기 쿨타임을 1턴 증가시킵니다.",
+              "en-US": "Strikes down evil with a charm-forged blade. Inflicts the enemy with <b><color=#DD982C>DEF Down</color></b> for 2 turns with a <b><color=#2A80D8>75%</color></b> chance, and increases the enemy's Ultimate Skill cooldown by 1 turn with a 100% chance.",
+              "ja-JP": "お札で作り出した剣で邪悪なものを斬り払う。敵に<b><color=#2A80D8>75%</color></b>で2ターン<b><color=#DD982C>防御力ダウン</color></b>を発生させ、100%で究極スキルクールタイムを1ターン増やす。",
+              "zh-TW": "以符咒製成的劍斬除邪穢。有<b><color=#2A80D8>75%</color></b>的機率對敵人造成2回合<b><color=#DD982C>防禦力減少</color></b>效果，並有100%的機率使其必殺技冷卻時間增加1回合。",
+              "zh-CN": "以符咒制成的剑斩除邪秽。有<b><color=#2A80D8>75%</color></b>的机率对敌人造成2回合<b><color=#DD982C>防御力减少</color></b>效果，并有100%的机率使其必杀技冷却时间增加1回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 16
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10273031,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 200,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 5,
+            "skill_desc": {
+              "ko-KR": "부적으로 만들어낸 검으로 삿된 것을 베어냅니다. 적에게 <b><color=#2A80D8>85%</color></b> 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 100% 확률로 궁극기 쿨타임을 1턴 증가시킵니다.",
+              "en-US": "Strikes down evil with a charm-forged blade. Inflicts the enemy with <b><color=#DD982C>DEF Down</color></b> for 2 turns with a <b><color=#2A80D8>85%</color></b> chance, and increases the enemy's Ultimate Skill cooldown by 1 turn with a 100% chance.",
+              "ja-JP": "お札で作り出した剣で邪悪なものを斬り払う。敵に<b><color=#2A80D8>85%</color></b>で2ターン<b><color=#DD982C>防御力ダウン</color></b>を発生させ、100%で究極スキルクールタイムを1ターン増やす。",
+              "zh-TW": "以符咒製成的劍斬除邪穢。有<b><color=#2A80D8>85%</color></b>的機率對敵人造成2回合<b><color=#DD982C>防禦力減少</color></b>效果，並有100%的機率使其必殺技冷卻時間增加1回合。",
+              "zh-CN": "以符咒制成的剑斩除邪秽。有<b><color=#2A80D8>85%</color></b>的机率对敌人造成2回合<b><color=#DD982C>防御力减少</color></b>效果，并有100%的机率使其必杀技冷却时间增加1回合。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 2% 증가",
+              "en-US": "DMG +2%",
+              "ja-JP": "与ダメージ2%上昇",
+              "zh-TW": "傷害量增加2%",
+              "zh-CN": "伤害量增加2%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 40
+              },
+              {
+                "item_id": 204,
+                "count": 40
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10273051,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 400,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 6,
+            "skill_desc": {
+              "ko-KR": "부적으로 만들어낸 검으로 삿된 것을 베어냅니다. 적에게 <b><color=#2A80D8>85%</color></b> 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 100% 확률로 궁극기 쿨타임을 1턴 증가시킵니다.",
+              "en-US": "Strikes down evil with a charm-forged blade. Inflicts the enemy with <b><color=#DD982C>DEF Down</color></b> for 2 turns with a <b><color=#2A80D8>85%</color></b> chance, and increases the enemy's Ultimate Skill cooldown by 1 turn with a 100% chance.",
+              "ja-JP": "お札で作り出した剣で邪悪なものを斬り払う。敵に<b><color=#2A80D8>85%</color></b>で2ターン<b><color=#DD982C>防御力ダウン</color></b>を発生させ、100%で究極スキルクールタイムを1ターン増やす。",
+              "zh-TW": "以符咒製成的劍斬除邪穢。有<b><color=#2A80D8>85%</color></b>的機率對敵人造成2回合<b><color=#DD982C>防禦力減少</color></b>效果，並有100%的機率使其必殺技冷卻時間增加1回合。",
+              "zh-CN": "以符咒制成的剑斩除邪秽。有<b><color=#2A80D8>85%</color></b>的机率对敌人造成2回合<b><color=#DD982C>防御力减少</color></b>效果，并有100%的机率使其必杀技冷却时间增加1回合。"
+            },
+            "level_desc": {
+              "ko-KR": "쿨타임 1턴 감소",
+              "en-US": "Cooldown decreases by 1 turn(s)",
+              "ja-JP": "クールタイム1ターン短縮",
+              "zh-TW": "冷卻時間1回合縮短",
+              "zh-CN": "冷却时间1回合缩短"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 56
+              },
+              {
+                "item_id": 204,
+                "count": 76
+              },
+              {
+                "item_id": 206,
+                "count": 10
+              }
+            ],
+            "se_list": [],
+            "cooltimeReduce": 1
+          },
+          {
+            "level": 1,
+            "skill_desc": {
+              "ko-KR": "부적으로 만들어낸 검으로 삿된 것을 베어냅니다. 적에게 <b><color=#2A80D8>75%</color></b> 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 100% 확률로 궁극기 쿨타임을 1턴 증가시킵니다.",
+              "en-US": "Strikes down evil with a charm-forged blade. Inflicts the enemy with <b><color=#DD982C>DEF Down</color></b> for 2 turns with a <b><color=#2A80D8>75%</color></b> chance, and increases the enemy's Ultimate Skill cooldown by 1 turn with a 100% chance.",
+              "ja-JP": "お札で作り出した剣で邪悪なものを斬り払う。敵に<b><color=#2A80D8>75%</color></b>で2ターン<b><color=#DD982C>防御力ダウン</color></b>を発生させ、100%で究極スキルクールタイムを1ターン増やす。",
+              "zh-TW": "以符咒製成的劍斬除邪穢。有<b><color=#2A80D8>75%</color></b>的機率對敵人造成2回合<b><color=#DD982C>防禦力減少</color></b>效果，並有100%的機率使其必殺技冷卻時間增加1回合。",
+              "zh-CN": "以符咒制成的剑斩除邪秽。有<b><color=#2A80D8>75%</color></b>的机率对敌人造成2回合<b><color=#DD982C>防御力减少</color></b>效果，并有100%的机率使其必杀技冷却时间增加1回合。"
+            },
+            "level_desc": {
+              "ko-KR": "기본 효과",
+              "en-US": "Base Effect",
+              "ja-JP": "基本効果",
+              "zh-TW": "基本效果",
+              "zh-CN": "基本效果"
+            },
+            "stat": null,
+            "req_items": [],
+            "se_list": [
+              {
+                "id": 10273011,
+                "target": "NSETT_TARGET",
+                "buff_str_id": "BI_HYPER_COOL_TURN_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10273012,
+                "target": "NSETT_TARGET",
+                "buff_str_id": "BI_DEFENSE_DECREASE",
+                "buff_value": 0,
+                "buff_active_rate": 7500,
                 "healStatType": null,
                 "healRate": null,
                 "barrierStatType": null,
@@ -67178,17 +68142,6 @@
             "target": "NSETT_SELF",
             "buff_str_id": "BI_STAT_NST_SUPER_ARMOR_TRUE_DAMAGE",
             "buff_value": 1,
-            "buff_active_rate": 10000,
-            "healStatType": null,
-            "healRate": null,
-            "barrierStatType": null,
-            "barrierRate": null
-          },
-          {
-            "id": 10270001,
-            "target": "NSETT_SELF",
-            "buff_str_id": "BI_SPEED_INCREASE",
-            "buff_value": 0,
             "buff_active_rate": 10000,
             "healStatType": null,
             "healRate": null,
@@ -79725,10 +80678,10 @@
             ],
             "se_list": [
               {
-                "id": 10323021,
+                "id": 10323031,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
-                "buff_value": 100,
+                "buff_value": 200,
                 "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
@@ -80025,6 +80978,43 @@
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
                 "buff_value": 1500,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "skill_desc": {
+              "ko-KR": "칩을 모두 잃은 샤를이 판을 깨고 적을 공격합니다. 타격 시 자신에게 부여된 <b><color=#DD982C>점화</color></b> 스택에 비례하여 피해량이 5%씩 증가하며 최대 5개까지 적용되고 타격 후 자신의 <b><color=#DD982C>점화</color></b> 스택을 모두 소거합니다. <b><color=#DD982C>점화</color></b> 스택이 최대 중첩이면 타격 후 <b><color=#DD982C>궁지에 몰린 토끼</color></b>의 쿨타임을 초기화합니다.",
+              "en-US": "Having lost all her chips, Charlotte flips the table and attacks the enemy. Deals 5% increased damage for each <b><color=#DD982C>Ignition</color></b> stack, up to 5 stacks, on attack, then removes all <b><color=#DD982C>Ignition</color></b> stacks after attacking. Resets the cooldown of <b><color=#DD982C>Cornered Rabbit</color></b> if <b><color=#DD982C>Ignition</color></b> is at max stacks after attacking.",
+              "ja-JP": "チップをすべて失ったシャルルがヤケになって攻撃する。攻撃時、自身に付与された<b><color=#DD982C>点火</color></b>スタックに比例してダメージが5%ずつアップし、最大5つまで適用される。攻撃後、自身の<b><color=#DD982C>点火</color></b>スタックはすべて消滅する。<b><color=#DD982C>点火</color></b>が最大スタックの場合、攻撃後<b><color=#DD982C>窮地に追い込まれたウサギ</color></b>のクールタイムがリセットされる。",
+              "zh-TW": "輸掉所有籌碼的夏爾掀翻牌局攻擊敵人。攻擊時，依賦予在自身身上的<b><color=#DD982C>點火</color></b>層數，每層增加5%傷害量，最多可套用至5層。攻擊後，消耗自身所有<b><color=#DD982C>點火</color></b>層數。若<b><color=#DD982C>點火</color></b>為最大層數，則在攻擊後重置<b><color=#DD982C>走投無路的兔子</color></b>冷卻時間。",
+              "zh-CN": "输掉所有筹码的夏尔掀翻牌局攻击敌人。攻击时，依赋予在自身身上的<b><color=#DD982C>点火</color></b>层数，每层增加5%伤害量，最多可套用至5层。攻击后，消耗自身所有<b><color=#DD982C>点火</color></b>层数。若<b><color=#DD982C>点火</color></b>为最大层数，则在攻击后重置<b><color=#DD982C>走投无路的兔子</color></b>冷却时间。"
+            },
+            "level_desc": {
+              "ko-KR": "피해량 1% 증가",
+              "en-US": "DMG +1%",
+              "ja-JP": "与ダメージ1%上昇",
+              "zh-TW": "傷害量增加1%",
+              "zh-CN": "伤害量增加1%"
+            },
+            "stat": null,
+            "req_items": [
+              {
+                "item_id": 200,
+                "count": 16
+              }
+            ],
+            "se_list": [
+              {
+                "id": 10323021,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 100,
                 "buff_active_rate": 10000,
                 "healStatType": null,
                 "healRate": null,
@@ -146407,7 +147397,7 @@
               {
                 "id": 10604017,
                 "target": "NSETT_SELF",
-                "buff_str_id": "BI_HALLOWEEN_ROD_2",
+                "buff_str_id": "BI_HALLOWEEN_ROD_6",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -146429,7 +147419,7 @@
               {
                 "id": 10604019,
                 "target": "NSETT_SELF",
-                "buff_str_id": "BI_HALLOWEEN_ROD_2",
+                "buff_str_id": "BI_HALLOWEEN_ROD_6",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -146451,7 +147441,7 @@
               {
                 "id": 10604021,
                 "target": "NSETT_SELF",
-                "buff_str_id": "BI_HALLOWEEN_ROD_2",
+                "buff_str_id": "BI_HALLOWEEN_ROD_6",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -146473,7 +147463,7 @@
               {
                 "id": 10604023,
                 "target": "NSETT_SELF",
-                "buff_str_id": "BI_HALLOWEEN_ROD_2",
+                "buff_str_id": "BI_HALLOWEEN_ROD_6",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -146495,7 +147485,7 @@
               {
                 "id": 10604025,
                 "target": "NSETT_SELF",
-                "buff_str_id": "BI_HALLOWEEN_ROD_2",
+                "buff_str_id": "BI_HALLOWEEN_ROD_6",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -146528,7 +147518,7 @@
               {
                 "id": 10604028,
                 "target": "NSETT_SELF",
-                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_str_id": "BI_HALLOWEEN_ROD_2",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -146539,7 +147529,7 @@
               {
                 "id": 10604029,
                 "target": "NSETT_SELF",
-                "buff_str_id": "BI_HALLOWEEN_ROD_SPEED_GAUGE",
+                "buff_str_id": "BI_HALLOWEEN_ROD_2",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -146550,7 +147540,7 @@
               {
                 "id": 10604030,
                 "target": "NSETT_SELF",
-                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_2",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -146561,7 +147551,7 @@
               {
                 "id": 10604031,
                 "target": "NSETT_SELF",
-                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_2",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
@@ -146572,6 +147562,72 @@
               {
                 "id": 10604032,
                 "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_2",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604033,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604034,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604035,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_SPEED_GAUGE",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604036,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604037,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604038,
+                "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
                 "buff_value": 400,
                 "buff_active_rate": 10000,
@@ -146581,7 +147637,7 @@
                 "barrierRate": null
               },
               {
-                "id": 10604033,
+                "id": 10604039,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
                 "buff_value": 800,
@@ -146592,7 +147648,7 @@
                 "barrierRate": null
               },
               {
-                "id": 10604034,
+                "id": 10604040,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
                 "buff_value": 1200,
@@ -146603,7 +147659,7 @@
                 "barrierRate": null
               },
               {
-                "id": 10604035,
+                "id": 10604041,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
                 "buff_value": 1600,
@@ -146614,7 +147670,7 @@
                 "barrierRate": null
               },
               {
-                "id": 10604036,
+                "id": 10604042,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
                 "buff_value": 2000,
@@ -146625,7 +147681,7 @@
                 "barrierRate": null
               },
               {
-                "id": 10604037,
+                "id": 10604043,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
                 "buff_value": 3000,
@@ -146636,7 +147692,7 @@
                 "barrierRate": null
               },
               {
-                "id": 10604038,
+                "id": 10604044,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_HALLOWEEN_ROD_2",
                 "buff_value": 0,
@@ -146647,7 +147703,7 @@
                 "barrierRate": null
               },
               {
-                "id": 10604039,
+                "id": 10604045,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_CHANGE_SKILL",
                 "buff_value": 0,
@@ -146658,7 +147714,7 @@
                 "barrierRate": null
               },
               {
-                "id": 10604040,
+                "id": 10604046,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_CHANGE_SKILL",
                 "buff_value": 0,
@@ -146669,7 +147725,7 @@
                 "barrierRate": null
               },
               {
-                "id": 10604041,
+                "id": 10604047,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_HALLOWEEN_ROD_ANIMSET2",
                 "buff_value": 0,
@@ -146680,7 +147736,7 @@
                 "barrierRate": null
               },
               {
-                "id": 10604042,
+                "id": 10604048,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_CHANGE_SKILL",
                 "buff_value": 0,
@@ -146691,7 +147747,7 @@
                 "barrierRate": null
               },
               {
-                "id": 10604043,
+                "id": 10604049,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_CHANGE_SKILL",
                 "buff_value": 0,
@@ -146702,7 +147758,7 @@
                 "barrierRate": null
               },
               {
-                "id": 10604044,
+                "id": 10604050,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
                 "buff_value": 0,
@@ -146804,6 +147860,401 @@
                 "id": 10604061,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              }
+            ]
+          },
+          {
+            "level": 1,
+            "skill_desc": {
+              "ko-KR": "리디아가 최초 전투 시작 시 자신을 제외한 공격력이 가장 높은 아군에게 <b><color=#DD982C>책임 전가(해제불가)</color></b>를 발생시킵니다. <b><color=#DD982C>책임 전가(해제불가)</color></b> 상태인 아군이 턴 시작 시 자신에게 <b><color=#DD982C>퇴근 재촉(해제불가)</color></b>을 2회 발생시키고 해당 아군이 해당 아군 턴에 타격 후 타격한 대상의 수만큼 자신에게 <b><color=#DD982C>퇴근 재촉(해제불가)</color></b>을 발생시키며 타격 당 최대 5회까지 발생합니다. <b><color=#DD982C>책임 전가(해제불가)</color></b> 상태인 아군이 해당 아군 턴에 타격 후 자신의 <b><color=#DD982C>퇴근 재촉(해제불가)</color></b> 중첩 횟수가 5회 이상이면 자신의 행동 게이지를 <b><color=#2A80D8>20%</color></b> 증가시킵니다. 행동 게이지 증가는 1턴에 1번만 발생합니다. 타격 시 자신의 <b><color=#DD982C>냉각</color></b> 스택에 비례하여 피해량이 4%씩 증가하고 <b><color=#DD982C>퇴근 재촉(해제불가)</color></b> 중첩 횟수가 5회 이상이면 피해량이 추가로 30% 증가합니다. 타격 후 <b><color=#DD982C>퇴근 재촉(해제불가)</color></b> 중첩 횟수가 5회 이상이면 <b><color=#DD982C>퇴근 재촉(해제불가)</color></b>를 5회 감소시킵니다.",
+              "en-US": "At the start of the first battle, grants <b><color=#DD982C>Passing the Buck (Undispellable)</color></b> to the ally with the highest ATK (excluding self). When the ally with <b><color=#DD982C>Passing the Buck (Undispellable)</color></b> starts their turn, grants self 2 stacks of <b><color=#DD982C>Clocking Out (Undispellable)</color></b>. After that ally attacks during their turn, grants self 1 stack of <b><color=#DD982C>Clocking Out (Undispellable)</color></b> for each target hit, up to 5 stacks per attack. After the ally with <b><color=#DD982C>Passing the Buck (Undispellable)</color></b> attacks during their turn, if self has 5 or more stacks of <b><color=#DD982C>Clocking Out (Undispellable)</color></b>, fills self Action Gauge by <b><color=#2A80D8>20%</color></b>. This Action Gauge increase can occur only once per turn. When attacking, increases damage dealt by 4% per stack of <b><color=#DD982C>Chill</color></b> on self. If self has 5 or more stacks of <b><color=#DD982C>Clocking Out (Undispellable)</color></b>, increases damage dealt by an additional 30%. After attacking, if self has 5 or more stacks of <b><color=#DD982C>Clocking Out (Undispellable)</color></b>, removes 5 stacks of <b><color=#DD982C>Clocking Out (Undispellable)</color></b>.",
+              "ja-JP": "リディアが戦闘開始時、自身を除く攻撃力が最も高い味方に<b><color=#DD982C>責任転嫁(解除不可)</color></b>を付与する。<b><color=#DD982C>責任転嫁(解除不可)</color></b>状態の味方のターン開始時、リディアに<b><color=#DD982C>退勤催促(解除不可)</color></b>を2つ付与し、その味方が自身のターンに攻撃した後、攻撃した対象の数だけリディアに<b><color=#DD982C>退勤催促(解除不可)</color></b>を最大5つまで付与する。<b><color=#DD982C>責任転嫁(解除不可)</color></b>状態の味方が自身のターンに攻撃した後、リディアの<b><color=#DD982C>退勤催促(解除不可)</color></b>が5スタック以上の場合、リディアの行動ゲージを<b><color=#2A80D8>20％</color></b>増やす。行動ゲージ増加効果は1ターンに1回のみ発生する。リディアの攻撃時、自身の<b><color=#DD982C>冷却</color></b>スタック1つにつき、与ダメージが4％ずつ上がり、<b><color=#DD982C>退勤催促(解除不可)</color></b>が5スタック以上の場合、与ダメージがさらに30％上がる。リディアの攻撃後、<b><color=#DD982C>退勤催促(解除不可)</color></b>が5スタック以上の場合、<b><color=#DD982C>退勤催促(解除不可)</color></b>を5つ減少させる。",
+              "zh-TW": "莉迪亞在首次戰鬥開始時，賦予除自身外的攻擊力最高的我軍<b><color=#DD982C>責任轉嫁（無法解除）</color></b>。處於<b><color=#DD982C>責任轉嫁（無法解除）</color></b>狀態的我軍在回合開始時，莉迪亞自身獲得2層<b><color=#DD982C>催促下班（無法解除）</color></b>。該我軍在自身回合命中後，依攻擊後的目標數量，使莉迪亞獲得相同層數的<b><color=#DD982C>催促下班（無法解除）</color></b>，最多獲得5層。處於<b><color=#DD982C>責任轉嫁（無法解除）</color></b>狀態的我軍在自身回合攻擊後，若莉迪亞自身的<b><color=#DD982C>催促下班（無法解除）</color></b>為5層以上，則使自身的行動條增加<b><color=#2A80D8>20%</color></b>。行動條增加每回合僅會觸發1次。攻擊時，依自身的<b><color=#DD982C>冷凍</color></b>層數，每層使傷害量增加4%，若<b><color=#DD982C>催促下班（無法解除）</color></b>為5層以上，傷害量額外增加30%。攻擊後若<b><color=#DD982C>催促下班（無法解除）</color></b>為5層以上，則減少5層<b><color=#DD982C>催促下班（無法解除）</color></b>。",
+              "zh-CN": "莉迪亚在首次战斗开始时，赋予除自身外的攻击力最高的我军<b><color=#DD982C>责任转嫁（无法解除）</color></b>。处于<b><color=#DD982C>责任转嫁（无法解除）</color></b>状态的我军在回合开始时，莉迪亚自身获得2层<b><color=#DD982C>催促下班（无法解除）</color></b>。该我军在自身回合命中后，依攻击后的目标数量，使莉迪亚获得相同层数的<b><color=#DD982C>催促下班（无法解除）</color></b>，最多获得5层。处于<b><color=#DD982C>责任转嫁（无法解除）</color></b>状态的我军在自身回合攻击后，若莉迪亚自身的<b><color=#DD982C>催促下班（无法解除）</color></b>为5层以上，则使自身的行动条增加<b><color=#2A80D8>20%</color></b>。行动条增加每回合仅会触发1次。攻击时，依自身的<b><color=#DD982C>冷冻</color></b>层数，每层使伤害量增加4%，若<b><color=#DD982C>催促下班（无法解除）</color></b>为5层以上，伤害量额外增加30%。攻击后若<b><color=#DD982C>催促下班（无法解除）</color></b>为5层以上，则减少5层<b><color=#DD982C>催促下班（无法解除）</color></b>。"
+            },
+            "level_desc": {
+              "ko-KR": "기본 효과",
+              "en-US": "Base Effect",
+              "ja-JP": "基本効果",
+              "zh-TW": "基本效果",
+              "zh-CN": "基本效果"
+            },
+            "stat": null,
+            "req_items": [],
+            "se_list": [
+              {
+                "id": 10604011,
+                "target": "NSETT_AUTO_ALLY_ONE_NOT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_3",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604012,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_2",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604013,
+                "target": "NSETT_AUTO_ALLY_ONE_NOT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_5",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604014,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_2",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604015,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_2",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604016,
+                "target": "NSETT_ENEMY_ALL",
+                "buff_str_id": "BI_HALLOWEEN_ROD_4",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604017,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_6",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604018,
+                "target": "NSETT_AUTO_ENEMY_ONE",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604019,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_6",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604020,
+                "target": "NSETT_AUTO_ENEMY_ONE",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604021,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_6",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604022,
+                "target": "NSETT_AUTO_ENEMY_ONE",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604023,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_6",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604024,
+                "target": "NSETT_AUTO_ENEMY_ONE",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604025,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_6",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604026,
+                "target": "NSETT_AUTO_ENEMY_ONE",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604027,
+                "target": "NSETT_ENEMY_ALL",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604028,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_2",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604029,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_2",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604030,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_2",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604031,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_2",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604032,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_2",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604033,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604034,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_SPEED_GAUGE_UP",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604035,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_SPEED_GAUGE",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604036,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604037,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+                "buff_value": 0,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604038,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 400,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604039,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 800,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604040,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1200,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604041,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 1600,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604042,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 2000,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604043,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_STAT_NST_RATE_DAMAGE_UP",
+                "buff_value": 3000,
+                "buff_active_rate": 10000,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null
+              },
+              {
+                "id": 10604044,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_HALLOWEEN_ROD_2",
                 "buff_value": 0,
                 "buff_active_rate": 10000,
                 "healStatType": null,
