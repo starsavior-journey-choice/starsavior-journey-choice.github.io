@@ -2590,38 +2590,6 @@
         "value_rate": 0,
         "value_int_per_promote": 1,
         "value_rate_per_promote": 0
-      },
-      {
-        "unlock_level": 15,
-        "promote_per_level": 10,
-        "active_type": "PT_JOURNEY_START",
-        "value_type": {
-          "ko-KR": "힘",
-          "en-US": "Strength",
-          "ja-JP": "力",
-          "zh-TW": "力量",
-          "zh-CN": "力量"
-        },
-        "value_int": 7,
-        "value_rate": 0,
-        "value_int_per_promote": 1,
-        "value_rate_per_promote": 0
-      },
-      {
-        "unlock_level": 10,
-        "promote_per_level": 10,
-        "active_type": "PT_JOURNEY_START",
-        "value_type": {
-          "ko-KR": "인연 포인트 증가",
-          "en-US": "Bond Points Gain",
-          "ja-JP": "絆ポイント増加",
-          "zh-TW": "羈絆點數增加",
-          "zh-CN": "羁绊点数增加"
-        },
-        "value_int": 7,
-        "value_rate": 0,
-        "value_int_per_promote": 1,
-        "value_rate_per_promote": 0
       }
     ],
     "training_effects": [
@@ -2656,38 +2624,6 @@
         "value_rate": 0,
         "value_int_per_promote": 1,
         "value_rate_per_promote": 0
-      },
-      {
-        "unlock_level": 1,
-        "promote_per_level": 1,
-        "active_type": "PT_TRAINNING",
-        "value_type": {
-          "ko-KR": "훈련 효과 상승",
-          "en-US": "Training Effectiveness",
-          "ja-JP": "トレーニングの効果上昇",
-          "zh-TW": "訓練效果上升",
-          "zh-CN": "训练效果上升"
-        },
-        "value_int": 0,
-        "value_rate": 1000,
-        "value_int_per_promote": 0,
-        "value_rate_per_promote": 16
-      },
-      {
-        "unlock_level": 15,
-        "promote_per_level": 2,
-        "active_type": "PT_TRAINNING",
-        "value_type": {
-          "ko-KR": "힘 훈련 경험치 획득량 상승",
-          "en-US": "Training EXP Gain +Strength",
-          "ja-JP": "力トレーニング経験値の獲得量アップ",
-          "zh-TW": "力量訓練經驗值獲得量上升",
-          "zh-CN": "力量训练经验值获得量上升"
-        },
-        "value_int": 0,
-        "value_rate": 900,
-        "value_int_per_promote": 0,
-        "value_rate_per_promote": 20
       }
     ],
     "telepathy_effects": [
@@ -2722,38 +2658,6 @@
         "value_rate": 0,
         "value_int_per_promote": 5,
         "value_rate_per_promote": 0
-      },
-      {
-        "unlock_level": 35,
-        "promote_per_level": 5,
-        "active_type": "PT_TRAINNING_TAG",
-        "value_type": {
-          "ko-KR": "감응 훈련 효과 상승",
-          "en-US": "Sensory Training Effectiveness",
-          "ja-JP": "感応トレーニングの効果上昇",
-          "zh-TW": "感應訓練效果提升",
-          "zh-CN": "感应训练效果提升"
-        },
-        "value_int": 0,
-        "value_rate": 200,
-        "value_int_per_promote": 0,
-        "value_rate_per_promote": 200
-      },
-      {
-        "unlock_level": 1,
-        "promote_per_level": 1,
-        "active_type": "PT_TRAINNING_TAG",
-        "value_type": {
-          "ko-KR": "초감응 훈련 효과 상승",
-          "en-US": "Super Sensory Training Effectiveness",
-          "ja-JP": "超感応トレーニングの効果上昇",
-          "zh-TW": "超感應訓練效果提升",
-          "zh-CN": "超感应训练效果提升"
-        },
-        "value_int": 0,
-        "value_rate": 800,
-        "value_int_per_promote": 0,
-        "value_rate_per_promote": 18
       }
     ],
     "support_quest_effects": [],
@@ -8016,54 +7920,6 @@
         "value_rate": 0,
         "value_int_per_promote": 1,
         "value_rate_per_promote": 0
-      },
-      {
-        "unlock_level": 25,
-        "promote_per_level": 5,
-        "active_type": "PT_JOURNEY_START",
-        "value_type": {
-          "ko-KR": "잠재력 포인트 증가",
-          "en-US": "Potential Points Gain",
-          "ja-JP": "潜在力ポイント増加",
-          "zh-TW": "潛力點數增加",
-          "zh-CN": "潜质点数增加"
-        },
-        "value_int": 7,
-        "value_rate": 0,
-        "value_int_per_promote": 1,
-        "value_rate_per_promote": 0
-      },
-      {
-        "unlock_level": 10,
-        "promote_per_level": 20,
-        "active_type": "PT_JOURNEY_START",
-        "value_type": {
-          "ko-KR": "집중",
-          "en-US": "Focus",
-          "ja-JP": "集中",
-          "zh-TW": "專注",
-          "zh-CN": "专注"
-        },
-        "value_int": 4,
-        "value_rate": 0,
-        "value_int_per_promote": 1,
-        "value_rate_per_promote": 0
-      },
-      {
-        "unlock_level": 10,
-        "promote_per_level": 10,
-        "active_type": "PT_JOURNEY_START",
-        "value_type": {
-          "ko-KR": "인연 포인트 증가",
-          "en-US": "Bond Points Gain",
-          "ja-JP": "絆ポイント増加",
-          "zh-TW": "羈絆點數增加",
-          "zh-CN": "羁绊点数增加"
-        },
-        "value_int": 7,
-        "value_rate": 0,
-        "value_int_per_promote": 1,
-        "value_rate_per_promote": 0
       }
     ],
     "training_effects": [
@@ -8098,38 +7954,6 @@
         "value_rate": 900,
         "value_int_per_promote": 0,
         "value_rate_per_promote": 14
-      },
-      {
-        "unlock_level": 15,
-        "promote_per_level": 1,
-        "active_type": "PT_TRAINNING",
-        "value_type": {
-          "ko-KR": "컨디션 효과 상승",
-          "en-US": "Condition Effect Increase",
-          "ja-JP": "コンディション効果上昇",
-          "zh-TW": "狀態效果提升",
-          "zh-CN": "状态效果提升"
-        },
-        "value_int": 0,
-        "value_rate": 400,
-        "value_int_per_promote": 0,
-        "value_rate_per_promote": 18
-      },
-      {
-        "unlock_level": 1,
-        "promote_per_level": 1,
-        "active_type": "PT_TRAINNING",
-        "value_type": {
-          "ko-KR": "훈련 효과 상승",
-          "en-US": "Training Effectiveness",
-          "ja-JP": "トレーニングの効果上昇",
-          "zh-TW": "訓練效果上升",
-          "zh-CN": "训练效果上升"
-        },
-        "value_int": 0,
-        "value_rate": 800,
-        "value_int_per_promote": 0,
-        "value_rate_per_promote": 12
       }
     ],
     "telepathy_effects": [
@@ -13731,11 +13555,11 @@
         "zh-CN": "女仆的干劲"
       },
       "desc": {
-        "ko-KR": "인연 포인트 <color=#2A80D8>30</color> 이상일 때 추가 체력 능력치 획득 +1",
-        "en-US": "When Bond Points are at <color=#2A80D8>30</color> or higher Additional Vitality Stat Gain +1",
-        "ja-JP": "絆ポイントが<color=#2A80D8>30</color>以上の場合 追加体力ステータス獲得 +1",
-        "zh-TW": "羈絆點數<color=#2A80D8>30</color>以上時 額外獲得體力能力值 +1",
-        "zh-CN": "羁绊点数<color=#2A80D8>30</color>以上时 额外获得体力能力值 +1"
+        "ko-KR": "인연 포인트 <color=#2A80D8>30</color> 이상일 때 컨디션 효과 상승 +5.00%",
+        "en-US": "When Bond Points are at <color=#2A80D8>30</color> or higher Condition Effect Increase +5.00%",
+        "ja-JP": "絆ポイントが<color=#2A80D8>30</color>以上の場合 コンディション効果上昇 +5.00%",
+        "zh-TW": "羈絆點數<color=#2A80D8>30</color>以上時 狀態效果提升 +5.00%",
+        "zh-CN": "羁绊点数<color=#2A80D8>30</color>以上时 状态效果提升 +5.00%"
       },
       "unlock_level": 35,
       "promote_per_level": 1,
@@ -13743,50 +13567,18 @@
       "unique_cond_value": 30,
       "active_type": "PT_TRAINNING",
       "value_type": {
-        "ko-KR": "추가 체력 능력치 획득",
-        "en-US": "Additional Vitality Stat Gain",
-        "ja-JP": "追加体力ステータス獲得",
-        "zh-TW": "額外獲得體力能力值",
-        "zh-CN": "额外获得体力能力值"
+        "ko-KR": "컨디션 효과 상승",
+        "en-US": "Condition Effect Increase",
+        "ja-JP": "コンディション効果上昇",
+        "zh-TW": "狀態效果提升",
+        "zh-CN": "状态效果提升"
       },
-      "value_int": 1,
-      "value_rate": 0,
+      "value_int": 0,
+      "value_rate": 500,
       "value_int_per_promote": 0,
       "value_rate_per_promote": 0
     },
     "journey_start_stats": [
-      {
-        "unlock_level": 35,
-        "promote_per_level": 5,
-        "active_type": "PT_JOURNEY_START",
-        "value_type": {
-          "ko-KR": "잠재력 포인트 증가",
-          "en-US": "Potential Points Gain",
-          "ja-JP": "潜在力ポイント増加",
-          "zh-TW": "潛力點數增加",
-          "zh-CN": "潜质点数增加"
-        },
-        "value_int": 4,
-        "value_rate": 0,
-        "value_int_per_promote": 4,
-        "value_rate_per_promote": 0
-      },
-      {
-        "unlock_level": 20,
-        "promote_per_level": 5,
-        "active_type": "PT_JOURNEY_START",
-        "value_type": {
-          "ko-KR": "인연 포인트 증가",
-          "en-US": "Bond Points Gain",
-          "ja-JP": "絆ポイント増加",
-          "zh-TW": "羈絆點數增加",
-          "zh-CN": "羁绊点数增加"
-        },
-        "value_int": 9,
-        "value_rate": 0,
-        "value_int_per_promote": 1,
-        "value_rate_per_promote": 0
-      },
       {
         "unlock_level": 35,
         "promote_per_level": 5,
@@ -13823,54 +13615,6 @@
     "training_effects": [
       {
         "unlock_level": 10,
-        "promote_per_level": 10,
-        "active_type": "PT_TRAINNING",
-        "value_type": {
-          "ko-KR": "추가 잠재력 포인트 획득",
-          "en-US": "Additional Potential Points",
-          "ja-JP": "追加潜在力ポイントの獲得",
-          "zh-TW": "獲得額外潛力點數",
-          "zh-CN": "获得额外潜质点数"
-        },
-        "value_int": 1,
-        "value_rate": 0,
-        "value_int_per_promote": 1,
-        "value_rate_per_promote": 0
-      },
-      {
-        "unlock_level": 1,
-        "promote_per_level": 1,
-        "active_type": "PT_TRAINNING",
-        "value_type": {
-          "ko-KR": "훈련 효과 상승",
-          "en-US": "Training Effectiveness",
-          "ja-JP": "トレーニングの効果上昇",
-          "zh-TW": "訓練效果上升",
-          "zh-CN": "训练效果上升"
-        },
-        "value_int": 0,
-        "value_rate": 900,
-        "value_int_per_promote": 0,
-        "value_rate_per_promote": 14
-      },
-      {
-        "unlock_level": 25,
-        "promote_per_level": 20,
-        "active_type": "PT_TRAINNING",
-        "value_type": {
-          "ko-KR": "추가 인내 능력치 획득",
-          "en-US": "Additional Endurance Stat Gain",
-          "ja-JP": "追加忍耐ステータス獲得",
-          "zh-TW": "額外獲得韌性能力值",
-          "zh-CN": "额外获得韧性能力值"
-        },
-        "value_int": 1,
-        "value_rate": 0,
-        "value_int_per_promote": 1,
-        "value_rate_per_promote": 0
-      },
-      {
-        "unlock_level": 10,
         "promote_per_level": 20,
         "active_type": "PT_TRAINNING",
         "value_type": {
@@ -13903,22 +13647,6 @@
       }
     ],
     "telepathy_effects": [
-      {
-        "unlock_level": 1,
-        "promote_per_level": 1,
-        "active_type": "PT_TRAINNING_TAG",
-        "value_type": {
-          "ko-KR": "초감응 훈련 효과 상승",
-          "en-US": "Super Sensory Training Effectiveness",
-          "ja-JP": "超感応トレーニングの効果上昇",
-          "zh-TW": "超感應訓練效果提升",
-          "zh-CN": "超感应训练效果提升"
-        },
-        "value_int": 0,
-        "value_rate": 1200,
-        "value_int_per_promote": 0,
-        "value_rate_per_promote": 22
-      },
       {
         "unlock_level": 20,
         "promote_per_level": 1,

@@ -244,63 +244,6 @@
             "addDamageRate": null
           }
         ]
-      },
-      {
-        "level": 1,
-        "desc": {
-          "ko-KR": "적에게 피격 시 자신이 <b><color=#DD982C>모나스티르의 규율</color></b> 상태이면 25% 확률로 반격하고 <b><color=#DD982C>도발</color></b> 상태인 적에게 피격 시 100% 확률로 반격합니다.",
-          "en-US": "Counterattacks with a 25% chance when attacked by an enemy if self has <b><color=#DD982C>Rule of Monastir</color></b>, and counterattacks with a 100% chance when attacked by an enemy affected by <b><color=#DD982C>Taunt</color></b>.",
-          "ja-JP": "敵から攻撃を受けた時、自身が<b><color=#DD982C>モナスティルの規律</color></b>状態であれば25%で反撃し、<b><color=#DD982C>挑発</color></b> 状態の敵から攻撃を受けた際は100％で反撃する。",
-          "zh-TW": "受到攻擊時，若自身為<b><color=#DD982C>莫納斯提爾規律</color></b>狀態，則有25%的機率反擊；若受到<b><color=#DD982C>挑釁狀態</color></b>的敵人攻擊時，則有100%的機率反擊。",
-          "zh-CN": "受到攻击时，若自身为<b><color=#DD982C>莫纳斯提尔规律</color></b>状态，则有25%的机率反击；若受到<b><color=#DD982C>挑衅状态</color></b>的敌人攻击时，则有100%的机率反击。"
-        },
-        "req_pp": 200,
-        "bp_check": true,
-        "stats": [],
-        "se_list": [
-          {
-            "id": 1101101,
-            "target": "NSETT_SELF",
-            "buff_str_id": "BI_POTEN_PASSIVE_110111",
-            "buff_value": 0,
-            "duration": 1,
-            "cooltime": 0,
-            "healStatType": null,
-            "healRate": null,
-            "barrierStatType": null,
-            "barrierRate": null,
-            "addDamageStatType": null,
-            "addDamageRate": null
-          },
-          {
-            "id": 1101102,
-            "target": "NSETT_SELF",
-            "buff_str_id": "BI_POTEN_PASSIVE_110112",
-            "buff_value": 0,
-            "duration": 0,
-            "cooltime": 0,
-            "healStatType": null,
-            "healRate": null,
-            "barrierStatType": null,
-            "barrierRate": null,
-            "addDamageStatType": null,
-            "addDamageRate": null
-          },
-          {
-            "id": 1101103,
-            "target": "NSETT_SELF",
-            "buff_str_id": "BI_POTEN_PASSIVE_110111",
-            "buff_value": 0,
-            "duration": 1,
-            "cooltime": 0,
-            "healStatType": null,
-            "healRate": null,
-            "barrierStatType": null,
-            "barrierRate": null,
-            "addDamageStatType": null,
-            "addDamageRate": null
-          }
-        ]
       }
     ]
   },
@@ -5327,8 +5270,8 @@
       "ko-KR": "피격 시 자신의 생명력이 25% 이하이면 자신의 생명력을 회복합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다. 2턴에 1번만 발생합니다.",
       "en-US": "Restores self HP if self HP is 25% or below when attacked. Recovery is proportional to self Max HP. Occurs once every 2 turns.",
       "ja-JP": "攻撃を受けた時、自身のHPが25％以下であれば、自身のHPを回復する。回復量は自身の最大HPに比例して上がる。2ターンに1回のみ発生する。",
-      "zh-TW": "回合開始時，若自身的生命力低於25%，則恢復自身的生命力。恢復量依自身最大生命力比例增加。每2回合僅觸發1次。",
-      "zh-CN": "回合开始时，若自身的生命力低于25%，则恢复自身的生命力。恢复量依自身最大生命力比例增加。每2回合仅触发1次。"
+      "zh-TW": "受到攻擊時，若自身的生命力低於25%，則恢復自身的生命力。恢復量依自身最大生命力比例增加。每2回合僅觸發1次。",
+      "zh-CN": "受到攻击时，若自身的生命力低于25%，则恢复自身的生命力。恢复量依自身最大生命力比例增加。每2回合仅触发1次。"
     },
     "img": "images/potentials/POTEN_UTILITY_BUFF.webp",
     "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
@@ -5339,8 +5282,8 @@
           "ko-KR": "피격 시 자신의 생명력이 25% 이하이면 자신의 생명력을 회복합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다. 2턴에 1번만 발생합니다.",
           "en-US": "Restores self HP if self HP is 25% or below when attacked. Recovery is proportional to self Max HP. Occurs once every 2 turns.",
           "ja-JP": "攻撃を受けた時、自身のHPが25％以下であれば、自身のHPを回復する。回復量は自身の最大HPに比例して上がる。2ターンに1回のみ発生する。",
-          "zh-TW": "回合開始時，若自身的生命力低於25%，則恢復自身的生命力。恢復量依自身最大生命力比例增加。每2回合僅觸發1次。",
-          "zh-CN": "回合开始时，若自身的生命力低于25%，则恢复自身的生命力。恢复量依自身最大生命力比例增加。每2回合仅触发1次。"
+          "zh-TW": "受到攻擊時，若自身的生命力低於25%，則恢復自身的生命力。恢復量依自身最大生命力比例增加。每2回合僅觸發1次。",
+          "zh-CN": "受到攻击时，若自身的生命力低于25%，则恢复自身的生命力。恢复量依自身最大生命力比例增加。每2回合仅触发1次。"
         },
         "req_pp": 200,
         "bp_check": true,
@@ -9390,11 +9333,11 @@
     "unitId": 0,
     "class": "",
     "desc": {
-      "ko-KR": "치명타 확률이 10% 증가하고 공격력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-      "en-US": "Increases CRIT Rate by 10% and self ATK by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-      "ja-JP": "会心率が10%上がり、攻撃力が4%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-      "zh-TW": "暴擊率增加10%，攻擊力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-      "zh-CN": "暴击率增加10%，攻击力增加4%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+      "ko-KR": "치명타 확률이 10% 증가하고 공격력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+      "en-US": "Increases CRIT Rate by 10% and self ATK by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+      "ja-JP": "会心率が10%上がり、攻撃力が4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+      "zh-TW": "暴擊率增加10%，攻擊力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+      "zh-CN": "暴擊率增加10%，攻擊力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
     },
     "img": "images/potentials/POTEN_UTILITY_BUFF.webp",
     "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
@@ -9402,11 +9345,11 @@
       {
         "level": 1,
         "desc": {
-          "ko-KR": "치명타 확률이 10% 증가하고 공격력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self ATK by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "会心率が10%上がり、攻撃力が4%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "暴擊率增加10%，攻擊力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "暴击率增加10%，攻击力增加4%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "치명타 확률이 10% 증가하고 공격력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+          "en-US": "Increases CRIT Rate by 10% and self ATK by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+          "ja-JP": "会心率が10%上がり、攻撃力が4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+          "zh-TW": "暴擊率增加10%，攻擊力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+          "zh-CN": "暴擊率增加10%，攻擊力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
         },
         "req_pp": 200,
         "bp_check": false,
@@ -9455,11 +9398,11 @@
     "unitId": 0,
     "class": "",
     "desc": {
-      "ko-KR": "치명타 확률이 10% 증가하고 최대 생명력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-      "en-US": "Increases CRIT Rate by 10% and self Max HP by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-      "ja-JP": "会心率が10%上がり、最大HPが4%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-      "zh-TW": "暴擊率增加10%，最大生命力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-      "zh-CN": "暴击率增加10%，最大生命力增加4%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+      "ko-KR": "치명타 확률이 10% 증가하고 최대 생명력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+      "en-US": "Increases CRIT Rate by 10% and self max HP by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+      "ja-JP": "会心率が10%上がり、最大HPが4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+      "zh-TW": "暴擊率增加10%，最大生命力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+      "zh-CN": "暴擊率增加10%，最大生命力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
     },
     "img": "images/potentials/POTEN_UTILITY_BUFF.webp",
     "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
@@ -9467,11 +9410,11 @@
       {
         "level": 1,
         "desc": {
-          "ko-KR": "치명타 확률이 10% 증가하고 최대 생명력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self Max HP by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "会心率が10%上がり、最大HPが4%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "暴擊率增加10%，最大生命力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "暴击率增加10%，最大生命力增加4%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "치명타 확률이 10% 증가하고 최대 생명력이 4% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+          "en-US": "Increases CRIT Rate by 10% and self max HP by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+          "ja-JP": "会心率が10%上がり、最大HPが4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+          "zh-TW": "暴擊率增加10%，最大生命力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+          "zh-CN": "暴擊率增加10%，最大生命力增加4%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
         },
         "req_pp": 200,
         "bp_check": false,
@@ -9520,11 +9463,11 @@
     "unitId": 0,
     "class": "",
     "desc": {
-      "ko-KR": "치명타 확률이 10% 증가하고 방어력이 6% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-      "en-US": "Increases CRIT Rate by 10% and self DEF by 6%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-      "ja-JP": "会心率が10%上がり、防御力が6%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-      "zh-TW": "暴擊率增加10%，防禦力增加6%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-      "zh-CN": "暴击率增加10%，防御力增加6%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+      "ko-KR": "치명타 확률이 10% 증가하고 방어력이 6% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+      "en-US": "Increases CRIT Rate by 10% and self DEF by 6%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+      "ja-JP": "会心率が10%上がり、防御力が6%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+      "zh-TW": "暴擊率增加10%，防禦力增加6%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+      "zh-CN": "暴擊率增加10%，防禦力增加6%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
     },
     "img": "images/potentials/POTEN_UTILITY_BUFF.webp",
     "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
@@ -9532,11 +9475,11 @@
       {
         "level": 1,
         "desc": {
-          "ko-KR": "치명타 확률이 10% 증가하고 방어력이 6% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self DEF by 6%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "会心率が10%上がり、防御力が6%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "暴擊率增加10%，防禦力增加6%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "暴击率增加10%，防御力增加6%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "치명타 확률이 10% 증가하고 방어력이 6% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+          "en-US": "Increases CRIT Rate by 10% and self DEF by 6%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+          "ja-JP": "会心率が10%上がり、防御力が6%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+          "zh-TW": "暴擊率增加10%，防禦力增加6%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+          "zh-CN": "暴擊率增加10%，防禦力增加6%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
         },
         "req_pp": 200,
         "bp_check": false,
@@ -9585,11 +9528,11 @@
     "unitId": 0,
     "class": "",
     "desc": {
-      "ko-KR": "치명타 확률이 10% 증가하고 속도가 4 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-      "en-US": "Increases CRIT Rate by 10% and self SPD by 4. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-      "ja-JP": "会心率が10%上がり、速度が4アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-      "zh-TW": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-      "zh-CN": "暴击率增加10%，速度增加4。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+      "ko-KR": "치명타 확률이 10% 증가하고 속도가 4 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+      "en-US": "Increases CRIT Rate by 10% and self SPD by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+      "ja-JP": "会心率が10%上がり、速度が4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+      "zh-TW": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+      "zh-CN": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
     },
     "img": "images/potentials/POTEN_UTILITY_BUFF.webp",
     "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
@@ -9597,11 +9540,11 @@
       {
         "level": 1,
         "desc": {
-          "ko-KR": "치명타 확률이 10% 증가하고 속도가 4 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self SPD by 4. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "会心率が10%上がり、速度が4アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "暴击率增加10%，速度增加4。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "치명타 확률이 10% 증가하고 속도가 4 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+          "en-US": "Increases CRIT Rate by 10% and self SPD by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+          "ja-JP": "会心率が10%上がり、速度が4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+          "zh-TW": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+          "zh-CN": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
         },
         "req_pp": 200,
         "bp_check": false,
@@ -9650,11 +9593,11 @@
     "unitId": 0,
     "class": "",
     "desc": {
-      "ko-KR": "치명타 확률이 15% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-      "en-US": "Increases CRIT Rate by 15%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-      "ja-JP": "会心率が15%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-      "zh-TW": "暴擊率增加15%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-      "zh-CN": "暴击率增加15%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+      "ko-KR": "치명타 확률이 15% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+      "en-US": "Increases CRIT Rate by 15%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+      "ja-JP": "会心率が15%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+      "zh-TW": "暴擊率增加15%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+      "zh-CN": "暴擊率增加15%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
     },
     "img": "images/potentials/POTEN_UTILITY_BUFF.webp",
     "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
@@ -9662,11 +9605,11 @@
       {
         "level": 1,
         "desc": {
-          "ko-KR": "치명타 확률이 15% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Increases CRIT Rate by 15%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "会心率が15%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "暴擊率增加15%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "暴击率增加15%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "치명타 확률이 15% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+          "en-US": "Increases CRIT Rate by 15%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+          "ja-JP": "会心率が15%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+          "zh-TW": "暴擊率增加15%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+          "zh-CN": "暴擊率增加15%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
         },
         "req_pp": 200,
         "bp_check": false,
@@ -9710,11 +9653,11 @@
     "unitId": 0,
     "class": "",
     "desc": {
-      "ko-KR": "치명타 확률이 10% 증가하고 치명타 피해가 5% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-      "en-US": "Increases CRIT Rate by 10% and self CRIT DMG by 5%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-      "ja-JP": "会心率が10%上がり、会心ダメージが5%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-      "zh-TW": "暴擊率增加10%，暴擊傷害增加5%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-      "zh-CN": "暴击率增加10%，暴击伤害增加5%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+      "ko-KR": "치명타 확률이 10% 증가하고 치명타 피해가 5% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+      "en-US": "Increases CRIT Rate by 10% and self CRIT DMG by 5%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+      "ja-JP": "会心率が10%上がり、会心ダメージが5%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+      "zh-TW": "暴擊率增加10%，暴擊傷害增加5%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+      "zh-CN": "暴擊率增加10%，暴擊傷害增加5%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
     },
     "img": "images/potentials/POTEN_UTILITY_BUFF.webp",
     "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
@@ -9722,11 +9665,11 @@
       {
         "level": 1,
         "desc": {
-          "ko-KR": "치명타 확률이 10% 증가하고 치명타 피해가 5% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self CRIT DMG by 5%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "会心率が10%上がり、会心ダメージが5%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "暴擊率增加10%，暴擊傷害增加5%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "暴击率增加10%，暴击伤害增加5%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "치명타 확률이 10% 증가하고 치명타 피해가 5% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+          "en-US": "Increases CRIT Rate by 10% and self CRIT DMG by 5%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+          "ja-JP": "会心率が10%上がり、会心ダメージが5%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+          "zh-TW": "暴擊率增加10%，暴擊傷害增加5%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+          "zh-CN": "暴擊率增加10%，暴擊傷害增加5%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
         },
         "req_pp": 200,
         "bp_check": false,
@@ -9775,11 +9718,11 @@
     "unitId": 0,
     "class": "",
     "desc": {
-      "ko-KR": "치명타 확률이 10% 증가하고 효과 적중이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-      "en-US": "Increases CRIT Rate by 10% and self Effect Hit by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-      "ja-JP": "会心率が10%上がり、効果命中が8%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-      "zh-TW": "暴擊率增加10%，效果命中增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-      "zh-CN": "暴击率增加10%，效果命中增加8%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+      "ko-KR": "치명타 확률이 10% 증가하고 효과 적중이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+      "en-US": "Increases CRIT Rate by 10% and self Effect Hit by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+      "ja-JP": "会心率が10%上がり、効果命中が8%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+      "zh-TW": "暴擊率增加10%，效果命中增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+      "zh-CN": "暴擊率增加10%，效果命中增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
     },
     "img": "images/potentials/POTEN_UTILITY_BUFF.webp",
     "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
@@ -9787,11 +9730,11 @@
       {
         "level": 1,
         "desc": {
-          "ko-KR": "치명타 확률이 10% 증가하고 효과 적중이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self Effect Hit by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "会心率が10%上がり、効果命中が8%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "暴擊率增加10%，效果命中增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "暴击率增加10%，效果命中增加8%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "치명타 확률이 10% 증가하고 효과 적중이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+          "en-US": "Increases CRIT Rate by 10% and self Effect Hit by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+          "ja-JP": "会心率が10%上がり、効果命中が8%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+          "zh-TW": "暴擊率增加10%，效果命中增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+          "zh-CN": "暴擊率增加10%，效果命中增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
         },
         "req_pp": 200,
         "bp_check": false,
@@ -9840,11 +9783,11 @@
     "unitId": 0,
     "class": "",
     "desc": {
-      "ko-KR": "치명타 확률이 10% 증가하고 효과 저항이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-      "en-US": "Increases CRIT Rate by 10% and self Effect RES by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-      "ja-JP": "会心率が10%上がり、効果耐性が8%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-      "zh-TW": "暴擊率增加10%，效果抗性增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-      "zh-CN": "暴击率增加10%，效果抗性增加8%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+      "ko-KR": "치명타 확률이 10% 증가하고 효과 저항이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+      "en-US": "Increases CRIT Rate by 10% and self Effect RES by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+      "ja-JP": "会心率が10%上がり、効果耐性が8%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+      "zh-TW": "暴擊率增加10%，效果抗性增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+      "zh-CN": "暴擊率增加10%，效果抗性增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
     },
     "img": "images/potentials/POTEN_UTILITY_BUFF.webp",
     "image": "images/potentials/POTEN_UTILITY_BUFF.webp",
@@ -9852,11 +9795,11 @@
       {
         "level": 1,
         "desc": {
-          "ko-KR": "치명타 확률이 10% 증가하고 효과 저항이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다. 해당 효과는 강인도 격파 상태에서도 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self Effect RES by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn. This effect can trigger while Toughness is broken.",
-          "ja-JP": "会心率が10%上がり、効果耐性が8%アップする。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。自身のターンに1回のみ発生する。この効果は強靭度ブレイク状態でも発生する。",
-          "zh-TW": "暴擊率增加10%，效果抗性增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次。此效果在強韌度擊破狀態下也會觸發。",
-          "zh-CN": "暴击率增加10%，效果抗性增加8%。使用普攻发生暴击时，有25%的机率发动随机我军的普攻攻击随机目标。自身回合内仅触发1次。此效果在强韧度击破状态下也会触发。"
+          "ko-KR": "치명타 확률이 10% 증가하고 효과 저항이 8% 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
+          "en-US": "Increases CRIT Rate by 10% and self Effect RES by 8%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+          "ja-JP": "会心率が10%上がり、効果耐性が8%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
+          "zh-TW": "暴擊率增加10%，效果抗性增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
+          "zh-CN": "暴擊率增加10%，效果抗性增加8%。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
         },
         "req_pp": 200,
         "bp_check": false,

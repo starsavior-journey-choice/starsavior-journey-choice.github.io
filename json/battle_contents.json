@@ -103586,7 +103586,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    }
+                  ]
                 }
               ]
             ]
@@ -103594,7 +103600,7 @@
           {
             "id": 10201011,
             "name": {
-              "ko-KR": "뒤틀린 감정 XI",
+              "ko-KR": "뒤틀린 감정 XⅠ",
               "en-US": "Distorted Emotions XI",
               "ja-JP": "ひねくれた感情XI",
               "zh-TW": "扭曲的情感XI",
@@ -103625,7 +103631,7 @@
           {
             "id": 10201012,
             "name": {
-              "ko-KR": "뒤틀린 감정 XII",
+              "ko-KR": "뒤틀린 감정 XⅡ",
               "en-US": "Distorted Emotions XII",
               "ja-JP": "ひねくれた感情XII",
               "zh-TW": "扭曲的情感XII",
@@ -103656,7 +103662,7 @@
           {
             "id": 10201013,
             "name": {
-              "ko-KR": "뒤틀린 감정 XIII",
+              "ko-KR": "뒤틀린 감정 XⅢ",
               "en-US": "Distorted Emotions XIII",
               "ja-JP": "ひねくれた感情XIII",
               "zh-TW": "扭曲的情感XIII",
@@ -103687,7 +103693,7 @@
           {
             "id": 10201014,
             "name": {
-              "ko-KR": "뒤틀린 감정 XIV",
+              "ko-KR": "뒤틀린 감정 XⅣ",
               "en-US": "Distorted Emotions XIV",
               "ja-JP": "ひねくれた感情XIV",
               "zh-TW": "扭曲的情感XIV",
@@ -104205,7 +104211,13 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -1500
+                    }
+                  ]
                 }
               ]
             ]
@@ -104213,7 +104225,7 @@
           {
             "id": 10202011,
             "name": {
-              "ko-KR": "혹한의 습격 XI",
+              "ko-KR": "혹한의 습격 XⅠ",
               "en-US": "Arctic Assault XI",
               "ja-JP": "極寒の襲来XI",
               "zh-TW": "酷寒襲擊XI",
@@ -104244,7 +104256,7 @@
           {
             "id": 10202012,
             "name": {
-              "ko-KR": "혹한의 습격 XII",
+              "ko-KR": "혹한의 습격 XⅡ",
               "en-US": "Arctic Assault XII",
               "ja-JP": "極寒の襲来XII",
               "zh-TW": "酷寒襲擊XII",
@@ -104275,7 +104287,7 @@
           {
             "id": 10202013,
             "name": {
-              "ko-KR": "혹한의 습격 XIII",
+              "ko-KR": "혹한의 습격 XⅢ",
               "en-US": "Arctic Assault XIII",
               "ja-JP": "極寒の襲来XIII",
               "zh-TW": "酷寒襲擊XIII",
@@ -104306,7 +104318,7 @@
           {
             "id": 10202014,
             "name": {
-              "ko-KR": "혹한의 습격 XIV",
+              "ko-KR": "혹한의 습격 XⅣ",
               "en-US": "Arctic Assault XIV",
               "ja-JP": "極寒の襲来XIV",
               "zh-TW": "酷寒襲擊XIV",
@@ -104838,7 +104850,7 @@
           {
             "id": 10203011,
             "name": {
-              "ko-KR": "잊혀진 맹세 XI",
+              "ko-KR": "잊혀진 맹세 XⅠ",
               "en-US": "Forgotten Oath XI",
               "ja-JP": "忘れ去られた誓いXI",
               "zh-TW": "被遺忘的誓言XI",
@@ -104869,7 +104881,7 @@
           {
             "id": 10203012,
             "name": {
-              "ko-KR": "잊혀진 맹세 XII",
+              "ko-KR": "잊혀진 맹세 XⅡ",
               "en-US": "Forgotten Oath XII",
               "ja-JP": "忘れ去られた誓いXII",
               "zh-TW": "被遺忘的誓言XII",
@@ -104900,7 +104912,7 @@
           {
             "id": 10203013,
             "name": {
-              "ko-KR": "잊혀진 맹세 XIII",
+              "ko-KR": "잊혀진 맹세 XⅢ",
               "en-US": "Forgotten Oath XIII",
               "ja-JP": "忘れ去られた誓いXIII",
               "zh-TW": "被遺忘的誓言XIII",
@@ -104931,7 +104943,7 @@
           {
             "id": 10203014,
             "name": {
-              "ko-KR": "잊혀진 맹세 XIV",
+              "ko-KR": "잊혀진 맹세 XⅣ",
               "en-US": "Forgotten Oath XIV",
               "ja-JP": "忘れ去られた誓いXIV",
               "zh-TW": "被遺忘的誓言XIV",
@@ -389359,14 +389371,14 @@
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_01",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_01",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 }
@@ -389375,7 +389387,7 @@
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_AUTOMATON_MINIGUN_BLACK_BOSS_GUILDRAID_01",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
@@ -389383,7 +389395,7 @@
                     {
                       "type": "spd",
                       "is_percent": true,
-                      "value": -1000
+                      "value": -2500
                     },
                     {
                       "type": "atk",
@@ -389394,10 +389406,6 @@
                       "type": "hp",
                       "is_percent": true,
                       "value": 8000
-                    },
-                    {
-                      "is_percent": false,
-                      "value": 1
                     }
                   ]
                 }
@@ -389421,14 +389429,14 @@
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_02",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_02",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 }
@@ -389437,7 +389445,7 @@
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_AUTOMATON_MINIGUN_BLACK_BOSS_GUILDRAID_02",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
@@ -389445,7 +389453,7 @@
                     {
                       "type": "spd",
                       "is_percent": true,
-                      "value": -1000
+                      "value": -2500
                     },
                     {
                       "type": "atk",
@@ -389456,10 +389464,6 @@
                       "type": "hp",
                       "is_percent": true,
                       "value": 8000
-                    },
-                    {
-                      "is_percent": false,
-                      "value": 1
                     }
                   ]
                 }
@@ -389483,14 +389487,14 @@
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_03",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_03",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 }
@@ -389499,7 +389503,7 @@
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_AUTOMATON_MINIGUN_BLACK_BOSS_GUILDRAID_03",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
@@ -389507,7 +389511,7 @@
                     {
                       "type": "spd",
                       "is_percent": true,
-                      "value": -1000
+                      "value": -2500
                     },
                     {
                       "type": "atk",
@@ -389518,10 +389522,6 @@
                       "type": "hp",
                       "is_percent": true,
                       "value": 8000
-                    },
-                    {
-                      "is_percent": false,
-                      "value": 1
                     }
                   ]
                 }
@@ -389545,14 +389545,14 @@
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_04",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_04",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 }
@@ -389561,7 +389561,7 @@
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_AUTOMATON_MINIGUN_BLACK_BOSS_GUILDRAID_04",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
@@ -389569,7 +389569,7 @@
                     {
                       "type": "spd",
                       "is_percent": true,
-                      "value": -1000
+                      "value": -2500
                     },
                     {
                       "type": "atk",
@@ -389580,10 +389580,6 @@
                       "type": "hp",
                       "is_percent": true,
                       "value": 8000
-                    },
-                    {
-                      "is_percent": false,
-                      "value": 1
                     }
                   ]
                 }
@@ -389607,14 +389603,14 @@
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_05",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_05",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 }
@@ -389623,7 +389619,7 @@
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_AUTOMATON_MINIGUN_BLACK_BOSS_GUILDRAID_05",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
@@ -389631,7 +389627,7 @@
                     {
                       "type": "spd",
                       "is_percent": true,
-                      "value": -1000
+                      "value": -2500
                     },
                     {
                       "type": "atk",
@@ -389642,10 +389638,6 @@
                       "type": "hp",
                       "is_percent": true,
                       "value": 8000
-                    },
-                    {
-                      "is_percent": false,
-                      "value": 1
                     }
                   ]
                 }
@@ -389669,14 +389661,14 @@
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_06",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_06",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 }
@@ -389685,7 +389677,7 @@
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_AUTOMATON_MINIGUN_BLACK_BOSS_GUILDRAID_06",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
@@ -389693,7 +389685,7 @@
                     {
                       "type": "spd",
                       "is_percent": true,
-                      "value": -1000
+                      "value": -2500
                     },
                     {
                       "type": "atk",
@@ -389704,10 +389696,6 @@
                       "type": "hp",
                       "is_percent": true,
                       "value": 8000
-                    },
-                    {
-                      "is_percent": false,
-                      "value": 1
                     }
                   ]
                 }
@@ -392290,14 +392278,14 @@
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_01",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_01",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 }
@@ -392306,7 +392294,7 @@
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_AUTOMATON_MINIGUN_BLACK_BOSS_GUILDRAID_01",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
@@ -392314,7 +392302,7 @@
                     {
                       "type": "spd",
                       "is_percent": true,
-                      "value": -1000
+                      "value": -2500
                     },
                     {
                       "type": "atk",
@@ -392325,10 +392313,6 @@
                       "type": "hp",
                       "is_percent": true,
                       "value": 8000
-                    },
-                    {
-                      "is_percent": false,
-                      "value": 1
                     }
                   ]
                 }
@@ -392352,14 +392336,14 @@
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_02",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_02",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 }
@@ -392368,7 +392352,7 @@
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_AUTOMATON_MINIGUN_BLACK_BOSS_GUILDRAID_02",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
@@ -392376,7 +392360,7 @@
                     {
                       "type": "spd",
                       "is_percent": true,
-                      "value": -1000
+                      "value": -2500
                     },
                     {
                       "type": "atk",
@@ -392387,10 +392371,6 @@
                       "type": "hp",
                       "is_percent": true,
                       "value": 8000
-                    },
-                    {
-                      "is_percent": false,
-                      "value": 1
                     }
                   ]
                 }
@@ -392414,14 +392394,14 @@
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_03",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_03",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 }
@@ -392430,7 +392410,7 @@
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_AUTOMATON_MINIGUN_BLACK_BOSS_GUILDRAID_03",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
@@ -392438,7 +392418,7 @@
                     {
                       "type": "spd",
                       "is_percent": true,
-                      "value": -1000
+                      "value": -2500
                     },
                     {
                       "type": "atk",
@@ -392449,10 +392429,6 @@
                       "type": "hp",
                       "is_percent": true,
                       "value": 8000
-                    },
-                    {
-                      "is_percent": false,
-                      "value": 1
                     }
                   ]
                 }
@@ -392476,14 +392452,14 @@
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_04",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_04",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 }
@@ -392492,7 +392468,7 @@
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_AUTOMATON_MINIGUN_BLACK_BOSS_GUILDRAID_04",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
@@ -392500,7 +392476,7 @@
                     {
                       "type": "spd",
                       "is_percent": true,
-                      "value": -1000
+                      "value": -2500
                     },
                     {
                       "type": "atk",
@@ -392511,10 +392487,6 @@
                       "type": "hp",
                       "is_percent": true,
                       "value": 8000
-                    },
-                    {
-                      "is_percent": false,
-                      "value": 1
                     }
                   ]
                 }
@@ -392538,14 +392510,14 @@
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_05",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_05",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 }
@@ -392554,7 +392526,7 @@
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_AUTOMATON_MINIGUN_BLACK_BOSS_GUILDRAID_05",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
@@ -392562,7 +392534,7 @@
                     {
                       "type": "spd",
                       "is_percent": true,
-                      "value": -1000
+                      "value": -2500
                     },
                     {
                       "type": "atk",
@@ -392573,10 +392545,6 @@
                       "type": "hp",
                       "is_percent": true,
                       "value": 8000
-                    },
-                    {
-                      "is_percent": false,
-                      "value": 1
                     }
                   ]
                 }
@@ -392600,14 +392568,14 @@
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_06",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_06",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "all_skill_available": true,
                   "stats": []
                 }
@@ -392616,7 +392584,7 @@
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_AUTOMATON_MINIGUN_BLACK_BOSS_GUILDRAID_06",
-                  "type": "NUAT_SUN",
+                  "type": "NUAT_STAR",
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
@@ -392624,7 +392592,7 @@
                     {
                       "type": "spd",
                       "is_percent": true,
-                      "value": -1000
+                      "value": -2500
                     },
                     {
                       "type": "atk",
@@ -392635,10 +392603,6 @@
                       "type": "hp",
                       "is_percent": true,
                       "value": 8000
-                    },
-                    {
-                      "is_percent": false,
-                      "value": 1
                     }
                   ]
                 }
@@ -394130,7 +394094,7 @@
                     {
                       "type": "atk",
                       "is_percent": true,
-                      "value": -1000
+                      "value": -1500
                     }
                   ]
                 },

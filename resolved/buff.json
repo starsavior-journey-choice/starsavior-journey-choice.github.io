@@ -314,7 +314,7 @@
       "desc": {
         "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
         "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
-        "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
+        "ja-JP": "味方がダメージを受けると、そのダメージの30％を代わりに受ける。ダメージの分配効果は最も高い効果のみ適用される。",
         "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
         "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
       },
@@ -334,7 +334,7 @@
       "desc": {
         "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
         "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
-        "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
+        "ja-JP": "味方がダメージを受けると、そのダメージの30％を代わりに受ける。ダメージの分配効果は最も高い効果のみ適用される。",
         "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
         "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
       },
@@ -772,8 +772,8 @@
         "zh-CN": "无敌"
       },
       "desc": {
-        "ko-KR": "지속 턴 동안 피해를 받지 않습니다.",
-        "en-US": "Will not take damage for the duration.",
+        "ko-KR": "지속 턴 동안 생명력 피해를 받지 않습니다.",
+        "en-US": "Will not take HP damage for the duration.",
         "ja-JP": "効果が続く間、ダメージを受けません。",
         "zh-TW": "在持續回合期間不受傷害。",
         "zh-CN": "在持续回合期间不受伤害。"
@@ -872,7 +872,7 @@
         "zh-CN": "持续恢复"
       },
       "desc": {
-        "ko-KR": "턴 시작 시, 최대 생명력의 15% 만큼 회복합니다.",
+        "ko-KR": "턴 시작 시 최대 생명력의 15% 만큼 회복합니다.",
         "en-US": "Recovers HP equal to 15% of Max HP at the start of the turn.",
         "ja-JP": "ターン開始時、最大HPの15%を回復する。",
         "zh-TW": "回合開始時，恢復最大生命力的15%。",
@@ -892,7 +892,7 @@
         "zh-CN": "持续恢复"
       },
       "desc": {
-        "ko-KR": "턴 시작 시, 최대 생명력의 15% 만큼 회복합니다.",
+        "ko-KR": "턴 시작 시 최대 생명력의 15% 만큼 회복합니다.",
         "en-US": "Recovers HP equal to 15% of Max HP at the start of the turn.",
         "ja-JP": "ターン開始時、最大HPの15%を回復する。",
         "zh-TW": "回合開始時，恢復最大生命力的15%。",
@@ -912,11 +912,11 @@
         "zh-CN": "持续恢复"
       },
       "desc": {
-        "ko-KR": "턴 시작 시, 공격력의 80% 만큼 회복합니다.",
+        "ko-KR": "턴 시작 시 공격력의 80% 만큼 회복합니다.",
         "en-US": "Recovers HP equal to 80% of ATK at the start of the turn.",
-        "ja-JP": "ターン開始時、攻撃力の80%分の体力を回復する。",
-        "zh-TW": "回合開始時，恢復攻擊力的80%。",
-        "zh-CN": "回合开始时，恢复攻击力的80%。"
+        "ja-JP": "ターン開始時、攻撃力の80%分のHPを回復する。",
+        "zh-TW": "回合開始時，恢復攻擊力80%的生命力。",
+        "zh-CN": "回合开始时，恢复攻击力80%的生命力。"
       },
       "image": "images/buffs/BUFF_CONTINUOUS_HEAL.webp"
     },
@@ -1394,7 +1394,7 @@
       "desc": {
         "ko-KR": "전체 공격에 피격 시 받는 피해량이 20% 증가합니다.",
         "en-US": "Damage taken from all-target attacks increases by 20%.",
-        "ja-JP": "全体攻撃による被ダメージが20%増加する。",
+        "ja-JP": "全体攻撃を受けた時、被ダメージが20％上がる。",
         "zh-TW": "受到全體攻擊時，所受傷害量增加20%。",
         "zh-CN": "受到全体攻击时，所受伤害量增加20%。"
       },
@@ -2218,7 +2218,7 @@
       "desc": {
         "ko-KR": "전체 공격에 피격 시 받는 피해량이 20% 증가합니다.",
         "en-US": "Damage taken from all-target attacks increases by 20%.",
-        "ja-JP": "全体攻撃による被ダメージが20%増加する。",
+        "ja-JP": "全体攻撃を受けた時、被ダメージが20％上がる。",
         "zh-TW": "受到全體攻擊時，所受傷害量增加20%。",
         "zh-CN": "受到全体攻击时，所受伤害量增加20%。"
       },
@@ -2597,8 +2597,8 @@
       },
       "desc": {
         "ko-KR": "효과 저항이 20%, 속도가 10% 감소합니다.",
-        "en-US": "Effect RES decreases by 20% and SPD by 10%.",
-        "ja-JP": "効果耐性が20%、速度が10%低下する。",
+        "en-US": "Reduces Effect RES by 20% and SPD by 10%.",
+        "ja-JP": "効果耐性が20%、速度が10%減少する。",
         "zh-TW": "效果抗性減少20%，速度減少10%。",
         "zh-CN": "效果抗性减少20%，速度减少10%。"
       },
@@ -2658,7 +2658,7 @@
       "desc": {
         "ko-KR": "다른 아군이 있을 경우 공격 대상으로 선택될 수 없습니다. 피격 시 해제되지 않으며 은신과 관련된 효과에 영향을 받습니다. 은신의 선제 방어 발생 무시 효과는 적용되지 않습니다.",
         "en-US": "Cannot be selected as an attack target while another ally is present. Is not removed when attacked and is affected by effects related to Stealth. The Stealth effect that prevents Preemptive Guard from triggering does not apply.",
-        "ja-JP": "他の味方がいる場合、攻撃対象として選択できない。攻撃を受けても解除されなく、潜伏に関連する効果に影響を受けます。潜伏の先制防御無視効果は適用されない。",
+        "ja-JP": "他の味方がいる場合、攻撃対象として選択できない。攻撃を受けても解除されなく、潜伏に関連する効果に影響を受ける。潜伏の先制防御無視効果は適用されない。",
         "zh-TW": "有其他我軍時，無法被選為攻擊目標。受到攻擊時不會解除，且會受到與隱身相關效果的影響。隱身的無視主動防禦發動效果不適用。",
         "zh-CN": "有其他我军时，无法被选为攻击目标。受到攻击时不会解除，且会受到与隐身相关效果的影响。隐身的无视主动防御发动效果不适用。"
       },
@@ -2837,8 +2837,8 @@
       },
       "desc": {
         "ko-KR": "공격력이 10% 감소합니다.",
-        "en-US": "ATK decreases by 10%.",
-        "ja-JP": "攻撃力が10%低下する。",
+        "en-US": "Reduces ATK by 10%.",
+        "ja-JP": "攻撃力が10%減少する。",
         "zh-TW": "攻擊力減少10%。",
         "zh-CN": "攻击力减少10%。"
       },
@@ -2876,11 +2876,11 @@
         "zh-CN": "兔子先生的调查咨询"
       },
       "desc": {
-        "ko-KR": "치명타 확률이 15% 증가합니다.",
-        "en-US": "CRIT Rate increases by 15%.",
-        "ja-JP": "会心率が15%上がる。",
-        "zh-TW": "暴擊率增加15%。",
-        "zh-CN": "暴击率增加15%。"
+        "ko-KR": "치명타 확률이 20% 증가하고 속도가 15% 증가합니다.",
+        "en-US": "Increases CRIT Rate by 20% and SPD by 15%.",
+        "ja-JP": "会心率が20％上がり、速度が15％上がる。",
+        "zh-TW": "暴擊率增加20%，速度額增加15%。",
+        "zh-CN": "暴击率增加20%，速度额增加15%。"
       },
       "image": "images/buffs/BUFF_MR_RABBIT_INVESTIGATION_START.webp"
     },
@@ -3596,9 +3596,9 @@
         "zh-CN": "烙印"
       },
       "desc": {
-        "ko-KR": "공허징벌자가 해당 유닛을 우선적으로 공격합니다.",
-        "en-US": "The Void Punisher prioritizes attacking this unit.",
-        "ja-JP": "空虚の懲罰者がこのユニットを優先的に攻撃する。",
+        "ko-KR": "공허목도자가 해당 유닛을 우선적으로 공격합니다.",
+        "en-US": "The Void Witness prioritizes attacking this unit.",
+        "ja-JP": "空虚の目撃者がこのユニットを優先的に攻撃する。",
         "zh-TW": "虛空懲罰者會優先攻擊該角色。",
         "zh-CN": "虚空惩罚者会优先攻击该角色。"
       },
@@ -4395,7 +4395,7 @@
       "str_id": "BI_TUNER_CROWN_PURPLE_1",
       "kind": "buff",
       "name": {
-        "ko-KR": "악상",
+        "ko-KR": "악상(해제불가)",
         "en-US": "Motif",
         "ja-JP": "楽想",
         "zh-TW": "樂思",
@@ -4484,7 +4484,7 @@
       "desc": {
         "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
         "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
-        "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
+        "ja-JP": "味方がダメージを受けると、そのダメージの30％を代わりに受ける。ダメージの分配効果は最も高い効果のみ適用される。",
         "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
         "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
       },
@@ -4684,7 +4684,7 @@
       "desc": {
         "ko-KR": "아군이 받는 피해의 30%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다.",
         "en-US": "Takes 30% of damage received by allies in their place. Only the highest damage-sharing effect applies.",
-        "ja-JP": "味方が被ダメージの30%を自分が代わりに受ける。ダメージの分配効果は最も高い効果のみが適用される。",
+        "ja-JP": "味方がダメージを受けると、そのダメージの30％を代わりに受ける。ダメージの分配効果は最も高い効果のみ適用される。",
         "zh-TW": "代替我軍承受其所受傷害的30%。傷害量分攤效果僅套用最高效果。",
         "zh-CN": "代替我军承受其所受伤害的30%。伤害量分摊效果仅适用最高效果。"
       },
