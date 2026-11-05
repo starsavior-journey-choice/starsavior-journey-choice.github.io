@@ -161871,7 +161871,7 @@
               "level": 1,
               "skill_desc": {
                 "ko-KR": "베라가 아군을 위한 특제 소포 배달을 완료합니다. 아군 전체의 생명력을 회복시키고 2턴 간 <b><color=#DD982C>특급 배송</color></b> 1개를 발생시킨 후 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 3개 부여합니다. 아군 대상이 달 속성이라면 회복량이 증가합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다.",
-                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 2 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
+                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 1 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
                 "ja-JP": "ベラが味方のための特製小包配達を完了する。味方全体のHPを回復させ、2ターン<b><color=#DD982C>エクスプレス配送</color></b>を1個発生させた後、自身に<b><color=#DD982C>冷却</color></b>スタックを3個付与する。味方対象が月属性であれば、回復量が上がる。回復量は自身の最大HPに比例して上がる。",
                 "zh-TW": "貝拉完成為我軍準備的特製包裹配送。恢復全體我軍生命力，並獲得2回合<b><color=#DD982C>特快送貨</color></b>1個後，賦予自身3層<b><color=#DD982C>冷凍</color></b>。若我軍目標為月亮屬性，則增加恢復量。恢復量依自身最大生命力比例增加。",
                 "zh-CN": "贝拉完成为我军准备的特制包裹配送。恢复全体我军生命力，并获得2回合<b><color=#DD982C>特快送货</color></b>1个后，赋予自身3层<b><color=#DD982C>冷冻</color></b>。若我军目标为月亮属性，则增加恢复量。恢复量依自身最大生命力比例增加。"
@@ -161925,7 +161925,7 @@
               "level": 2,
               "skill_desc": {
                 "ko-KR": "베라가 아군을 위한 특제 소포 배달을 완료합니다. 아군 전체의 생명력을 회복시키고 2턴 간 <b><color=#DD982C>특급 배송</color></b> 1개를 발생시킨 후 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 3개 부여합니다. 아군 대상이 달 속성이라면 회복량이 증가합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다.",
-                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 2 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
+                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 1 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
                 "ja-JP": "ベラが味方のための特製小包配達を完了する。味方全体のHPを回復させ、2ターン<b><color=#DD982C>エクスプレス配送</color></b>を1個発生させた後、自身に<b><color=#DD982C>冷却</color></b>スタックを3個付与する。味方対象が月属性であれば、回復量が上がる。回復量は自身の最大HPに比例して上がる。",
                 "zh-TW": "貝拉完成為我軍準備的特製包裹配送。恢復全體我軍生命力，並獲得2回合<b><color=#DD982C>特快送貨</color></b>1個後，賦予自身3層<b><color=#DD982C>冷凍</color></b>。若我軍目標為月亮屬性，則增加恢復量。恢復量依自身最大生命力比例增加。",
                 "zh-CN": "贝拉完成为我军准备的特制包裹配送。恢复全体我军生命力，并获得2回合<b><color=#DD982C>特快送货</color></b>1个后，赋予自身3层<b><color=#DD982C>冷冻</color></b>。若我军目标为月亮属性，则增加恢复量。恢复量依自身最大生命力比例增加。"
@@ -161962,7 +161962,7 @@
               "level": 3,
               "skill_desc": {
                 "ko-KR": "베라가 아군을 위한 특제 소포 배달을 완료합니다. 아군 전체의 생명력을 회복시키고 2턴 간 <b><color=#DD982C>특급 배송</color></b> 1개를 발생시킨 후 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 3개 부여합니다. 아군 대상이 달 속성이라면 회복량이 증가합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다.",
-                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 2 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
+                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 1 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
                 "ja-JP": "ベラが味方のための特製小包配達を完了する。味方全体のHPを回復させ、2ターン<b><color=#DD982C>エクスプレス配送</color></b>を1個発生させた後、自身に<b><color=#DD982C>冷却</color></b>スタックを3個付与する。味方対象が月属性であれば、回復量が上がる。回復量は自身の最大HPに比例して上がる。",
                 "zh-TW": "貝拉完成為我軍準備的特製包裹配送。恢復全體我軍生命力，並獲得2回合<b><color=#DD982C>特快送貨</color></b>1個後，賦予自身3層<b><color=#DD982C>冷凍</color></b>。若我軍目標為月亮屬性，則增加恢復量。恢復量依自身最大生命力比例增加。",
                 "zh-CN": "贝拉完成为我军准备的特制包裹配送。恢复全体我军生命力，并获得2回合<b><color=#DD982C>特快送货</color></b>1个后，赋予自身3层<b><color=#DD982C>冷冻</color></b>。若我军目标为月亮属性，则增加恢复量。恢复量依自身最大生命力比例增加。"
@@ -161999,7 +161999,7 @@
               "level": 4,
               "skill_desc": {
                 "ko-KR": "베라가 아군을 위한 특제 소포 배달을 완료합니다. 아군 전체의 생명력을 회복시키고 2턴 간 <b><color=#DD982C>특급 배송</color></b> 1개를 발생시킨 후 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 3개 부여합니다. 아군 대상이 달 속성이라면 회복량이 증가합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다.",
-                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 2 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
+                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 1 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
                 "ja-JP": "ベラが味方のための特製小包配達を完了する。味方全体のHPを回復させ、2ターン<b><color=#DD982C>エクスプレス配送</color></b>を1個発生させた後、自身に<b><color=#DD982C>冷却</color></b>スタックを3個付与する。味方対象が月属性であれば、回復量が上がる。回復量は自身の最大HPに比例して上がる。",
                 "zh-TW": "貝拉完成為我軍準備的特製包裹配送。恢復全體我軍生命力，並獲得2回合<b><color=#DD982C>特快送貨</color></b>1個後，賦予自身3層<b><color=#DD982C>冷凍</color></b>。若我軍目標為月亮屬性，則增加恢復量。恢復量依自身最大生命力比例增加。",
                 "zh-CN": "贝拉完成为我军准备的特制包裹配送。恢复全体我军生命力，并获得2回合<b><color=#DD982C>特快送货</color></b>1个后，赋予自身3层<b><color=#DD982C>冷冻</color></b>。若我军目标为月亮属性，则增加恢复量。恢复量依自身最大生命力比例增加。"
@@ -162029,7 +162029,7 @@
               "level": 5,
               "skill_desc": {
                 "ko-KR": "베라가 아군을 위한 특제 소포 배달을 완료합니다. 아군 전체의 생명력을 회복시키고 2턴 간 <b><color=#DD982C>특급 배송</color></b> 1개를 발생시킨 후 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 3개 부여합니다. 아군 대상이 달 속성이라면 회복량이 증가합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다.",
-                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 2 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
+                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 1 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
                 "ja-JP": "ベラが味方のための特製小包配達を完了する。味方全体のHPを回復させ、2ターン<b><color=#DD982C>エクスプレス配送</color></b>を1個発生させた後、自身に<b><color=#DD982C>冷却</color></b>スタックを3個付与する。味方対象が月属性であれば、回復量が上がる。回復量は自身の最大HPに比例して上がる。",
                 "zh-TW": "貝拉完成為我軍準備的特製包裹配送。恢復全體我軍生命力，並獲得2回合<b><color=#DD982C>特快送貨</color></b>1個後，賦予自身3層<b><color=#DD982C>冷凍</color></b>。若我軍目標為月亮屬性，則增加恢復量。恢復量依自身最大生命力比例增加。",
                 "zh-CN": "贝拉完成为我军准备的特制包裹配送。恢复全体我军生命力，并获得2回合<b><color=#DD982C>特快送货</color></b>1个后，赋予自身3层<b><color=#DD982C>冷冻</color></b>。若我军目标为月亮属性，则增加恢复量。恢复量依自身最大生命力比例增加。"
@@ -162070,7 +162070,7 @@
               "level": 6,
               "skill_desc": {
                 "ko-KR": "베라가 아군을 위한 특제 소포 배달을 완료합니다. 아군 전체의 생명력을 회복시키고 2턴 간 <b><color=#DD982C>특급 배송</color></b> 1개를 발생시킨 후 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 3개 부여합니다. 아군 대상이 달 속성이라면 회복량이 증가합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다.",
-                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 2 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
+                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 1 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
                 "ja-JP": "ベラが味方のための特製小包配達を完了する。味方全体のHPを回復させ、2ターン<b><color=#DD982C>エクスプレス配送</color></b>を1個発生させた後、自身に<b><color=#DD982C>冷却</color></b>スタックを3個付与する。味方対象が月属性であれば、回復量が上がる。回復量は自身の最大HPに比例して上がる。",
                 "zh-TW": "貝拉完成為我軍準備的特製包裹配送。恢復全體我軍生命力，並獲得2回合<b><color=#DD982C>特快送貨</color></b>1個後，賦予自身3層<b><color=#DD982C>冷凍</color></b>。若我軍目標為月亮屬性，則增加恢復量。恢復量依自身最大生命力比例增加。",
                 "zh-CN": "贝拉完成为我军准备的特制包裹配送。恢复全体我军生命力，并获得2回合<b><color=#DD982C>特快送货</color></b>1个后，赋予自身3层<b><color=#DD982C>冷冻</color></b>。若我军目标为月亮属性，则增加恢复量。恢复量依自身最大生命力比例增加。"
@@ -162115,7 +162115,7 @@
               "level": 7,
               "skill_desc": {
                 "ko-KR": "베라가 아군을 위한 특제 소포 배달을 완료합니다. 아군 전체의 생명력을 회복시키고 2턴 간 <b><color=#DD982C>특급 배송</color></b> 1개를 발생시킨 후 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 3개 부여합니다. 아군 대상이 달 속성이라면 회복량이 증가합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다.",
-                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 2 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
+                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 1 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
                 "ja-JP": "ベラが味方のための特製小包配達を完了する。味方全体のHPを回復させ、2ターン<b><color=#DD982C>エクスプレス配送</color></b>を1個発生させた後、自身に<b><color=#DD982C>冷却</color></b>スタックを3個付与する。味方対象が月属性であれば、回復量が上がる。回復量は自身の最大HPに比例して上がる。",
                 "zh-TW": "貝拉完成為我軍準備的特製包裹配送。恢復全體我軍生命力，並獲得2回合<b><color=#DD982C>特快送貨</color></b>1個後，賦予自身3層<b><color=#DD982C>冷凍</color></b>。若我軍目標為月亮屬性，則增加恢復量。恢復量依自身最大生命力比例增加。",
                 "zh-CN": "贝拉完成为我军准备的特制包裹配送。恢复全体我军生命力，并获得2回合<b><color=#DD982C>特快送货</color></b>1个后，赋予自身3层<b><color=#DD982C>冷冻</color></b>。若我军目标为月亮属性，则增加恢复量。恢复量依自身最大生命力比例增加。"
@@ -162160,7 +162160,7 @@
               "level": 8,
               "skill_desc": {
                 "ko-KR": "베라가 아군을 위한 특제 소포 배달을 완료합니다. 아군 전체의 생명력을 회복시키고 2턴 간 <b><color=#DD982C>특급 배송</color></b> 1개를 발생시킨 후 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 3개 부여합니다. 아군 대상이 달 속성이라면 회복량이 증가합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다.",
-                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 2 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
+                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 1 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
                 "ja-JP": "ベラが味方のための特製小包配達を完了する。味方全体のHPを回復させ、2ターン<b><color=#DD982C>エクスプレス配送</color></b>を1個発生させた後、自身に<b><color=#DD982C>冷却</color></b>スタックを3個付与する。味方対象が月属性であれば、回復量が上がる。回復量は自身の最大HPに比例して上がる。",
                 "zh-TW": "貝拉完成為我軍準備的特製包裹配送。恢復全體我軍生命力，並獲得2回合<b><color=#DD982C>特快送貨</color></b>1個後，賦予自身3層<b><color=#DD982C>冷凍</color></b>。若我軍目標為月亮屬性，則增加恢復量。恢復量依自身最大生命力比例增加。",
                 "zh-CN": "贝拉完成为我军准备的特制包裹配送。恢复全体我军生命力，并获得2回合<b><color=#DD982C>特快送货</color></b>1个后，赋予自身3层<b><color=#DD982C>冷冻</color></b>。若我军目标为月亮属性，则增加恢复量。恢复量依自身最大生命力比例增加。"
@@ -162194,7 +162194,7 @@
               "level": 9,
               "skill_desc": {
                 "ko-KR": "베라가 아군을 위한 특제 소포 배달을 완료합니다. 아군 전체의 생명력을 회복시키고 2턴 간 <b><color=#DD982C>특급 배송</color></b> 1개를 발생시킨 후 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 3개 부여합니다. 아군 대상이 달 속성이라면 회복량이 증가합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다.",
-                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 2 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
+                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 1 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
                 "ja-JP": "ベラが味方のための特製小包配達を完了する。味方全体のHPを回復させ、2ターン<b><color=#DD982C>エクスプレス配送</color></b>を1個発生させた後、自身に<b><color=#DD982C>冷却</color></b>スタックを3個付与する。味方対象が月属性であれば、回復量が上がる。回復量は自身の最大HPに比例して上がる。",
                 "zh-TW": "貝拉完成為我軍準備的特製包裹配送。恢復全體我軍生命力，並獲得2回合<b><color=#DD982C>特快送貨</color></b>1個後，賦予自身3層<b><color=#DD982C>冷凍</color></b>。若我軍目標為月亮屬性，則增加恢復量。恢復量依自身最大生命力比例增加。",
                 "zh-CN": "贝拉完成为我军准备的特制包裹配送。恢复全体我军生命力，并获得2回合<b><color=#DD982C>特快送货</color></b>1个后，赋予自身3层<b><color=#DD982C>冷冻</color></b>。若我军目标为月亮属性，则增加恢复量。恢复量依自身最大生命力比例增加。"
@@ -162239,7 +162239,7 @@
               "level": 10,
               "skill_desc": {
                 "ko-KR": "베라가 아군을 위한 특제 소포 배달을 완료합니다. 아군 전체의 생명력을 회복시키고 2턴 간 <b><color=#DD982C>특급 배송</color></b> 1개를 발생시킨 후 자신에게 <b><color=#DD982C>냉각</color></b> 스택을 3개 부여합니다. 아군 대상이 달 속성이라면 회복량이 증가합니다. 회복량은 자신의 최대 생명력에 비례해 증가합니다.",
-                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 2 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
+                "en-US": "Vera completes a special delivery. Restores all allies' HP. Grants self 1 stack of <b><color=#DD982C>Express Delivery</color></b> for 2 turns. Grants self 3 stacks of <b><color=#DD982C>Chill</color></b>. Recovery increases if the ally is Moon Attribute. Recovery is proportional to self Max HP.",
                 "ja-JP": "ベラが味方のための特製小包配達を完了する。味方全体のHPを回復させ、2ターン<b><color=#DD982C>エクスプレス配送</color></b>を1個発生させた後、自身に<b><color=#DD982C>冷却</color></b>スタックを3個付与する。味方対象が月属性であれば、回復量が上がる。回復量は自身の最大HPに比例して上がる。",
                 "zh-TW": "貝拉完成為我軍準備的特製包裹配送。恢復全體我軍生命力，並獲得2回合<b><color=#DD982C>特快送貨</color></b>1個後，賦予自身3層<b><color=#DD982C>冷凍</color></b>。若我軍目標為月亮屬性，則增加恢復量。恢復量依自身最大生命力比例增加。",
                 "zh-CN": "贝拉完成为我军准备的特制包裹配送。恢复全体我军生命力，并获得2回合<b><color=#DD982C>特快送货</color></b>1个后，赋予自身3层<b><color=#DD982C>冷冻</color></b>。若我军目标为月亮属性，则增加恢复量。恢复量依自身最大生命力比例增加。"
@@ -188378,7 +188378,7 @@
             "skill_desc": {
               "ko-KR": "유미나의 공격력이 <b><color=#2A80D8>10%</color></b> 증가합니다. 유미나가 타격 후 자신의 공격력이 <b><color=#2A80D8>3%</color></b>씩 증가합니다. 최대 5회 중첩됩니다. 치명타 발생 시 자신의 행동 게이지를 <b><color=#2A80D8>12%</color></b> 증가시킵니다.",
               "en-US": "Increases Yoo Mina's ATK by <b><color=#2A80D8>10%</color></b>. Increases Yoo Mina's ATK by <b><color=#2A80D8>3%</color></b> after attacking. Stacks up to 5 times. Increases self Action Gauge by <b><color=#2A80D8>12%</color></b> on Critical Hit.",
-              "ja-JP": "ヤナギ・ミナの攻撃力が<b><color=#2A80D8>10％</color></b>上がる。ヤナギ・ミナが攻撃後、自身の攻撃力が<b><color=#2A80D8>3％</color></b>ずつ上がる。最大10回までスタック可能。会心が発生した時、自身の行動ゲージを<b><color=#2A80D8>12％</color></b>増やす。",
+              "ja-JP": "ヤナギ・ミナの攻撃力が<b><color=#2A80D8>10％</color></b>上がる。ヤナギ・ミナが攻撃後、自身の攻撃力が<b><color=#2A80D8>3％</color></b>ずつ上がる。最大5回までスタック可能。会心が発生した時、自身の行動ゲージを<b><color=#2A80D8>12％</color></b>増やす。",
               "zh-TW": "劉米娜的攻擊力增加<b><color=#2A80D8>10%</color></b>。劉米娜攻擊後使自身攻擊力增加<b><color=#2A80D8>3%</color></b>。最多可疊加5次。發生暴擊時，自身的行動條增加<b><color=#2A80D8>12%</color></b>。",
               "zh-CN": "刘米娜的攻击力增加<b><color=#2A80D8>10%</color></b>。刘米娜攻击后使自身攻击力增加<b><color=#2A80D8>3%</color></b>。最多可叠加5次。发生暴击时，自身的行动条增加<b><color=#2A80D8>12%</color></b>。"
             },
@@ -188426,7 +188426,7 @@
             "skill_desc": {
               "ko-KR": "유미나의 공격력이 <b><color=#2A80D8>15%</color></b> 증가합니다. 유미나가 타격 후 자신의 공격력이 <b><color=#2A80D8>4%</color></b>씩 증가합니다. 최대 5회 중첩됩니다. 치명타 발생 시 자신의 행동 게이지를 <b><color=#2A80D8>15%</color></b> 증가시킵니다.",
               "en-US": "Increases Yoo Mina's ATK by <b><color=#2A80D8>15%</color></b>. Increases Yoo Mina's ATK by <b><color=#2A80D8>4%</color></b> after attacking. Stacks up to 5 times. Increases self Action Gauge by <b><color=#2A80D8>15%</color></b> on Critical Hit.",
-              "ja-JP": "ヤナギ・ミナの攻撃力が<b><color=#2A80D8>15％</color></b>上がる。ヤナギ・ミナが攻撃後、自身の攻撃力が<b><color=#2A80D8>4％</color></b>ずつ上がる。最大15回までスタック可能。会心が発生した時、自身の行動ゲージを<b><color=#2A80D8>15％</color></b>増やす。",
+              "ja-JP": "ヤナギ・ミナの攻撃力が<b><color=#2A80D8>15％</color></b>上がる。ヤナギ・ミナが攻撃後、自身の攻撃力が<b><color=#2A80D8>4％</color></b>ずつ上がる。最大5回までスタック可能。会心が発生した時、自身の行動ゲージを<b><color=#2A80D8>15％</color></b>増やす。",
               "zh-TW": "劉米娜的攻擊力增加<b><color=#2A80D8>15%</color></b>。劉米娜攻擊後使自身攻擊力增加<b><color=#2A80D8>4%</color></b>。最多可疊加5次。發生暴擊時，自身的行動條增加<b><color=#2A80D8>15%</color></b>。",
               "zh-CN": "刘米娜的攻击力增加<b><color=#2A80D8>15%</color></b>。刘米娜攻击后使自身攻击力增加<b><color=#2A80D8>4%</color></b>。最多可叠加5次。发生暴击时，自身的行动条增加<b><color=#2A80D8>15%</color></b>。"
             },

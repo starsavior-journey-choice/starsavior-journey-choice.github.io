@@ -296814,10 +296814,10 @@
         },
         "desc": {
           "ko-KR": "대낫에 수확한 영혼을 모아 적 전체를 공격합니다. 자신에게 3턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 적 전체에게 100% 확률로 3턴 간 <b><color=#DD982C>속도 감소</color></b>를 발생시킵니다. 자신의 행동 게이지를 50% 증가시킵니다.",
-          "en-US": "Gathers harvested souls into the giant scythe and attacks all enemies. Grants self <b><color=#DD982C>SPD Up</color></b> for 2 turns and inflicts all enemies with <b><color=#DD982C>SPD Down</color></b> for 2 turns with a 100% chance. Increases self Action Gauge by 50%.",
+          "en-US": "Gathers harvested souls into the giant scythe and attacks all enemies. Grants self <b><color=#DD982C>SPD Up</color></b> for 3 turns and inflicts all enemies with <b><color=#DD982C>SPD Down</color></b> for 3 turns with a 100% chance. Increases self Action Gauge by 50%.",
           "ja-JP": "大鎌で収穫した魂をまとめ、敵全体を攻撃する。自身に3ターン<b><color=#DD982C>速度アップ</color></b>を発生させ、敵全体に100％で3ターン<b><color=#DD982C>速度ダウン</color></b>を発生させる。自身の行動ゲージを50％増やす。",
-          "zh-TW": "聚集巨型鐮刀收割的靈魂，攻擊全體敵人。自身獲得2回合<b><color=#DD982C>速度增加</color></b>，且有100%的機率對全體敵人造成2回合<b><color=#DD982C>速度減少</color></b>效果，並使自身行動條增加30%。",
-          "zh-CN": "聚集巨型镰刀收割的灵魂，攻击全体敌人。自身获得2回合<b><color=#DD982C>速度增加</color></b>，且有100%的几率对全体敌人造成2回合<b><color=#DD982C>速度减少</color></b>效果，并使自身行动条增加30%。"
+          "zh-TW": "聚集巨型鐮刀收割的靈魂，攻擊全體敵人。自身獲得3回合<b><color=#DD982C>速度增加</color></b>，且有100%的機率對全體敵人造成3回合<b><color=#DD982C>速度減少</color></b>效果，並使自身行動條增加50%。",
+          "zh-CN": "聚集巨型镰刀收割的灵魂，攻击全体敌人。自身获得3回合<b><color=#DD982C>速度增加</color></b>，且有100%的概率对全体敌人造成3回合<b><color=#DD982C>速度减少</color></b>效果，并使自身行动条增加50%。"
         },
         "type": 2,
         "cooltime": 4,
@@ -302283,10 +302283,10 @@
         },
         "desc": {
           "ko-KR": "대낫에 수확한 영혼을 모아 적 전체를 공격합니다. 자신에게 3턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 적 전체에게 100% 확률로 3턴 간 <b><color=#DD982C>속도 감소</color></b>를 발생시킵니다. 자신의 행동 게이지를 50% 증가시킵니다.",
-          "en-US": "Gathers harvested souls into the giant scythe and attacks all enemies. Grants self <b><color=#DD982C>SPD Up</color></b> for 2 turns and inflicts all enemies with <b><color=#DD982C>SPD Down</color></b> for 2 turns with a 100% chance. Increases self Action Gauge by 50%.",
+          "en-US": "Gathers harvested souls into the giant scythe and attacks all enemies. Grants self <b><color=#DD982C>SPD Up</color></b> for 3 turns and inflicts all enemies with <b><color=#DD982C>SPD Down</color></b> for 3 turns with a 100% chance. Increases self Action Gauge by 50%.",
           "ja-JP": "大鎌で収穫した魂をまとめ、敵全体を攻撃する。自身に3ターン<b><color=#DD982C>速度アップ</color></b>を発生させ、敵全体に100％で3ターン<b><color=#DD982C>速度ダウン</color></b>を発生させる。自身の行動ゲージを50％増やす。",
-          "zh-TW": "聚集巨型鐮刀收割的靈魂，攻擊全體敵人。自身獲得2回合<b><color=#DD982C>速度增加</color></b>，且有100%的機率對全體敵人造成2回合<b><color=#DD982C>速度減少</color></b>效果，並使自身行動條增加30%。",
-          "zh-CN": "聚集巨型镰刀收割的灵魂，攻击全体敌人。自身获得2回合<b><color=#DD982C>速度增加</color></b>，且有100%的几率对全体敌人造成2回合<b><color=#DD982C>速度减少</color></b>效果，并使自身行动条增加30%。"
+          "zh-TW": "聚集巨型鐮刀收割的靈魂，攻擊全體敵人。自身獲得3回合<b><color=#DD982C>速度增加</color></b>，且有100%的機率對全體敵人造成3回合<b><color=#DD982C>速度減少</color></b>效果，並使自身行動條增加50%。",
+          "zh-CN": "聚集巨型镰刀收割的灵魂，攻击全体敌人。自身获得3回合<b><color=#DD982C>速度增加</color></b>，且有100%的概率对全体敌人造成3回合<b><color=#DD982C>速度减少</color></b>效果，并使自身行动条增加50%。"
         },
         "type": 2,
         "cooltime": 4,
@@ -308985,8 +308985,8 @@
           "ko-KR": "피격 후 자신의 생명력이 70% 이하이면 <b><color=#DD982C>창궐</color></b>을 발동합니다. 피격 후 자신의 생명력이 30% 이하이면 <b><color=#DD982C>창궐</color></b>을 발동합니다. 피격 후 효과는 각각 전투 중 1회만 발생합니다.",
           "en-US": "If self HP is 70% or below after being attacked, activates <b><color=#DD982C>Proliferation</color></b>. If self HP is 30% or below after being attacked, activates <b><color=#DD982C>Proliferation</color></b>. Each effect can only trigger once per battle.",
           "ja-JP": "攻撃を受けた後、自身のHPが70％以下の場合、<b><color=#DD982C>猖獗</color></b>を発動する。攻撃を受けた後、自身のHPが30％以下の場合、<b><color=#DD982C>猖獗</color></b>を発動する。攻撃を受けた後の効果は、戦闘中それぞれ1回のみ発生する。",
-          "zh-TW": "受到特殊技攻擊達7次後，對隨機敵人造成海市蜃樓</color></b>。受到攻擊後，若自身生命力為30%以下，則發動<b><color=#DD982C>湧現的幻影</color></b>。受到攻擊後的後效果在戰鬥中僅觸發1次。",
-          "zh-CN": "受到特殊技攻击达7次后，对随机敌人造成海市蜃楼</color></b>。受到攻击后，若自身生命力为30%以下，则发动<b><color=#DD982C>涌现的幻影</color></b>。受到攻击后的后效果在战斗中仅触发1次。"
+          "zh-TW": "受到攻擊後，若自身生命力為70%以下，則發動<b><color=#DD982C>猖獗</color></b>。受到攻擊後，若自身生命力為30%以下，則發動<b><color=#DD982C>猖獗</color></b>。受到攻擊後的效果在戰鬥中僅觸發1次。",
+          "zh-CN": "受到攻击后，若自身生命力为70%以下，则发动<b><color=#DD982C>猖獗</color></b>。受到攻击后，若自身生命力为30%以下，则发动<b><color=#DD982C>猖獗</color></b>。受到攻击后的效果在战斗中仅触发1次。"
         },
         "type": 0,
         "cooltime": 0,
@@ -312808,8 +312808,8 @@
           "ko-KR": "불안과 걱정을 이겨내기 위해 필사적인 기도를 올립니다. 아군 대상에게 2턴 간 <b><color=#DD982C>성스러운 가호</color></b>와 <b><color=#DD982C>공격력 증가</color></b>를 발생시킵니다.",
           "en-US": "Elisa offers a desperate prayer to overcome her fears and worries. Grants an ally <b><color=#DD982C>Holy Blessing</color></b> and <b><color=#DD982C>ATK Up</color></b> for 2 turns.",
           "ja-JP": "不安や心配を克服するため、必死の祈りを捧げる。味方対象に2ターン、<b><color=#DD982C>聖なる加護</color></b>と<b><color=#DD982C>攻撃力アップ</color></b>を発生させる。",
-          "zh-TW": "以詛咒綑綁多數敵人後，再猛力砸下。有100%的機率對全體敵人造成1回合<b><color=#DD982C>攻擊力減少</color></b>效果。",
-          "zh-CN": "以诅咒捆绑多数敌人后，再猛力砸下。有100%的机率对全体敌人造成1回合<b><color=#DD982C>攻击力减少</color></b>效果。"
+          "zh-TW": "為了克服不安與擔憂，拚命地獻上祈禱。對我軍目標施加2回合的<b><color=#DD982C>聖潔的庇佑</color></b>與<b><color=#DD982C>攻擊力增加</color></b>。",
+          "zh-CN": "为了克服不安与担忧，拼命地献上祈祷。对我军目标施加2回合的<b><color=#DD982C>圣洁的庇佑</color></b>与<b><color=#DD982C>攻击力增加</color></b>。"
         },
         "type": 2,
         "cooltime": 4,
@@ -312869,8 +312869,8 @@
           "ko-KR": "믿음이 절망 속에서 기적을 부릅니다. 아군 대상에게 1턴 간 <b><color=#DD982C>성스러운 가호</color></b>와 <b><color=#DD982C>방어력 증가</color></b>를 발생시킵니다.",
           "en-US": "Elisa's faith summons a miracle in the depths of despair. Grants an ally <b><color=#DD982C>Holy Blessing</color></b> and <b><color=#DD982C>DEF Up</color></b> for 1 turn.",
           "ja-JP": "信念が絶望の中で奇跡を呼び起こす。味方対象に1ターン、<b><color=#DD982C>聖なる加護</color></b>と<b><color=#DD982C>防御力アップ</color></b>を発生させる。",
-          "zh-TW": "對無禮的不速之客施展實力，讓其認識到自己的錯誤。貫穿目標20%防禦力。使自身行動條增加10%。",
-          "zh-CN": "对无礼的不速之客施展实力，让其认识到自己的错误。贯穿目标20%防御力。使自身行动条增加10%。"
+          "zh-TW": "信念在絕望中喚來奇蹟。對我軍目標施加1回合的<b><color=#DD982C>聖潔的庇佑</color></b>與<b><color=#DD982C>防禦力增加</color></b>。",
+          "zh-CN": "信念在绝望中唤来奇迹。对我军目标施加1回合的<b><color=#DD982C>圣洁的庇佑</color></b>与<b><color=#DD982C>防御力增加</color></b>。"
         },
         "type": 3,
         "cooltime": 5,
@@ -447999,6 +447999,17 @@
             "healRate": null,
             "barrierStatType": null,
             "barrierRate": null
+          },
+          {
+            "id": 330018404,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
           }
         ]
       },
@@ -448790,6 +448801,17 @@
           },
           {
             "id": 330018403,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
+          },
+          {
+            "id": 330018404,
             "target": "NSETT_SELF",
             "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
             "buff_value": 0,
@@ -449597,6 +449619,17 @@
             "healRate": null,
             "barrierStatType": null,
             "barrierRate": null
+          },
+          {
+            "id": 330018404,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
           }
         ]
       },
@@ -450388,6 +450421,17 @@
           },
           {
             "id": 330018403,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
+          },
+          {
+            "id": 330018404,
             "target": "NSETT_SELF",
             "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
             "buff_value": 0,
@@ -451195,6 +451239,17 @@
             "healRate": null,
             "barrierStatType": null,
             "barrierRate": null
+          },
+          {
+            "id": 330018404,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
           }
         ]
       },
@@ -451986,6 +452041,17 @@
           },
           {
             "id": 330018403,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
+          },
+          {
+            "id": 330018404,
             "target": "NSETT_SELF",
             "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
             "buff_value": 0,
@@ -452793,6 +452859,17 @@
             "healRate": null,
             "barrierStatType": null,
             "barrierRate": null
+          },
+          {
+            "id": 330018404,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
           }
         ]
       },
@@ -453592,6 +453669,17 @@
             "healRate": null,
             "barrierStatType": null,
             "barrierRate": null
+          },
+          {
+            "id": 330018404,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
           }
         ]
       },
@@ -454383,6 +454471,17 @@
           },
           {
             "id": 330018403,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
+          },
+          {
+            "id": 330018404,
             "target": "NSETT_SELF",
             "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
             "buff_value": 0,
@@ -455240,6 +455339,17 @@
             "healRate": null,
             "barrierStatType": null,
             "barrierRate": null
+          },
+          {
+            "id": 330018404,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
           }
         ]
       },
@@ -456081,6 +456191,17 @@
           },
           {
             "id": 330018403,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
+          },
+          {
+            "id": 330018404,
             "target": "NSETT_SELF",
             "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
             "buff_value": 0,
@@ -456938,6 +457059,17 @@
             "healRate": null,
             "barrierStatType": null,
             "barrierRate": null
+          },
+          {
+            "id": 330018404,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
           }
         ]
       },
@@ -457779,6 +457911,17 @@
           },
           {
             "id": 330018403,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
+          },
+          {
+            "id": 330018404,
             "target": "NSETT_SELF",
             "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
             "buff_value": 0,
@@ -458636,6 +458779,17 @@
             "healRate": null,
             "barrierStatType": null,
             "barrierRate": null
+          },
+          {
+            "id": 330018404,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
           }
         ]
       },
@@ -459485,6 +459639,17 @@
             "healRate": null,
             "barrierStatType": null,
             "barrierRate": null
+          },
+          {
+            "id": 330018404,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
           }
         ]
       },
@@ -460326,6 +460491,17 @@
           },
           {
             "id": 330018403,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
+            "buff_value": 0,
+            "buff_active_rate": 10000,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null
+          },
+          {
+            "id": 330018404,
             "target": "NSETT_SELF",
             "buff_str_id": "BI_DELETE_SPECIFIC_BUFF",
             "buff_value": 0,

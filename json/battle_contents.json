@@ -387062,6 +387062,570 @@
             ]
           }
         ]
+      },
+      {
+        "id": 10555,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "벨그라스",
+          "en-US": "Belgras",
+          "ja-JP": "ベルグラス",
+          "zh-TW": "貝爾格拉斯",
+          "zh-CN": "贝尔格拉斯"
+        },
+        "image": "images/battles/UI_COSMO_BOSS_CORRUPTED_TREE_BLACK_01.webp",
+        "battles": [
+          {
+            "id": 1055501,
+            "name": {
+              "ko-KR": "벨그라스",
+              "en-US": "Belgras",
+              "ja-JP": "ベルグラス",
+              "zh-TW": "貝爾格拉斯",
+              "zh-CN": "贝尔格拉斯"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 33450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_TOMB_CROSS_BLACK_COSMO_01",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_CORRUPTED_TREE_PURPLE_BOSS_COSMO_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_WEAPON_BLADE_BLACK_COSMO_01",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8057,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_ATK",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "moon"
+                }
+              },
+              {
+                "id": 8064,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_HP",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "supporter"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055502,
+            "name": {
+              "ko-KR": "벨그라스",
+              "en-US": "Belgras",
+              "ja-JP": "ベルグラス",
+              "zh-TW": "貝爾格拉斯",
+              "zh-CN": "贝尔格拉斯"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 48950,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_TOMB_CROSS_BLACK_COSMO_02",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_CORRUPTED_TREE_PURPLE_BOSS_COSMO_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_WEAPON_BLADE_BLACK_COSMO_02",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "NORMAL",
+            "buffs": [
+              {
+                "id": 8057,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_ATK",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "moon"
+                }
+              },
+              {
+                "id": 8064,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_HP",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "supporter"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055503,
+            "name": {
+              "ko-KR": "벨그라스",
+              "en-US": "Belgras",
+              "ja-JP": "ベルグラス",
+              "zh-TW": "貝爾格拉斯",
+              "zh-CN": "贝尔格拉斯"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_TOMB_CROSS_BLACK_COSMO_03",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_CORRUPTED_TREE_PURPLE_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_WEAPON_BLADE_BLACK_COSMO_03",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "HARD",
+            "buffs": [
+              {
+                "id": 8057,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_ATK",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "moon"
+                }
+              },
+              {
+                "id": 8064,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_HP",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "supporter"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 10556,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "티리아",
+          "en-US": "Tyria",
+          "ja-JP": "ティリア",
+          "zh-TW": "緹莉雅",
+          "zh-CN": "缇莉雅"
+        },
+        "image": "images/battles/UI_COSMO_BOSS_APOSTLE_TYRIA_BLACK_01.webp",
+        "battles": [
+          {
+            "id": 1055601,
+            "name": {
+              "ko-KR": "티리아",
+              "en-US": "Tyria",
+              "ja-JP": "ティリア",
+              "zh-TW": "緹莉雅",
+              "zh-CN": "缇莉雅"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 33450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_TYRIA_BOSS_COSMO_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8062,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_REDUCE",
+                    "value": 1500
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "sun"
+                }
+              },
+              {
+                "id": 8060,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ALL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "caster"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055602,
+            "name": {
+              "ko-KR": "티리아",
+              "en-US": "Tyria",
+              "ja-JP": "ティリア",
+              "zh-TW": "緹莉雅",
+              "zh-CN": "缇莉雅"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 48950,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_TYRIA_BOSS_COSMO_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "NORMAL",
+            "buffs": [
+              {
+                "id": 8062,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_REDUCE",
+                    "value": 1500
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "sun"
+                }
+              },
+              {
+                "id": 8060,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ALL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "caster"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055603,
+            "name": {
+              "ko-KR": "티리아",
+              "en-US": "Tyria",
+              "ja-JP": "ティリア",
+              "zh-TW": "緹莉雅",
+              "zh-CN": "缇莉雅"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_TYRIA_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "HARD",
+            "buffs": [
+              {
+                "id": 8062,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_REDUCE",
+                    "value": 1500
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "sun"
+                }
+              },
+              {
+                "id": 8060,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ALL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "caster"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 10557,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "카넬리아",
+          "en-US": "Carnelia",
+          "ja-JP": "カネリア",
+          "zh-TW": "卡奈莉亞",
+          "zh-CN": "卡奈莉亚"
+        },
+        "image": "images/battles/UI_COSMO_BOSS_MAID_LANTERN_BLACK_01.webp",
+        "battles": [
+          {
+            "id": 1055701,
+            "name": {
+              "ko-KR": "카넬리아",
+              "en-US": "Carnelia",
+              "ja-JP": "カネリア",
+              "zh-TW": "卡奈莉亞",
+              "zh-CN": "卡奈莉亚"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 33450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MAID_LANTERN_DARK_BOSS_COSMO_01",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8068,
+                "stats": [
+                  {
+                    "type": "NST_RATE_EFFECT_EVADE",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "star"
+                }
+              },
+              {
+                "id": 8058,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_SPECIAL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "assassin"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055702,
+            "name": {
+              "ko-KR": "카넬리아",
+              "en-US": "Carnelia",
+              "ja-JP": "カネリア",
+              "zh-TW": "卡奈莉亞",
+              "zh-CN": "卡奈莉亚"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 48950,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MAID_LANTERN_DARK_BOSS_COSMO_02",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "NORMAL",
+            "buffs": [
+              {
+                "id": 8068,
+                "stats": [
+                  {
+                    "type": "NST_RATE_EFFECT_EVADE",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "star"
+                }
+              },
+              {
+                "id": 8058,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_SPECIAL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "assassin"
+                }
+              }
+            ]
+          },
+          {
+            "id": 1055703,
+            "name": {
+              "ko-KR": "카넬리아",
+              "en-US": "Carnelia",
+              "ja-JP": "カネリア",
+              "zh-TW": "卡奈莉亞",
+              "zh-CN": "卡奈莉亚"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MAID_LANTERN_DARK_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "HARD",
+            "buffs": [
+              {
+                "id": 8068,
+                "stats": [
+                  {
+                    "type": "NST_RATE_EFFECT_EVADE",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "star"
+                }
+              },
+              {
+                "id": 8058,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_SPECIAL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "assassin"
+                }
+              }
+            ]
+          }
+        ]
       }
     ]
   },
