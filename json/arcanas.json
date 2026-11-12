@@ -3999,6 +3999,341 @@
     }
   },
   {
+    "id": 7102001,
+    "name": {
+      "ko-KR": "끝나지 않는 춤",
+      "en-US": "Never Ending Dance",
+      "ja-JP": "果てしない舞",
+      "zh-TW": "永不落幕之舞",
+      "zh-CN": "永不落幕之舞"
+    },
+    "char_name": {
+      "ko-KR": "길레",
+      "en-US": "Gille",
+      "ja-JP": "ギーレ",
+      "zh-TW": "吉萊",
+      "zh-CN": "吉莱"
+    },
+    "rarity": "SSR",
+    "main_stat": {
+      "ko-KR": "힘",
+      "en-US": "Strength",
+      "ja-JP": "力",
+      "zh-TW": "力量",
+      "zh-CN": "力量"
+    },
+    "image": "images/cards/ARCANA_APOSTLE_GILLE_SSR_01.webp",
+    "assists": [
+      {
+        "ko-KR": "",
+        "en-US": "",
+        "ja-JP": "",
+        "zh-TW": "",
+        "zh-CN": ""
+      },
+      {
+        "ko-KR": "공용",
+        "en-US": "Universal",
+        "ja-JP": "共用",
+        "zh-TW": "通用",
+        "zh-CN": "通用"
+      }
+    ],
+    "unique_effect": {
+      "name": {
+        "ko-KR": "우아한 춤사위",
+        "en-US": "Graceful Steps",
+        "ja-JP": "優雅な舞い踊り",
+        "zh-TW": "優雅的舞姿",
+        "zh-CN": "优雅的舞姿"
+      },
+      "desc": {
+        "ko-KR": "인연 포인트 <color=#2A80D8>40</color> 이상일 때 추가 잠재력 포인트 획득 +2",
+        "en-US": "When Bond Points are at <color=#2A80D8>40</color> or higher Additional Potential Points +2",
+        "ja-JP": "絆ポイントが<color=#2A80D8>40</color>以上の場合 追加潜在力ポイントの獲得 +2",
+        "zh-TW": "羈絆點數<color=#2A80D8>40</color>以上時 獲得額外潛力點數 +2",
+        "zh-CN": "羁绊点数<color=#2A80D8>40</color>以上时 获得额外潜质点数 +2"
+      },
+      "unlock_level": 35,
+      "promote_per_level": 1,
+      "unique_type": "UPAT_ARCANA_POINT",
+      "unique_cond_value": 40,
+      "active_type": "PT_TRAINNING",
+      "value_type": {
+        "ko-KR": "추가 잠재력 포인트 획득",
+        "en-US": "Additional Potential Points",
+        "ja-JP": "追加潜在力ポイントの獲得",
+        "zh-TW": "獲得額外潛力點數",
+        "zh-CN": "获得额外潜质点数"
+      },
+      "value_int": 2,
+      "value_rate": 0,
+      "value_int_per_promote": 0,
+      "value_rate_per_promote": 0
+    },
+    "journey_start_stats": [
+      {
+        "unlock_level": 20,
+        "promote_per_level": 5,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "인연 포인트 증가",
+          "en-US": "Bond Points Gain",
+          "ja-JP": "絆ポイント増加",
+          "zh-TW": "羈絆點數增加",
+          "zh-CN": "羁绊点数增加"
+        },
+        "value_int": 9,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      }
+    ],
+    "training_effects": [
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "훈련 효과 상승",
+          "en-US": "Training Effectiveness",
+          "ja-JP": "トレーニングの効果上昇",
+          "zh-TW": "訓練效果上升",
+          "zh-CN": "训练效果上升"
+        },
+        "value_int": 0,
+        "value_rate": 1000,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 16
+      },
+      {
+        "unlock_level": 15,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "컨디션 효과 상승",
+          "en-US": "Condition Effect Increase",
+          "ja-JP": "コンディション効果上昇",
+          "zh-TW": "狀態效果提升",
+          "zh-CN": "状态效果提升"
+        },
+        "value_int": 0,
+        "value_rate": 400,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 18
+      },
+      {
+        "unlock_level": 35,
+        "promote_per_level": 5,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "추가 힘 능력치 획득",
+          "en-US": "Additional Strength Stat Gain",
+          "ja-JP": "追加力ステータス獲得",
+          "zh-TW": "額外獲得力量能力值",
+          "zh-CN": "额外获得力量能力值"
+        },
+        "value_int": 1,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      }
+    ],
+    "telepathy_effects": [
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "초감응 훈련 효과 상승",
+          "en-US": "Super Sensory Training Effectiveness",
+          "ja-JP": "超感応トレーニングの効果上昇",
+          "zh-TW": "超感應訓練效果提升",
+          "zh-CN": "超感应训练效果提升"
+        },
+        "value_int": 0,
+        "value_rate": 1400,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 24
+      },
+      {
+        "unlock_level": 20,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "감응 훈련 발생 확률 상승",
+          "en-US": "Sensory Training Chance",
+          "ja-JP": "感応トレーニングの発生率の上昇",
+          "zh-TW": "發生感應訓練機率提升",
+          "zh-CN": "发生感应训练机率提升"
+        },
+        "value_int": 250,
+        "value_rate": 0,
+        "value_int_per_promote": 5,
+        "value_rate_per_promote": 0
+      }
+    ],
+    "support_quest_effects": [],
+    "events": [
+      {
+        "id": 710200101,
+        "name": {
+          "ko-KR": "전설의 새를 찾아서 2",
+          "en-US": "In Search of the Legendary Bird 2",
+          "ja-JP": "伝説の鳥を探して 2",
+          "zh-TW": "尋找傳說中的鳥2",
+          "zh-CN": "寻找传说中的鸟2"
+        },
+        "choices": [
+          {
+            "name": "",
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_JOURNEY_BUFF",
+                  "reward_id": 391
+                }
+              ],
+              [
+                {
+                  "type": "RT_CONDITION",
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 10,
+                  "max": 10
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ]
+      },
+      {
+        "id": 710200102,
+        "name": {
+          "ko-KR": "스텝 바이 스텝",
+          "en-US": "Step by Step",
+          "ja-JP": "ステップ・バイ・ステップ",
+          "zh-TW": "一步一腳印",
+          "zh-CN": "一步一脚印"
+        },
+        "choices": [
+          {
+            "name": "",
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 20001,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAMINA",
+                  "min": 10,
+                  "max": 10
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 15,
+                  "max": 15
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 10,
+                  "max": 10
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ],
+        "req_clear_id": 710200101
+      },
+      {
+        "id": 710200103,
+        "name": {
+          "ko-KR": "사라져도 남는 것",
+          "en-US": "What Remains When It's Gone",
+          "ja-JP": "消えても残るもの",
+          "zh-TW": "即使消逝也會留下的事物",
+          "zh-CN": "即使消逝也会留下的事物"
+        },
+        "choices": [
+          {
+            "name": "",
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 21005,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 23038
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 8,
+                  "max": 8
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 12,
+                  "max": 12
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_ENDURANCE",
+                  "min": 12,
+                  "max": 12
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ],
+        "req_clear_id": 710200102
+      }
+    ],
+    "sp_potential": {
+      "ko-KR": "압도적인 공세",
+      "en-US": "Overwhelming Assault",
+      "ja-JP": "圧倒的な攻勢",
+      "zh-TW": "壓倒性攻勢",
+      "zh-CN": "压倒性攻势"
+    }
+  },
+  {
     "id": 7102101,
     "name": {
       "ko-KR": "친구들과의 산책",
@@ -14266,6 +14601,413 @@
       "ja-JP": "空虚の手振り",
       "zh-TW": "虛空之召",
       "zh-CN": "虚空之召"
+    }
+  },
+  {
+    "id": 7106101,
+    "name": {
+      "ko-KR": "빛바랜 꿈",
+      "en-US": "Faded Dream",
+      "ja-JP": "色褪せた夢",
+      "zh-TW": "褪色之夢",
+      "zh-CN": "褪色之梦"
+    },
+    "char_name": {
+      "ko-KR": "아세라",
+      "en-US": "Asherah",
+      "ja-JP": "アセラ",
+      "zh-TW": "亞瑟菈",
+      "zh-CN": "亚瑟菈"
+    },
+    "rarity": "SSR",
+    "main_stat": {
+      "ko-KR": "힘",
+      "en-US": "Strength",
+      "ja-JP": "力",
+      "zh-TW": "力量",
+      "zh-CN": "力量"
+    },
+    "image": "images/cards/ARCANA_DARK_UNKNOWN_SSR_01.webp",
+    "assists": [
+      {
+        "ko-KR": "",
+        "en-US": "",
+        "ja-JP": "",
+        "zh-TW": "",
+        "zh-CN": ""
+      },
+      {
+        "ko-KR": "공용",
+        "en-US": "Universal",
+        "ja-JP": "共用",
+        "zh-TW": "通用",
+        "zh-CN": "通用"
+      }
+    ],
+    "unique_effect": {
+      "name": {
+        "ko-KR": "소중한 일상",
+        "en-US": "Cherished Days",
+        "ja-JP": "大切な日常",
+        "zh-TW": "珍貴的日常",
+        "zh-CN": "珍贵的日常"
+      },
+      "desc": {
+        "ko-KR": "인연 포인트 <color=#2A80D8>40</color> 이상일 때 훈련 효과 상승 +8.00%",
+        "en-US": "When Bond Points are at <color=#2A80D8>40</color> or higher Training Effectiveness +8.00%",
+        "ja-JP": "絆ポイントが<color=#2A80D8>40</color>以上の場合 トレーニングの効果上昇 +8.00%",
+        "zh-TW": "羈絆點數<color=#2A80D8>40</color>以上時 訓練效果上升 +8.00%",
+        "zh-CN": "羁绊点数<color=#2A80D8>40</color>以上时 训练效果上升 +8.00%"
+      },
+      "unlock_level": 35,
+      "promote_per_level": 1,
+      "unique_type": "UPAT_ARCANA_POINT",
+      "unique_cond_value": 40,
+      "active_type": "PT_TRAINNING",
+      "value_type": {
+        "ko-KR": "훈련 효과 상승",
+        "en-US": "Training Effectiveness",
+        "ja-JP": "トレーニングの効果上昇",
+        "zh-TW": "訓練效果上升",
+        "zh-CN": "训练效果上升"
+      },
+      "value_int": 0,
+      "value_rate": 800,
+      "value_int_per_promote": 0,
+      "value_rate_per_promote": 0
+    },
+    "journey_start_stats": [
+      {
+        "unlock_level": 25,
+        "promote_per_level": 10,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "힘",
+          "en-US": "Strength",
+          "ja-JP": "力",
+          "zh-TW": "力量",
+          "zh-CN": "力量"
+        },
+        "value_int": 5,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      },
+      {
+        "unlock_level": 20,
+        "promote_per_level": 5,
+        "active_type": "PT_JOURNEY_START",
+        "value_type": {
+          "ko-KR": "인연 포인트 증가",
+          "en-US": "Bond Points Gain",
+          "ja-JP": "絆ポイント増加",
+          "zh-TW": "羈絆點數增加",
+          "zh-CN": "羁绊点数增加"
+        },
+        "value_int": 9,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      }
+    ],
+    "training_effects": [
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "훈련 효과 상승",
+          "en-US": "Training Effectiveness",
+          "ja-JP": "トレーニングの効果上昇",
+          "zh-TW": "訓練效果上升",
+          "zh-CN": "训练效果上升"
+        },
+        "value_int": 0,
+        "value_rate": 900,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 14
+      },
+      {
+        "unlock_level": 10,
+        "promote_per_level": 20,
+        "active_type": "PT_TRAINNING",
+        "value_type": {
+          "ko-KR": "추가 힘 능력치 획득",
+          "en-US": "Additional Strength Stat Gain",
+          "ja-JP": "追加力ステータス獲得",
+          "zh-TW": "額外獲得力量能力值",
+          "zh-CN": "额外获得力量能力值"
+        },
+        "value_int": 1,
+        "value_rate": 0,
+        "value_int_per_promote": 1,
+        "value_rate_per_promote": 0
+      }
+    ],
+    "telepathy_effects": [
+      {
+        "unlock_level": 1,
+        "promote_per_level": 1,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "초감응 훈련 효과 상승",
+          "en-US": "Super Sensory Training Effectiveness",
+          "ja-JP": "超感応トレーニングの効果上昇",
+          "zh-TW": "超感應訓練效果提升",
+          "zh-CN": "超感应训练效果提升"
+        },
+        "value_int": 0,
+        "value_rate": 1400,
+        "value_int_per_promote": 0,
+        "value_rate_per_promote": 24
+      },
+      {
+        "unlock_level": 35,
+        "promote_per_level": 5,
+        "active_type": "PT_TRAINNING_TAG",
+        "value_type": {
+          "ko-KR": "감응 훈련 발생 확률 상승",
+          "en-US": "Sensory Training Chance",
+          "ja-JP": "感応トレーニングの発生率の上昇",
+          "zh-TW": "發生感應訓練機率提升",
+          "zh-CN": "发生感应训练机率提升"
+        },
+        "value_int": 95,
+        "value_rate": 0,
+        "value_int_per_promote": 95,
+        "value_rate_per_promote": 0
+      }
+    ],
+    "support_quest_effects": [],
+    "events": [
+      {
+        "id": 710610101,
+        "name": {
+          "ko-KR": "연극관람 2",
+          "en-US": "Watching the Play 2",
+          "ja-JP": "演劇鑑賞 2",
+          "zh-TW": "觀賞舞台劇2",
+          "zh-CN": "观赏舞台剧2"
+        },
+        "choices": [
+          {
+            "name": {
+              "ko-KR": "저 정도는 되어야 강해 보이지 않아?",
+              "en-US": "Doesn't that make him look strong?",
+              "ja-JP": "あれくらい鍛えてないと、強そうに見えないんじゃないか？",
+              "zh-TW": "那樣才看起來夠強吧？",
+              "zh-CN": "那样才看起来够强吧？"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_JOURNEY_BUFF",
+                  "reward_id": 400,
+                  "min": 8,
+                  "max": 8
+                }
+              ],
+              [
+                {
+                  "type": "RT_CONDITION",
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 12,
+                  "max": 12
+                }
+              ]
+            ],
+            "failure_rewards": []
+          },
+          {
+            "name": {
+              "ko-KR": "조금 과장되어 보이긴 해.",
+              "en-US": "It did look a little exaggerated.",
+              "ja-JP": "少し大げさには見えるな。",
+              "zh-TW": "看起來確實是有點誇張。",
+              "zh-CN": "看起来确实是有点夸张。"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_JOURNEY_BUFF",
+                  "reward_id": 400,
+                  "min": 8,
+                  "max": 8
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAMINA",
+                  "min": 10,
+                  "max": 10
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 10,
+                  "max": 10
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ]
+      },
+      {
+        "id": 710610102,
+        "name": {
+          "ko-KR": "다음",
+          "en-US": "Next",
+          "ja-JP": "今度",
+          "zh-TW": "下一步",
+          "zh-CN": "下一步"
+        },
+        "choices": [
+          {
+            "name": {
+              "ko-KR": "다음에는 다른 메뉴를 먹어보자",
+              "en-US": "Then we should try something else here next time.",
+              "ja-JP": "",
+              "zh-TW": "下次再來試試其他餐點吧。",
+              "zh-CN": "下次再来试试其他餐点吧。"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 21001,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 10,
+                  "max": 10
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 8,
+                  "max": 8
+                }
+              ]
+            ],
+            "failure_rewards": []
+          },
+          {
+            "name": {
+              "ko-KR": "다 먹고 디저트 먹으러 갈래?",
+              "en-US": "Wanna get dessert after?",
+              "ja-JP": "",
+              "zh-TW": "吃完之後，我們要不要去吃甜點？",
+              "zh-CN": "吃完之后，我们要不要去吃甜点？"
+            },
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 21005,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 8,
+                  "max": 8
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 10,
+                  "max": 10
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ],
+        "req_clear_id": 710610101
+      },
+      {
+        "id": 710610103,
+        "name": {
+          "ko-KR": "편애",
+          "en-US": "Favoritism",
+          "ja-JP": "偏愛",
+          "zh-TW": "偏愛",
+          "zh-CN": "偏爱"
+        },
+        "choices": [
+          {
+            "name": "",
+            "condition": null,
+            "success_rewards": [
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 22001,
+                  "min": 1,
+                  "max": 1
+                }
+              ],
+              [
+                {
+                  "type": "RT_SE_POTEN",
+                  "reward_id": 25004
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_POWER",
+                  "min": 15,
+                  "max": 15
+                }
+              ],
+              [
+                {
+                  "type": "RT_STAT",
+                  "reward_stat": "JST_HEALTH",
+                  "min": 8,
+                  "max": 8
+                }
+              ]
+            ],
+            "failure_rewards": []
+          }
+        ],
+        "req_clear_id": 710610102
+      }
+    ],
+    "sp_potential": {
+      "ko-KR": "끝없는 종착점",
+      "en-US": "Endless Terminus",
+      "ja-JP": "果てしない終着点",
+      "zh-TW": "無盡的終點",
+      "zh-CN": "无尽的终点"
     }
   },
   {

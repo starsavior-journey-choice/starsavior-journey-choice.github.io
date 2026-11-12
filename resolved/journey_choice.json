@@ -2274,7 +2274,7 @@
           "en-US": "Perpetual Rotation Device",
           "ja-JP": "永久回転装置",
           "zh-TW": "永久旋轉裝置",
-          "zh-CN": "永久旋转装置"
+          "zh-CN": "永久旋转设备"
         },
         "description": {
           "ko-KR": "누군가 멈추지 않으면 끝없이 돌아가는 장난감.",
@@ -3339,303 +3339,23 @@
         },
         "events": []
       },
-      "5070001": {
-        "id": 5070001,
+      "5073001": {
+        "id": 5073001,
         "type": "NT_CHARM",
         "rarity": "IG_RARE",
         "name": {
-          "ko-KR": "증거품 1호 : 슬라임 장갑",
-          "en-US": "Exhibit No. 1: Slime Gloves",
-          "ja-JP": "証拠品1号：スライムグローブ",
-          "zh-TW": "證物1號：史萊姆手套",
-          "zh-CN": "证物1号：史莱姆手套"
+          "ko-KR": "증거품 1호 : 폴라리스 장갑",
+          "en-US": "Exhibit No. 1: Polaris Gloves",
+          "ja-JP": "証拠品1号：ポラリスグローブ",
+          "zh-TW": "證物1號：北極星手套",
+          "zh-CN": "证物1号：北极星手套"
         },
         "description": {
-          "ko-KR": "끈적한 점액으로 뒤덮인 장갑. 점액에 스민 공격성은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "Gloves covered in sticky slime. The aggression soaked into the slime instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "どろりとした粘液にまみれたグローブ。粘液に宿る攻撃性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "覆蓋著黏稠黏液的手套。滲透在黏液中的攻擊性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "覆盖着黏稠黏液的手套。渗透在黏液中的攻击性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_SLIME_GLOVE.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 공격력이 4% 증가합니다.",
-              "en-US": "Increases ATK by 4% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の攻撃力が4%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的攻擊力增加4%。",
-              "zh-CN": "首次战斗开始时，自身的攻击力增加4%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5070002": {
-        "id": 5070002,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 2호 : 슬라임 갑옷",
-          "en-US": "Exhibit No. 2: Slime Armor",
-          "ja-JP": "証拠品2号：スライムアーマー",
-          "zh-TW": "證物2號：史萊姆鎧甲",
-          "zh-CN": "证物2号：史莱姆铠甲"
-        },
-        "description": {
-          "ko-KR": "끈적한 점액으로 뒤덮인 갑옷. 점액에 스민 생명력은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "Armor covered in sticky slime. The vitality soaked into the slime instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "どろりとした粘液にまみれたアーマー。粘液に宿る生命力は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "覆蓋著黏稠黏液的鎧甲。滲透在黏液中的生命力，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "覆盖着黏稠黏液的铠甲。渗透在黏液中的生命力，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_SLIME_ARMOR.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 최대 생명력이 4% 증가합니다.",
-              "en-US": "Increases Max HP by 4% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の最大HPが4%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的最大生命力增加4%。",
-              "zh-CN": "首次战斗开始时，自身的最大生命力增加4%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5070003": {
-        "id": 5070003,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 3호 : 슬라임 바지",
-          "en-US": "Exhibit No. 3: Slime Pants",
-          "ja-JP": "証拠品3号：スライムグリーヴ",
-          "zh-TW": "證物3號：史萊姆褲子",
-          "zh-CN": "证物3号：史莱姆裤子"
-        },
-        "description": {
-          "ko-KR": "끈적한 점액으로 뒤덮인 바지. 점액에 스민 존속성은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "Pants covered in sticky slime. The persistence soaked into the slime instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "どろりとした粘液にまみれたグリーヴ。粘液に宿る存続性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "覆蓋著黏稠黏液的褲子。滲透在黏液中的持續性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "覆盖着黏稠黏液的裤子。渗透在黏液中的持续性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_SLIME_PANTS.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 방어력이 6% 증가합니다.",
-              "en-US": "Increases DEF by 6% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の防御力が6%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的防禦力增加6%。",
-              "zh-CN": "首次战斗开始时，自身的防御力增加6%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5070004": {
-        "id": 5070004,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 4호 : 슬라임 신발",
-          "en-US": "Exhibit No. 4: Slime Boots",
-          "ja-JP": "証拠品4号：スライムブーツ",
-          "zh-TW": "證物4號：史萊姆鞋子",
-          "zh-CN": "证物4号：史莱姆鞋子"
-        },
-        "description": {
-          "ko-KR": "끈적한 점액으로 뒤덮인 신발. 점액에 스민 민첩함은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "Boots covered in sticky slime. The agility soaked into the slime instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "どろりとした粘液にまみれたブーツ。粘液に宿る敏捷性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "覆蓋著黏稠黏液的鞋子。滲透在黏液中的敏捷性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "覆盖着黏稠黏液的鞋子。渗透在黏液中的敏捷性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_SLIME_SHOES.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 속도가 4 증가합니다.",
-              "en-US": "Increases SPD by 4 at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の速度が4上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的速度增加4%。",
-              "zh-CN": "首次战斗开始时，自身的速度增加4%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5070005": {
-        "id": 5070005,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 5호 : 슬라임 모자",
-          "en-US": "Exhibit No. 5: Slime Hat",
-          "ja-JP": "証拠品5号：スライムヘルム",
-          "zh-TW": "證物5號：史萊姆帽子",
-          "zh-CN": "证物5号：史莱姆帽子"
-        },
-        "description": {
-          "ko-KR": "끈적한 점액으로 뒤덮인 모자. 점액에 스민 날카로움은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "A hat covered in sticky slime. The sharpness soaked into the slime instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "どろりとした粘液にまみれたヘルム。粘液に宿る鋭さは、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "覆蓋著黏稠黏液的帽子。滲透在黏液中的銳利度，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "覆盖着黏稠黏液的帽子。渗透在黏液中的锐利度，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_SLIME_HAT.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 치명타 확률이 5% 증가합니다.",
-              "en-US": "Increases CRIT Rate by 5% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の会心率が5%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的暴擊率增加5%。",
-              "zh-CN": "首次战斗开始时，自身的暴击率增加5%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5070006": {
-        "id": 5070006,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 6호 : 슬라임 목걸이",
-          "en-US": "Exhibit No. 6: Slime Necklace",
-          "ja-JP": "証拠品6号：スライムネックレス",
-          "zh-TW": "證物6號：史萊姆項鍊",
-          "zh-CN": "证物6号：史莱姆项炼"
-        },
-        "description": {
-          "ko-KR": "끈적한 점액으로 뒤덮인 목걸이. 점액에 스민 노련함은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "A necklace covered in sticky slime. The wisdom soaked into the slime instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "どろりとした粘液にまみれたネックレス。粘液に宿る巧みさは、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "覆蓋著黏稠黏液的項鍊。滲透在黏液中的熟練度，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "覆盖着黏稠黏液的项炼。渗透在黏液中的熟练度，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_SLIME_NECKLACE.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 치명타 피해가 5% 증가합니다.",
-              "en-US": "Increases CRIT DMG by 5% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の会心ダメージが5%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的暴擊傷害增加5%。",
-              "zh-CN": "首次战斗开始时，自身的暴击伤害增加5%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5070007": {
-        "id": 5070007,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 7호 : 슬라임 안경",
-          "en-US": "Exhibit No. 7: Slime Glasses",
-          "ja-JP": "証拠品7号：スライムアイガード",
-          "zh-TW": "證物7號：史萊姆眼鏡",
-          "zh-CN": "证物7号：史莱姆眼镜"
-        },
-        "description": {
-          "ko-KR": "끈적한 점액으로 뒤덮인 안경. 점액에 스민 변칙성은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "Glasses covered in sticky slime. The unpredictability soaked into the slime instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "どろりとした粘液にまみれたアイガード。粘液に宿る変則性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "覆蓋著黏稠黏液的眼鏡。滲透在黏液中的變幻性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "覆盖着黏稠黏液的眼镜。渗透在黏液中的变幻性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_SLIME_GLASSES.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 효과 적중이 8% 증가합니다.",
-              "en-US": "Increases Effect Hit by 8% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の効果命中が8%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的效果命中增加8%。",
-              "zh-CN": "首次战斗开始时，自身的效果命中增加8%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5070008": {
-        "id": 5070008,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 8호 : 슬라임 망토",
-          "en-US": "Exhibit No. 8: Slime Cloak",
-          "ja-JP": "証拠品8号：スライムマント",
-          "zh-TW": "證物8號：史萊姆披風",
-          "zh-CN": "证物8号：史莱姆披风"
-        },
-        "description": {
-          "ko-KR": "끈적한 점액으로 뒤덮인 망토. 점액에 스민 안정성은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "A cloak covered in sticky slime. The stability soaked into the slime instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "どろりとした粘液にまみれたマント。粘液に宿る安定性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "覆蓋著黏稠黏液的披風。滲透在黏液中的穩定性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "覆盖着黏稠黏液的披风。渗透在黏液中的稳定性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_SLIME_CLOAK.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 효과 저항이 8% 증가합니다.",
-              "en-US": "Increases Effect RES by 8% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の効果耐性が8%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的效果抗性增加8%。",
-              "zh-CN": "首次战斗开始时，自身的效果抗性增加8%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5071001": {
-        "id": 5071001,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 1호 : 아포칼립스 장갑",
-          "en-US": "Exhibit No. 1: Apocalypse Gloves",
-          "ja-JP": "証拠品1号：アポカリプスグローブ",
-          "zh-TW": "證物1號：啟示錄手套",
-          "zh-CN": "证物1号：启示录手套"
-        },
-        "description": {
-          "ko-KR": "아포칼립스 상단이 발주한 신형 장갑. 장비에 새겨긴 공격성은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "New gloves commissioned by Apocalypse. The aggression engraved into the gear instinctively yearns for a target to resonate with..\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "アポカリプス商会が発注した新型グローブ。装備に刻まれた攻撃性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "啟示錄商團訂購的新型手套。刻印在裝備上的攻擊性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "启示录商团订购的新型手套。刻印在装备上的攻击性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
+          "ko-KR": "폭주한 인형으로부터 떨어져 나온 토템. 전투의 잔흔을 동력으로 환원시킨다.",
+          "en-US": "A totem that fell from a rampaging doll. It converts the remnants of battle into power.",
+          "ja-JP": "暴走した人形からもげ落ちたトーテム。戦闘の残痕を動力へと還元させる。",
+          "zh-TW": "從暴走玩偶身上掉落的圖騰。可將戰鬥殘留的痕跡轉化為動力。",
+          "zh-CN": "从暴走玩偶身上掉落的图腾。可将战斗残留的痕迹转化为动力。"
         },
         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_GLOVE.webp",
         "charm_info": {
@@ -3648,29 +3368,29 @@
               "zh-CN": "首次战斗开始时，自身的攻击力增加4%。"
             }
           ],
-          "pp": 4,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
         "events": []
       },
-      "5071002": {
-        "id": 5071002,
+      "5073002": {
+        "id": 5073002,
         "type": "NT_CHARM",
         "rarity": "IG_RARE",
         "name": {
-          "ko-KR": "증거품 2호 : 아포칼립스 갑옷",
-          "en-US": "Exhibit No. 2: Apocalypse Armor",
-          "ja-JP": "証拠品2号：アポカリプスアーマー",
-          "zh-TW": "證物2號：啟示錄鎧甲",
-          "zh-CN": "证物2号：启示录铠甲"
+          "ko-KR": "증거품 2호 : 폴라리스 갑옷",
+          "en-US": "Exhibit No. 2: Polaris Armor",
+          "ja-JP": "証拠品2号：ポラリスアーマー",
+          "zh-TW": "證物2號：北極星鎧甲",
+          "zh-CN": "证物2号：北极星铠甲"
         },
         "description": {
-          "ko-KR": "아포칼립스 상단이 발주한 신형 갑옷. 장비에 새겨진 생명력은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "New armor commissioned by Apocalypse. The vitality engraved into the gear instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "アポカリプス商会が発注した新型アーマー。装備に刻まれた生命力は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "啟示錄商團訂購的新型鎧甲。刻印在裝備上的生命力，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "启示录商团订购的新型铠甲。刻印在装备上的生命力，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
+          "ko-KR": "폭주한 인형으로부터 떨어져 나온 토템. 전투의 잔흔을 동력으로 환원시킨다.",
+          "en-US": "A totem that fell from a rampaging doll. It converts the remnants of battle into power.",
+          "ja-JP": "暴走した人形からもげ落ちたトーテム。戦闘の残痕を動力へと還元させる。",
+          "zh-TW": "從暴走玩偶身上掉落的圖騰。可將戰鬥殘留的痕跡轉化為動力。",
+          "zh-CN": "从暴走玩偶身上掉落的图腾。可将战斗残留的痕迹转化为动力。"
         },
         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_ARMOR.webp",
         "charm_info": {
@@ -3683,29 +3403,29 @@
               "zh-CN": "首次战斗开始时，自身的最大生命力增加4%。"
             }
           ],
-          "pp": 4,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
         "events": []
       },
-      "5071003": {
-        "id": 5071003,
+      "5073003": {
+        "id": 5073003,
         "type": "NT_CHARM",
         "rarity": "IG_RARE",
         "name": {
-          "ko-KR": "증거품 3호 : 아포칼립스 바지",
-          "en-US": "Exhibit No. 3: Apocalypse Pants",
-          "ja-JP": "証拠品3号：アポカリプスグリーヴ",
-          "zh-TW": "證物3號：啟示錄褲子",
-          "zh-CN": "证物3号：启示录裤子"
+          "ko-KR": "증거품 3호 : 폴라리스 바지",
+          "en-US": "Exhibit No. 3: Polaris Pants",
+          "ja-JP": "証拠品3号：ポラリスグリーヴ",
+          "zh-TW": "證物3號：北極星褲子",
+          "zh-CN": "证物3号：北极星裤子"
         },
         "description": {
-          "ko-KR": "아포칼립스 상단이 발주한 신형 바지. 장비에 새겨진 존속성은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "New armor commissioned by Apocalypse. The vitality engraved into the gear instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "アポカリプス商会が発注した新型グリーヴ。装備に刻まれた存続性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "啟示錄商團訂購的新型褲子。刻印在裝備上的持續性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "启示录商团订购的新型裤子。刻印在装备上的持续性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
+          "ko-KR": "폭주한 인형으로부터 떨어져 나온 토템. 전투의 잔흔을 동력으로 환원시킨다.",
+          "en-US": "A totem that fell from a rampaging doll. It converts the remnants of battle into power.",
+          "ja-JP": "暴走した人形からもげ落ちたトーテム。戦闘の残痕を動力へと還元させる。",
+          "zh-TW": "從暴走玩偶身上掉落的圖騰。可將戰鬥殘留的痕跡轉化為動力。",
+          "zh-CN": "从暴走玩偶身上掉落的图腾。可将战斗残留的痕迹转化为动力。"
         },
         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_PANTS.webp",
         "charm_info": {
@@ -3718,29 +3438,29 @@
               "zh-CN": "首次战斗开始时，自身的防御力增加6%。"
             }
           ],
-          "pp": 4,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
         "events": []
       },
-      "5071004": {
-        "id": 5071004,
+      "5073004": {
+        "id": 5073004,
         "type": "NT_CHARM",
         "rarity": "IG_RARE",
         "name": {
-          "ko-KR": "증거품 4호 : 아포칼립스 신발",
-          "en-US": "Exhibit No. 4: Apocalypse Boots",
-          "ja-JP": "証拠品4号：アポカリプスブーツ",
-          "zh-TW": "證物4號：啟示錄鞋子",
-          "zh-CN": "证物4号：启示录鞋子"
+          "ko-KR": "증거품 4호 : 폴라리스 신발",
+          "en-US": "Exhibit No. 4: Polaris Boots",
+          "ja-JP": "証拠品4号：ポラリスブーツ",
+          "zh-TW": "證物4號：北極星鞋子",
+          "zh-CN": "证物4号：北极星鞋子"
         },
         "description": {
-          "ko-KR": "아포칼립스 상단이 발주한 신형 신발. 장비에 새겨진 민첩함은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "New boots commissioned by Apocalypse. The agility engraved into the gear instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "アポカリプス商会が発注した新型ブーツ。装備に刻まれた敏捷性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "啟示錄商團訂購的新型鞋子。刻印在裝備上的敏捷性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "启示录商团订购的新型鞋子。刻印在装备上的敏捷性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
+          "ko-KR": "폭주한 인형으로부터 떨어져 나온 토템. 전투의 잔흔을 동력으로 환원시킨다.",
+          "en-US": "A totem that fell from a rampaging doll. It converts the remnants of battle into power.",
+          "ja-JP": "暴走した人形からもげ落ちたトーテム。戦闘の残痕を動力へと還元させる。",
+          "zh-TW": "從暴走玩偶身上掉落的圖騰。可將戰鬥殘留的痕跡轉化為動力。",
+          "zh-CN": "从暴走玩偶身上掉落的图腾。可将战斗残留的痕迹转化为动力。"
         },
         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_SHOES.webp",
         "charm_info": {
@@ -3753,29 +3473,29 @@
               "zh-CN": "首次战斗开始时，自身的速度增加4%。"
             }
           ],
-          "pp": 4,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
         "events": []
       },
-      "5071005": {
-        "id": 5071005,
+      "5073005": {
+        "id": 5073005,
         "type": "NT_CHARM",
         "rarity": "IG_RARE",
         "name": {
-          "ko-KR": "증거품 5호 : 아포칼립스 모자",
-          "en-US": "Exhibit No. 5: Apocalypse Hat",
-          "ja-JP": "証拠品5号：アポカリプスヘルム",
-          "zh-TW": "證物5號：啟示錄帽子",
-          "zh-CN": "证物5号：启示录帽子"
+          "ko-KR": "증거품 5호 : 폴라리스 모자",
+          "en-US": "Exhibit No. 5: Polaris Hat",
+          "ja-JP": "証拠品5号：ポラリスヘルム",
+          "zh-TW": "證物5號：北極星帽子",
+          "zh-CN": "证物5号：北极星帽子"
         },
         "description": {
-          "ko-KR": "아포칼립스 상단이 발주한 신형 모자. 장비에 새겨진 날카로움은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "A new hat commissioned by Apocalypse. The sharpness engraved into the gear instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "アポカリプス商会が発注した新型ヘルム。装備に刻まれた鋭さは、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "啟示錄商團訂購的新型帽子。刻印在裝備上的利度，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "启示录商团订购的新型帽子。刻印在装备上的利度，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
+          "ko-KR": "폭주한 인형으로부터 떨어져 나온 토템. 전투의 잔흔을 동력으로 환원시킨다.",
+          "en-US": "A totem that fell from a rampaging doll. It converts the remnants of battle into power.",
+          "ja-JP": "暴走した人形からもげ落ちたトーテム。戦闘の残痕を動力へと還元させる。",
+          "zh-TW": "從暴走玩偶身上掉落的圖騰。可將戰鬥殘留的痕跡轉化為動力。",
+          "zh-CN": "从暴走玩偶身上掉落的图腾。可将战斗残留的痕迹转化为动力。"
         },
         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_HAT.webp",
         "charm_info": {
@@ -3788,29 +3508,29 @@
               "zh-CN": "首次战斗开始时，自身的暴击率增加5%。"
             }
           ],
-          "pp": 4,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
         "events": []
       },
-      "5071006": {
-        "id": 5071006,
+      "5073006": {
+        "id": 5073006,
         "type": "NT_CHARM",
         "rarity": "IG_RARE",
         "name": {
-          "ko-KR": "증거품 6호 : 아포칼립스 목걸이",
-          "en-US": "Exhibit No. 6: Apocalypse Necklace",
-          "ja-JP": "証拠品6号：アポカリプスネックレス",
-          "zh-TW": "證物6號：啟示錄項鍊",
-          "zh-CN": "证物6号：启示录项炼"
+          "ko-KR": "증거품 6호 : 폴라리스 목걸이",
+          "en-US": "Exhibit No. 6: Polaris Necklace",
+          "ja-JP": "証拠品6号：ポラリスネックレス",
+          "zh-TW": "證物6號：北極星項鍊",
+          "zh-CN": "证物6号：北极星项链"
         },
         "description": {
-          "ko-KR": "아포칼립스 상단이 발주한 신형 목걸이. 장비에 새겨진 노련함은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "A new necklace commissioned by Apocalypse. The wisdom engraved into the gear instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "アポカリプス商会が発注した新型ネックレス。装備に刻まれた巧みさは、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "啟示錄商團訂購的新型項鍊。刻印在裝備上的熟練度，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "启示录商团订购的新型项炼。刻印在装备上的熟练度，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
+          "ko-KR": "폭주한 인형으로부터 떨어져 나온 토템. 전투의 잔흔을 동력으로 환원시킨다.",
+          "en-US": "A totem that fell from a rampaging doll. It converts the remnants of battle into power.",
+          "ja-JP": "暴走した人形からもげ落ちたトーテム。戦闘の残痕を動力へと還元させる。",
+          "zh-TW": "從暴走玩偶身上掉落的圖騰。可將戰鬥殘留的痕跡轉化為動力。",
+          "zh-CN": "从暴走玩偶身上掉落的图腾。可将战斗残留的痕迹转化为动力。"
         },
         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_NECKLACE.webp",
         "charm_info": {
@@ -3823,29 +3543,29 @@
               "zh-CN": "首次战斗开始时，自身的暴击伤害增加5%。"
             }
           ],
-          "pp": 4,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
         "events": []
       },
-      "5071007": {
-        "id": 5071007,
+      "5073007": {
+        "id": 5073007,
         "type": "NT_CHARM",
         "rarity": "IG_RARE",
         "name": {
-          "ko-KR": "증거품 7호 : 아포칼립스 안경",
-          "en-US": "Exhibit No. 7: Apocalypse Glasses",
-          "ja-JP": "証拠品7号：アポカリプスアイガード",
-          "zh-TW": "證物7號：啟示錄眼鏡",
-          "zh-CN": "证物7号：启示录眼镜"
+          "ko-KR": "증거품 7호 : 폴라리스 안경",
+          "en-US": "Exhibit No. 7: Polaris Glasses",
+          "ja-JP": "証拠品7号：ポラリスアイガード",
+          "zh-TW": "證物7號：北極星眼鏡",
+          "zh-CN": "证物7号：北极星眼镜"
         },
         "description": {
-          "ko-KR": "아포칼립스 상단이 발주한 신형 안경. 장비에 새겨진 변칙성은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "New glasses commissioned by Apocalypse. The unpredictability engraved into the gear instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "アポカリプス商会が発注した新型アイガード。装備に刻まれた変則性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "啟示錄商團訂購的新型眼鏡。刻印在裝備上的變幻性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "启示录商团订购的新型眼镜。刻印在装备上的变幻性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
+          "ko-KR": "폭주한 인형으로부터 떨어져 나온 토템. 전투의 잔흔을 동력으로 환원시킨다.",
+          "en-US": "A totem that fell from a rampaging doll. It converts the remnants of battle into power.",
+          "ja-JP": "暴走した人形からもげ落ちたトーテム。戦闘の残痕を動力へと還元させる。",
+          "zh-TW": "從暴走玩偶身上掉落的圖騰。可將戰鬥殘留的痕跡轉化為動力。",
+          "zh-CN": "从暴走玩偶身上掉落的图腾。可将战斗残留的痕迹转化为动力。"
         },
         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_GLASSES.webp",
         "charm_info": {
@@ -3858,29 +3578,29 @@
               "zh-CN": "首次战斗开始时，自身的效果命中增加8%。"
             }
           ],
-          "pp": 4,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
         "events": []
       },
-      "5071008": {
-        "id": 5071008,
+      "5073008": {
+        "id": 5073008,
         "type": "NT_CHARM",
         "rarity": "IG_RARE",
         "name": {
-          "ko-KR": "증거품 8호 : 아포칼립스 망토",
-          "en-US": "Exhibit No. 8: Apocalypse Cloak",
-          "ja-JP": "証拠品8号：アポカリプスマント",
-          "zh-TW": "證物8號：啟示錄披風",
-          "zh-CN": "证物8号：启示录披风"
+          "ko-KR": "증거품 8호 : 폴라리스 망토",
+          "en-US": "Exhibit No. 8: Polaris Cloak",
+          "ja-JP": "証拠品8号：ポラリスマント",
+          "zh-TW": "證物8號：北極星披風",
+          "zh-CN": "证物8号：北极星披风"
         },
         "description": {
-          "ko-KR": "아포칼립스 상단이 발주한 신형 망토. 장비에 새겨진 안정성은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "A new cloak commissioned by Apocalypse. The stability engraved into the gear instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "アポカリプス商会が発注した新型マント。装備に刻まれた安定性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "啟示錄商團訂購的新型披風。刻印在裝備上的穩定性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "启示录商团订购的新型披风。刻印在装备上的稳定性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
+          "ko-KR": "폭주한 인형으로부터 떨어져 나온 토템. 전투의 잔흔을 동력으로 환원시킨다.",
+          "en-US": "A totem that fell from a rampaging doll. It converts the remnants of battle into power.",
+          "ja-JP": "暴走した人形からもげ落ちたトーテム。戦闘の残痕を動力へと還元させる。",
+          "zh-TW": "從暴走玩偶身上掉落的圖騰。可將戰鬥殘留的痕跡轉化為動力。",
+          "zh-CN": "从暴走玩偶身上掉落的图腾。可将战斗残留的痕迹转化为动力。"
         },
         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_CLOAK.webp",
         "charm_info": {
@@ -3893,287 +3613,7 @@
               "zh-CN": "首次战斗开始时，自身的效果抗性增加8%。"
             }
           ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5072001": {
-        "id": 5072001,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 1호 : 인형 장갑",
-          "en-US": "Exhibit No. 1: Doll Gloves",
-          "ja-JP": "証拠品1号：人形グローブ",
-          "zh-TW": "證物1號：玩偶手套",
-          "zh-CN": "证物1号：玩偶手套"
-        },
-        "description": {
-          "ko-KR": "폭주한 인형으로부터 떨어져 나온 장갑. 부품에 잔존한 공격성은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "Gloves that fell from a rampaging doll. The aggression lingering within instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "暴走した人形からもげ落ちたグローブ。パーツに残る攻撃性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "從暴走玩偶身上掉落的手套。殘留在零件中的攻擊性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "从暴走玩偶身上掉落的手套。残留在零件中的攻击性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_DOLL_GLOVE.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 공격력이 4% 증가합니다.",
-              "en-US": "Increases ATK by 4% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の攻撃力が4%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的攻擊力增加4%。",
-              "zh-CN": "首次战斗开始时，自身的攻击力增加4%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5072002": {
-        "id": 5072002,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 2호 : 인형 갑옷",
-          "en-US": "Exhibit No. 2: Doll Armor",
-          "ja-JP": "証拠品2号：人形アーマー",
-          "zh-TW": "證物2號：玩偶鎧甲",
-          "zh-CN": "证物2号：玩偶铠甲"
-        },
-        "description": {
-          "ko-KR": "폭주한 인형으로부터 떨어져 나온 갑옷. 부품에 잔존한 생명력은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "Armor that fell from a rampaging doll. The vitality lingering within instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "暴走した人形からもげ落ちたアーマー。パーツに残る生命力は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "從暴走玩偶身上掉落的鎧甲。殘留在零件中的生命力，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "从暴走玩偶身上掉落的铠甲。残留在零件中的生命力，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_DOLL_ARMOR.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 최대 생명력이 4% 증가합니다.",
-              "en-US": "Increases Max HP by 4% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の最大HPが4%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的最大生命力增加4%。",
-              "zh-CN": "首次战斗开始时，自身的最大生命力增加4%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5072003": {
-        "id": 5072003,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 3호 : 인형 바지",
-          "en-US": "Exhibit No. 3: Doll Pants",
-          "ja-JP": "証拠品3号：人形グリーヴ",
-          "zh-TW": "證物3號：玩偶褲子",
-          "zh-CN": "证物3号：玩偶裤子"
-        },
-        "description": {
-          "ko-KR": "폭주한 인형으로부터 떨어져 나온 바지. 부품에 잔존한 존속성은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "Pants that fell from a rampaging doll. The persistence lingering within instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "暴走した人形からもげ落ちたグリーヴ。パーツに残る存続性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "從暴走玩偶身上掉落的褲子。殘留在零件中的持續性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "从暴走玩偶身上掉落的裤子。残留在零件中的持续性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_DOLL_PANTS.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 방어력이 6% 증가합니다.",
-              "en-US": "Increases DEF by 6% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の防御力が6%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的防禦力增加6%。",
-              "zh-CN": "首次战斗开始时，自身的防御力增加6%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5072004": {
-        "id": 5072004,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 4호 : 인형 신발",
-          "en-US": "Exhibit No. 4: Doll Boots",
-          "ja-JP": "証拠品4号：人形ブーツ",
-          "zh-TW": "證物4號：玩偶鞋子",
-          "zh-CN": "证物4号：玩偶鞋子"
-        },
-        "description": {
-          "ko-KR": "폭주한 인형으로부터 떨어져 나온 신발. 부품에 잔존한 민첩함은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "Boots that fell from a rampaging doll. The agility lingering within instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "暴走した人形からもげ落ちたブーツ。パーツに残る敏捷性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "從暴走玩偶身上掉落的鞋子。殘留在零件中的敏捷性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "从暴走玩偶身上掉落的鞋子。残留在零件中的敏捷性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_DOLL_SHOES.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 속도가 4 증가합니다.",
-              "en-US": "Increases SPD by 4 at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の速度が4上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的速度增加4%。",
-              "zh-CN": "首次战斗开始时，自身的速度增加4%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5072005": {
-        "id": 5072005,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 5호 : 인형 모자",
-          "en-US": "Exhibit No. 5: Doll Hat",
-          "ja-JP": "証拠品5号：人形ヘルム",
-          "zh-TW": "證物5號：玩偶帽子",
-          "zh-CN": "证物5号：玩偶帽子"
-        },
-        "description": {
-          "ko-KR": "폭주한 인형으로부터 떨어져 나온 모자. 부품에 잔존한 날카로움은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "A hat that fell from a rampaging doll. The sharpness lingering within instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "暴走した人形からもげ落ちたヘルム。パーツに残る鋭さは、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "從暴走玩偶身上掉落的帽子。殘留在零件中的銳利度，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "从暴走玩偶身上掉落的帽子。残留在零件中的锐利度，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_DOLL_HAT.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 치명타 확률이 5% 증가합니다.",
-              "en-US": "Increases CRIT Rate by 5% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の会心率が5%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的暴擊率增加5%。",
-              "zh-CN": "首次战斗开始时，自身的暴击率增加5%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5072006": {
-        "id": 5072006,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 6호 : 인형 목걸이",
-          "en-US": "Exhibit No. 6: Doll Necklace",
-          "ja-JP": "証拠品6号：人形ネックレス",
-          "zh-TW": "證物6號：玩偶項鍊",
-          "zh-CN": "证物6号：玩偶项炼"
-        },
-        "description": {
-          "ko-KR": "폭주한 인형으로부터 떨어져 나온 목걸이. 부품에 잔존한 노련함은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "A necklace that fell from a rampaging doll. The experience lingering within instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "暴走した人形からもげ落ちたネックレス。パーツに残る巧みさは、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "從暴走玩偶身上掉落的項鍊。殘留在零件中的熟練度，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "从暴走玩偶身上掉落的项炼。残留在零件中的熟练度，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_DOLL_NECKLACE.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 치명타 피해가 5% 증가합니다.",
-              "en-US": "Increases CRIT DMG by 5% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の会心ダメージが5%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的暴擊傷害增加5%。",
-              "zh-CN": "首次战斗开始时，自身的暴击伤害增加5%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5072007": {
-        "id": 5072007,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 7호 : 인형 안경",
-          "en-US": "Exhibit No. 7: Doll Glasses",
-          "ja-JP": "証拠品7号：人形アイガード",
-          "zh-TW": "證物7號：玩偶眼鏡",
-          "zh-CN": "证物7号：玩偶眼镜"
-        },
-        "description": {
-          "ko-KR": "폭주한 인형으로부터 떨어져 나온 안경. 부품에 잔존한 변칙성은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "Glasses that fell from a rampaging doll. The unpredictability lingering within instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "暴走した人形からもげ落ちたアイガード。パーツに残る変則性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "從暴走玩偶身上掉落的眼鏡。殘留在零件中的變幻性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "从暴走玩偶身上掉落的眼镜。残留在零件中的变幻性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_DOLL_GLASSES.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 효과 적중이 8% 증가합니다.",
-              "en-US": "Increases Effect Hit by 8% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の効果命中が8%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的效果命中增加8%。",
-              "zh-CN": "首次战斗开始时，自身的效果命中增加8%。"
-            }
-          ],
-          "pp": 4,
-          "stat_type": null,
-          "stat_value": null
-        },
-        "events": []
-      },
-      "5072008": {
-        "id": 5072008,
-        "type": "NT_CHARM",
-        "rarity": "IG_RARE",
-        "name": {
-          "ko-KR": "증거품 8호 : 인형 망토",
-          "en-US": "Exhibit No. 8: Doll Cloak",
-          "ja-JP": "証拠品8号：人形マント",
-          "zh-TW": "證物8號：玩偶披風",
-          "zh-CN": "证物8号：玩偶披风"
-        },
-        "description": {
-          "ko-KR": "폭주한 인형으로부터 떨어져 나온 망토. 부품에 잔존한 안정성은 자신과 공명할 대상을 본능적으로 갈구한다.\n\n※ 부적의 명칭과 동일한 보조 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
-          "en-US": "A cloak that fell from a rampaging doll. The stability lingering within instinctively yearns for a target to resonate with.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
-          "ja-JP": "暴走した人形からもげ落ちたマント。パーツに残る安定性は、己と共鳴する主を本能的に追い求めている。\n\n※ 呪物と同名の補助効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
-          "zh-TW": "從暴走玩偶身上掉落的披風。殘留在零件中的穩定性，正本能地渴望著能與自身產生共鳴的目標。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "从暴走玩偶身上掉落的披风。残留在零件中的稳定性，正本能地渴望着能与自身产生共鸣的目标。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
-        },
-        "image": "images/items/JOURNEY_ITEM_DOLL_CLOAK.webp",
-        "charm_info": {
-          "se_list": [
-            {
-              "ko-KR": "최초 전투 시작 시 자신의 효과 저항이 8% 증가합니다.",
-              "en-US": "Increases Effect RES by 8% at the start of the first battle.",
-              "ja-JP": "最初の戦闘開始時、自身の効果耐性が8%上がる。",
-              "zh-TW": "首次戰鬥開始時，自身的效果抗性增加8%。",
-              "zh-CN": "首次战斗开始时，自身的效果抗性增加8%。"
-            }
-          ],
-          "pp": 4,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4527,7 +3967,7 @@
               "zh-CN": "首次战斗开始时，自身的攻击力增加8%。"
             }
           ],
-          "pp": 12,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4562,7 +4002,7 @@
               "zh-CN": "首次战斗开始时，自身的最大生命力增加8%。"
             }
           ],
-          "pp": 12,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4597,7 +4037,7 @@
               "zh-CN": "首次战斗开始时，自身的防御力增加12%。"
             }
           ],
-          "pp": 12,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4632,7 +4072,7 @@
               "zh-CN": "首次战斗开始时，自身的速度增加8%。"
             }
           ],
-          "pp": 12,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4667,7 +4107,7 @@
               "zh-CN": "首次战斗开始时，自身的暴击率增加10%。"
             }
           ],
-          "pp": 12,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4682,14 +4122,14 @@
           "en-US": "Ancient Savior's Necklace FX",
           "ja-JP": "古代救援者のネックレスFX",
           "zh-TW": "古代救援者的項鍊 FX",
-          "zh-CN": "古代救援者的项炼 FX"
+          "zh-CN": "古代救援者的项链 FX"
         },
         "description": {
           "ko-KR": "이름조차 남지 않은 어느 고대 구원자의 목걸이. 오래되어 실제로 사용하기는 어렵지만, 지니고 있는 것만으로 유물에 깃든 힘을 일부 계승할 수 있을 것 같다. 특정 유물들과 공명하면 그 효과가 증폭될 듯 하다.\n\n※ 부적의 명칭과 동일한 주요 효과를 가진 별빛의 궤적 특수 잠재력을 획득할 수 있습니다.",
           "en-US": "The necklace of an ancient Savior whose name has been lost. Too old for practical use, but simply possessing them seems to grant some of the relics' power. This effect may be amplified by resonating with certain relics.\n\nAllows you to obtain a Starlight Trajectory Special Potential that shares the charm's name and effects.",
           "ja-JP": "名も伝わらぬ古代救援者のネックレス。実際に着用するのは難しいが、持っているだけで遺物に宿った力の一部を受け継げそうだ。特定の遺物と共鳴すると、効果が増幅されそうだ。\n\n※ 呪物と同名の主要効果を持つ「星灯りの軌跡」特殊潜在力を獲得できます。",
           "zh-TW": "一位連名字都未曾留下的古代救援者的項鍊。雖然因年代久遠而難以實際使用，但光是攜帶在身上，似乎就能繼承部分蘊含於文物中的力量。若與特定文物產生共鳴，效果似乎還會進一步增幅。\n\n※可獲得擁有與護符名稱相同輔助效果的「星光軌跡」特殊潛能潛力。",
-          "zh-CN": "一位连名字都未曾留下的古代救援者的项炼。虽然因年代久远而难以实际使用，但光是携带在身上，似乎就能继承部分蕴含于文物中的力量。若与特定文物产生共鸣，效果似乎还会进一步增幅。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
+          "zh-CN": "一位连名字都未曾留下的古代救援者的项链。虽然因年代久远而难以实际使用，但光是携带在身上，似乎就能继承部分蕴含于文物中的力量。若与特定文物产生共鸣，效果似乎还会进一步增幅。\n\n※可获得拥有与护符名称相同辅助效果的「星光轨迹」特殊潜能潜力。"
         },
         "image": "images/items/JOURNEY_ITEM_SAVIOR_NECKLACE.webp",
         "charm_info": {
@@ -4702,7 +4142,7 @@
               "zh-CN": "首次战斗开始时，自身的暴击伤害增加10%。"
             }
           ],
-          "pp": 12,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4737,7 +4177,7 @@
               "zh-CN": "首次战斗开始时，自身的效果命中增加16%。"
             }
           ],
-          "pp": 12,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4772,7 +4212,7 @@
               "zh-CN": "首次战斗开始时，自身的效果抗性增加16%。"
             }
           ],
-          "pp": 12,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4807,7 +4247,7 @@
               "zh-CN": "首次战斗开始时，自身的强韧度上限增加3。"
             }
           ],
-          "pp": 12,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4842,7 +4282,7 @@
               "zh-CN": "首次战斗开始时，自身的反击率增加20%。"
             }
           ],
-          "pp": 12,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4877,7 +4317,7 @@
               "zh-CN": "首次战斗开始时，自身的生命力吸取率增加15%。"
             }
           ],
-          "pp": 12,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -4891,15 +4331,15 @@
           "ko-KR": "고대 구원자의 가면 IX",
           "en-US": "Ancient Savior's Mask IX",
           "ja-JP": "古代救援者の仮面IX",
-          "zh-TW": "古代救援者的文物IX",
-          "zh-CN": "古代救援者的文物IX"
+          "zh-TW": "古代救援者的假面IX",
+          "zh-CN": "古代救援者的假面IX"
         },
         "description": {
           "ko-KR": "이름조차 남지 않은 어느 고대 구원자의 가면. 오래되어 실제로 사용하기는 어렵지만, 지니고 있는 것만으로 유물에 깃든 힘을 일부 계승할 수 있을 것 같다.",
           "en-US": "A mask belonging to an ancient Savior whose name has been lost to time. Too old for practical use, it nonetheless seems capable of passing on some of the power within simply by being carried.",
           "ja-JP": "名も伝わらぬ古代救援者の仮面。実際に着用するのは難しいが、持っているだけで遺物に宿った力の一部を受け継げそうだ。",
-          "zh-TW": "一位連名字都未曾留下的古代救援者的圖騰。雖然因年代久遠而難以實際使用，但光是攜帶在身上，似乎就能繼承部分蘊含於文物中的力量。",
-          "zh-CN": "一位连名字都未曾留下的古代救援者的图腾。虽然因年代久远而难以实际使用，但光是携带在身上，似乎就能继承部分蕴含于文物中的力量。"
+          "zh-TW": "一位連名字都未曾留下的古代救援者的假面。雖然因年代久遠而難以實際使用，但光是攜帶在身上，似乎就能繼承部分蘊含於文物中的力量。",
+          "zh-CN": "一位连名字都未曾留下的古代救援者的假面。虽然因年代久远而难以实际使用，但光是携带在身上，似乎就能继承部分蕴含于文物中的力量。"
         },
         "image": "images/items/JOURNEY_ITEM_SAVIOR_MASK.webp",
         "charm_info": {
@@ -4912,7 +4352,7 @@
               "zh-CN": "首次戰鬥開始時，自身的效果命中與效果抗性增加4%。"
             }
           ],
-          "pp": 12,
+          "pp": 0,
           "stat_type": null,
           "stat_value": null
         },
@@ -5852,6 +5292,52 @@
         "turn": 4,
         "isBuff": true,
         "image": "images/journey_buffs/ICON_JOURNEY_BUFF_POTENPOINT_BONUS.webp"
+      },
+      "391": {
+        "id": 391,
+        "group": 39,
+        "name": {
+          "ko-KR": "경쾌한 발걸음",
+          "en-US": "Lively Footsteps",
+          "ja-JP": "軽快な足取り",
+          "zh-TW": "輕快步伐",
+          "zh-CN": "轻快步伐"
+        },
+        "desc": {
+          "ko-KR": "춤을 추며 자신도 모르게 즐거운 시간을 보냈습니다. 훈련 중 획득하는 힘이 증가합니다.",
+          "en-US": "Without realizing it, you had a wonderful time dancing. Strength gained during training increases.",
+          "ja-JP": "踊りながら、思わず楽しい時間を過ごしました。トレーニング中に獲得する力が上がります。",
+          "zh-TW": "隨著舞步翩然起舞，不知不覺度過了一段歡樂時光。訓練中獲得的力量增加。",
+          "zh-CN": "随着舞步翩然起舞，不知不觉度过了一段欢乐时光。训练中获得的力量增加。"
+        },
+        "type": "JBT_POWER_TRAINING_UP",
+        "value": 700,
+        "turn": 0,
+        "isBuff": true,
+        "image": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp"
+      },
+      "400": {
+        "id": 400,
+        "group": 40,
+        "name": {
+          "ko-KR": "찰나의 행복",
+          "en-US": "Fleeting Happiness",
+          "ja-JP": "刹那の幸福",
+          "zh-TW": "片刻的幸福",
+          "zh-CN": "片刻的幸福"
+        },
+        "desc": {
+          "ko-KR": "소중한 사람과 함께한 평범한 시간을 떠올리며 작은 행복을 느꼈습니다. 힘 훈련 경험치 획득량이 증가합니다.",
+          "en-US": "Thinking back on everyday moments with someone you cherish brought you a little happiness. Strength training EXP gained increases.",
+          "ja-JP": "大切な人と共に過ごした平穏な時間を思い浮かべながら、小さな幸福を感じました。力トレーニングの経験値獲得量が上がります。",
+          "zh-TW": "回憶起與珍視之人共度的平凡日常，心中泛起一絲小小的幸福。力量訓練經驗值獲得量增加。",
+          "zh-CN": "回忆起与珍视之人共度的平凡日常，心中泛起一丝小小的幸福。力量训练经验值获得量增加。"
+        },
+        "type": "JBT_POWER_TRAINING_EXP_UP",
+        "value": 1000,
+        "turn": 8,
+        "isBuff": true,
+        "image": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp"
       },
       "10101": {
         "id": 10101,
@@ -8831,6 +8317,57 @@
         "frame": "#E8B601",
         "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_SPECIAL.webp"
       },
+      "23038": {
+        "id": 23038,
+        "str_id": "POTEN_PASSIVE_23038",
+        "name": {
+          "ko-KR": "압도적인 공세",
+          "en-US": "Overwhelming Assault",
+          "ja-JP": "圧倒的な攻勢",
+          "zh-TW": "壓倒性攻勢",
+          "zh-CN": "压倒性攻势"
+        },
+        "type": "특수 잠재력",
+        "unitId": 0,
+        "class": "",
+        "desc": {
+          "ko-KR": "공격력이 6% 증가하고 치명타 피해가 6% 증가합니다.",
+          "en-US": "Increases ATK by 6% and self CRIT DMG by 6%.",
+          "ja-JP": "攻撃力が6%上がり、会心ダメージが6%上がる。",
+          "zh-TW": "攻擊力增加6%，暴擊傷害增加6%",
+          "zh-CN": "攻击力增加6%，暴击伤害增加6%"
+        },
+        "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+        "levels": [
+          {
+            "level": 1,
+            "desc": {
+              "ko-KR": "공격력이 6% 증가하고 치명타 피해가 8% 증가합니다.",
+              "en-US": "Increases ATK by 6% and self CRIT DMG by 8%.",
+              "ja-JP": "攻撃力が6%上がり、会心ダメージが8%上がる。",
+              "zh-TW": "攻擊力增加6%，暴擊傷害增加8%",
+              "zh-CN": "攻击力增加6%，暴击伤害增加8%"
+            },
+            "req_pp": 200,
+            "bp_check": false,
+            "stats": [
+              {
+                "type": "atk",
+                "is_percent": true,
+                "value": 600
+              },
+              {
+                "type": "crit_dmg",
+                "is_percent": true,
+                "value": 600
+              }
+            ],
+            "se_list": []
+          }
+        ],
+        "frame": "#E8B601",
+        "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_SPECIAL.webp"
+      },
       "23039": {
         "id": 23039,
         "str_id": "POTEN_PASSIVE_23039",
@@ -9129,6 +8666,61 @@
                 "id": 2500201,
                 "target": "NSETT_SELF",
                 "buff_str_id": "BI_POTEN_PASSIVE_25002",
+                "buff_value": 0,
+                "duration": 1,
+                "cooltime": 0,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null,
+                "addDamageStatType": null,
+                "addDamageRate": null
+              }
+            ]
+          }
+        ],
+        "frame": "#E8B601",
+        "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_SPECIAL.webp"
+      },
+      "25004": {
+        "id": 25004,
+        "str_id": "POTEN_PASSIVE_25004",
+        "name": {
+          "ko-KR": "끝없는 종착점",
+          "en-US": "Endless Terminus",
+          "ja-JP": "果てしない終着点",
+          "zh-TW": "無盡的終點",
+          "zh-CN": "无尽的终点"
+        },
+        "type": "특수 잠재력",
+        "unitId": 0,
+        "class": "",
+        "desc": {
+          "ko-KR": "강인도가 격파된 대상을 타격 후 자신의 공격력이 5%씩 증가합니다. 최대 5회 중첩됩니다.",
+          "en-US": "After attacking a target in Toughness Break, increases self ATK by 5%. Stacks up to 5 times.",
+          "ja-JP": "強靭度が撃破された対象を攻撃した後、自身の攻撃力が5％ずつ上がる。この効果は最大5回までスタックできる。",
+          "zh-TW": "攻擊強韌度被擊破的目標後，自身的攻擊力增加5%。最多可疊加5次。",
+          "zh-CN": "攻击强韧度被击破的目标后，自身的攻击力增加5%。最多可叠加5次。"
+        },
+        "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+        "levels": [
+          {
+            "level": 1,
+            "desc": {
+              "ko-KR": "강인도가 격파된 대상을 타격 후 자신의 공격력이 5%씩 증가합니다. 최대 5회 중첩됩니다.",
+              "en-US": "After attacking a target in Toughness Break, increases self ATK by 5%. Stacks up to 5 times.",
+              "ja-JP": "強靭度が撃破された対象を攻撃した後、自身の攻撃力が5％ずつ上がる。この効果は最大5回までスタックできる。",
+              "zh-TW": "攻擊強韌度被擊破的目標後，自身的攻擊力增加5%。最多可疊加5次。",
+              "zh-CN": "攻击强韧度被击破的目标后，自身的攻击力增加5%。最多可叠加5次。"
+            },
+            "req_pp": 200,
+            "bp_check": true,
+            "stats": [],
+            "se_list": [
+              {
+                "id": 2500401,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_POTEN_PASSIVE_25004",
                 "buff_value": 0,
                 "duration": 1,
                 "cooltime": 0,
@@ -12716,7 +12308,7 @@
         "class": "",
         "desc": {
           "ko-KR": "치명타 확률이 10% 증가하고 속도가 4 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self SPD by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+          "en-US": "Increases CRIT Rate by 10% and self SPD by 4. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
           "ja-JP": "会心率が10%上がり、速度が4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
           "zh-TW": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
           "zh-CN": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
@@ -12727,7 +12319,7 @@
             "level": 1,
             "desc": {
               "ko-KR": "치명타 확률이 10% 증가하고 속도가 4 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-              "en-US": "Increases CRIT Rate by 10% and self SPD by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+              "en-US": "Increases CRIT Rate by 10% and self SPD by 4. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
               "ja-JP": "会心率が10%上がり、速度が4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
               "zh-TW": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
               "zh-CN": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
@@ -17808,7 +17400,7 @@
                           "en-US": "Perpetual Rotation Device",
                           "ja-JP": "永久回転装置",
                           "zh-TW": "永久旋轉裝置",
-                          "zh-CN": "永久旋转装置"
+                          "zh-CN": "永久旋转设备"
                         },
                         "image": "images/items/JOURNEY_ITEM_ROTATING_DEVICE.webp",
                         "rarity": "IG_LEGENDARY"
@@ -17968,7 +17560,7 @@
                           "en-US": "Perpetual Rotation Device",
                           "ja-JP": "永久回転装置",
                           "zh-TW": "永久旋轉裝置",
-                          "zh-CN": "永久旋转装置"
+                          "zh-CN": "永久旋转设备"
                         },
                         "image": "images/items/JOURNEY_ITEM_ROTATING_DEVICE.webp",
                         "rarity": "IG_LEGENDARY"
@@ -21760,8 +21352,7 @@
                       5370008,
                       5370009,
                       5370010,
-                      5370011,
-                      5370012
+                      5370011
                     ],
                     "option_refs": [
                       {
@@ -21798,7 +21389,7 @@
                           "en-US": "Ancient Savior's Necklace FX",
                           "ja-JP": "古代救援者のネックレスFX",
                           "zh-TW": "古代救援者的項鍊 FX",
-                          "zh-CN": "古代救援者的项炼 FX"
+                          "zh-CN": "古代救援者的项链 FX"
                         },
                         "image": "images/items/JOURNEY_ITEM_SAVIOR_NECKLACE.webp",
                         "rarity": "IG_UNIQUE"
@@ -21906,6 +21497,160 @@
                         },
                         "image": "images/items/JOURNEY_ITEM_SAVIOR_TOTEM.webp",
                         "rarity": "IG_UNIQUE"
+                      }
+                    ],
+                    "text": {
+                      "ko-KR": "보상 선택 +1",
+                      "en-US": "Select Reward +1",
+                      "ja-JP": "報酬選択 +1",
+                      "zh-TW": "選擇獎勵 +1",
+                      "zh-CN": "选择奖励 +1"
+                    }
+                  }
+                ]
+              ],
+              "failure_rewards": null
+            },
+            {
+              "condition": null,
+              "success_rewards": [
+                [
+                  {
+                    "type": "RT_POTEN_POINT",
+                    "min": 16,
+                    "max": 16,
+                    "text": {
+                      "ko-KR": "잠재력 포인트 +16",
+                      "en-US": "Potential Points +16",
+                      "ja-JP": "潜在力ポイント +16",
+                      "zh-TW": "潛力點數 +16",
+                      "zh-CN": "潜质点数 +16"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "type": "NT_CHARM",
+                    "min": 1,
+                    "max": 1,
+                    "options": [
+                      5370001,
+                      5370005,
+                      5370006,
+                      5370002,
+                      5370003,
+                      5370004,
+                      5370007,
+                      5370008,
+                      5370012,
+                      5370010,
+                      5370011,
+                      5370009
+                    ],
+                    "option_refs": [
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5370001,
+                        "name": {
+                          "ko-KR": "고대 구원자의 장갑 AX",
+                          "en-US": "Ancient Savior's Gloves AX",
+                          "ja-JP": "古代救援者のグローブAX",
+                          "zh-TW": "古代救援者的手套 AX",
+                          "zh-CN": "古代救援者的手套 AX"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SAVIOR_GLOVE.webp",
+                        "rarity": "IG_UNIQUE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5370005,
+                        "name": {
+                          "ko-KR": "고대 구원자의 모자 EX",
+                          "en-US": "Ancient Savior's Hat EX",
+                          "ja-JP": "古代救援者のヘルムEX",
+                          "zh-TW": "古代救援者的帽子 EX",
+                          "zh-CN": "古代救援者的帽子 EX"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SAVIOR_HAT.webp",
+                        "rarity": "IG_UNIQUE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5370006,
+                        "name": {
+                          "ko-KR": "고대 구원자의 목걸이 FX",
+                          "en-US": "Ancient Savior's Necklace FX",
+                          "ja-JP": "古代救援者のネックレスFX",
+                          "zh-TW": "古代救援者的項鍊 FX",
+                          "zh-CN": "古代救援者的项链 FX"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SAVIOR_NECKLACE.webp",
+                        "rarity": "IG_UNIQUE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5370002,
+                        "name": {
+                          "ko-KR": "고대 구원자의 갑옷 BX",
+                          "en-US": "Ancient Savior's Armor BX",
+                          "ja-JP": "古代救援者のアーマーBX",
+                          "zh-TW": "古代救援者的鎧甲 BX",
+                          "zh-CN": "古代救援者的铠甲 BX"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SAVIOR_ARMOR.webp",
+                        "rarity": "IG_UNIQUE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5370003,
+                        "name": {
+                          "ko-KR": "고대 구원자의 바지 CX",
+                          "en-US": "Ancient Savior's Pants CX",
+                          "ja-JP": "古代救援者のグリーヴCX",
+                          "zh-TW": "古代救援者的褲子 CX",
+                          "zh-CN": "古代救援者的裤子 CX"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SAVIOR_PANTS.webp",
+                        "rarity": "IG_UNIQUE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5370004,
+                        "name": {
+                          "ko-KR": "고대 구원자의 신발 DX",
+                          "en-US": "Ancient Savior's Boots DX",
+                          "ja-JP": "古代救援者のブーツDX",
+                          "zh-TW": "古代救援者的鞋子 DX",
+                          "zh-CN": "古代救援者的鞋子 DX"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SAVIOR_SHOES.webp",
+                        "rarity": "IG_UNIQUE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5370007,
+                        "name": {
+                          "ko-KR": "고대 구원자의 안경 GX",
+                          "en-US": "Ancient Savior's Glasses GX",
+                          "ja-JP": "古代救援者のアイガードGX",
+                          "zh-TW": "古代救援者的眼鏡 GX",
+                          "zh-CN": "古代救援者的眼镜 GX"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SAVIOR_GLASSES.webp",
+                        "rarity": "IG_UNIQUE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5370008,
+                        "name": {
+                          "ko-KR": "고대 구원자의 망토 HX",
+                          "en-US": "Ancient Savior's Cloak HX",
+                          "ja-JP": "古代救援者のマントHX",
+                          "zh-TW": "古代救援者的披風 HX",
+                          "zh-CN": "古代救援者的披风 HX"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SAVIOR_CLOAK.webp",
+                        "rarity": "IG_UNIQUE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
@@ -21914,10 +21659,49 @@
                           "ko-KR": "고대 구원자의 가면 IX",
                           "en-US": "Ancient Savior's Mask IX",
                           "ja-JP": "古代救援者の仮面IX",
-                          "zh-TW": "古代救援者的文物IX",
-                          "zh-CN": "古代救援者的文物IX"
+                          "zh-TW": "古代救援者的假面IX",
+                          "zh-CN": "古代救援者的假面IX"
                         },
                         "image": "images/items/JOURNEY_ITEM_SAVIOR_MASK.webp",
+                        "rarity": "IG_UNIQUE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5370010,
+                        "name": {
+                          "ko-KR": "고대 구원자의 건틀렛 XX1",
+                          "en-US": "Ancient Savior's Gauntlets XX1",
+                          "ja-JP": "古代救援者のガントレットXX1",
+                          "zh-TW": "古代救援者的護手 XX1",
+                          "zh-CN": "古代救援者的护手 XX1"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SAVIOR_GAUNTLET.webp",
+                        "rarity": "IG_UNIQUE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5370011,
+                        "name": {
+                          "ko-KR": "고대 구원자의 토템 XX2",
+                          "en-US": "Ancient Savior's Totem XX2",
+                          "ja-JP": "古代救援者のトーテムXX2",
+                          "zh-TW": "古代救援者的圖騰 XX2",
+                          "zh-CN": "古代救援者的图腾 XX2"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SAVIOR_TOTEM.webp",
+                        "rarity": "IG_UNIQUE"
+                      },
+                      {
+                        "kind": "RT_JOURNEY_ITEM",
+                        "id": 5370009,
+                        "name": {
+                          "ko-KR": "고대 구원자의 보호대 XX3",
+                          "en-US": "Ancient Savior's Bracers XX3",
+                          "ja-JP": "古代救援者のプロテクターXX3",
+                          "zh-TW": "古代救援者的護具 XX3",
+                          "zh-CN": "古代救援者的护具 XX3"
+                        },
+                        "image": "images/items/JOURNEY_ITEM_SAVIOR_GUARD.webp",
                         "rarity": "IG_UNIQUE"
                       }
                     ],
@@ -39694,88 +39478,46 @@
                     "min": 1,
                     "max": 1,
                     "options": [
-                      5070001,
-                      5070002,
-                      5070003,
-                      5071001,
-                      5071002,
-                      5071003
+                      5073001,
+                      5073002,
+                      5073003
                     ],
                     "option_refs": [
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5070001,
+                        "id": 5073001,
                         "name": {
-                          "ko-KR": "증거품 1호 : 슬라임 장갑",
-                          "en-US": "Exhibit No. 1: Slime Gloves",
-                          "ja-JP": "証拠品1号：スライムグローブ",
-                          "zh-TW": "證物1號：史萊姆手套",
-                          "zh-CN": "证物1号：史莱姆手套"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_SLIME_GLOVE.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5070002,
-                        "name": {
-                          "ko-KR": "증거품 2호 : 슬라임 갑옷",
-                          "en-US": "Exhibit No. 2: Slime Armor",
-                          "ja-JP": "証拠品2号：スライムアーマー",
-                          "zh-TW": "證物2號：史萊姆鎧甲",
-                          "zh-CN": "证物2号：史莱姆铠甲"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_SLIME_ARMOR.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5070003,
-                        "name": {
-                          "ko-KR": "증거품 3호 : 슬라임 바지",
-                          "en-US": "Exhibit No. 3: Slime Pants",
-                          "ja-JP": "証拠品3号：スライムグリーヴ",
-                          "zh-TW": "證物3號：史萊姆褲子",
-                          "zh-CN": "证物3号：史莱姆裤子"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_SLIME_PANTS.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071001,
-                        "name": {
-                          "ko-KR": "증거품 1호 : 아포칼립스 장갑",
-                          "en-US": "Exhibit No. 1: Apocalypse Gloves",
-                          "ja-JP": "証拠品1号：アポカリプスグローブ",
-                          "zh-TW": "證物1號：啟示錄手套",
-                          "zh-CN": "证物1号：启示录手套"
+                          "ko-KR": "증거품 1호 : 폴라리스 장갑",
+                          "en-US": "Exhibit No. 1: Polaris Gloves",
+                          "ja-JP": "証拠品1号：ポラリスグローブ",
+                          "zh-TW": "證物1號：北極星手套",
+                          "zh-CN": "证物1号：北极星手套"
                         },
                         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_GLOVE.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071002,
+                        "id": 5073002,
                         "name": {
-                          "ko-KR": "증거품 2호 : 아포칼립스 갑옷",
-                          "en-US": "Exhibit No. 2: Apocalypse Armor",
-                          "ja-JP": "証拠品2号：アポカリプスアーマー",
-                          "zh-TW": "證物2號：啟示錄鎧甲",
-                          "zh-CN": "证物2号：启示录铠甲"
+                          "ko-KR": "증거품 2호 : 폴라리스 갑옷",
+                          "en-US": "Exhibit No. 2: Polaris Armor",
+                          "ja-JP": "証拠品2号：ポラリスアーマー",
+                          "zh-TW": "證物2號：北極星鎧甲",
+                          "zh-CN": "证物2号：北极星铠甲"
                         },
                         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_ARMOR.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071003,
+                        "id": 5073003,
                         "name": {
-                          "ko-KR": "증거품 3호 : 아포칼립스 바지",
-                          "en-US": "Exhibit No. 3: Apocalypse Pants",
-                          "ja-JP": "証拠品3号：アポカリプスグリーヴ",
-                          "zh-TW": "證物3號：啟示錄褲子",
-                          "zh-CN": "证物3号：启示录裤子"
+                          "ko-KR": "증거품 3호 : 폴라리스 바지",
+                          "en-US": "Exhibit No. 3: Polaris Pants",
+                          "ja-JP": "証拠品3号：ポラリスグリーヴ",
+                          "zh-TW": "證物3號：北極星褲子",
+                          "zh-CN": "证物3号：北极星裤子"
                         },
                         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_PANTS.webp",
                         "rarity": "IG_RARE"
@@ -39845,88 +39587,46 @@
                     "min": 1,
                     "max": 1,
                     "options": [
-                      5070004,
-                      5070005,
-                      5070006,
-                      5071004,
-                      5071005,
-                      5071006
+                      5073004,
+                      5073005,
+                      5073006
                     ],
                     "option_refs": [
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5070004,
+                        "id": 5073004,
                         "name": {
-                          "ko-KR": "증거품 4호 : 슬라임 신발",
-                          "en-US": "Exhibit No. 4: Slime Boots",
-                          "ja-JP": "証拠品4号：スライムブーツ",
-                          "zh-TW": "證物4號：史萊姆鞋子",
-                          "zh-CN": "证物4号：史莱姆鞋子"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_SLIME_SHOES.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5070005,
-                        "name": {
-                          "ko-KR": "증거품 5호 : 슬라임 모자",
-                          "en-US": "Exhibit No. 5: Slime Hat",
-                          "ja-JP": "証拠品5号：スライムヘルム",
-                          "zh-TW": "證物5號：史萊姆帽子",
-                          "zh-CN": "证物5号：史莱姆帽子"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_SLIME_HAT.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5070006,
-                        "name": {
-                          "ko-KR": "증거품 6호 : 슬라임 목걸이",
-                          "en-US": "Exhibit No. 6: Slime Necklace",
-                          "ja-JP": "証拠品6号：スライムネックレス",
-                          "zh-TW": "證物6號：史萊姆項鍊",
-                          "zh-CN": "证物6号：史莱姆项炼"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_SLIME_NECKLACE.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071004,
-                        "name": {
-                          "ko-KR": "증거품 4호 : 아포칼립스 신발",
-                          "en-US": "Exhibit No. 4: Apocalypse Boots",
-                          "ja-JP": "証拠品4号：アポカリプスブーツ",
-                          "zh-TW": "證物4號：啟示錄鞋子",
-                          "zh-CN": "证物4号：启示录鞋子"
+                          "ko-KR": "증거품 4호 : 폴라리스 신발",
+                          "en-US": "Exhibit No. 4: Polaris Boots",
+                          "ja-JP": "証拠品4号：ポラリスブーツ",
+                          "zh-TW": "證物4號：北極星鞋子",
+                          "zh-CN": "证物4号：北极星鞋子"
                         },
                         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_SHOES.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071005,
+                        "id": 5073005,
                         "name": {
-                          "ko-KR": "증거품 5호 : 아포칼립스 모자",
-                          "en-US": "Exhibit No. 5: Apocalypse Hat",
-                          "ja-JP": "証拠品5号：アポカリプスヘルム",
-                          "zh-TW": "證物5號：啟示錄帽子",
-                          "zh-CN": "证物5号：启示录帽子"
+                          "ko-KR": "증거품 5호 : 폴라리스 모자",
+                          "en-US": "Exhibit No. 5: Polaris Hat",
+                          "ja-JP": "証拠品5号：ポラリスヘルム",
+                          "zh-TW": "證物5號：北極星帽子",
+                          "zh-CN": "证物5号：北极星帽子"
                         },
                         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_HAT.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071006,
+                        "id": 5073006,
                         "name": {
-                          "ko-KR": "증거품 6호 : 아포칼립스 목걸이",
-                          "en-US": "Exhibit No. 6: Apocalypse Necklace",
-                          "ja-JP": "証拠品6号：アポカリプスネックレス",
-                          "zh-TW": "證物6號：啟示錄項鍊",
-                          "zh-CN": "证物6号：启示录项炼"
+                          "ko-KR": "증거품 6호 : 폴라리스 목걸이",
+                          "en-US": "Exhibit No. 6: Polaris Necklace",
+                          "ja-JP": "証拠品6号：ポラリスネックレス",
+                          "zh-TW": "證物6號：北極星項鍊",
+                          "zh-CN": "证物6号：北极星项链"
                         },
                         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_NECKLACE.webp",
                         "rarity": "IG_RARE"
@@ -39996,88 +39696,46 @@
                     "min": 1,
                     "max": 1,
                     "options": [
-                      5070007,
-                      5070008,
-                      5070004,
-                      5071007,
-                      5071008,
-                      5071004
+                      5073007,
+                      5073008,
+                      5073004
                     ],
                     "option_refs": [
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5070007,
+                        "id": 5073007,
                         "name": {
-                          "ko-KR": "증거품 7호 : 슬라임 안경",
-                          "en-US": "Exhibit No. 7: Slime Glasses",
-                          "ja-JP": "証拠品7号：スライムアイガード",
-                          "zh-TW": "證物7號：史萊姆眼鏡",
-                          "zh-CN": "证物7号：史莱姆眼镜"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_SLIME_GLASSES.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5070008,
-                        "name": {
-                          "ko-KR": "증거품 8호 : 슬라임 망토",
-                          "en-US": "Exhibit No. 8: Slime Cloak",
-                          "ja-JP": "証拠品8号：スライムマント",
-                          "zh-TW": "證物8號：史萊姆披風",
-                          "zh-CN": "证物8号：史莱姆披风"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_SLIME_CLOAK.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5070004,
-                        "name": {
-                          "ko-KR": "증거품 4호 : 슬라임 신발",
-                          "en-US": "Exhibit No. 4: Slime Boots",
-                          "ja-JP": "証拠品4号：スライムブーツ",
-                          "zh-TW": "證物4號：史萊姆鞋子",
-                          "zh-CN": "证物4号：史莱姆鞋子"
-                        },
-                        "image": "images/items/JOURNEY_ITEM_SLIME_SHOES.webp",
-                        "rarity": "IG_RARE"
-                      },
-                      {
-                        "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071007,
-                        "name": {
-                          "ko-KR": "증거품 7호 : 아포칼립스 안경",
-                          "en-US": "Exhibit No. 7: Apocalypse Glasses",
-                          "ja-JP": "証拠品7号：アポカリプスアイガード",
-                          "zh-TW": "證物7號：啟示錄眼鏡",
-                          "zh-CN": "证物7号：启示录眼镜"
+                          "ko-KR": "증거품 7호 : 폴라리스 안경",
+                          "en-US": "Exhibit No. 7: Polaris Glasses",
+                          "ja-JP": "証拠品7号：ポラリスアイガード",
+                          "zh-TW": "證物7號：北極星眼鏡",
+                          "zh-CN": "证物7号：北极星眼镜"
                         },
                         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_GLASSES.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071008,
+                        "id": 5073008,
                         "name": {
-                          "ko-KR": "증거품 8호 : 아포칼립스 망토",
-                          "en-US": "Exhibit No. 8: Apocalypse Cloak",
-                          "ja-JP": "証拠品8号：アポカリプスマント",
-                          "zh-TW": "證物8號：啟示錄披風",
-                          "zh-CN": "证物8号：启示录披风"
+                          "ko-KR": "증거품 8호 : 폴라리스 망토",
+                          "en-US": "Exhibit No. 8: Polaris Cloak",
+                          "ja-JP": "証拠品8号：ポラリスマント",
+                          "zh-TW": "證物8號：北極星披風",
+                          "zh-CN": "证物8号：北极星披风"
                         },
                         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_CLOAK.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5071004,
+                        "id": 5073004,
                         "name": {
-                          "ko-KR": "증거품 4호 : 아포칼립스 신발",
-                          "en-US": "Exhibit No. 4: Apocalypse Boots",
-                          "ja-JP": "証拠品4号：アポカリプスブーツ",
-                          "zh-TW": "證物4號：啟示錄鞋子",
-                          "zh-CN": "证物4号：启示录鞋子"
+                          "ko-KR": "증거품 4호 : 폴라리스 신발",
+                          "en-US": "Exhibit No. 4: Polaris Boots",
+                          "ja-JP": "証拠品4号：ポラリスブーツ",
+                          "zh-TW": "證物4號：北極星鞋子",
+                          "zh-CN": "证物4号：北极星鞋子"
                         },
                         "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_SHOES.webp",
                         "rarity": "IG_RARE"
@@ -40118,118 +39776,118 @@
                     "min": 1,
                     "max": 1,
                     "options": [
-                      5072007,
-                      5072008,
-                      5072004,
-                      5072005,
-                      5072006,
-                      5072001,
-                      5072002,
-                      5072003
+                      5073007,
+                      5073008,
+                      5073004,
+                      5073005,
+                      5073006,
+                      5073001,
+                      5073002,
+                      5073003
                     ],
                     "option_refs": [
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072007,
+                        "id": 5073007,
                         "name": {
-                          "ko-KR": "증거품 7호 : 인형 안경",
-                          "en-US": "Exhibit No. 7: Doll Glasses",
-                          "ja-JP": "証拠品7号：人形アイガード",
-                          "zh-TW": "證物7號：玩偶眼鏡",
-                          "zh-CN": "证物7号：玩偶眼镜"
+                          "ko-KR": "증거품 7호 : 폴라리스 안경",
+                          "en-US": "Exhibit No. 7: Polaris Glasses",
+                          "ja-JP": "証拠品7号：ポラリスアイガード",
+                          "zh-TW": "證物7號：北極星眼鏡",
+                          "zh-CN": "证物7号：北极星眼镜"
                         },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_GLASSES.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_GLASSES.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072008,
+                        "id": 5073008,
                         "name": {
-                          "ko-KR": "증거품 8호 : 인형 망토",
-                          "en-US": "Exhibit No. 8: Doll Cloak",
-                          "ja-JP": "証拠品8号：人形マント",
-                          "zh-TW": "證物8號：玩偶披風",
-                          "zh-CN": "证物8号：玩偶披风"
+                          "ko-KR": "증거품 8호 : 폴라리스 망토",
+                          "en-US": "Exhibit No. 8: Polaris Cloak",
+                          "ja-JP": "証拠品8号：ポラリスマント",
+                          "zh-TW": "證物8號：北極星披風",
+                          "zh-CN": "证物8号：北极星披风"
                         },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_CLOAK.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_CLOAK.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072004,
+                        "id": 5073004,
                         "name": {
-                          "ko-KR": "증거품 4호 : 인형 신발",
-                          "en-US": "Exhibit No. 4: Doll Boots",
-                          "ja-JP": "証拠品4号：人形ブーツ",
-                          "zh-TW": "證物4號：玩偶鞋子",
-                          "zh-CN": "证物4号：玩偶鞋子"
+                          "ko-KR": "증거품 4호 : 폴라리스 신발",
+                          "en-US": "Exhibit No. 4: Polaris Boots",
+                          "ja-JP": "証拠品4号：ポラリスブーツ",
+                          "zh-TW": "證物4號：北極星鞋子",
+                          "zh-CN": "证物4号：北极星鞋子"
                         },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_SHOES.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_SHOES.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072005,
+                        "id": 5073005,
                         "name": {
-                          "ko-KR": "증거품 5호 : 인형 모자",
-                          "en-US": "Exhibit No. 5: Doll Hat",
-                          "ja-JP": "証拠品5号：人形ヘルム",
-                          "zh-TW": "證物5號：玩偶帽子",
-                          "zh-CN": "证物5号：玩偶帽子"
+                          "ko-KR": "증거품 5호 : 폴라리스 모자",
+                          "en-US": "Exhibit No. 5: Polaris Hat",
+                          "ja-JP": "証拠品5号：ポラリスヘルム",
+                          "zh-TW": "證物5號：北極星帽子",
+                          "zh-CN": "证物5号：北极星帽子"
                         },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_HAT.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_HAT.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072006,
+                        "id": 5073006,
                         "name": {
-                          "ko-KR": "증거품 6호 : 인형 목걸이",
-                          "en-US": "Exhibit No. 6: Doll Necklace",
-                          "ja-JP": "証拠品6号：人形ネックレス",
-                          "zh-TW": "證物6號：玩偶項鍊",
-                          "zh-CN": "证物6号：玩偶项炼"
+                          "ko-KR": "증거품 6호 : 폴라리스 목걸이",
+                          "en-US": "Exhibit No. 6: Polaris Necklace",
+                          "ja-JP": "証拠品6号：ポラリスネックレス",
+                          "zh-TW": "證物6號：北極星項鍊",
+                          "zh-CN": "证物6号：北极星项链"
                         },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_NECKLACE.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_NECKLACE.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072001,
+                        "id": 5073001,
                         "name": {
-                          "ko-KR": "증거품 1호 : 인형 장갑",
-                          "en-US": "Exhibit No. 1: Doll Gloves",
-                          "ja-JP": "証拠品1号：人形グローブ",
-                          "zh-TW": "證物1號：玩偶手套",
-                          "zh-CN": "证物1号：玩偶手套"
+                          "ko-KR": "증거품 1호 : 폴라리스 장갑",
+                          "en-US": "Exhibit No. 1: Polaris Gloves",
+                          "ja-JP": "証拠品1号：ポラリスグローブ",
+                          "zh-TW": "證物1號：北極星手套",
+                          "zh-CN": "证物1号：北极星手套"
                         },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_GLOVE.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_GLOVE.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072002,
+                        "id": 5073002,
                         "name": {
-                          "ko-KR": "증거품 2호 : 인형 갑옷",
-                          "en-US": "Exhibit No. 2: Doll Armor",
-                          "ja-JP": "証拠品2号：人形アーマー",
-                          "zh-TW": "證物2號：玩偶鎧甲",
-                          "zh-CN": "证物2号：玩偶铠甲"
+                          "ko-KR": "증거품 2호 : 폴라리스 갑옷",
+                          "en-US": "Exhibit No. 2: Polaris Armor",
+                          "ja-JP": "証拠品2号：ポラリスアーマー",
+                          "zh-TW": "證物2號：北極星鎧甲",
+                          "zh-CN": "证物2号：北极星铠甲"
                         },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_ARMOR.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_ARMOR.webp",
                         "rarity": "IG_RARE"
                       },
                       {
                         "kind": "RT_JOURNEY_ITEM",
-                        "id": 5072003,
+                        "id": 5073003,
                         "name": {
-                          "ko-KR": "증거품 3호 : 인형 바지",
-                          "en-US": "Exhibit No. 3: Doll Pants",
-                          "ja-JP": "証拠品3号：人形グリーヴ",
-                          "zh-TW": "證物3號：玩偶褲子",
-                          "zh-CN": "证物3号：玩偶裤子"
+                          "ko-KR": "증거품 3호 : 폴라리스 바지",
+                          "en-US": "Exhibit No. 3: Polaris Pants",
+                          "ja-JP": "証拠品3号：ポラリスグリーヴ",
+                          "zh-TW": "證物3號：北極星褲子",
+                          "zh-CN": "证物3号：北极星裤子"
                         },
-                        "image": "images/items/JOURNEY_ITEM_DOLL_PANTS.webp",
+                        "image": "images/items/JOURNEY_ITEM_VETERAN_BARON_PANTS.webp",
                         "rarity": "IG_RARE"
                       }
                     ],
@@ -47907,6 +47565,357 @@
                           "ja-JP": "集中 +12",
                           "zh-TW": "專注 +12",
                           "zh-CN": "专注 +12"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7102001,
+      "name": {
+        "ko-KR": "끝나지 않는 춤",
+        "en-US": "Never Ending Dance",
+        "ja-JP": "果てしない舞",
+        "zh-TW": "永不落幕之舞",
+        "zh-CN": "永不落幕之舞"
+      },
+      "char_name": {
+        "ko-KR": "길레",
+        "en-US": "Gille",
+        "ja-JP": "ギーレ",
+        "zh-TW": "吉萊",
+        "zh-CN": "吉莱"
+      },
+      "rarity": "SSR",
+      "image": "images/cards/ARCANA_APOSTLE_GILLE_SSR_01.webp",
+      "events": [
+        {
+          "id": 710200101,
+          "name": {
+            "ko-KR": "전설의 새를 찾아서 2",
+            "en-US": "In Search of the Legendary Bird 2",
+            "ja-JP": "伝説の鳥を探して 2",
+            "zh-TW": "尋找傳說中的鳥2",
+            "zh-CN": "寻找传说中的鸟2"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_JOURNEY_BUFF",
+                        "reward_id": 391,
+                        "ref": {
+                          "kind": "RT_JOURNEY_BUFF",
+                          "id": 391,
+                          "name": {
+                            "ko-KR": "경쾌한 발걸음",
+                            "en-US": "Lively Footsteps",
+                            "ja-JP": "軽快な足取り",
+                            "zh-TW": "輕快步伐",
+                            "zh-CN": "轻快步伐"
+                          },
+                          "image": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
+                          "turn": 0,
+                          "isBuff": true,
+                          "value": 700,
+                          "type": "JBT_POWER_TRAINING_UP",
+                          "desc": {
+                            "ko-KR": "춤을 추며 자신도 모르게 즐거운 시간을 보냈습니다. 훈련 중 획득하는 힘이 증가합니다.",
+                            "en-US": "Without realizing it, you had a wonderful time dancing. Strength gained during training increases.",
+                            "ja-JP": "踊りながら、思わず楽しい時間を過ごしました。トレーニング中に獲得する力が上がります。",
+                            "zh-TW": "隨著舞步翩然起舞，不知不覺度過了一段歡樂時光。訓練中獲得的力量增加。",
+                            "zh-CN": "随着舞步翩然起舞，不知不觉度过了一段欢乐时光。训练中获得的力量增加。"
+                          }
+                        },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
+                        "text": {
+                          "ko-KR": "이로운 여정 상태 획득 · 경쾌한 발걸음",
+                          "en-US": "Gain a beneficial Journey status · Lively Footsteps",
+                          "ja-JP": "有利な旅の状態を獲得 · 軽快な足取り",
+                          "zh-TW": "獲得增益旅程狀態 · 輕快步伐",
+                          "zh-CN": "获得增益旅程状态 · 轻快步伐"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_CONDITION",
+                        "min": 1,
+                        "max": 1,
+                        "text": {
+                          "ko-KR": "컨디션 +1",
+                          "en-US": "Condition +1",
+                          "ja-JP": "コンディション +1",
+                          "zh-TW": "狀態 +1",
+                          "zh-CN": "状态 +1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "힘 +10",
+                          "en-US": "Strength +10",
+                          "ja-JP": "力 +10",
+                          "zh-TW": "力量 +10",
+                          "zh-CN": "力量 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710200102,
+          "name": {
+            "ko-KR": "스텝 바이 스텝",
+            "en-US": "Step by Step",
+            "ja-JP": "ステップ・バイ・ステップ",
+            "zh-TW": "一步一腳印",
+            "zh-CN": "一步一脚印"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 20001,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 20001,
+                          "name": {
+                            "ko-KR": "공격의 감각",
+                            "en-US": "Sense of Attack",
+                            "ja-JP": "攻撃の感覚",
+                            "zh-TW": "攻擊感知",
+                            "zh-CN": "攻击感知"
+                          },
+                          "image": "images/potentials/POTEN_1_RATE_ATK.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_1_RATE_ATK.webp",
+                        "text": {
+                          "ko-KR": "공격의 감각 · 잠재력 할인율 1",
+                          "en-US": "Sense of Attack · Potential Discount Rates 1",
+                          "ja-JP": "攻撃の感覚 · 潜在力割引率 1",
+                          "zh-TW": "攻擊感知 · 潛力折扣率 1",
+                          "zh-CN": "攻击感知 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAMINA",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "스태미나 +10",
+                          "en-US": "Stamina +10",
+                          "ja-JP": "スタミナ +10",
+                          "zh-TW": "耐力 +10",
+                          "zh-CN": "耐力 +10"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 15,
+                        "max": 15,
+                        "text": {
+                          "ko-KR": "힘 +15",
+                          "en-US": "Strength +15",
+                          "ja-JP": "力 +15",
+                          "zh-TW": "力量 +15",
+                          "zh-CN": "力量 +15"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "체력 +10",
+                          "en-US": "Vitality +10",
+                          "ja-JP": "体力 +10",
+                          "zh-TW": "體力 +10",
+                          "zh-CN": "体力 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710200103,
+          "name": {
+            "ko-KR": "사라져도 남는 것",
+            "en-US": "What Remains When It's Gone",
+            "ja-JP": "消えても残るもの",
+            "zh-TW": "即使消逝也會留下的事物",
+            "zh-CN": "即使消逝也会留下的事物"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 21005,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 21005,
+                          "name": {
+                            "ko-KR": "통찰의 솜씨",
+                            "en-US": "Skill of Insight",
+                            "ja-JP": "洞察の腕前",
+                            "zh-TW": "洞察技巧",
+                            "zh-CN": "洞察技巧"
+                          },
+                          "image": "images/potentials/POTEN_2_RATE_CRITICAL.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_2_RATE_CRITICAL.webp",
+                        "text": {
+                          "ko-KR": "통찰의 솜씨 · 잠재력 할인율 1",
+                          "en-US": "Skill of Insight · Potential Discount Rates 1",
+                          "ja-JP": "洞察の腕前 · 潜在力割引率 1",
+                          "zh-TW": "洞察技巧 · 潛力折扣率 1",
+                          "zh-CN": "洞察技巧 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 23038,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 23038,
+                          "name": {
+                            "ko-KR": "압도적인 공세",
+                            "en-US": "Overwhelming Assault",
+                            "ja-JP": "圧倒的な攻勢",
+                            "zh-TW": "壓倒性攻勢",
+                            "zh-CN": "压倒性攻势"
+                          },
+                          "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                          "frame": "#E8B601",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_SPECIAL.webp"
+                        },
+                        "icon": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                        "text": {
+                          "ko-KR": "압도적인 공세",
+                          "en-US": "Overwhelming Assault",
+                          "ja-JP": "圧倒的な攻勢",
+                          "zh-TW": "壓倒性攻勢",
+                          "zh-CN": "压倒性攻势"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "힘 +8",
+                          "en-US": "Strength +8",
+                          "ja-JP": "力 +8",
+                          "zh-TW": "力量 +8",
+                          "zh-CN": "力量 +8"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 12,
+                        "max": 12,
+                        "text": {
+                          "ko-KR": "체력 +12",
+                          "en-US": "Vitality +12",
+                          "ja-JP": "体力 +12",
+                          "zh-TW": "體力 +12",
+                          "zh-CN": "体力 +12"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_ENDURANCE",
+                        "min": 12,
+                        "max": 12,
+                        "text": {
+                          "ko-KR": "인내 +12",
+                          "en-US": "Endurance +12",
+                          "ja-JP": "忍耐 +12",
+                          "zh-TW": "韌性 +12",
+                          "zh-CN": "韧性 +12"
                         }
                       }
                     ]
@@ -57866,6 +57875,492 @@
                           "ja-JP": "力 +12",
                           "zh-TW": "力量 +12",
                           "zh-CN": "力量 +12"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "체력 +8",
+                          "en-US": "Vitality +8",
+                          "ja-JP": "体力 +8",
+                          "zh-TW": "體力 +8",
+                          "zh-CN": "体力 +8"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7106101,
+      "name": {
+        "ko-KR": "빛바랜 꿈",
+        "en-US": "Faded Dream",
+        "ja-JP": "色褪せた夢",
+        "zh-TW": "褪色之夢",
+        "zh-CN": "褪色之梦"
+      },
+      "char_name": {
+        "ko-KR": "아세라",
+        "en-US": "Asherah",
+        "ja-JP": "アセラ",
+        "zh-TW": "亞瑟菈",
+        "zh-CN": "亚瑟菈"
+      },
+      "rarity": "SSR",
+      "image": "images/cards/ARCANA_DARK_UNKNOWN_SSR_01.webp",
+      "events": [
+        {
+          "id": 710610101,
+          "name": {
+            "ko-KR": "연극관람 2",
+            "en-US": "Watching the Play 2",
+            "ja-JP": "演劇鑑賞 2",
+            "zh-TW": "觀賞舞台劇2",
+            "zh-CN": "观赏舞台剧2"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "저 정도는 되어야 강해 보이지 않아?",
+                "en-US": "Doesn't that make him look strong?",
+                "ja-JP": "あれくらい鍛えてないと、強そうに見えないんじゃないか？",
+                "zh-TW": "那樣才看起來夠強吧？",
+                "zh-CN": "那样才看起来够强吧？"
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_JOURNEY_BUFF",
+                        "reward_id": 400,
+                        "min": 8,
+                        "max": 8,
+                        "ref": {
+                          "kind": "RT_JOURNEY_BUFF",
+                          "id": 400,
+                          "name": {
+                            "ko-KR": "찰나의 행복",
+                            "en-US": "Fleeting Happiness",
+                            "ja-JP": "刹那の幸福",
+                            "zh-TW": "片刻的幸福",
+                            "zh-CN": "片刻的幸福"
+                          },
+                          "image": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
+                          "turn": 8,
+                          "isBuff": true,
+                          "value": 1000,
+                          "type": "JBT_POWER_TRAINING_EXP_UP",
+                          "desc": {
+                            "ko-KR": "소중한 사람과 함께한 평범한 시간을 떠올리며 작은 행복을 느꼈습니다. 힘 훈련 경험치 획득량이 증가합니다.",
+                            "en-US": "Thinking back on everyday moments with someone you cherish brought you a little happiness. Strength training EXP gained increases.",
+                            "ja-JP": "大切な人と共に過ごした平穏な時間を思い浮かべながら、小さな幸福を感じました。力トレーニングの経験値獲得量が上がります。",
+                            "zh-TW": "回憶起與珍視之人共度的平凡日常，心中泛起一絲小小的幸福。力量訓練經驗值獲得量增加。",
+                            "zh-CN": "回忆起与珍视之人共度的平凡日常，心中泛起一丝小小的幸福。力量训练经验值获得量增加。"
+                          }
+                        },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
+                        "text": {
+                          "ko-KR": "이로운 여정 상태 획득 · 찰나의 행복 8턴",
+                          "en-US": "Gain a beneficial Journey status · Fleeting Happiness 8 Turn(s)",
+                          "ja-JP": "有利な旅の状態を獲得 · 刹那の幸福 8ターン",
+                          "zh-TW": "獲得增益旅程狀態 · 片刻的幸福 8回合",
+                          "zh-CN": "获得增益旅程状态 · 片刻的幸福 8回合"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_CONDITION",
+                        "min": 1,
+                        "max": 1,
+                        "text": {
+                          "ko-KR": "컨디션 +1",
+                          "en-US": "Condition +1",
+                          "ja-JP": "コンディション +1",
+                          "zh-TW": "狀態 +1",
+                          "zh-CN": "状态 +1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 12,
+                        "max": 12,
+                        "text": {
+                          "ko-KR": "체력 +12",
+                          "en-US": "Vitality +12",
+                          "ja-JP": "体力 +12",
+                          "zh-TW": "體力 +12",
+                          "zh-CN": "体力 +12"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            },
+            {
+              "name": {
+                "ko-KR": "조금 과장되어 보이긴 해.",
+                "en-US": "It did look a little exaggerated.",
+                "ja-JP": "少し大げさには見えるな。",
+                "zh-TW": "看起來確實是有點誇張。",
+                "zh-CN": "看起来确实是有点夸张。"
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_JOURNEY_BUFF",
+                        "reward_id": 400,
+                        "min": 8,
+                        "max": 8,
+                        "ref": {
+                          "kind": "RT_JOURNEY_BUFF",
+                          "id": 400,
+                          "name": {
+                            "ko-KR": "찰나의 행복",
+                            "en-US": "Fleeting Happiness",
+                            "ja-JP": "刹那の幸福",
+                            "zh-TW": "片刻的幸福",
+                            "zh-CN": "片刻的幸福"
+                          },
+                          "image": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
+                          "turn": 8,
+                          "isBuff": true,
+                          "value": 1000,
+                          "type": "JBT_POWER_TRAINING_EXP_UP",
+                          "desc": {
+                            "ko-KR": "소중한 사람과 함께한 평범한 시간을 떠올리며 작은 행복을 느꼈습니다. 힘 훈련 경험치 획득량이 증가합니다.",
+                            "en-US": "Thinking back on everyday moments with someone you cherish brought you a little happiness. Strength training EXP gained increases.",
+                            "ja-JP": "大切な人と共に過ごした平穏な時間を思い浮かべながら、小さな幸福を感じました。力トレーニングの経験値獲得量が上がります。",
+                            "zh-TW": "回憶起與珍視之人共度的平凡日常，心中泛起一絲小小的幸福。力量訓練經驗值獲得量增加。",
+                            "zh-CN": "回忆起与珍视之人共度的平凡日常，心中泛起一丝小小的幸福。力量训练经验值获得量增加。"
+                          }
+                        },
+                        "icon": "images/journey_buffs/ICON_JOURNEY_BUFF_POWER_TRAINING_UP.webp",
+                        "text": {
+                          "ko-KR": "이로운 여정 상태 획득 · 찰나의 행복 8턴",
+                          "en-US": "Gain a beneficial Journey status · Fleeting Happiness 8 Turn(s)",
+                          "ja-JP": "有利な旅の状態を獲得 · 刹那の幸福 8ターン",
+                          "zh-TW": "獲得增益旅程狀態 · 片刻的幸福 8回合",
+                          "zh-CN": "获得增益旅程状态 · 片刻的幸福 8回合"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAMINA",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "스태미나 +10",
+                          "en-US": "Stamina +10",
+                          "ja-JP": "スタミナ +10",
+                          "zh-TW": "耐力 +10",
+                          "zh-CN": "耐力 +10"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "힘 +10",
+                          "en-US": "Strength +10",
+                          "ja-JP": "力 +10",
+                          "zh-TW": "力量 +10",
+                          "zh-CN": "力量 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710610102,
+          "name": {
+            "ko-KR": "다음",
+            "en-US": "Next",
+            "ja-JP": "今度",
+            "zh-TW": "下一步",
+            "zh-CN": "下一步"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "다음에는 다른 메뉴를 먹어보자",
+                "en-US": "Then we should try something else here next time.",
+                "ja-JP": "",
+                "zh-TW": "下次再來試試其他餐點吧。",
+                "zh-CN": "下次再来试试其他餐点吧。"
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 21001,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 21001,
+                          "name": {
+                            "ko-KR": "공격의 솜씨",
+                            "en-US": "Skill of Attack",
+                            "ja-JP": "攻撃の腕前",
+                            "zh-TW": "攻擊技巧",
+                            "zh-CN": "攻击技巧"
+                          },
+                          "image": "images/potentials/POTEN_2_RATE_ATK.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_2_RATE_ATK.webp",
+                        "text": {
+                          "ko-KR": "공격의 솜씨 · 잠재력 할인율 1",
+                          "en-US": "Skill of Attack · Potential Discount Rates 1",
+                          "ja-JP": "攻撃の腕前 · 潜在力割引率 1",
+                          "zh-TW": "攻擊技巧 · 潛力折扣率 1",
+                          "zh-CN": "攻击技巧 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "힘 +10",
+                          "en-US": "Strength +10",
+                          "ja-JP": "力 +10",
+                          "zh-TW": "力量 +10",
+                          "zh-CN": "力量 +10"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "체력 +8",
+                          "en-US": "Vitality +8",
+                          "ja-JP": "体力 +8",
+                          "zh-TW": "體力 +8",
+                          "zh-CN": "体力 +8"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            },
+            {
+              "name": {
+                "ko-KR": "다 먹고 디저트 먹으러 갈래?",
+                "en-US": "Wanna get dessert after?",
+                "ja-JP": "",
+                "zh-TW": "吃完之後，我們要不要去吃甜點？",
+                "zh-CN": "吃完之后，我们要不要去吃甜点？"
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 21005,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 21005,
+                          "name": {
+                            "ko-KR": "통찰의 솜씨",
+                            "en-US": "Skill of Insight",
+                            "ja-JP": "洞察の腕前",
+                            "zh-TW": "洞察技巧",
+                            "zh-CN": "洞察技巧"
+                          },
+                          "image": "images/potentials/POTEN_2_RATE_CRITICAL.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_2_RATE_CRITICAL.webp",
+                        "text": {
+                          "ko-KR": "통찰의 솜씨 · 잠재력 할인율 1",
+                          "en-US": "Skill of Insight · Potential Discount Rates 1",
+                          "ja-JP": "洞察の腕前 · 潜在力割引率 1",
+                          "zh-TW": "洞察技巧 · 潛力折扣率 1",
+                          "zh-CN": "洞察技巧 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "힘 +8",
+                          "en-US": "Strength +8",
+                          "ja-JP": "力 +8",
+                          "zh-TW": "力量 +8",
+                          "zh-CN": "力量 +8"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "체력 +10",
+                          "en-US": "Vitality +10",
+                          "ja-JP": "体力 +10",
+                          "zh-TW": "體力 +10",
+                          "zh-CN": "体力 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710610103,
+          "name": {
+            "ko-KR": "편애",
+            "en-US": "Favoritism",
+            "ja-JP": "偏愛",
+            "zh-TW": "偏愛",
+            "zh-CN": "偏爱"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 22001,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 22001,
+                          "name": {
+                            "ko-KR": "공격의 재능",
+                            "en-US": "Talent of Attack",
+                            "ja-JP": "攻撃の才能",
+                            "zh-TW": "攻擊天賦",
+                            "zh-CN": "攻击天赋"
+                          },
+                          "image": "images/potentials/POTEN_3_RATE_ATK.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_3_RATE_ATK.webp",
+                        "text": {
+                          "ko-KR": "공격의 재능 · 잠재력 할인율 1",
+                          "en-US": "Talent of Attack · Potential Discount Rates 1",
+                          "ja-JP": "攻撃の才能 · 潜在力割引率 1",
+                          "zh-TW": "攻擊天賦 · 潛力折扣率 1",
+                          "zh-CN": "攻击天赋 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 25004,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 25004,
+                          "name": {
+                            "ko-KR": "끝없는 종착점",
+                            "en-US": "Endless Terminus",
+                            "ja-JP": "果てしない終着点",
+                            "zh-TW": "無盡的終點",
+                            "zh-CN": "无尽的终点"
+                          },
+                          "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                          "frame": "#E8B601",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_SPECIAL.webp"
+                        },
+                        "icon": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                        "text": {
+                          "ko-KR": "끝없는 종착점",
+                          "en-US": "Endless Terminus",
+                          "ja-JP": "果てしない終着点",
+                          "zh-TW": "無盡的終點",
+                          "zh-CN": "无尽的终点"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 15,
+                        "max": 15,
+                        "text": {
+                          "ko-KR": "힘 +15",
+                          "en-US": "Strength +15",
+                          "ja-JP": "力 +15",
+                          "zh-TW": "力量 +15",
+                          "zh-CN": "力量 +15"
                         }
                       }
                     ],

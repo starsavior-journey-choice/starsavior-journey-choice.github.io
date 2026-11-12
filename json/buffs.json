@@ -4592,6 +4592,26 @@
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
+    "id": 6012,
+    "str_id": "BI_CHARM_5011020_1",
+    "name": {
+      "ko-KR": "강인도 격파 상태 적 타격 체크용 버프",
+      "en-US": "Toughness Break Enemy Hit Check Buff",
+      "ja-JP": "強靭度ブレイク状態の敵攻撃チェック用バフ",
+      "zh-TW": "強韌度擊破檢查用增益",
+      "zh-CN": "强韧度击破检查用增益"
+    },
+    "desc": {
+      "ko-KR": "액화 또는 불완전한 단말마로 강인도가 격파된 적을 타격했는지 확인하는 체크용 버프입니다. 스킬이 끝나면 사라집니다.",
+      "en-US": "A check buff used to determine whether Liquefy or Imperfect Deathcry hit an enemy in Toughness Break. Removed when the skill ends.",
+      "ja-JP": "液化、または不完全な断末魔で強靭度が撃破された敵を攻撃したかを確認するチェック用バフです。スキルが終わったら消えます。",
+      "zh-TW": "用於判定是否透過液化或不完整的臨終哀嚎命中韌性已被擊破敵人的增益效果。技能結束後消失。",
+      "zh-CN": "用于判定是否通过液化或不完整的临终哀嚎命中韧性已被击破敌人的增益效果。技能结束后消失。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
     "id": 6501,
     "str_id": "BI_CHARM_50210031",
     "name": {
@@ -4651,7 +4671,7 @@
       "en-US": "Perpetual Rotation Device",
       "ja-JP": "永久回転装置",
       "zh-TW": "永久旋轉裝置",
-      "zh-CN": "永久旋转装置"
+      "zh-CN": "永久旋转设备"
     },
     "desc": {
       "ko-KR": "스킬 사용 후 자신의 속도가 {0}%씩 증가합니다. 최대 5회 중첩합니다.",
@@ -5183,6 +5203,110 @@
         "type": "damage_up",
         "is_percent": true,
         "value": 1000
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 7522,
+    "str_id": "BI_CHARM_54000221",
+    "name": {
+      "ko-KR": "저주받은 가시 몽둥이",
+      "en-US": "Cursed Thorn Club",
+      "ja-JP": "呪われた棘の棍棒",
+      "zh-TW": "受詛咒的狼牙棒",
+      "zh-CN": "受诅咒的狼牙棒"
+    },
+    "desc": {
+      "ko-KR": "스킬 사용 후 자신의 주는 피해량이 2%씩 증가합니다. 최대 15회 중첩합니다.",
+      "en-US": "After using a skill, increases self DMG dealt by 2%. Stacks up to 15 times.",
+      "ja-JP": "スキル使用後、自身が与えるダメージが2％ずつ上がる。この効果は最大15回までスタックできる。",
+      "zh-TW": "使用技能後，造成的傷害量增加2%。最多可疊加15次。",
+      "zh-CN": "使用技能后，造成的伤害量增加2%。最多可叠加15次。"
+    },
+    "stats": [
+      {
+        "type": "damage_up",
+        "is_percent": true,
+        "value": 200
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 7523,
+    "str_id": "BI_CHARM_54000231",
+    "name": {
+      "ko-KR": "사냥꾼의 오래된 소총",
+      "en-US": "Hunter's Old Rifle",
+      "ja-JP": "ハンターの古いライフル",
+      "zh-TW": "獵人的老式步槍",
+      "zh-CN": "猎人的老式步枪"
+    },
+    "desc": {
+      "ko-KR": "치명타 발생 시 자신의 방어력 관통이 1%씩 증가합니다. 최대 15회 중첩합니다.",
+      "en-US": "On Critical Hit, increases self DEF Penetration by 1%. Stacks up to 15 times.",
+      "ja-JP": "会心発生時、自身の防御力貫通が1％ずつ上がる。この効果は最大15回までスタックできる。",
+      "zh-TW": "發生暴擊時，自身的防禦力貫穿每次增加1%。最多可疊加15次。",
+      "zh-CN": "发生暴击时，自身的防御力贯穿每次增加1%。最多可叠加15次。"
+    },
+    "stats": [
+      {
+        "type": "penetrate_def",
+        "is_percent": true,
+        "value": 100
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 7524,
+    "str_id": "BI_CHARM_54000241",
+    "name": {
+      "ko-KR": "드루이드의 하프",
+      "en-US": "Druid's Harp",
+      "ja-JP": "ドルイドのハープ",
+      "zh-TW": "德魯伊的豎琴",
+      "zh-CN": "德鲁伊的竖琴"
+    },
+    "desc": {
+      "ko-KR": "스킬 사용 후 자신의 방어력이 3%씩 증가합니다. 최대 10회 중첩합니다.",
+      "en-US": "After using a skill, increases self DEF by 3%. Stacks up to 10 times.",
+      "ja-JP": "スキル使用後、自身の防御力が3％ずつ上がる。この効果は最大10回までスタックできる。",
+      "zh-TW": "使用技能後，自身的防禦力增加3%。最多可疊加10次。",
+      "zh-CN": "使用技能后，自身的防御力增加3%。最多可叠加10次。"
+    },
+    "stats": [
+      {
+        "type": "def",
+        "is_percent": true,
+        "value": 300
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 7529,
+    "str_id": "BI_CHARM_54000291",
+    "name": {
+      "ko-KR": "영구 회전 장치",
+      "en-US": "Perpetual Rotation Device",
+      "ja-JP": "永久回転装置",
+      "zh-TW": "永久旋轉裝置",
+      "zh-CN": "永久旋转设备"
+    },
+    "desc": {
+      "ko-KR": "공격이 아닌 스킬 사용 후 자신의 속도가 2%씩 증가합니다. 최대 10회 중첩합니다.",
+      "en-US": "After using a non-attack skill, increases self SPD by 2%. Stacks up to 10 times.",
+      "ja-JP": "攻撃ではないスキル使用後、自身の速度が2％ずつ上がる。この効果は最大10回までスタックできる。",
+      "zh-TW": "使用非攻擊類技能後，自身的速度每次增加2%。最多可疊加10次。",
+      "zh-CN": "使用非攻击类技能后，自身的速度每次增加2%。最多可叠加10次。"
+    },
+    "stats": [
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": 200
       }
     ],
     "image": "images/buffs/BUFF_DUMMY.webp"
@@ -8112,6 +8236,32 @@
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
+    "id": 9037,
+    "str_id": "BI_POTEN_PASSIVE_25004",
+    "name": {
+      "ko-KR": "끝없는 종착점",
+      "en-US": "Endless Terminus",
+      "ja-JP": "果てしない終着点",
+      "zh-TW": "無盡的終點",
+      "zh-CN": "无尽的终点"
+    },
+    "desc": {
+      "ko-KR": "강인도가 격파된 대상을 타격 후 자신의 공격력이 5%씩 증가합니다. 최대 5회 중첩됩니다.",
+      "en-US": "After attacking a target in Toughness Break, increases self ATK by 5%. Stacks up to 5 times.",
+      "ja-JP": "強靭度が撃破された対象を攻撃した後、自身の攻撃力が5％ずつ上がる。この効果は最大5回までスタックできる。",
+      "zh-TW": "攻擊強韌度被擊破的目標後，自身的攻擊力增加5%。最多可疊加5次。",
+      "zh-CN": "攻击强韧度被击破的目标后，自身的攻击力增加5%。最多可叠加5次。"
+    },
+    "stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "value": 500
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
     "id": 9501,
     "str_id": "BI_DECK_RATE_ATK",
     "name": {
@@ -8944,6 +9094,154 @@
         "value": 100
       }
     ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10201,
+    "str_id": "BI_APOSTLE_GILLE_1",
+    "name": {
+      "ko-KR": "서곡(해제불가)",
+      "en-US": "Overture (Undispellable)",
+      "ja-JP": "序曲(解除不可)",
+      "zh-TW": "序曲（無法解除）",
+      "zh-CN": "序曲（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "강인도 피해가 1 증가합니다.",
+      "en-US": "Increases Toughness DMG by 1.",
+      "ja-JP": "強靭度ダメージが1上がる。",
+      "zh-TW": "強韌度傷害增加1。",
+      "zh-CN": "强韧度伤害增加1。"
+    },
+    "stats": [
+      {
+        "type": "super_armor_damage",
+        "is_percent": false,
+        "value": 1
+      }
+    ],
+    "image": "images/buffs/BUFF_PRELUDE.webp"
+  },
+  {
+    "id": 10202,
+    "str_id": "BI_APOSTLE_GILLE_2",
+    "name": {
+      "ko-KR": "특수기 발동 제한 체크용 버프",
+      "en-US": "Special Skill Trigger Lock Check Buff",
+      "ja-JP": "特殊スキル発動制限チェック用バフ",
+      "zh-TW": "特殊技強制檢查用增益",
+      "zh-CN": "特殊技强制检查用增益"
+    },
+    "desc": {
+      "ko-KR": "이번 턴에 패시브로 특수기를 발동했는지 확인하는 체크용 버프입니다. 누군가 턴 종료 시 턴 수가 차감됩니다.",
+      "en-US": "A check buff that tracks whether the passive triggered a Special Skill this turn. Turn count is reduced at the end of any unit's turn.",
+      "ja-JP": "このターンにパッシブスキルで特殊スキルを発動したかを確認するチェック用バフです。誰かがターン終了時、ターン数が減少します。",
+      "zh-TW": "此增益效果用於檢測本回合是否透過被動技能發動特殊技能。任一單位的回合結束時，剩餘回合數便會減少。",
+      "zh-CN": "此增益效果用于检测本回合是否通过被动技能发动特殊技能。任一单位的回合结束时，剩余回合数便会减少。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10203,
+    "str_id": "BI_APOSTLE_GILLE_3",
+    "name": {
+      "ko-KR": "광시곡(해제불가)",
+      "en-US": "Rhapsody (Undispellable)",
+      "ja-JP": "狂詩曲(解除不可)",
+      "zh-TW": "狂想曲（無法解除）",
+      "zh-CN": "狂想曲（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "강인도 피해가 1 증가하고 강인도가 격파된 대상에게 주는 피해량이 10% 증가합니다.",
+      "en-US": "Increases Toughness DMG by 1. Increases DMG dealt to targets in Toughness Break by 10%.",
+      "ja-JP": "強靭度ダメージが1上がり、強靭度が撃破された対象に与えるダメージが10％上がる。",
+      "zh-TW": "強韌度傷害增加1，並對強韌度被擊破的目標造成的傷害量增加10%。",
+      "zh-CN": "强韧度伤害增加1，并对强韧度被击破的目标造成的伤害量增加10%。"
+    },
+    "stats": [
+      {
+        "type": "super_armor_damage",
+        "is_percent": false,
+        "value": 1
+      },
+      {
+        "type": "damage_up_break",
+        "is_percent": true,
+        "value": 1000
+      }
+    ],
+    "image": "images/buffs/BUFF_RHAPSODY.webp"
+  },
+  {
+    "id": 10204,
+    "str_id": "BI_APOSTLE_GILLE_4",
+    "name": {
+      "ko-KR": "피날레(해제불가)",
+      "en-US": "Finale (Undispellable)",
+      "ja-JP": "フィナーレ(解除不可)",
+      "zh-TW": "終曲（無法解除）",
+      "zh-CN": "终曲（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "강인도 피해가 1 증가하고 강인도가 격파된 대상에게 주는 피해량이 20% 증가합니다.",
+      "en-US": "Increases Toughness DMG by 1. Increases DMG dealt to targets in Toughness Break by 20%.",
+      "ja-JP": "強靭度ダメージが1上がり、強靭度が撃破された対象に与えるダメージが20％上がる。",
+      "zh-TW": "強韌度傷害增加1，並對強韌度被擊破的目標造成的傷害量增加20%。",
+      "zh-CN": "强韧度伤害增加1，并对强韧度被击破的目标造成的伤害量增加20%。"
+    },
+    "stats": [
+      {
+        "type": "super_armor_damage",
+        "is_percent": false,
+        "value": 1
+      },
+      {
+        "type": "damage_up_break",
+        "is_percent": true,
+        "value": 2000
+      }
+    ],
+    "image": "images/buffs/BUFF_FINALE.webp"
+  },
+  {
+    "id": 10205,
+    "str_id": "BI_APOSTLE_GILLE_5",
+    "name": {
+      "ko-KR": "피날레(해제불가) 승급 체크용 버프",
+      "en-US": "Finale (Undispellable) Upgrade Check Buff",
+      "ja-JP": "フィナーレ(解除不可)昇級チェック用バフ",
+      "zh-TW": "終曲（無法解除）晉級檢查用增益",
+      "zh-CN": "终曲（无法解除）晋级检查用增益"
+    },
+    "desc": {
+      "ko-KR": "타격 시 광시곡(해제불가) 상태였는지 확인하는 체크용 버프입니다. 스킬이 끝나면 사라집니다.",
+      "en-US": "A check buff that tracks whether self had Rhapsody (Undispellable) on attack. Removed when the skill ends.",
+      "ja-JP": "攻撃時、狂詩曲(解除不可)状態だったかを確認するチェック用バフです。スキルが終わったら消えます。",
+      "zh-TW": "用於判定是否透過液化或不完整的臨終哀嚎命中韌性已被擊破敵人的增益效果。技能結束後消失。",
+      "zh-CN": "用于判定是否通过液化或不完整的临终哀嚎命中韧性已被击破敌人的增益效果。技能结束后消失。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10206,
+    "str_id": "BI_APOSTLE_GILLE_6",
+    "name": {
+      "ko-KR": "길레 마지막 타격 체크용 버프",
+      "en-US": "Gille: Last Attack Check Buff",
+      "ja-JP": "ギーレトドメ攻撃チェック用バフ",
+      "zh-TW": "吉萊檢查用增益",
+      "zh-CN": "吉莱检查用增益"
+    },
+    "desc": {
+      "ko-KR": "길레가 단일 공격으로 가장 최근에 타격한 적인지 확인하는 체크용 버프입니다. 길레가 다른 적을 단일 공격하면 사라집니다.",
+      "en-US": "A check buff that identifies the enemy most recently attacked by Gille's single-target attack. Removed when Gille uses a single-target attack on another enemy.",
+      "ja-JP": "ギーレが単体攻撃で一番最近に攻撃した敵かを確認するチェック用バフです。ギーレが他の敵を攻撃すると、消えます。",
+      "zh-TW": "檢查用",
+      "zh-CN": "检查用"
+    },
+    "stats": [],
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
@@ -10954,6 +11252,97 @@
       "ja-JP": "攻撃した対象の数をチェックします。",
       "zh-TW": "計算命中的目標數量。",
       "zh-CN": "计算命中的目标数量。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10611,
+    "str_id": "BI_DARK_UNKNOWN_1",
+    "name": {
+      "ko-KR": "연쇄 고정 피해",
+      "en-US": "Chain Fixed DMG",
+      "ja-JP": "連鎖固定ダメージ",
+      "zh-TW": "連鎖固定傷害",
+      "zh-CN": "连锁固定伤害"
+    },
+    "desc": {
+      "ko-KR": "연쇄 고정 피해를 입힙니다.",
+      "en-US": "Deals Chain Fixed DMG.",
+      "ja-JP": "連鎖固定ダメージを与える。",
+      "zh-TW": "造成連鎖固定傷害。",
+      "zh-CN": "造成连锁固定伤害。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10612,
+    "str_id": "BI_DARK_UNKNOWN_2",
+    "name": {
+      "ko-KR": "보스 확인용 버프",
+      "en-US": "Boss Check Buff",
+      "ja-JP": "ボス確認用バフ",
+      "zh-TW": "首領確認用增益",
+      "zh-CN": "首领确认用增益"
+    },
+    "desc": {
+      "ko-KR": "보스 몬스터 판정용 더미 버프입니다.",
+      "en-US": "Boss Monster Check Dummy Buff",
+      "ja-JP": "ボスモンスター判定用ダミーバフです。",
+      "zh-TW": "首領受擊虛擬增益。",
+      "zh-CN": "首领受击虚拟增益。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 10613,
+    "str_id": "BI_DARK_UNKNOWN_3",
+    "name": {
+      "ko-KR": "마녀의 성흔(해제불가)",
+      "en-US": "Witch's Stigma (Undispellable)",
+      "ja-JP": "魔女の聖痕(解除不可)",
+      "zh-TW": "魔女的星痕（無法解除）",
+      "zh-CN": "魔女的星痕（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "공격력이 4%씩 증가하고 속도가 2%씩 증가합니다. 최대 5회 중첩됩니다.",
+      "en-US": "Increases ATK by 4% and SPD by 2%. Stacks up to 5 times.",
+      "ja-JP": "攻撃力が4％ずつ上がり、速度が2％ずつ上がる。この効果は最大5回までスタックできる。",
+      "zh-TW": "攻擊力增加4%，速度增加2%。最多可疊加5次。",
+      "zh-CN": "攻击力增加4%，速度增加2%。最多可叠加5次。"
+    },
+    "stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "value": 400
+      },
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": 200
+      }
+    ],
+    "image": "images/buffs/BUFF_WITCH_STIGMA.webp"
+  },
+  {
+    "id": 10614,
+    "str_id": "BI_DARK_UNKNOWN_4",
+    "name": {
+      "ko-KR": "추가 턴 대기 확인용 버프",
+      "en-US": "Extra Turn Waiting Check Buff",
+      "ja-JP": "追加ターン待機確認用バフ",
+      "zh-TW": "額外回合確認用增益",
+      "zh-CN": "额外回合确认用增益"
+    },
+    "desc": {
+      "ko-KR": "추가 턴 재발동 대기 판정용 더미 버프입니다.",
+      "en-US": "Extra Turn Trigger Cooldown Check Dummy Buff",
+      "ja-JP": "追加ターン再発動待機判定用ダミーバフです。",
+      "zh-TW": "首領受擊虛擬增益。",
+      "zh-CN": "首领受击虚拟增益。"
     },
     "stats": [],
     "image": "images/buffs/BUFF_DUMMY.webp"
@@ -14390,14 +14779,14 @@
     "name": {
       "ko-KR": "특수 피해(푸른 우주 폭발)",
       "en-US": "Special DMG (Blue Cosmic Explosion)",
-      "ja-JP": "特殊ダメージ（青い宇宙爆発）",
+      "ja-JP": "特殊ダメージ(青い宇宙爆発)",
       "zh-TW": "特殊傷害（藍色宇宙爆炸）",
       "zh-CN": "特殊伤害（蓝色宇宙爆炸）"
     },
     "desc": {
       "ko-KR": "특수 피해(푸른 우주 폭발)를 입힙니다.",
       "en-US": "Deals Special DMG (Blue Cosmic Explosion).",
-      "ja-JP": "特殊ダメージ（青宇宙爆発）を与える。",
+      "ja-JP": "特殊ダメージ（青い宇宙爆発）を与える。",
       "zh-TW": "造成特殊傷害（藍色宇宙爆炸）。",
       "zh-CN": "造成特殊伤害（蓝色宇宙爆炸）。"
     },
@@ -14410,14 +14799,14 @@
     "name": {
       "ko-KR": "특수 피해(푸른 우주 폭발)",
       "en-US": "Special DMG (Blue Cosmic Explosion)",
-      "ja-JP": "特殊ダメージ（青い宇宙爆発）",
+      "ja-JP": "特殊ダメージ(青い宇宙爆発)",
       "zh-TW": "特殊傷害（藍色宇宙爆炸）",
       "zh-CN": "特殊伤害（蓝色宇宙爆炸）"
     },
     "desc": {
       "ko-KR": "특수 피해(푸른 우주 폭발)를 입힙니다.",
       "en-US": "Deals Special DMG (Blue Cosmic Explosion).",
-      "ja-JP": "特殊ダメージ（青宇宙爆発）を与える。",
+      "ja-JP": "特殊ダメージ（青い宇宙爆発）を与える。",
       "zh-TW": "造成特殊傷害（藍色宇宙爆炸）。",
       "zh-CN": "造成特殊伤害（蓝色宇宙爆炸）。"
     },
@@ -14430,14 +14819,14 @@
     "name": {
       "ko-KR": "특수 피해(푸른 우주 폭발)",
       "en-US": "Special DMG (Blue Cosmic Explosion)",
-      "ja-JP": "特殊ダメージ（青い宇宙爆発）",
+      "ja-JP": "特殊ダメージ(青い宇宙爆発)",
       "zh-TW": "特殊傷害（藍色宇宙爆炸）",
       "zh-CN": "特殊伤害（蓝色宇宙爆炸）"
     },
     "desc": {
       "ko-KR": "특수 피해(푸른 우주 폭발)를 입힙니다.",
       "en-US": "Deals Special DMG (Blue Cosmic Explosion).",
-      "ja-JP": "特殊ダメージ（青宇宙爆発）を与える。",
+      "ja-JP": "特殊ダメージ（青い宇宙爆発）を与える。",
       "zh-TW": "造成特殊傷害（藍色宇宙爆炸）。",
       "zh-CN": "造成特殊伤害（蓝色宇宙爆炸）。"
     },
@@ -14450,14 +14839,14 @@
     "name": {
       "ko-KR": "특수 피해(푸른 우주 폭발)",
       "en-US": "Special DMG (Blue Cosmic Explosion)",
-      "ja-JP": "特殊ダメージ（青い宇宙爆発）",
+      "ja-JP": "特殊ダメージ(青い宇宙爆発)",
       "zh-TW": "特殊傷害（藍色宇宙爆炸）",
       "zh-CN": "特殊伤害（蓝色宇宙爆炸）"
     },
     "desc": {
       "ko-KR": "특수 피해(푸른 우주 폭발)를 입힙니다.",
       "en-US": "Deals Special DMG (Blue Cosmic Explosion).",
-      "ja-JP": "特殊ダメージ（青宇宙爆発）を与える。",
+      "ja-JP": "特殊ダメージ（青い宇宙爆発）を与える。",
       "zh-TW": "造成特殊傷害（藍色宇宙爆炸）。",
       "zh-CN": "造成特殊伤害（蓝色宇宙爆炸）。"
     },
@@ -18697,6 +19086,77 @@
     "image": "images/buffs/BUFF_DUMMY.webp"
   },
   {
+    "id": 301081,
+    "str_id": "BI_DARK_UNKNOWN_BOSS_MAINSTORY_1",
+    "name": {
+      "ko-KR": "마녀의 성흔(해제불가)",
+      "en-US": "Witch's Stigma (Undispellable)",
+      "ja-JP": "魔女の聖痕(解除不可)",
+      "zh-TW": "魔女的星痕（無法解除）",
+      "zh-CN": "魔女的星痕（无法解除）"
+    },
+    "desc": {
+      "ko-KR": "마녀의 성흔에 힘이 모이고 있습니다. 최대 5회 중첩됩니다.",
+      "en-US": "Power is gathering within the Witch's Stigma. Stacks up to 5 times.",
+      "ja-JP": "魔女の聖痕に力が集まっている。この効果は最大5回までスタックできる。",
+      "zh-TW": "魔女的星痕正逐漸凝聚力量。最多可疊加5次。",
+      "zh-CN": "魔女的星痕正逐渐凝聚力量。最多可叠加5次。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_WITCH_STIGMA.webp"
+  },
+  {
+    "id": 301082,
+    "str_id": "BI_DARK_UNKNOWN_BOSS_MAINSTORY_2",
+    "name": {
+      "ko-KR": "스며든 기억",
+      "en-US": "Ingrained Memories",
+      "ja-JP": "染み入る記憶",
+      "zh-TW": "滲入的記憶",
+      "zh-CN": "渗入的记忆"
+    },
+    "desc": {
+      "ko-KR": "받는 피해량이 20% 증가하고 속도가 20% 감소합니다.",
+      "en-US": "Increases DMG taken by 20%. Reduces SPD by 20%.",
+      "ja-JP": "被ダメージが20％上がり、速度が20％下がる。",
+      "zh-TW": "所受傷害量增加20%，速度減少20%。",
+      "zh-CN": "所受伤害量增加20%，速度减少20%。"
+    },
+    "stats": [
+      {
+        "type": "damage_reduce",
+        "is_percent": true,
+        "value": -2000
+      },
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": -2000
+      }
+    ],
+    "image": "images/buffs/DEBUFF_PERMEATING_MEMORIES.webp"
+  },
+  {
+    "id": 301083,
+    "str_id": "BI_DARK_UNKNOWN_BOSS_MAINSTORY_3",
+    "name": {
+      "ko-KR": "특수 피해(푸른 우주 폭발)",
+      "en-US": "Special DMG (Blue Cosmic Explosion)",
+      "ja-JP": "特殊ダメージ(青い宇宙爆発)",
+      "zh-TW": "特殊傷害（藍色宇宙爆炸）",
+      "zh-CN": "特殊伤害（蓝色宇宙爆炸）"
+    },
+    "desc": {
+      "ko-KR": "특수 피해(푸른 우주 폭발)를 입힙니다.",
+      "en-US": "Deals Special DMG (Blue Cosmic Explosion).",
+      "ja-JP": "特殊ダメージ（青い宇宙爆発）を与える。",
+      "zh-TW": "造成特殊傷害（藍色宇宙爆炸）。",
+      "zh-CN": "造成特殊伤害（蓝色宇宙爆炸）。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
     "id": 301084,
     "str_id": "BI_DARK_UNKNOWN_BOSS_MAINSTORY_4",
     "name": {
@@ -18718,6 +19178,57 @@
         "type": "spd",
         "is_percent": true,
         "value": 500
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301085,
+    "str_id": "BI_DARK_UNKNOWN_BOSS_MAINSTORY_5",
+    "name": {
+      "ko-KR": "격파 대상 확인용 버프",
+      "en-US": "Toughness Break Target Check Buff",
+      "ja-JP": "撃破対象確認用バフ",
+      "zh-TW": "擊破 目標確認用增益",
+      "zh-CN": "击破 目标确认用增益"
+    },
+    "desc": {
+      "ko-KR": "강인도 격파 대상 판정용 더미 버프입니다.",
+      "en-US": "Toughness Break Target Check Dummy Buff",
+      "ja-JP": "強靭度ブレイク対象判定用ダミーバフです。",
+      "zh-TW": "強韌度 擊破目標檢查用增益",
+      "zh-CN": "强韧度 击破目标检查用增益"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301086,
+    "str_id": "BI_DARK_UNKNOWN_BOSS_MAINSTORY_6",
+    "name": {
+      "ko-KR": "종막 예고",
+      "en-US": "Finale Foretold",
+      "ja-JP": "終幕予告",
+      "zh-TW": "終幕預告",
+      "zh-CN": "终幕预告"
+    },
+    "desc": {
+      "ko-KR": "속도와 효과 저항이 10%씩 증가합니다.",
+      "en-US": "Increases SPD and Effect RES by 10% each.",
+      "ja-JP": "速度と効果耐性が10％ずつ上がる。",
+      "zh-TW": "速度與效果抗性增加10%。",
+      "zh-CN": "速度与效果抗性增加10%。"
+    },
+    "stats": [
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": 1000
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "value": 1000
       }
     ],
     "image": "images/buffs/BUFF_DUMMY.webp"
@@ -19726,6 +20237,62 @@
         "type": "eff_resist",
         "is_percent": true,
         "value": 400
+      }
+    ],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301157,
+    "str_id": "BI_NIGHT_DESPAIR_BOSS_MAINSTORY_1",
+    "name": {
+      "ko-KR": "패시브 카운트 버프",
+      "en-US": "Passive Counting Buff",
+      "ja-JP": "パッシブカウント用バフ",
+      "zh-TW": "被動計數增益",
+      "zh-CN": "被动计数增益"
+    },
+    "desc": {
+      "ko-KR": "피격 횟수 카운트용 버프입니다.",
+      "en-US": "Hits Taken Count Buff",
+      "ja-JP": "攻撃を受けた回数をカウントするためのバフです。",
+      "zh-TW": "受擊計數增益。",
+      "zh-CN": "受击计数增益。"
+    },
+    "stats": [],
+    "image": "images/buffs/BUFF_DUMMY.webp"
+  },
+  {
+    "id": 301158,
+    "str_id": "BI_NIGHT_DESPAIR_BOSS_MAINSTORY_2",
+    "name": {
+      "ko-KR": "기울어진 저울",
+      "en-US": "Tilted Scales",
+      "ja-JP": "傾いた天秤",
+      "zh-TW": "失衡的天秤",
+      "zh-CN": "失衡的天秤"
+    },
+    "desc": {
+      "ko-KR": "공격력, 속도, 효과 저항이 3%씩 증가합니다. 최대 10회 중첩됩니다.",
+      "en-US": "Increases ATK, SPD, and Effect RES by 3% each. Stacks up to 10 times.",
+      "ja-JP": "攻撃力と速度、効果耐性が3％ずつ上がる。この効果は最大10回までスタックできる。",
+      "zh-TW": "攻擊力，速度與效果抗性增加3%。最多可疊加10次。",
+      "zh-CN": "攻击力，速度与效果抗性增加3%。最多可叠加10次。"
+    },
+    "stats": [
+      {
+        "type": "atk",
+        "is_percent": true,
+        "value": 300
+      },
+      {
+        "type": "spd",
+        "is_percent": true,
+        "value": 300
+      },
+      {
+        "type": "eff_resist",
+        "is_percent": true,
+        "value": 300
       }
     ],
     "image": "images/buffs/BUFF_DUMMY.webp"

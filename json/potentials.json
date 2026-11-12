@@ -5444,6 +5444,60 @@
     ]
   },
   {
+    "id": 25004,
+    "str_id": "POTEN_PASSIVE_25004",
+    "name": {
+      "ko-KR": "끝없는 종착점",
+      "en-US": "Endless Terminus",
+      "ja-JP": "果てしない終着点",
+      "zh-TW": "無盡的終點",
+      "zh-CN": "无尽的终点"
+    },
+    "type": "특수 잠재력",
+    "unitId": 0,
+    "class": "",
+    "desc": {
+      "ko-KR": "강인도가 격파된 대상을 타격 후 자신의 공격력이 5%씩 증가합니다. 최대 5회 중첩됩니다.",
+      "en-US": "After attacking a target in Toughness Break, increases self ATK by 5%. Stacks up to 5 times.",
+      "ja-JP": "強靭度が撃破された対象を攻撃した後、自身の攻撃力が5％ずつ上がる。この効果は最大5回までスタックできる。",
+      "zh-TW": "攻擊強韌度被擊破的目標後，自身的攻擊力增加5%。最多可疊加5次。",
+      "zh-CN": "攻击强韧度被击破的目标后，自身的攻击力增加5%。最多可叠加5次。"
+    },
+    "img": "images/potentials/POTEN_ATTACK_BUFF.webp",
+    "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+    "levels": [
+      {
+        "level": 1,
+        "desc": {
+          "ko-KR": "강인도가 격파된 대상을 타격 후 자신의 공격력이 5%씩 증가합니다. 최대 5회 중첩됩니다.",
+          "en-US": "After attacking a target in Toughness Break, increases self ATK by 5%. Stacks up to 5 times.",
+          "ja-JP": "強靭度が撃破された対象を攻撃した後、自身の攻撃力が5％ずつ上がる。この効果は最大5回までスタックできる。",
+          "zh-TW": "攻擊強韌度被擊破的目標後，自身的攻擊力增加5%。最多可疊加5次。",
+          "zh-CN": "攻击强韧度被击破的目标后，自身的攻击力增加5%。最多可叠加5次。"
+        },
+        "req_pp": 200,
+        "bp_check": true,
+        "stats": [],
+        "se_list": [
+          {
+            "id": 2500401,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_POTEN_PASSIVE_25004",
+            "buff_value": 0,
+            "duration": 1,
+            "cooltime": 0,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null,
+            "addDamageStatType": null,
+            "addDamageRate": null
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": 30001,
     "str_id": "POTEN_PASSIVE_30001",
     "name": {
@@ -9529,7 +9583,7 @@
     "class": "",
     "desc": {
       "ko-KR": "치명타 확률이 10% 증가하고 속도가 4 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-      "en-US": "Increases CRIT Rate by 10% and self SPD by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+      "en-US": "Increases CRIT Rate by 10% and self SPD by 4. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
       "ja-JP": "会心率が10%上がり、速度が4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
       "zh-TW": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
       "zh-CN": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"
@@ -9541,7 +9595,7 @@
         "level": 1,
         "desc": {
           "ko-KR": "치명타 확률이 10% 증가하고 속도가 4 증가합니다. 기본기로 치명타 발생 시 25% 확률로 무작위 아군의 기본기를 무작위 대상에게 발동시킵니다. 자신의 턴에 1번만 발생합니다.",
-          "en-US": "Increases CRIT Rate by 10% and self SPD by 4%. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
+          "en-US": "Increases CRIT Rate by 10% and self SPD by 4. Triggers a random ally's Basic Skill on a random target with a 25% chance on Critical Hit with a Basic Skill. Occurs once per self turn.",
           "ja-JP": "会心率が10%上がり、速度が4%上がる。基本スキルで会心が発生した時、25%の確率でランダムな味方の基本スキルをランダムな対象に発動させる。この効果は自身のターンに1回のみ発生する。",
           "zh-TW": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次",
           "zh-CN": "暴擊率增加10%，速度增加4。使用普攻發生暴擊時，有25%的機率發動隨機我軍的普攻攻擊隨機目標。自身回合內僅觸發1次"

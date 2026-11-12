@@ -400,6 +400,46 @@
     }
   },
   {
+    "download": "ILLUST_BG_CAFE_02_NIGHT1.png",
+    "image": "images/illust/ILLUST_BG_CAFE_02_NIGHT1.webp",
+    "tags": [
+      {
+        "type": "ETC",
+        "name": {
+          "ko-KR": "기타",
+          "en-US": "ETC",
+          "ja-JP": "その他",
+          "zh-TW": "其他",
+          "zh-CN": "其他"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1081
+    }
+  },
+  {
+    "download": "ILLUST_BG_CAFE_02_NIGHT2.png",
+    "image": "images/illust/ILLUST_BG_CAFE_02_NIGHT2.webp",
+    "tags": [
+      {
+        "type": "ETC",
+        "name": {
+          "ko-KR": "기타",
+          "en-US": "ETC",
+          "ja-JP": "その他",
+          "zh-TW": "其他",
+          "zh-CN": "其他"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1081
+    }
+  },
+  {
     "download": "ILLUST_BG_CANDLE_CLASS.png",
     "image": "images/illust/ILLUST_BG_CANDLE_CLASS.webp",
     "tags": [
@@ -1477,6 +1517,26 @@
     "size": {
       "width": 1920,
       "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_DIRAC_WELL_STAR.png",
+    "image": "images/illust/ILLUST_BG_DIRAC_WELL_STAR.webp",
+    "tags": [
+      {
+        "type": "ETC",
+        "name": {
+          "ko-KR": "기타",
+          "en-US": "ETC",
+          "ja-JP": "その他",
+          "zh-TW": "其他",
+          "zh-CN": "其他"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
     }
   },
   {
@@ -2740,6 +2800,66 @@
     }
   },
   {
+    "download": "ILLUST_BG_JOURNEY_APOSTLE_GILLE_01.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_APOSTLE_GILLE_01.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "길레(집행자)",
+          "en-US": "Gille(Executor)",
+          "ja-JP": "ギーレ(執行者)",
+          "zh-TW": "吉萊(執行者)",
+          "zh-CN": "吉莱(执行者)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_APOSTLE_GILLE_02.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_APOSTLE_GILLE_02.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "길레(집행자)",
+          "en-US": "Gille(Executor)",
+          "ja-JP": "ギーレ(執行者)",
+          "zh-TW": "吉萊(執行者)",
+          "zh-CN": "吉莱(执行者)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_JOURNEY_APOSTLE_TYRIA_01_1.png",
     "image": "images/illust/ILLUST_BG_JOURNEY_APOSTLE_TYRIA_01_1.webp",
     "tags": [
@@ -3511,6 +3631,66 @@
           "ja-JP": "ロザリア(フォーレン・ホーク)",
           "zh-TW": "羅莎莉亞(墮落之鷹)",
           "zh-CN": "罗莎莉亚(堕落之鹰)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_DARK_UNKNOWN_01.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_DARK_UNKNOWN_01.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "아세라(편애의 마녀)",
+          "en-US": "Asherah(Witch of Favoritism)",
+          "ja-JP": "アセラ(偏愛の魔女)",
+          "zh-TW": "亞瑟菈(偏愛魔女)",
+          "zh-CN": "亚瑟菈(偏爱魔女)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_DARK_UNKNOWN_02.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_DARK_UNKNOWN_02.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "아세라(편애의 마녀)",
+          "en-US": "Asherah(Witch of Favoritism)",
+          "ja-JP": "アセラ(偏愛の魔女)",
+          "zh-TW": "亞瑟菈(偏愛魔女)",
+          "zh-CN": "亚瑟菈(偏爱魔女)"
         }
       }
     ],
@@ -6960,6 +7140,26 @@
     }
   },
   {
+    "download": "ILLUST_BG_LAVISTAR_ORBIT.png",
+    "image": "images/illust/ILLUST_BG_LAVISTAR_ORBIT.webp",
+    "tags": [
+      {
+        "type": "ETC",
+        "name": {
+          "ko-KR": "기타",
+          "en-US": "ETC",
+          "ja-JP": "その他",
+          "zh-TW": "其他",
+          "zh-CN": "其他"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_LETTER_01.png",
     "image": "images/illust/ILLUST_BG_LETTER_01.webp",
     "tags": [
@@ -7042,6 +7242,406 @@
   {
     "download": "ILLUST_BG_MAIN_END_STARLIGHT_04_STANDBY.png",
     "image": "images/illust/ILLUST_BG_MAIN_END_STARLIGHT_04_STANDBY.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_01.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_01.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_02.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_02.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_03_1.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_03_1.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_03_2.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_03_2.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_03_3.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_03_3.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_04_1.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_04_1.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_04_2.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_04_2.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_04_3.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_04_3.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_04_4.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_04_4.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_04_5.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_04_5.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_05.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_05.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_06.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_06.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_07.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_07.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_08.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_08.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_09.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_09.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_10.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_10.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_11.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_11.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_12_1.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_12_1.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_12_2.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_12_2.webp",
+    "tags": [
+      {
+        "type": "MAIN",
+        "name": {
+          "ko-KR": "메인 스토리",
+          "en-US": "MAIN STORY",
+          "ja-JP": "メインストーリー",
+          "zh-TW": "主線故事",
+          "zh-CN": "主线故事"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_MAIN_EP8_12_3.png",
+    "image": "images/illust/ILLUST_BG_MAIN_EP8_12_3.webp",
     "tags": [
       {
         "type": "MAIN",
@@ -9830,6 +10430,26 @@
     }
   },
   {
+    "download": "ILLUST_BG_TRAINROOM_DESTROYED.png",
+    "image": "images/illust/ILLUST_BG_TRAINROOM_DESTROYED.webp",
+    "tags": [
+      {
+        "type": "ETC",
+        "name": {
+          "ko-KR": "기타",
+          "en-US": "ETC",
+          "ja-JP": "その他",
+          "zh-TW": "其他",
+          "zh-CN": "其他"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_TRAIN_ROOM.png",
     "image": "images/illust/ILLUST_BG_TRAIN_ROOM.webp",
     "tags": [
@@ -9870,6 +10490,46 @@
     }
   },
   {
+    "download": "ILLUST_BG_UNKNOWN_MEMORY1.png",
+    "image": "images/illust/ILLUST_BG_UNKNOWN_MEMORY1.webp",
+    "tags": [
+      {
+        "type": "ETC",
+        "name": {
+          "ko-KR": "기타",
+          "en-US": "ETC",
+          "ja-JP": "その他",
+          "zh-TW": "其他",
+          "zh-CN": "其他"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_UNKNOWN_MEMORY_ROAD.png",
+    "image": "images/illust/ILLUST_BG_UNKNOWN_MEMORY_ROAD.webp",
+    "tags": [
+      {
+        "type": "ETC",
+        "name": {
+          "ko-KR": "기타",
+          "en-US": "ETC",
+          "ja-JP": "その他",
+          "zh-TW": "其他",
+          "zh-CN": "其他"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_VOID_SPACE.png",
     "image": "images/illust/ILLUST_BG_VOID_SPACE.webp",
     "tags": [
@@ -9892,6 +10552,26 @@
   {
     "download": "ILLUST_BG_WELL_DIRAC.png",
     "image": "images/illust/ILLUST_BG_WELL_DIRAC.webp",
+    "tags": [
+      {
+        "type": "ETC",
+        "name": {
+          "ko-KR": "기타",
+          "en-US": "ETC",
+          "ja-JP": "その他",
+          "zh-TW": "其他",
+          "zh-CN": "其他"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_WELL_DIRAC_DOOR.png",
+    "image": "images/illust/ILLUST_BG_WELL_DIRAC_DOOR.webp",
     "tags": [
       {
         "type": "ETC",
@@ -10032,6 +10712,26 @@
   {
     "download": "ILLUST_BG_WEST_BLOODSTREET_DEEP.png",
     "image": "images/illust/ILLUST_BG_WEST_BLOODSTREET_DEEP.webp",
+    "tags": [
+      {
+        "type": "ETC",
+        "name": {
+          "ko-KR": "기타",
+          "en-US": "ETC",
+          "ja-JP": "その他",
+          "zh-TW": "其他",
+          "zh-CN": "其他"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_WEST_BLOODSTREET_DEEP_DARK.png",
+    "image": "images/illust/ILLUST_BG_WEST_BLOODSTREET_DEEP_DARK.webp",
     "tags": [
       {
         "type": "ETC",
@@ -11322,6 +12022,26 @@
   {
     "download": "ILLUST_LOADING_GAUNTLET_RANKED_S2.png",
     "image": "images/illust/ILLUST_LOADING_GAUNTLET_RANKED_S2.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 948
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_GAUNTLET_RANKED_S3.png",
+    "image": "images/illust/ILLUST_LOADING_GAUNTLET_RANKED_S3.webp",
     "tags": [
       {
         "type": "LOADING",
@@ -13260,6 +13980,96 @@
     }
   },
   {
+    "download": "ILLUST_LOADING_SS_EVENT_EPISODE_8_01.png",
+    "image": "images/illust/ILLUST_LOADING_SS_EVENT_EPISODE_8_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 1152
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_SS_EVENT_EXILE_01.png",
+    "image": "images/illust/ILLUST_LOADING_SS_EVENT_EXILE_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_SS_EVENT_EXILE_02.png",
+    "image": "images/illust/ILLUST_LOADING_SS_EVENT_EXILE_02.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 947
+    }
+  },
+  {
     "download": "ILLUST_LOADING_SS_EVENT_LANTERN_01.png",
     "image": "images/illust/ILLUST_LOADING_SS_EVENT_LANTERN_01.webp",
     "tags": [
@@ -13442,6 +14252,46 @@
   {
     "download": "ILLUST_LOADING_SS_EVENT_OVERLOAD_CUBE_01.png",
     "image": "images/illust/ILLUST_LOADING_SS_EVENT_OVERLOAD_CUBE_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
+        }
+      },
+      {
+        "type": "CUBE",
+        "name": {
+          "ko-KR": "큐브 팰리스",
+          "en-US": "CUBE PALACE",
+          "ja-JP": "キューブパレス",
+          "zh-TW": "帕萊斯立方",
+          "zh-CN": "帕莱斯立方"
+        }
+      },
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 948
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_SS_EVENT_OVERLOAD_CUBE_02.png",
+    "image": "images/illust/ILLUST_LOADING_SS_EVENT_OVERLOAD_CUBE_02.webp",
     "tags": [
       {
         "type": "LOADING",

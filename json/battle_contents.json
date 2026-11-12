@@ -397798,5 +397798,357 @@
         ]
       }
     ]
+  },
+  "EVENT_REPLAY": {
+    "type": "EVENT_REPLAY",
+    "name": {
+      "ko-KR": "이벤트",
+      "en-US": "Event",
+      "ja-JP": "イベント",
+      "zh-TW": "事件",
+      "zh-CN": "事件"
+    },
+    "image": "images/battles/I_CM_BG_EXPLORE.webp",
+    "contents_list": [
+      {
+        "id": 40101,
+        "type": "EVENT_STORY",
+        "name": {
+          "ko-KR": "이벤트 스토리",
+          "en-US": "Event Story",
+          "ja-JP": "イベントストーリー",
+          "zh-TW": "活動故事",
+          "zh-CN": "活动故事"
+        },
+        "image": "images/battles/UI_DAILY_BATTLE_CATEGORY_ICON_01.webp",
+        "battles": [
+          {
+            "id": 40101001,
+            "name": {
+              "ko-KR": "환영회",
+              "en-US": "Welcoming Banquet",
+              "ja-JP": "歓迎会",
+              "zh-TW": "歡迎會",
+              "zh-CN": "欢迎会"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 40101002,
+            "name": {
+              "ko-KR": "비상 코드",
+              "en-US": "Emergency Code",
+              "ja-JP": "緊急コード",
+              "zh-TW": "緊急代碼",
+              "zh-CN": "紧急代码"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 40101003,
+            "name": {
+              "ko-KR": "클럽 딥 필드",
+              "en-US": "Club Deep Field",
+              "ja-JP": "クラブ・ディープフィールド",
+              "zh-TW": "深域俱樂部",
+              "zh-CN": "深域俱乐部"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 40101004,
+            "name": {
+              "ko-KR": "양동 작전",
+              "en-US": "Pincer Attack",
+              "ja-JP": "陽動作戦",
+              "zh-TW": "聲東擊西",
+              "zh-CN": "声东击西"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 100,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_FIGHTER_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_FIGHTER_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_FIGHTER_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_FIGHTER_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_SHOTGUN_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_FIGHTER_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_SHOTGUN_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_PISTOL_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_SHOTGUN_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 40101005,
+            "name": {
+              "ko-KR": "클럽의 주인",
+              "en-US": "The Club Owner",
+              "ja-JP": "クラブのオーナー",
+              "zh-TW": "俱樂部的主人",
+              "zh-CN": "俱乐部的主人"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 100,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_FIGHTER_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_SHOTGUN_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_FIGHTER_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_FIGHTER_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 5000
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_BODYGUARD_HANDS_BLACK_BOSS_EVENT_STORY_00",
+                  "type": "NUAT_CHAOS",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -4000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -2000
+                    },
+                    {
+                      "type": "spd",
+                      "is_percent": false,
+                      "value": 60
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_FIGHTER_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 5000
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 40101006,
+            "name": {
+              "ko-KR": "승부",
+              "en-US": "The Match",
+              "ja-JP": "勝負",
+              "zh-TW": "一決勝負",
+              "zh-CN": "一决胜负"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 40101007,
+            "name": {
+              "ko-KR": "결착",
+              "en-US": "The Final Decision",
+              "ja-JP": "決着",
+              "zh-TW": "了結",
+              "zh-CN": "了结"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 40101008,
+            "name": {
+              "ko-KR": "인기 없을 타입",
+              "en-US": "Not the Popular Type",
+              "ja-JP": "モテないタイプ",
+              "zh-TW": "不受歡迎的類型",
+              "zh-CN": "不受欢迎的类型"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 100,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_PISTOL_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 10000
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_BODYGUARD_HANDS_BLACK_BOSS_EVENT_STORY_01",
+                  "type": "NUAT_CHAOS",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -4000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 3000
+                    },
+                    {
+                      "type": "spd",
+                      "is_percent": false,
+                      "value": 60
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_CASINO_PISTOL_BLACK_EVENT_STROY_00",
+                  "all_skill_available": true,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 10000
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 40101009,
+            "name": {
+              "ko-KR": "일촉즉발",
+              "en-US": "On the Brink",
+              "ja-JP": "一触即発",
+              "zh-TW": "一觸即發",
+              "zh-CN": "一触即发"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 40101010,
+            "name": {
+              "ko-KR": "촛불과 토끼의 환영회",
+              "en-US": "Candlelight and a Rabbit's Banquet",
+              "ja-JP": "ロウソクと兎の歓迎会",
+              "zh-TW": "燭火與兔子的歡迎會",
+              "zh-CN": "烛火与兔子的欢迎会"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          }
+        ]
+      }
+    ]
   }
 }

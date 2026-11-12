@@ -2345,6 +2345,66 @@
       "image": "images/buffs/BUFF_VENGEANCE.webp"
     },
     {
+      "id": 10201,
+      "str_id": "BI_APOSTLE_GILLE_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "서곡(해제불가)",
+        "en-US": "Overture (Undispellable)",
+        "ja-JP": "序曲(解除不可)",
+        "zh-TW": "序曲（無法解除）",
+        "zh-CN": "序曲（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "강인도 피해가 1 증가합니다.",
+        "en-US": "Increases Toughness DMG by 1.",
+        "ja-JP": "強靭度ダメージが1上がる。",
+        "zh-TW": "強韌度傷害增加1。",
+        "zh-CN": "强韧度伤害增加1。"
+      },
+      "image": "images/buffs/BUFF_PRELUDE.webp"
+    },
+    {
+      "id": 10203,
+      "str_id": "BI_APOSTLE_GILLE_3",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "광시곡(해제불가)",
+        "en-US": "Rhapsody (Undispellable)",
+        "ja-JP": "狂詩曲(解除不可)",
+        "zh-TW": "狂想曲（無法解除）",
+        "zh-CN": "狂想曲（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "강인도 피해가 1 증가하고 강인도가 격파된 대상에게 주는 피해량이 10% 증가합니다.",
+        "en-US": "Increases Toughness DMG by 1. Increases DMG dealt to targets in Toughness Break by 10%.",
+        "ja-JP": "強靭度ダメージが1上がり、強靭度が撃破された対象に与えるダメージが10％上がる。",
+        "zh-TW": "強韌度傷害增加1，並對強韌度被擊破的目標造成的傷害量增加10%。",
+        "zh-CN": "强韧度伤害增加1，并对强韧度被击破的目标造成的伤害量增加10%。"
+      },
+      "image": "images/buffs/BUFF_RHAPSODY.webp"
+    },
+    {
+      "id": 10204,
+      "str_id": "BI_APOSTLE_GILLE_4",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "피날레(해제불가)",
+        "en-US": "Finale (Undispellable)",
+        "ja-JP": "フィナーレ(解除不可)",
+        "zh-TW": "終曲（無法解除）",
+        "zh-CN": "终曲（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "강인도 피해가 1 증가하고 강인도가 격파된 대상에게 주는 피해량이 20% 증가합니다.",
+        "en-US": "Increases Toughness DMG by 1. Increases DMG dealt to targets in Toughness Break by 20%.",
+        "ja-JP": "強靭度ダメージが1上がり、強靭度が撃破された対象に与えるダメージが20％上がる。",
+        "zh-TW": "強韌度傷害增加1，並對強韌度被擊破的目標造成的傷害量增加20%。",
+        "zh-CN": "强韧度伤害增加1，并对强韧度被击破的目标造成的伤害量增加20%。"
+      },
+      "image": "images/buffs/BUFF_FINALE.webp"
+    },
+    {
       "id": 10212,
       "str_id": "BI_MAGICIAN_DRUID_2",
       "kind": "buff",
@@ -3063,6 +3123,26 @@
         "zh-CN": "攻击力与暴击伤害增加15%。"
       },
       "image": "images/buffs/BUFF_FINISH_QUICK.webp"
+    },
+    {
+      "id": 10613,
+      "str_id": "BI_DARK_UNKNOWN_3",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "마녀의 성흔(해제불가)",
+        "en-US": "Witch's Stigma (Undispellable)",
+        "ja-JP": "魔女の聖痕(解除不可)",
+        "zh-TW": "魔女的星痕（無法解除）",
+        "zh-CN": "魔女的星痕（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력이 4%씩 증가하고 속도가 2%씩 증가합니다. 최대 5회 중첩됩니다.",
+        "en-US": "Increases ATK by 4% and SPD by 2%. Stacks up to 5 times.",
+        "ja-JP": "攻撃力が4％ずつ上がり、速度が2％ずつ上がる。この効果は最大5回までスタックできる。",
+        "zh-TW": "攻擊力增加4%，速度增加2%。最多可疊加5次。",
+        "zh-CN": "攻击力增加4%，速度增加2%。最多可叠加5次。"
+      },
+      "image": "images/buffs/BUFF_WITCH_STIGMA.webp"
     },
     {
       "id": 16061,
@@ -5495,6 +5575,46 @@
         "zh-CN": "攻击力与暴击伤害增加20%。"
       },
       "image": "images/buffs/BUFF_ADRENALINE.webp"
+    },
+    {
+      "id": 301081,
+      "str_id": "BI_DARK_UNKNOWN_BOSS_MAINSTORY_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "마녀의 성흔(해제불가)",
+        "en-US": "Witch's Stigma (Undispellable)",
+        "ja-JP": "魔女の聖痕(解除不可)",
+        "zh-TW": "魔女的星痕（無法解除）",
+        "zh-CN": "魔女的星痕（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "마녀의 성흔에 힘이 모이고 있습니다. 최대 5회 중첩됩니다.",
+        "en-US": "Power is gathering within the Witch's Stigma. Stacks up to 5 times.",
+        "ja-JP": "魔女の聖痕に力が集まっている。この効果は最大5回までスタックできる。",
+        "zh-TW": "魔女的星痕正逐漸凝聚力量。最多可疊加5次。",
+        "zh-CN": "魔女的星痕正逐渐凝聚力量。最多可叠加5次。"
+      },
+      "image": "images/buffs/BUFF_WITCH_STIGMA.webp"
+    },
+    {
+      "id": 301082,
+      "str_id": "BI_DARK_UNKNOWN_BOSS_MAINSTORY_2",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "스며든 기억",
+        "en-US": "Ingrained Memories",
+        "ja-JP": "染み入る記憶",
+        "zh-TW": "滲入的記憶",
+        "zh-CN": "渗入的记忆"
+      },
+      "desc": {
+        "ko-KR": "받는 피해량이 20% 증가하고 속도가 20% 감소합니다.",
+        "en-US": "Increases DMG taken by 20%. Reduces SPD by 20%.",
+        "ja-JP": "被ダメージが20％上がり、速度が20％下がる。",
+        "zh-TW": "所受傷害量增加20%，速度減少20%。",
+        "zh-CN": "所受伤害量增加20%，速度减少20%。"
+      },
+      "image": "images/buffs/DEBUFF_PERMEATING_MEMORIES.webp"
     },
     {
       "id": 301091,
