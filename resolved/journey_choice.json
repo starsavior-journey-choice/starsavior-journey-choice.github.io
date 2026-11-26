@@ -36,11 +36,11 @@
       "zh-CN": "特殊潜质"
     },
     "RT_STAT_POTEN": {
-      "ko-KR": "스탯 잠재력",
+      "ko-KR": "능력치 잠재력",
       "en-US": "Stat Potential",
       "ja-JP": "ステータス潜在力",
       "zh-TW": "能力值潛力",
-      "zh-CN": "能力值潜质"
+      "zh-CN": "能力值潜力"
     },
     "NT_CHARM": {
       "ko-KR": "보상 선택",
@@ -8342,11 +8342,11 @@
           {
             "level": 1,
             "desc": {
-              "ko-KR": "공격력이 6% 증가하고 치명타 피해가 8% 증가합니다.",
-              "en-US": "Increases ATK by 6% and self CRIT DMG by 8%.",
-              "ja-JP": "攻撃力が6%上がり、会心ダメージが8%上がる。",
-              "zh-TW": "攻擊力增加6%，暴擊傷害增加8%",
-              "zh-CN": "攻击力增加6%，暴击伤害增加8%"
+              "ko-KR": "공격력이 6% 증가하고 치명타 피해가 6% 증가합니다.",
+              "en-US": "Increases ATK by 6% and self CRIT DMG by 6%.",
+              "ja-JP": "攻撃力が6%上がり、会心ダメージが6%上がる。",
+              "zh-TW": "攻擊力增加6%，暴擊傷害增加6%",
+              "zh-CN": "攻击力增加6%，暴击伤害增加6%"
             },
             "req_pp": 200,
             "bp_check": false,
@@ -14451,11 +14451,11 @@
           "zh-CN": "力量提升Ⅱ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>힘</b>을 <b>15</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>힘</b>을 <b>15</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Strength</b> by <b>15</b>.",
           "ja-JP": "旅ステータスのうち<b>力</b>が<b>15</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>力量</b><b>15</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>力量</b><b>15</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>力量</b><b>15</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>力量</b><b>15</b>点。"
         },
         "stat_type": "JST_POWER",
         "stat_value": 15,
@@ -14475,11 +14475,11 @@
           "zh-CN": "力量提升Ⅲ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>힘</b>을 <b>20</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>힘</b>을 <b>20</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Strength</b> by <b>20</b>.",
           "ja-JP": "旅ステータスのうち<b>力</b>が<b>20</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>力量</b><b>20</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>力量</b><b>20</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>力量</b><b>20</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>力量</b><b>20</b>点。"
         },
         "stat_type": "JST_POWER",
         "stat_value": 20,
@@ -14499,11 +14499,11 @@
           "zh-CN": "体力提升Ⅱ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>체력</b>을 <b>15</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>체력</b>을 <b>15</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Vitality</b> by <b>15</b>.",
           "ja-JP": "旅ステータスのうち<b>体力</b>が<b>15</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>體力</b><b>15</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>体力</b><b>15</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>體力</b><b>15</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>体力</b><b>15</b>点。"
         },
         "stat_type": "JST_HEALTH",
         "stat_value": 15,
@@ -14523,11 +14523,11 @@
           "zh-CN": "体力提升Ⅲ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>체력</b>을 <b>20</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>체력</b>을 <b>20</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Vitality</b> by <b>20</b>.",
           "ja-JP": "旅ステータスのうち<b>体力</b>が<b>20</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>體力</b><b>20</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>体力</b><b>20</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>體力</b><b>20</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>体力</b><b>20</b>点。"
         },
         "stat_type": "JST_HEALTH",
         "stat_value": 20,
@@ -14547,11 +14547,11 @@
           "zh-CN": "韧性提升Ⅱ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>인내</b>를 <b>15</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>인내</b>를 <b>15</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Endurance</b> by <b>15</b>.",
           "ja-JP": "旅ステータスのうち<b>忍耐</b>が<b>15</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>韌性</b><b>15</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>韧性</b><b>15</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>韌性</b><b>15</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>韧性</b><b>15</b>点。"
         },
         "stat_type": "JST_ENDURANCE",
         "stat_value": 15,
@@ -14571,11 +14571,11 @@
           "zh-CN": "韧性提升Ⅲ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>인내</b>를 <b>20</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>인내</b>를 <b>20</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Endurance</b> by <b>20</b>.",
           "ja-JP": "旅ステータスのうち<b>忍耐</b>が<b>20</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>韌性</b><b>20</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>韧性</b><b>20</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>韌性</b><b>20</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>韧性</b><b>20</b>点。"
         },
         "stat_type": "JST_ENDURANCE",
         "stat_value": 20,
@@ -14595,11 +14595,11 @@
           "zh-CN": "专注提升Ⅱ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>집중</b>을 <b>25</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>집중</b>을 <b>25</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Focus</b> by <b>25</b>.",
           "ja-JP": "旅ステータスのうち<b>集中</b>が<b>25</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>專注</b><b>25</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>专注</b><b>25</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>專注</b><b>25</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>专注</b><b>25</b>点。"
         },
         "stat_type": "JST_FOCUS",
         "stat_value": 25,
@@ -14619,11 +14619,11 @@
           "zh-CN": "专注提升Ⅲ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>집중</b>을 <b>30</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>집중</b>을 <b>30</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Focus</b> by <b>30</b>.",
           "ja-JP": "旅ステータスのうち<b>集中</b>が<b>30</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>專注</b><b>30</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>专注</b><b>30</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>專注</b><b>30</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>专注</b><b>30</b>点。"
         },
         "stat_type": "JST_FOCUS",
         "stat_value": 30,
@@ -14643,11 +14643,11 @@
           "zh-CN": "保护提升Ⅱ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>보호</b>를 <b>25</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>보호</b>를 <b>25</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Protection</b> by <b>25</b>.",
           "ja-JP": "旅ステータスのうち<b>保護</b>が<b>25</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>保護</b><b>25</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>保护</b><b>25</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>保護</b><b>25</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>保护</b><b>25</b>点。"
         },
         "stat_type": "JST_PROTECT",
         "stat_value": 25,
@@ -14667,11 +14667,11 @@
           "zh-CN": "保护提升Ⅲ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>보호</b>를 <b>30</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>보호</b>를 <b>30</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Protection</b> by <b>30</b>.",
           "ja-JP": "旅ステータスのうち<b>保護</b>が<b>30</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>保護</b><b>30</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>保护</b><b>30</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>保護</b><b>30</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>保护</b><b>30</b>点。"
         },
         "stat_type": "JST_PROTECT",
         "stat_value": 30,
@@ -14691,11 +14691,11 @@
           "zh-CN": "力量增幅Ⅰ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>힘</b>을 <b>25</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>힘</b>을 <b>25</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Strength</b> by <b>25</b>.",
           "ja-JP": "旅ステータスのうち<b>力</b>が<b>25</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>力量</b><b>25</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>力量</b><b>25</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>力量</b><b>25</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>力量</b><b>25</b>点。"
         },
         "stat_type": "JST_POWER",
         "stat_value": 25,
@@ -14715,11 +14715,11 @@
           "zh-CN": "力量增幅Ⅱ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>힘</b>을 <b>30</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>힘</b>을 <b>30</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Strength</b> by <b>30</b>.",
           "ja-JP": "旅ステータスのうち<b>力</b>が<b>30</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>力量</b><b>30</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>力量</b><b>30</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>力量</b><b>30</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>力量</b><b>30</b>点。"
         },
         "stat_type": "JST_POWER",
         "stat_value": 30,
@@ -14739,11 +14739,11 @@
           "zh-CN": "力量增幅Ⅲ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>힘</b>을 <b>35</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>힘</b>을 <b>35</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Strength</b> by <b>35</b>.",
           "ja-JP": "旅ステータスのうち<b>力</b>が<b>35</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>力量</b><b>35</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>力量</b><b>35</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>力量</b><b>35</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>力量</b><b>35</b>点。"
         },
         "stat_type": "JST_POWER",
         "stat_value": 35,
@@ -14763,11 +14763,11 @@
           "zh-CN": "体力增幅Ⅰ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>체력</b>을 <b>25</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>체력</b>을 <b>25</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Vitality</b> by <b>25</b>.",
           "ja-JP": "旅ステータスのうち<b>体力</b>が<b>25</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>體力</b><b>25</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>体力</b><b>25</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>體力</b><b>25</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>体力</b><b>25</b>点。"
         },
         "stat_type": "JST_HEALTH",
         "stat_value": 25,
@@ -14787,11 +14787,11 @@
           "zh-CN": "体力增幅Ⅱ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>체력</b>을 <b>30</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>체력</b>을 <b>30</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Vitality</b> by <b>30</b>.",
           "ja-JP": "旅ステータスのうち<b>体力</b>が<b>30</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>體力</b><b>30</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>体力</b><b>30</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>體力</b><b>30</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>体力</b><b>30</b>点。"
         },
         "stat_type": "JST_HEALTH",
         "stat_value": 30,
@@ -14811,11 +14811,11 @@
           "zh-CN": "体力增幅Ⅲ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>체력</b>을 <b>35</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>체력</b>을 <b>35</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Vitality</b> by <b>35</b>.",
           "ja-JP": "旅ステータスのうち<b>体力</b>が<b>35</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>體力</b><b>35</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>体力</b><b>35</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>體力</b><b>35</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>体力</b><b>35</b>点。"
         },
         "stat_type": "JST_HEALTH",
         "stat_value": 35,
@@ -14835,11 +14835,11 @@
           "zh-CN": "韧性增幅Ⅰ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>인내</b>를 <b>25</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>인내</b>를 <b>25</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Endurance</b> by <b>25</b>.",
           "ja-JP": "旅ステータスのうち<b>忍耐</b>が<b>25</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>韌性</b><b>25</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>韧性</b><b>25</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>韌性</b><b>25</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>韧性</b><b>25</b>点。"
         },
         "stat_type": "JST_ENDURANCE",
         "stat_value": 25,
@@ -14859,11 +14859,11 @@
           "zh-CN": "韧性增幅Ⅱ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>인내</b>를 <b>30</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>인내</b>를 <b>30</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Endurance</b> by <b>30</b>.",
           "ja-JP": "旅ステータスのうち<b>忍耐</b>が<b>30</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>韌性</b><b>30</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>韧性</b><b>30</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>韌性</b><b>30</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>韧性</b><b>30</b>点。"
         },
         "stat_type": "JST_ENDURANCE",
         "stat_value": 30,
@@ -14883,11 +14883,11 @@
           "zh-CN": "韧性增幅Ⅲ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>인내</b>를 <b>35</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>인내</b>를 <b>35</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Endurance</b> by <b>35</b>.",
           "ja-JP": "旅ステータスのうち<b>忍耐</b>が<b>35</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>韌性</b><b>35</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>韧性</b><b>35</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>韌性</b><b>35</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>韧性</b><b>35</b>点。"
         },
         "stat_type": "JST_ENDURANCE",
         "stat_value": 35,
@@ -14907,11 +14907,11 @@
           "zh-CN": "专注增幅Ⅰ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>집중</b>을 <b>40</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>집중</b>을 <b>40</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Focus</b> by <b>40</b>.",
           "ja-JP": "旅ステータスのうち<b>集中</b>が<b>40</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>專注</b><b>40</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>专注</b><b>40</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>專注</b><b>40</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>专注</b><b>40</b>点。"
         },
         "stat_type": "JST_FOCUS",
         "stat_value": 40,
@@ -14931,11 +14931,11 @@
           "zh-CN": "专注增幅Ⅱ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>집중</b>을 <b>45</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>집중</b>을 <b>45</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Focus</b> by <b>45</b>.",
           "ja-JP": "旅ステータスのうち<b>集中</b>が<b>45</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>專注</b><b>45</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>专注</b><b>45</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>專注</b><b>45</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>专注</b><b>45</b>点。"
         },
         "stat_type": "JST_FOCUS",
         "stat_value": 45,
@@ -14955,11 +14955,11 @@
           "zh-CN": "专注增幅Ⅲ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>집중</b>을 <b>50</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>집중</b>을 <b>50</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Focus</b> by <b>50</b>.",
           "ja-JP": "旅ステータスのうち<b>集中</b>が<b>50</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>專注</b><b>50</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>专注</b><b>50</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>專注</b><b>50</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>专注</b><b>50</b>点。"
         },
         "stat_type": "JST_FOCUS",
         "stat_value": 50,
@@ -14979,11 +14979,11 @@
           "zh-CN": "保护增幅Ⅰ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>보호</b>를 <b>40</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>보호</b>를 <b>40</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Protection</b> by <b>40</b>.",
           "ja-JP": "旅ステータスのうち<b>保護</b>が<b>40</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>保護</b><b>40</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>保护</b><b>40</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>保護</b><b>40</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>保护</b><b>40</b>点。"
         },
         "stat_type": "JST_PROTECT",
         "stat_value": 40,
@@ -15003,11 +15003,11 @@
           "zh-CN": "保护增幅Ⅱ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>보호</b>를 <b>45</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>보호</b>를 <b>45</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Protection</b> by <b>45</b>.",
           "ja-JP": "旅ステータスのうち<b>保護</b>が<b>45</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>保護</b><b>45</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>保护</b><b>45</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>保護</b><b>45</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>保护</b><b>45</b>点。"
         },
         "stat_type": "JST_PROTECT",
         "stat_value": 45,
@@ -15027,11 +15027,11 @@
           "zh-CN": "保护增幅Ⅲ"
         },
         "desc": {
-          "ko-KR": "여정 스탯 중 <b>보호</b>를 <b>50</b> 올려주는 축복입니다.",
+          "ko-KR": "여정 능력치 중 <b>보호</b>를 <b>50</b> 올려주는 축복입니다.",
           "en-US": "A blessing that increases the Journey stat <b>Protection</b> by <b>50</b>.",
           "ja-JP": "旅ステータスのうち<b>保護</b>が<b>50</b>上昇する祝福です。",
-          "zh-TW": "此祝福可提升旅程屬性中的<b>保護</b><b>50</b>點。",
-          "zh-CN": "此祝福可提升旅程属性中的<b>保护</b><b>50</b>点。"
+          "zh-TW": "此祝福可提升旅程能力值中的<b>保護</b><b>50</b>點。",
+          "zh-CN": "此祝福可提升旅程能力值中的<b>保护</b><b>50</b>点。"
         },
         "stat_type": "JST_PROTECT",
         "stat_value": 50,
@@ -40217,11 +40217,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 힘 상승 Ⅱ (힘 15)",
+                      "ko-KR": "능력치 잠재력 · 힘 상승 Ⅱ (힘 15)",
                       "en-US": "Stat Potential · Strength Up Ⅱ (Strength 15)",
                       "ja-JP": "ステータス潜在力 · 力上昇Ⅱ (力 15)",
                       "zh-TW": "能力值潛力 · 力量提升Ⅱ (力量 15)",
-                      "zh-CN": "能力值潜质 · 力量提升Ⅱ (力量 15)"
+                      "zh-CN": "能力值潜力 · 力量提升Ⅱ (力量 15)"
                     }
                   }
                 ],
@@ -40247,11 +40247,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 힘 상승 Ⅲ (힘 20)",
+                      "ko-KR": "능력치 잠재력 · 힘 상승 Ⅲ (힘 20)",
                       "en-US": "Stat Potential · Strength Up Ⅲ (Strength 20)",
                       "ja-JP": "ステータス潜在力 · 力上昇Ⅲ (力 20)",
                       "zh-TW": "能力值潛力 · 力量提升Ⅲ (力量 20)",
-                      "zh-CN": "能力值潜质 · 力量提升Ⅲ (力量 20)"
+                      "zh-CN": "能力值潜力 · 力量提升Ⅲ (力量 20)"
                     }
                   }
                 ],
@@ -40277,11 +40277,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 체력 상승 Ⅱ (체력 15)",
+                      "ko-KR": "능력치 잠재력 · 체력 상승 Ⅱ (체력 15)",
                       "en-US": "Stat Potential · Vitality Up Ⅱ (Vitality 15)",
                       "ja-JP": "ステータス潜在力 · 体力上昇Ⅱ (体力 15)",
                       "zh-TW": "能力值潛力 · 體力提升Ⅱ (體力 15)",
-                      "zh-CN": "能力值潜质 · 体力提升Ⅱ (体力 15)"
+                      "zh-CN": "能力值潜力 · 体力提升Ⅱ (体力 15)"
                     }
                   }
                 ],
@@ -40307,11 +40307,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 체력 상승 Ⅲ (체력 20)",
+                      "ko-KR": "능력치 잠재력 · 체력 상승 Ⅲ (체력 20)",
                       "en-US": "Stat Potential · Vitality Up Ⅲ (Vitality 20)",
                       "ja-JP": "ステータス潜在力 · 体力上昇Ⅲ (体力 20)",
                       "zh-TW": "能力值潛力 · 體力提升Ⅲ (體力 20)",
-                      "zh-CN": "能力值潜质 · 体力提升Ⅲ (体力 20)"
+                      "zh-CN": "能力值潜力 · 体力提升Ⅲ (体力 20)"
                     }
                   }
                 ],
@@ -40337,11 +40337,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 인내 상승 Ⅱ (인내 15)",
+                      "ko-KR": "능력치 잠재력 · 인내 상승 Ⅱ (인내 15)",
                       "en-US": "Stat Potential · Endurance Up Ⅱ (Endurance 15)",
                       "ja-JP": "ステータス潜在力 · 忍耐上昇Ⅱ (忍耐 15)",
                       "zh-TW": "能力值潛力 · 韌性提升Ⅱ (韌性 15)",
-                      "zh-CN": "能力值潜质 · 韧性提升Ⅱ (韧性 15)"
+                      "zh-CN": "能力值潜力 · 韧性提升Ⅱ (韧性 15)"
                     }
                   }
                 ],
@@ -40367,11 +40367,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 인내 상승 Ⅲ (인내 20)",
+                      "ko-KR": "능력치 잠재력 · 인내 상승 Ⅲ (인내 20)",
                       "en-US": "Stat Potential · Endurance Up Ⅲ (Endurance 20)",
                       "ja-JP": "ステータス潜在力 · 忍耐上昇Ⅲ (忍耐 20)",
                       "zh-TW": "能力值潛力 · 韌性提升Ⅲ (韌性 20)",
-                      "zh-CN": "能力值潜质 · 韧性提升Ⅲ (韧性 20)"
+                      "zh-CN": "能力值潜力 · 韧性提升Ⅲ (韧性 20)"
                     }
                   }
                 ],
@@ -40397,11 +40397,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 집중 상승 Ⅱ (집중 25)",
+                      "ko-KR": "능력치 잠재력 · 집중 상승 Ⅱ (집중 25)",
                       "en-US": "Stat Potential · Focus Up Ⅱ (Focus 25)",
                       "ja-JP": "ステータス潜在力 · 集中上昇Ⅱ (集中 25)",
                       "zh-TW": "能力值潛力 · 專注提升Ⅱ (專注 25)",
-                      "zh-CN": "能力值潜质 · 专注提升Ⅱ (专注 25)"
+                      "zh-CN": "能力值潜力 · 专注提升Ⅱ (专注 25)"
                     }
                   }
                 ],
@@ -40427,11 +40427,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 집중 상승 Ⅲ (집중 30)",
+                      "ko-KR": "능력치 잠재력 · 집중 상승 Ⅲ (집중 30)",
                       "en-US": "Stat Potential · Focus Up Ⅲ (Focus 30)",
                       "ja-JP": "ステータス潜在力 · 集中上昇Ⅲ (集中 30)",
                       "zh-TW": "能力值潛力 · 專注提升Ⅲ (專注 30)",
-                      "zh-CN": "能力值潜质 · 专注提升Ⅲ (专注 30)"
+                      "zh-CN": "能力值潜力 · 专注提升Ⅲ (专注 30)"
                     }
                   }
                 ],
@@ -40457,11 +40457,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 보호 상승 Ⅱ (보호 25)",
+                      "ko-KR": "능력치 잠재력 · 보호 상승 Ⅱ (보호 25)",
                       "en-US": "Stat Potential · Protection Up Ⅱ (Protection 25)",
                       "ja-JP": "ステータス潜在力 · 保護上昇Ⅱ (保護 25)",
                       "zh-TW": "能力值潛力 · 保護提升Ⅱ (保護 25)",
-                      "zh-CN": "能力值潜质 · 保护提升Ⅱ (保护 25)"
+                      "zh-CN": "能力值潜力 · 保护提升Ⅱ (保护 25)"
                     }
                   }
                 ],
@@ -40487,11 +40487,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 보호 상승 Ⅲ (보호 30)",
+                      "ko-KR": "능력치 잠재력 · 보호 상승 Ⅲ (보호 30)",
                       "en-US": "Stat Potential · Protection Up Ⅲ (Protection 30)",
                       "ja-JP": "ステータス潜在力 · 保護上昇Ⅲ (保護 30)",
                       "zh-TW": "能力值潛力 · 保護提升Ⅲ (保護 30)",
-                      "zh-CN": "能力值潜质 · 保护提升Ⅲ (保护 30)"
+                      "zh-CN": "能力值潜力 · 保护提升Ⅲ (保护 30)"
                     }
                   }
                 ]
@@ -40612,11 +40612,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 힘 상승 Ⅱ (힘 15)",
+                      "ko-KR": "능력치 잠재력 · 힘 상승 Ⅱ (힘 15)",
                       "en-US": "Stat Potential · Strength Up Ⅱ (Strength 15)",
                       "ja-JP": "ステータス潜在力 · 力上昇Ⅱ (力 15)",
                       "zh-TW": "能力值潛力 · 力量提升Ⅱ (力量 15)",
-                      "zh-CN": "能力值潜质 · 力量提升Ⅱ (力量 15)"
+                      "zh-CN": "能力值潜力 · 力量提升Ⅱ (力量 15)"
                     }
                   }
                 ],
@@ -40642,11 +40642,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 힘 상승 Ⅲ (힘 20)",
+                      "ko-KR": "능력치 잠재력 · 힘 상승 Ⅲ (힘 20)",
                       "en-US": "Stat Potential · Strength Up Ⅲ (Strength 20)",
                       "ja-JP": "ステータス潜在力 · 力上昇Ⅲ (力 20)",
                       "zh-TW": "能力值潛力 · 力量提升Ⅲ (力量 20)",
-                      "zh-CN": "能力值潜质 · 力量提升Ⅲ (力量 20)"
+                      "zh-CN": "能力值潜力 · 力量提升Ⅲ (力量 20)"
                     }
                   }
                 ],
@@ -40672,11 +40672,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 체력 상승 Ⅱ (체력 15)",
+                      "ko-KR": "능력치 잠재력 · 체력 상승 Ⅱ (체력 15)",
                       "en-US": "Stat Potential · Vitality Up Ⅱ (Vitality 15)",
                       "ja-JP": "ステータス潜在力 · 体力上昇Ⅱ (体力 15)",
                       "zh-TW": "能力值潛力 · 體力提升Ⅱ (體力 15)",
-                      "zh-CN": "能力值潜质 · 体力提升Ⅱ (体力 15)"
+                      "zh-CN": "能力值潜力 · 体力提升Ⅱ (体力 15)"
                     }
                   }
                 ],
@@ -40702,11 +40702,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 체력 상승 Ⅲ (체력 20)",
+                      "ko-KR": "능력치 잠재력 · 체력 상승 Ⅲ (체력 20)",
                       "en-US": "Stat Potential · Vitality Up Ⅲ (Vitality 20)",
                       "ja-JP": "ステータス潜在力 · 体力上昇Ⅲ (体力 20)",
                       "zh-TW": "能力值潛力 · 體力提升Ⅲ (體力 20)",
-                      "zh-CN": "能力值潜质 · 体力提升Ⅲ (体力 20)"
+                      "zh-CN": "能力值潜力 · 体力提升Ⅲ (体力 20)"
                     }
                   }
                 ],
@@ -40732,11 +40732,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 인내 상승 Ⅱ (인내 15)",
+                      "ko-KR": "능력치 잠재력 · 인내 상승 Ⅱ (인내 15)",
                       "en-US": "Stat Potential · Endurance Up Ⅱ (Endurance 15)",
                       "ja-JP": "ステータス潜在力 · 忍耐上昇Ⅱ (忍耐 15)",
                       "zh-TW": "能力值潛力 · 韌性提升Ⅱ (韌性 15)",
-                      "zh-CN": "能力值潜质 · 韧性提升Ⅱ (韧性 15)"
+                      "zh-CN": "能力值潜力 · 韧性提升Ⅱ (韧性 15)"
                     }
                   }
                 ],
@@ -40762,11 +40762,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 인내 상승 Ⅲ (인내 20)",
+                      "ko-KR": "능력치 잠재력 · 인내 상승 Ⅲ (인내 20)",
                       "en-US": "Stat Potential · Endurance Up Ⅲ (Endurance 20)",
                       "ja-JP": "ステータス潜在力 · 忍耐上昇Ⅲ (忍耐 20)",
                       "zh-TW": "能力值潛力 · 韌性提升Ⅲ (韌性 20)",
-                      "zh-CN": "能力值潜质 · 韧性提升Ⅲ (韧性 20)"
+                      "zh-CN": "能力值潜力 · 韧性提升Ⅲ (韧性 20)"
                     }
                   }
                 ],
@@ -40792,11 +40792,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 집중 상승 Ⅱ (집중 25)",
+                      "ko-KR": "능력치 잠재력 · 집중 상승 Ⅱ (집중 25)",
                       "en-US": "Stat Potential · Focus Up Ⅱ (Focus 25)",
                       "ja-JP": "ステータス潜在力 · 集中上昇Ⅱ (集中 25)",
                       "zh-TW": "能力值潛力 · 專注提升Ⅱ (專注 25)",
-                      "zh-CN": "能力值潜质 · 专注提升Ⅱ (专注 25)"
+                      "zh-CN": "能力值潜力 · 专注提升Ⅱ (专注 25)"
                     }
                   }
                 ],
@@ -40822,11 +40822,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 집중 상승 Ⅲ (집중 30)",
+                      "ko-KR": "능력치 잠재력 · 집중 상승 Ⅲ (집중 30)",
                       "en-US": "Stat Potential · Focus Up Ⅲ (Focus 30)",
                       "ja-JP": "ステータス潜在力 · 集中上昇Ⅲ (集中 30)",
                       "zh-TW": "能力值潛力 · 專注提升Ⅲ (專注 30)",
-                      "zh-CN": "能力值潜质 · 专注提升Ⅲ (专注 30)"
+                      "zh-CN": "能力值潜力 · 专注提升Ⅲ (专注 30)"
                     }
                   }
                 ],
@@ -40852,11 +40852,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 보호 상승 Ⅱ (보호 25)",
+                      "ko-KR": "능력치 잠재력 · 보호 상승 Ⅱ (보호 25)",
                       "en-US": "Stat Potential · Protection Up Ⅱ (Protection 25)",
                       "ja-JP": "ステータス潜在力 · 保護上昇Ⅱ (保護 25)",
                       "zh-TW": "能力值潛力 · 保護提升Ⅱ (保護 25)",
-                      "zh-CN": "能力值潜质 · 保护提升Ⅱ (保护 25)"
+                      "zh-CN": "能力值潜力 · 保护提升Ⅱ (保护 25)"
                     }
                   }
                 ],
@@ -40882,11 +40882,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 보호 상승 Ⅲ (보호 30)",
+                      "ko-KR": "능력치 잠재력 · 보호 상승 Ⅲ (보호 30)",
                       "en-US": "Stat Potential · Protection Up Ⅲ (Protection 30)",
                       "ja-JP": "ステータス潜在力 · 保護上昇Ⅲ (保護 30)",
                       "zh-TW": "能力值潛力 · 保護提升Ⅲ (保護 30)",
-                      "zh-CN": "能力值潜质 · 保护提升Ⅲ (保护 30)"
+                      "zh-CN": "能力值潜力 · 保护提升Ⅲ (保护 30)"
                     }
                   }
                 ]
@@ -40991,11 +40991,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 힘 상승 Ⅱ (힘 15)",
+                      "ko-KR": "능력치 잠재력 · 힘 상승 Ⅱ (힘 15)",
                       "en-US": "Stat Potential · Strength Up Ⅱ (Strength 15)",
                       "ja-JP": "ステータス潜在力 · 力上昇Ⅱ (力 15)",
                       "zh-TW": "能力值潛力 · 力量提升Ⅱ (力量 15)",
-                      "zh-CN": "能力值潜质 · 力量提升Ⅱ (力量 15)"
+                      "zh-CN": "能力值潜力 · 力量提升Ⅱ (力量 15)"
                     }
                   }
                 ],
@@ -41021,11 +41021,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 체력 상승 Ⅱ (체력 15)",
+                      "ko-KR": "능력치 잠재력 · 체력 상승 Ⅱ (체력 15)",
                       "en-US": "Stat Potential · Vitality Up Ⅱ (Vitality 15)",
                       "ja-JP": "ステータス潜在力 · 体力上昇Ⅱ (体力 15)",
                       "zh-TW": "能力值潛力 · 體力提升Ⅱ (體力 15)",
-                      "zh-CN": "能力值潜质 · 体力提升Ⅱ (体力 15)"
+                      "zh-CN": "能力值潜力 · 体力提升Ⅱ (体力 15)"
                     }
                   }
                 ],
@@ -41051,11 +41051,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 인내 상승 Ⅱ (인내 15)",
+                      "ko-KR": "능력치 잠재력 · 인내 상승 Ⅱ (인내 15)",
                       "en-US": "Stat Potential · Endurance Up Ⅱ (Endurance 15)",
                       "ja-JP": "ステータス潜在力 · 忍耐上昇Ⅱ (忍耐 15)",
                       "zh-TW": "能力值潛力 · 韌性提升Ⅱ (韌性 15)",
-                      "zh-CN": "能力值潜质 · 韧性提升Ⅱ (韧性 15)"
+                      "zh-CN": "能力值潜力 · 韧性提升Ⅱ (韧性 15)"
                     }
                   }
                 ],
@@ -41081,11 +41081,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 집중 상승 Ⅱ (집중 25)",
+                      "ko-KR": "능력치 잠재력 · 집중 상승 Ⅱ (집중 25)",
                       "en-US": "Stat Potential · Focus Up Ⅱ (Focus 25)",
                       "ja-JP": "ステータス潜在力 · 集中上昇Ⅱ (集中 25)",
                       "zh-TW": "能力值潛力 · 專注提升Ⅱ (專注 25)",
-                      "zh-CN": "能力值潜质 · 专注提升Ⅱ (专注 25)"
+                      "zh-CN": "能力值潜力 · 专注提升Ⅱ (专注 25)"
                     }
                   }
                 ],
@@ -41111,11 +41111,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 보호 상승 Ⅱ (보호 25)",
+                      "ko-KR": "능력치 잠재력 · 보호 상승 Ⅱ (보호 25)",
                       "en-US": "Stat Potential · Protection Up Ⅱ (Protection 25)",
                       "ja-JP": "ステータス潜在力 · 保護上昇Ⅱ (保護 25)",
                       "zh-TW": "能力值潛力 · 保護提升Ⅱ (保護 25)",
-                      "zh-CN": "能力值潜质 · 保护提升Ⅱ (保护 25)"
+                      "zh-CN": "能力值潜力 · 保护提升Ⅱ (保护 25)"
                     }
                   }
                 ]
@@ -41182,11 +41182,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 힘 증폭Ⅰ (힘 25)",
+                      "ko-KR": "능력치 잠재력 · 힘 증폭Ⅰ (힘 25)",
                       "en-US": "Stat Potential · Strength Boost I (Strength 25)",
                       "ja-JP": "ステータス潜在力 · 力増幅Ⅰ (力 25)",
                       "zh-TW": "能力值潛力 · 力量增幅Ⅰ (力量 25)",
-                      "zh-CN": "能力值潜质 · 力量增幅Ⅰ (力量 25)"
+                      "zh-CN": "能力值潜力 · 力量增幅Ⅰ (力量 25)"
                     }
                   }
                 ],
@@ -41212,11 +41212,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 힘 증폭 Ⅱ (힘 30)",
+                      "ko-KR": "능력치 잠재력 · 힘 증폭 Ⅱ (힘 30)",
                       "en-US": "Stat Potential · Strength Boost Ⅱ (Strength 30)",
                       "ja-JP": "ステータス潜在力 · 力増幅Ⅱ (力 30)",
                       "zh-TW": "能力值潛力 · 力量增幅Ⅱ (力量 30)",
-                      "zh-CN": "能力值潜质 · 力量增幅Ⅱ (力量 30)"
+                      "zh-CN": "能力值潜力 · 力量增幅Ⅱ (力量 30)"
                     }
                   }
                 ],
@@ -41242,11 +41242,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 체력 증폭Ⅰ (체력 25)",
+                      "ko-KR": "능력치 잠재력 · 체력 증폭Ⅰ (체력 25)",
                       "en-US": "Stat Potential · Vitality Boost I (Vitality 25)",
                       "ja-JP": "ステータス潜在力 · 体力増幅Ⅰ (体力 25)",
                       "zh-TW": "能力值潛力 · 體力增幅Ⅰ (體力 25)",
-                      "zh-CN": "能力值潜质 · 体力增幅Ⅰ (体力 25)"
+                      "zh-CN": "能力值潜力 · 体力增幅Ⅰ (体力 25)"
                     }
                   }
                 ],
@@ -41272,11 +41272,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 체력 증폭 Ⅱ (체력 30)",
+                      "ko-KR": "능력치 잠재력 · 체력 증폭 Ⅱ (체력 30)",
                       "en-US": "Stat Potential · Vitality Boost Ⅱ (Vitality 30)",
                       "ja-JP": "ステータス潜在力 · 体力増幅Ⅱ (体力 30)",
                       "zh-TW": "能力值潛力 · 體力增幅Ⅱ (體力 30)",
-                      "zh-CN": "能力值潜质 · 体力增幅Ⅱ (体力 30)"
+                      "zh-CN": "能力值潜力 · 体力增幅Ⅱ (体力 30)"
                     }
                   }
                 ],
@@ -41302,11 +41302,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 인내 증폭Ⅰ (인내 25)",
+                      "ko-KR": "능력치 잠재력 · 인내 증폭Ⅰ (인내 25)",
                       "en-US": "Stat Potential · Endurance Boost I (Endurance 25)",
                       "ja-JP": "ステータス潜在力 · 忍耐増幅Ⅰ (忍耐 25)",
                       "zh-TW": "能力值潛力 · 韌性增幅Ⅰ (韌性 25)",
-                      "zh-CN": "能力值潜质 · 韧性增幅Ⅰ (韧性 25)"
+                      "zh-CN": "能力值潜力 · 韧性增幅Ⅰ (韧性 25)"
                     }
                   }
                 ],
@@ -41332,11 +41332,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 인내 증폭 Ⅱ (인내 30)",
+                      "ko-KR": "능력치 잠재력 · 인내 증폭 Ⅱ (인내 30)",
                       "en-US": "Stat Potential · Endurance Boost Ⅱ (Endurance 30)",
                       "ja-JP": "ステータス潜在力 · 忍耐増幅Ⅱ (忍耐 30)",
                       "zh-TW": "能力值潛力 · 韌性增幅Ⅱ (韌性 30)",
-                      "zh-CN": "能力值潜质 · 韧性增幅Ⅱ (韧性 30)"
+                      "zh-CN": "能力值潜力 · 韧性增幅Ⅱ (韧性 30)"
                     }
                   }
                 ],
@@ -41362,11 +41362,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 집중 증폭Ⅰ (집중 40)",
+                      "ko-KR": "능력치 잠재력 · 집중 증폭Ⅰ (집중 40)",
                       "en-US": "Stat Potential · Focus Boost I (Focus 40)",
                       "ja-JP": "ステータス潜在力 · 集中増幅Ⅰ (集中 40)",
                       "zh-TW": "能力值潛力 · 專注增幅Ⅰ (專注 40)",
-                      "zh-CN": "能力值潜质 · 专注增幅Ⅰ (专注 40)"
+                      "zh-CN": "能力值潜力 · 专注增幅Ⅰ (专注 40)"
                     }
                   }
                 ],
@@ -41392,11 +41392,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 집중 증폭 Ⅱ (집중 45)",
+                      "ko-KR": "능력치 잠재력 · 집중 증폭 Ⅱ (집중 45)",
                       "en-US": "Stat Potential · Focus Boost Ⅱ (Focus 45)",
                       "ja-JP": "ステータス潜在力 · 集中増幅Ⅱ (集中 45)",
                       "zh-TW": "能力值潛力 · 專注增幅Ⅱ (專注 45)",
-                      "zh-CN": "能力值潜质 · 专注增幅Ⅱ (专注 45)"
+                      "zh-CN": "能力值潜力 · 专注增幅Ⅱ (专注 45)"
                     }
                   }
                 ],
@@ -41422,11 +41422,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 보호 증폭Ⅰ (보호 40)",
+                      "ko-KR": "능력치 잠재력 · 보호 증폭Ⅰ (보호 40)",
                       "en-US": "Stat Potential · Protection Boost I (Protection 40)",
                       "ja-JP": "ステータス潜在力 · 保護増幅Ⅰ (保護 40)",
                       "zh-TW": "能力值潛力 · 保護增幅Ⅰ (保護 40)",
-                      "zh-CN": "能力值潜质 · 保护增幅Ⅰ (保护 40)"
+                      "zh-CN": "能力值潜力 · 保护增幅Ⅰ (保护 40)"
                     }
                   }
                 ],
@@ -41452,11 +41452,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 보호 증폭 Ⅱ (보호 45)",
+                      "ko-KR": "능력치 잠재력 · 보호 증폭 Ⅱ (보호 45)",
                       "en-US": "Stat Potential · Protection Boost Ⅱ (Protection 45)",
                       "ja-JP": "ステータス潜在力 · 保護増幅Ⅱ (保護 45)",
                       "zh-TW": "能力值潛力 · 保護增幅Ⅱ (保護 45)",
-                      "zh-CN": "能力值潜质 · 保护增幅Ⅱ (保护 45)"
+                      "zh-CN": "能力值潜力 · 保护增幅Ⅱ (保护 45)"
                     }
                   }
                 ]
@@ -41524,11 +41524,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 힘 증폭Ⅰ (힘 25)",
+                      "ko-KR": "능력치 잠재력 · 힘 증폭Ⅰ (힘 25)",
                       "en-US": "Stat Potential · Strength Boost I (Strength 25)",
                       "ja-JP": "ステータス潜在力 · 力増幅Ⅰ (力 25)",
                       "zh-TW": "能力值潛力 · 力量增幅Ⅰ (力量 25)",
-                      "zh-CN": "能力值潜质 · 力量增幅Ⅰ (力量 25)"
+                      "zh-CN": "能力值潜力 · 力量增幅Ⅰ (力量 25)"
                     }
                   }
                 ],
@@ -41554,11 +41554,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 힘 증폭 Ⅱ (힘 30)",
+                      "ko-KR": "능력치 잠재력 · 힘 증폭 Ⅱ (힘 30)",
                       "en-US": "Stat Potential · Strength Boost Ⅱ (Strength 30)",
                       "ja-JP": "ステータス潜在力 · 力増幅Ⅱ (力 30)",
                       "zh-TW": "能力值潛力 · 力量增幅Ⅱ (力量 30)",
-                      "zh-CN": "能力值潜质 · 力量增幅Ⅱ (力量 30)"
+                      "zh-CN": "能力值潜力 · 力量增幅Ⅱ (力量 30)"
                     }
                   }
                 ],
@@ -41584,11 +41584,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_POWER_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 힘 증폭 Ⅲ (힘 35)",
+                      "ko-KR": "능력치 잠재력 · 힘 증폭 Ⅲ (힘 35)",
                       "en-US": "Stat Potential · Strength Boost Ⅲ (Strength 35)",
                       "ja-JP": "ステータス潜在力 · 力増幅Ⅲ (力 35)",
                       "zh-TW": "能力值潛力 · 力量增幅Ⅲ (力量 35)",
-                      "zh-CN": "能力值潜质 · 力量增幅Ⅲ (力量 35)"
+                      "zh-CN": "能力值潜力 · 力量增幅Ⅲ (力量 35)"
                     }
                   }
                 ],
@@ -41614,11 +41614,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 체력 증폭Ⅰ (체력 25)",
+                      "ko-KR": "능력치 잠재력 · 체력 증폭Ⅰ (체력 25)",
                       "en-US": "Stat Potential · Vitality Boost I (Vitality 25)",
                       "ja-JP": "ステータス潜在力 · 体力増幅Ⅰ (体力 25)",
                       "zh-TW": "能力值潛力 · 體力增幅Ⅰ (體力 25)",
-                      "zh-CN": "能力值潜质 · 体力增幅Ⅰ (体力 25)"
+                      "zh-CN": "能力值潜力 · 体力增幅Ⅰ (体力 25)"
                     }
                   }
                 ],
@@ -41644,11 +41644,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 체력 증폭 Ⅱ (체력 30)",
+                      "ko-KR": "능력치 잠재력 · 체력 증폭 Ⅱ (체력 30)",
                       "en-US": "Stat Potential · Vitality Boost Ⅱ (Vitality 30)",
                       "ja-JP": "ステータス潜在力 · 体力増幅Ⅱ (体力 30)",
                       "zh-TW": "能力值潛力 · 體力增幅Ⅱ (體力 30)",
-                      "zh-CN": "能力值潜质 · 体力增幅Ⅱ (体力 30)"
+                      "zh-CN": "能力值潜力 · 体力增幅Ⅱ (体力 30)"
                     }
                   }
                 ],
@@ -41674,11 +41674,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_HEALTH_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 체력 증폭 Ⅲ (체력 35)",
+                      "ko-KR": "능력치 잠재력 · 체력 증폭 Ⅲ (체력 35)",
                       "en-US": "Stat Potential · Vitality Boost Ⅲ (Vitality 35)",
                       "ja-JP": "ステータス潜在力 · 体力増幅Ⅲ (体力 35)",
                       "zh-TW": "能力值潛力 · 體力增幅Ⅲ (體力 35)",
-                      "zh-CN": "能力值潜质 · 体力增幅Ⅲ (体力 35)"
+                      "zh-CN": "能力值潜力 · 体力增幅Ⅲ (体力 35)"
                     }
                   }
                 ],
@@ -41704,11 +41704,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 인내 증폭Ⅰ (인내 25)",
+                      "ko-KR": "능력치 잠재력 · 인내 증폭Ⅰ (인내 25)",
                       "en-US": "Stat Potential · Endurance Boost I (Endurance 25)",
                       "ja-JP": "ステータス潜在力 · 忍耐増幅Ⅰ (忍耐 25)",
                       "zh-TW": "能力值潛力 · 韌性增幅Ⅰ (韌性 25)",
-                      "zh-CN": "能力值潜质 · 韧性增幅Ⅰ (韧性 25)"
+                      "zh-CN": "能力值潜力 · 韧性增幅Ⅰ (韧性 25)"
                     }
                   }
                 ],
@@ -41734,11 +41734,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 인내 증폭 Ⅱ (인내 30)",
+                      "ko-KR": "능력치 잠재력 · 인내 증폭 Ⅱ (인내 30)",
                       "en-US": "Stat Potential · Endurance Boost Ⅱ (Endurance 30)",
                       "ja-JP": "ステータス潜在力 · 忍耐増幅Ⅱ (忍耐 30)",
                       "zh-TW": "能力值潛力 · 韌性增幅Ⅱ (韌性 30)",
-                      "zh-CN": "能力值潜质 · 韧性增幅Ⅱ (韧性 30)"
+                      "zh-CN": "能力值潜力 · 韧性增幅Ⅱ (韧性 30)"
                     }
                   }
                 ],
@@ -41764,11 +41764,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_ENDURANCE_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 인내 증폭 Ⅲ (인내 35)",
+                      "ko-KR": "능력치 잠재력 · 인내 증폭 Ⅲ (인내 35)",
                       "en-US": "Stat Potential · Endurance Boost Ⅲ (Endurance 35)",
                       "ja-JP": "ステータス潜在力 · 忍耐増幅Ⅲ (忍耐 35)",
                       "zh-TW": "能力值潛力 · 韌性增幅Ⅲ (韌性 35)",
-                      "zh-CN": "能力值潜质 · 韧性增幅Ⅲ (韧性 35)"
+                      "zh-CN": "能力值潜力 · 韧性增幅Ⅲ (韧性 35)"
                     }
                   }
                 ],
@@ -41794,11 +41794,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 집중 증폭Ⅰ (집중 40)",
+                      "ko-KR": "능력치 잠재력 · 집중 증폭Ⅰ (집중 40)",
                       "en-US": "Stat Potential · Focus Boost I (Focus 40)",
                       "ja-JP": "ステータス潜在力 · 集中増幅Ⅰ (集中 40)",
                       "zh-TW": "能力值潛力 · 專注增幅Ⅰ (專注 40)",
-                      "zh-CN": "能力值潜质 · 专注增幅Ⅰ (专注 40)"
+                      "zh-CN": "能力值潜力 · 专注增幅Ⅰ (专注 40)"
                     }
                   }
                 ],
@@ -41824,11 +41824,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 집중 증폭 Ⅱ (집중 45)",
+                      "ko-KR": "능력치 잠재력 · 집중 증폭 Ⅱ (집중 45)",
                       "en-US": "Stat Potential · Focus Boost Ⅱ (Focus 45)",
                       "ja-JP": "ステータス潜在力 · 集中増幅Ⅱ (集中 45)",
                       "zh-TW": "能力值潛力 · 專注增幅Ⅱ (專注 45)",
-                      "zh-CN": "能力值潜质 · 专注增幅Ⅱ (专注 45)"
+                      "zh-CN": "能力值潜力 · 专注增幅Ⅱ (专注 45)"
                     }
                   }
                 ],
@@ -41854,11 +41854,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_FOCUS_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 집중 증폭 Ⅲ (집중 50)",
+                      "ko-KR": "능력치 잠재력 · 집중 증폭 Ⅲ (집중 50)",
                       "en-US": "Stat Potential · Focus Boost Ⅲ (Focus 50)",
                       "ja-JP": "ステータス潜在力 · 集中増幅Ⅲ (集中 50)",
                       "zh-TW": "能力值潛力 · 專注增幅Ⅲ (專注 50)",
-                      "zh-CN": "能力值潜质 · 专注增幅Ⅲ (专注 50)"
+                      "zh-CN": "能力值潜力 · 专注增幅Ⅲ (专注 50)"
                     }
                   }
                 ],
@@ -41884,11 +41884,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 보호 증폭Ⅰ (보호 40)",
+                      "ko-KR": "능력치 잠재력 · 보호 증폭Ⅰ (보호 40)",
                       "en-US": "Stat Potential · Protection Boost I (Protection 40)",
                       "ja-JP": "ステータス潜在力 · 保護増幅Ⅰ (保護 40)",
                       "zh-TW": "能力值潛力 · 保護增幅Ⅰ (保護 40)",
-                      "zh-CN": "能力值潜质 · 保护增幅Ⅰ (保护 40)"
+                      "zh-CN": "能力值潜力 · 保护增幅Ⅰ (保护 40)"
                     }
                   }
                 ],
@@ -41914,11 +41914,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 보호 증폭 Ⅱ (보호 45)",
+                      "ko-KR": "능력치 잠재력 · 보호 증폭 Ⅱ (보호 45)",
                       "en-US": "Stat Potential · Protection Boost Ⅱ (Protection 45)",
                       "ja-JP": "ステータス潜在力 · 保護増幅Ⅱ (保護 45)",
                       "zh-TW": "能力值潛力 · 保護增幅Ⅱ (保護 45)",
-                      "zh-CN": "能力值潜质 · 保护增幅Ⅱ (保护 45)"
+                      "zh-CN": "能力值潜力 · 保护增幅Ⅱ (保护 45)"
                     }
                   }
                 ],
@@ -41944,11 +41944,11 @@
                     },
                     "icon": "images/potentials/POTEN_STAT_PROTECT_ICON.webp",
                     "text": {
-                      "ko-KR": "스탯 잠재력 · 보호 증폭 Ⅲ (보호 50)",
+                      "ko-KR": "능력치 잠재력 · 보호 증폭 Ⅲ (보호 50)",
                       "en-US": "Stat Potential · Protection Boost Ⅲ (Protection 50)",
                       "ja-JP": "ステータス潜在力 · 保護増幅Ⅲ (保護 50)",
                       "zh-TW": "能力值潛力 · 保護增幅Ⅲ (保護 50)",
-                      "zh-CN": "能力值潜质 · 保护增幅Ⅲ (保护 50)"
+                      "zh-CN": "能力值潜力 · 保护增幅Ⅲ (保护 50)"
                     }
                   }
                 ]
@@ -58117,7 +58117,7 @@
               "name": {
                 "ko-KR": "다음에는 다른 메뉴를 먹어보자",
                 "en-US": "Then we should try something else here next time.",
-                "ja-JP": "",
+                "ja-JP": "今度は別のメニューも食べてみよう。",
                 "zh-TW": "下次再來試試其他餐點吧。",
                 "zh-CN": "下次再来试试其他餐点吧。"
               },
@@ -58194,7 +58194,7 @@
               "name": {
                 "ko-KR": "다 먹고 디저트 먹으러 갈래?",
                 "en-US": "Wanna get dessert after?",
-                "ja-JP": "",
+                "ja-JP": "食べ終わったら、デザートでもどうだ？",
                 "zh-TW": "吃完之後，我們要不要去吃甜點？",
                 "zh-CN": "吃完之后，我们要不要去吃甜点？"
               },

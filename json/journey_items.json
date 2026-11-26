@@ -6987,8 +6987,8 @@
           "ko-KR": "타격 시 치명타 확률이 50% 증가합니다. <b><color=#DD982C>나사 부수기</color></b> 사용 시 자신의 강인도 고정 피해가 3 증가합니다. 강인도 격파 후 적에게 <b><color=#DD982C>대못 박기</color></b>를 발동합니다. 강인도 격파 상태가 아닌 적을 우선 공격합니다.",
           "en-US": "Increases CRIT Rate by 50% on attack. Increases Max Toughness by 3 when using <b><color=#DD982C>Screw Breaker</color></b>. Uses <b><color=#DD982C>Nail Drive</color></b> on the enemy after breaking Toughness. Prioritizes attacking the enemy whose Toughness is not broken.",
           "ja-JP": "攻撃時、会心率が50％上がる。<b><color=#DD982C>ネジ破壊</color></b>使用時、自身の強靭度固定ダメージが3上がる。強靭度ブレイク後、敵に<b><color=#DD982C>釘打ち</color></b>を発動する。強靭度ブレイク状態でない敵を優先的に攻撃する。",
-          "zh-TW": "攻擊時，自身的暴擊率增加50%。使用<b><color=#DD982C>破壞螺絲</color></b>時自身的強韌度固定傷害增加3。擊破強韌度後，發動<b><color=#DD982C>釘入大釘</color></b>。優先攻擊處於強韌度擊破狀態的敵人。",
-          "zh-CN": "攻击时，自身的暴击率增加50%。使用<b><color=#DD982C>破坏螺丝</color></b>时自身的强韧度固定伤害增加3。击破强韧度后，发动<b><color=#DD982C>钉入大钉</color></b>。优先攻击处于强韧度击破状态的敌人。"
+          "zh-TW": "攻擊時，自身的暴擊率增加50%。使用<b><color=#DD982C>破壞螺絲</color></b>時自身的強韌度固定傷害增加3。擊破強韌度後，發動<b><color=#DD982C>釘入大釘</color></b>。優先攻擊未處於強韌度擊破狀態的敵人。",
+          "zh-CN": "攻击时，自身的暴击率增加50%。使用<b><color=#DD982C>破坏螺丝</color></b>时自身的强韧度固定伤害增加3。击破强韧度后，发动<b><color=#DD982C>钉入大钉</color></b>。优先攻击未处于强韧度击破状态的敌人。"
         }
       ],
       "pp": 12,

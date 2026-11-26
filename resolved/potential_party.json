@@ -2749,11 +2749,11 @@
             {
               "level": 1,
               "desc": {
-                "ko-KR": "공격력이 6% 증가하고 치명타 피해가 8% 증가합니다.",
-                "en-US": "Increases ATK by 6% and self CRIT DMG by 8%.",
-                "ja-JP": "攻撃力が6%上がり、会心ダメージが8%上がる。",
-                "zh-TW": "攻擊力增加6%，暴擊傷害增加8%",
-                "zh-CN": "攻击力增加6%，暴击伤害增加8%"
+                "ko-KR": "공격력이 6% 증가하고 치명타 피해가 6% 증가합니다.",
+                "en-US": "Increases ATK by 6% and self CRIT DMG by 6%.",
+                "ja-JP": "攻撃力が6%上がり、会心ダメージが6%上がる。",
+                "zh-TW": "攻擊力增加6%，暴擊傷害增加6%",
+                "zh-CN": "攻击力增加6%，暴击伤害增加6%"
               },
               "req_pp": 200,
               "bp_check": false,
@@ -9841,7 +9841,7 @@
                 {
                   "ko-KR": "다음에는 다른 메뉴를 먹어보자",
                   "en-US": "Then we should try something else here next time.",
-                  "ja-JP": "",
+                  "ja-JP": "今度は別のメニューも食べてみよう。",
                   "zh-TW": "下次再來試試其他餐點吧。",
                   "zh-CN": "下次再来试试其他餐点吧。"
                 }
@@ -9853,7 +9853,7 @@
                 {
                   "ko-KR": "다 먹고 디저트 먹으러 갈래?",
                   "en-US": "Wanna get dessert after?",
-                  "ja-JP": "",
+                  "ja-JP": "食べ終わったら、デザートでもどうだ？",
                   "zh-TW": "吃完之後，我們要不要去吃甜點？",
                   "zh-CN": "吃完之后，我们要不要去吃甜点？"
                 }

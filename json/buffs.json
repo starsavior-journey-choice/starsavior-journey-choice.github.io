@@ -7223,8 +7223,8 @@
       "ko-KR": "적 보스가 스킬 사용 후 주는 피해량이 5%씩 증가합니다. 최대 10회 중첩합니다.",
       "en-US": "The enemy boss deals 5% increased damage after using a skill. Stacks up to 10 times.",
       "ja-JP": "敵ボスがスキル使用後、与ダメージが5％ずつ上がる。この効果は最大10回までスタックできる。",
-      "zh-TW": "敵人首領使用技能後，造成的傷害量增加5%。最多可疊加10次。",
-      "zh-CN": "敌人首领使用技能后，造成的伤害量增加5%。最多可叠加10次。"
+      "zh-TW": "敵方首領使用技能後，造成的傷害量增加5%。最多可疊加10次。",
+      "zh-CN": "敌方首领使用技能后，造成的伤害量增加5%。最多可叠加10次。"
     },
     "stats": [
       {
@@ -7341,8 +7341,8 @@
       "ko-KR": "적 보스가 아군 하수인이 사망할 때마다 피해량이 5%씩 증가합니다. 최대 10회 중첩합니다.",
       "en-US": "The enemy boss deals 5% increased damage each time an allied Minion is defeated. Stacks up to 10 times.",
       "ja-JP": "敵ボスは、手先が倒された度に、ダメージが5％ずつ上がる。この効果は最大10回までスタックできる。",
-      "zh-TW": "每敵軍首領的手下死亡時，傷害量增加5%。最多可疊加10次。",
-      "zh-CN": "每敌军首领的手下死亡时，伤害量增加5%。最多可叠加10次。"
+      "zh-TW": "每當敵方首領的手下死亡時，敵方首領造成的傷害量增加5%。最多可疊加10次。",
+      "zh-CN": "每当敌方首领的手下死亡时，敌方首领造成的伤害量增加5%。最多可叠加10次。"
     },
     "stats": [
       {
@@ -7367,8 +7367,8 @@
       "ko-KR": "적 보스가 혼의 균열 상태가 아닐 때 속도가 40% 증가합니다. 영웅의 혼 중첩 1개당 속도 증가량이 10% 감소합니다.",
       "en-US": "The enemy boss's SPD increases by 40% if they do not have Fractured Soul. This SPD increase is reduced by 10% for each stack of Souls of the Heroes.",
       "ja-JP": "敵ボスは、魂の亀裂状態でない場合、速度が40％上がる。英雄の魂のスタック数につき、速度の増加量が10％ずつ下がる。",
-      "zh-TW": "當敵軍首領為處於魂之裂痕狀態時，速度增加40%。每有1層英雄之魂，速度增加量減少10%。",
-      "zh-CN": "当敌军首领为处于魂之裂痕状态时，速度增加40%。每有1层英雄之魂，速度增加量减少10%。"
+      "zh-TW": "當敵方首領未處於魂之裂痕狀態時，速度增加40%。每有1層英雄之魂，速度增加量減少10%。",
+      "zh-CN": "当敌方首领未处于魂之裂痕状态时，速度增加40%。每有1层英雄之魂，速度增加量减少10%。"
     },
     "stats": [
       {
@@ -9107,11 +9107,11 @@
       "zh-CN": "序曲（无法解除）"
     },
     "desc": {
-      "ko-KR": "강인도 피해가 1 증가합니다.",
-      "en-US": "Increases Toughness DMG by 1.",
-      "ja-JP": "強靭度ダメージが1上がる。",
-      "zh-TW": "強韌度傷害增加1。",
-      "zh-CN": "强韧度伤害增加1。"
+      "ko-KR": "강인도 피해가 1 증가합니다. 서곡(해제불가), 광시곡(해제불가), 피날레(해제불가)는 동시에 하나만 적용되며 피날레(해제불가), 광시곡(해제불가), 서곡(해제불가) 순으로 우선 적용됩니다.",
+      "en-US": "Increases Toughness DMG by 1.Only one of Overture (Undispellable), Rhapsody (Undispellable), or Finale (Undispellable) can be active at a time, with priority from highest to lowest: Finale (Undispellable), Rhapsody (Undispellable), then Overture (Undispellable).",
+      "ja-JP": "強靭度ダメージが1上がる。序曲(解除不可)、狂詩曲(解除不可)、フィナーレ(解除不可)のうち、1つのみ適用される。フィナーレ(解除不可)、狂詩曲(解除不可)、序曲(解除不可)の順で優先適用される。",
+      "zh-TW": "強韌度傷害增加1。序曲（無法解除）、狂想曲（無法解除）、終曲（無法解除）同時只能套用其中1種，並依照終曲（無法解除）、狂想曲（無法解除）、序曲（無法解除）的順序優先套用。",
+      "zh-CN": "强韧度伤害增加1。序曲（无法解除）、狂想曲（无法解除）、终曲（无法解除）同时只能套用其中1种，并依照终曲（无法解除）、狂想曲（无法解除）、序曲（无法解除）的顺序优先套用。"
     },
     "stats": [
       {
@@ -9153,11 +9153,11 @@
       "zh-CN": "狂想曲（无法解除）"
     },
     "desc": {
-      "ko-KR": "강인도 피해가 1 증가하고 강인도가 격파된 대상에게 주는 피해량이 10% 증가합니다.",
-      "en-US": "Increases Toughness DMG by 1. Increases DMG dealt to targets in Toughness Break by 10%.",
-      "ja-JP": "強靭度ダメージが1上がり、強靭度が撃破された対象に与えるダメージが10％上がる。",
-      "zh-TW": "強韌度傷害增加1，並對強韌度被擊破的目標造成的傷害量增加10%。",
-      "zh-CN": "强韧度伤害增加1，并对强韧度被击破的目标造成的伤害量增加10%。"
+      "ko-KR": "강인도 피해가 1 증가하고 강인도가 격파된 대상에게 주는 피해량이 10% 증가합니다. 서곡(해제불가), 광시곡(해제불가), 피날레(해제불가)는 동시에 하나만 적용되며 피날레(해제불가), 광시곡(해제불가), 서곡(해제불가) 순으로 우선 적용됩니다.",
+      "en-US": "Increases Toughness DMG by 1. Increases DMG dealt to targets in Toughness Break by 10%. Only one of Overture (Undispellable), Rhapsody (Undispellable), or Finale (Undispellable) can be active at a time, with priority from highest to lowest: Finale (Undispellable), Rhapsody (Undispellable), then Overture (Undispellable).",
+      "ja-JP": "強靭度ダメージが1上がり、強靭度ブレイク状態の敵に与えるダメージが10％上がる。序曲(解除不可)、狂詩曲(解除不可)、フィナーレ(解除不可)のうち、1つのみ適用される。フィナーレ(解除不可)、狂詩曲(解除不可)、序曲(解除不可)の順で優先適用される。",
+      "zh-TW": "強韌度傷害增加1，並對強韌度被擊破的目標造成的傷害量增加10%。序曲（無法解除）、狂想曲（無法解除）、終曲（無法解除）同時只能套用其中1種，並依照終曲（無法解除）、狂想曲（無法解除）、序曲（無法解除）的順序優先套用。",
+      "zh-CN": "强韧度伤害增加1，并对强韧度被击破的目标造成的伤害量增加10%。序曲（无法解除）、狂想曲（无法解除）、终曲（无法解除）同时只能套用其中1种，并依照终曲（无法解除）、狂想曲（无法解除）、序曲（无法解除）的顺序优先套用。"
     },
     "stats": [
       {
@@ -9184,11 +9184,11 @@
       "zh-CN": "终曲（无法解除）"
     },
     "desc": {
-      "ko-KR": "강인도 피해가 1 증가하고 강인도가 격파된 대상에게 주는 피해량이 20% 증가합니다.",
-      "en-US": "Increases Toughness DMG by 1. Increases DMG dealt to targets in Toughness Break by 20%.",
-      "ja-JP": "強靭度ダメージが1上がり、強靭度が撃破された対象に与えるダメージが20％上がる。",
-      "zh-TW": "強韌度傷害增加1，並對強韌度被擊破的目標造成的傷害量增加20%。",
-      "zh-CN": "强韧度伤害增加1，并对强韧度被击破的目标造成的伤害量增加20%。"
+      "ko-KR": "강인도 피해가 1 증가하고 강인도가 격파된 대상에게 주는 피해량이 20% 증가합니다. 서곡(해제불가), 광시곡(해제불가), 피날레(해제불가)는 동시에 하나만 적용되며 피날레(해제불가), 광시곡(해제불가), 서곡(해제불가) 순으로 우선 적용됩니다.",
+      "en-US": "Increases Toughness DMG by 1. Increases DMG dealt to targets in Toughness Break by 20%. Only one of Overture (Undispellable), Rhapsody (Undispellable), or Finale (Undispellable) can be active at a time, with priority from highest to lowest: Finale (Undispellable), Rhapsody (Undispellable), then Overture (Undispellable).",
+      "ja-JP": "強靭度ダメージが1上がり、強靭度ブレイク状態の敵に与えるダメージが20％上がる。序曲(解除不可)、狂詩曲(解除不可)、フィナーレ(解除不可)のうち、1つのみ適用される。フィナーレ(解除不可)、狂詩曲(解除不可)、序曲(解除不可)の順で優先適用される。",
+      "zh-TW": "強韌度傷害增加1，並對強韌度被擊破的目標造成的傷害量增加20%。序曲（無法解除）、狂想曲（無法解除）、終曲（無法解除）同時只能套用其中1種，並依照終曲（無法解除）、狂想曲（無法解除）、序曲（無法解除）的順序優先套用。",
+      "zh-CN": "强韧度伤害增加1，并对强韧度被击破的目标造成的伤害量增加20%。序曲（无法解除）、狂想曲（无法解除）、终曲（无法解除）同时只能套用其中1种，并依照终曲（无法解除）、狂想曲（无法解除）、序曲（无法解除）的顺序优先套用。"
     },
     "stats": [
       {
@@ -18952,11 +18952,11 @@
     "id": 301067,
     "str_id": "BI_DOOMSDAY_BEAST_BOSS_7",
     "name": {
-      "ko-KR": "패시브 3",
-      "en-US": "Passive 3",
-      "ja-JP": "パッシブスキル3",
-      "zh-TW": "被動3",
-      "zh-CN": "被动3"
+      "ko-KR": "끝나지 않는 사냥",
+      "en-US": "Endless Hunt",
+      "ja-JP": "終わらない狩り",
+      "zh-TW": "無盡狩獵",
+      "zh-CN": "无尽狩猎"
     },
     "desc": {
       "ko-KR": "피해량이 25%씩 증가합니다. 해당 효과는 중첩됩니다.",
@@ -20245,11 +20245,11 @@
     "id": 301157,
     "str_id": "BI_NIGHT_DESPAIR_BOSS_MAINSTORY_1",
     "name": {
-      "ko-KR": "패시브 카운트 버프",
-      "en-US": "Passive Counting Buff",
-      "ja-JP": "パッシブカウント用バフ",
-      "zh-TW": "被動計數增益",
-      "zh-CN": "被动计数增益"
+      "ko-KR": "인과의 반향",
+      "en-US": "Echoes of Causality",
+      "ja-JP": "因果の反響",
+      "zh-TW": "因果迴響",
+      "zh-CN": "因果回响"
     },
     "desc": {
       "ko-KR": "피격 횟수 카운트용 버프입니다.",

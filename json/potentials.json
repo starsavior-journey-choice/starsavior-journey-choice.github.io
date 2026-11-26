@@ -4629,11 +4629,11 @@
       {
         "level": 1,
         "desc": {
-          "ko-KR": "공격력이 6% 증가하고 치명타 피해가 8% 증가합니다.",
-          "en-US": "Increases ATK by 6% and self CRIT DMG by 8%.",
-          "ja-JP": "攻撃力が6%上がり、会心ダメージが8%上がる。",
-          "zh-TW": "攻擊力增加6%，暴擊傷害增加8%",
-          "zh-CN": "攻击力增加6%，暴击伤害增加8%"
+          "ko-KR": "공격력이 6% 증가하고 치명타 피해가 6% 증가합니다.",
+          "en-US": "Increases ATK by 6% and self CRIT DMG by 6%.",
+          "ja-JP": "攻撃力が6%上がり、会心ダメージが6%上がる。",
+          "zh-TW": "攻擊力增加6%，暴擊傷害增加6%",
+          "zh-CN": "攻击力增加6%，暴击伤害增加6%"
         },
         "req_pp": 200,
         "bp_check": false,
@@ -4729,11 +4729,11 @@
       {
         "level": 1,
         "desc": {
-          "ko-KR": "최대 생명력이 6% 증가하고 치명타 피해가 8% 증가합니다.",
-          "en-US": "Increases Max HP by 6% and self CRIT DMG by 8%.",
-          "ja-JP": "最大HPが6%上がり、会心ダメージが8%上がる。",
-          "zh-TW": "最大生命力增加6%，暴擊傷害增加8%",
-          "zh-CN": "最大生命力增加6%，暴击伤害增加8%"
+          "ko-KR": "최대 생명력이 6% 증가하고 치명타 피해가 6% 증가합니다.",
+          "en-US": "Increases Max HP by 6% and self CRIT DMG by 6%.",
+          "ja-JP": "最大HPが6%上がり、会心ダメージが6%上がる。",
+          "zh-TW": "最大生命力增加6%，暴擊傷害增加6%",
+          "zh-CN": "最大生命力增加6%，暴击伤害增加6%"
         },
         "req_pp": 200,
         "bp_check": false,
@@ -4829,11 +4829,11 @@
       {
         "level": 1,
         "desc": {
-          "ko-KR": "방어력이 6% 증가하고 치명타 피해가 8% 증가합니다.",
-          "en-US": "Increases DEF by 6% and self CRIT DMG by 8%.",
-          "ja-JP": "防御力が6%上がり、会心ダメージが8%上がる。",
-          "zh-TW": "防禦力增加6%，暴擊傷害增加8%",
-          "zh-CN": "防御力增加6%，暴击伤害增加8%"
+          "ko-KR": "방어력이 6% 증가하고 치명타 피해가 6% 증가합니다.",
+          "en-US": "Increases DEF by 6% and self CRIT DMG by 6%.",
+          "ja-JP": "防御力が6%上がり、会心ダメージが6%上がる。",
+          "zh-TW": "防禦力增加6%，暴擊傷害增加6%",
+          "zh-CN": "防御力增加6%，暴击伤害增加6%"
         },
         "req_pp": 200,
         "bp_check": false,

@@ -12,11 +12,11 @@
       "zh-CN": "力量提升Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>힘</b>을 <b>10</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>힘</b>을 <b>10</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Strength</b> by <b>10</b>.",
       "ja-JP": "旅ステータスのうち<b>力</b>が<b>10</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>力量</b><b>10</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>力量</b><b>10</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>力量</b><b>10</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>力量</b><b>10</b>点。"
     },
     "stat_type": "JST_POWER",
     "stat_value": 10,
@@ -35,11 +35,11 @@
       "zh-CN": "力量提升Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>힘</b>을 <b>15</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>힘</b>을 <b>15</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Strength</b> by <b>15</b>.",
       "ja-JP": "旅ステータスのうち<b>力</b>が<b>15</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>力量</b><b>15</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>力量</b><b>15</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>力量</b><b>15</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>力量</b><b>15</b>点。"
     },
     "stat_type": "JST_POWER",
     "stat_value": 15,
@@ -58,11 +58,11 @@
       "zh-CN": "力量提升Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>힘</b>을 <b>20</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>힘</b>을 <b>20</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Strength</b> by <b>20</b>.",
       "ja-JP": "旅ステータスのうち<b>力</b>が<b>20</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>力量</b><b>20</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>力量</b><b>20</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>力量</b><b>20</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>力量</b><b>20</b>点。"
     },
     "stat_type": "JST_POWER",
     "stat_value": 20,
@@ -81,11 +81,11 @@
       "zh-CN": "体力提升Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>체력</b>을 <b>10</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>체력</b>을 <b>10</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Vitality</b> by <b>10</b>.",
       "ja-JP": "旅ステータスのうち<b>体力</b>が<b>10</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>體力</b><b>10</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>体力</b><b>10</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>體力</b><b>10</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>体力</b><b>10</b>点。"
     },
     "stat_type": "JST_HEALTH",
     "stat_value": 10,
@@ -104,11 +104,11 @@
       "zh-CN": "体力提升Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>체력</b>을 <b>15</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>체력</b>을 <b>15</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Vitality</b> by <b>15</b>.",
       "ja-JP": "旅ステータスのうち<b>体力</b>が<b>15</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>體力</b><b>15</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>体力</b><b>15</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>體力</b><b>15</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>体力</b><b>15</b>点。"
     },
     "stat_type": "JST_HEALTH",
     "stat_value": 15,
@@ -127,11 +127,11 @@
       "zh-CN": "体力提升Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>체력</b>을 <b>20</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>체력</b>을 <b>20</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Vitality</b> by <b>20</b>.",
       "ja-JP": "旅ステータスのうち<b>体力</b>が<b>20</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>體力</b><b>20</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>体力</b><b>20</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>體力</b><b>20</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>体力</b><b>20</b>点。"
     },
     "stat_type": "JST_HEALTH",
     "stat_value": 20,
@@ -150,11 +150,11 @@
       "zh-CN": "韧性提升Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>인내</b>를 <b>10</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>인내</b>를 <b>10</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Endurance</b> by <b>10</b>.",
       "ja-JP": "旅ステータスのうち<b>忍耐</b>が<b>10</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>韌性</b><b>10</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>韧性</b><b>10</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>韌性</b><b>10</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>韧性</b><b>10</b>点。"
     },
     "stat_type": "JST_ENDURANCE",
     "stat_value": 10,
@@ -173,11 +173,11 @@
       "zh-CN": "韧性提升Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>인내</b>를 <b>15</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>인내</b>를 <b>15</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Endurance</b> by <b>15</b>.",
       "ja-JP": "旅ステータスのうち<b>忍耐</b>が<b>15</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>韌性</b><b>15</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>韧性</b><b>15</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>韌性</b><b>15</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>韧性</b><b>15</b>点。"
     },
     "stat_type": "JST_ENDURANCE",
     "stat_value": 15,
@@ -196,11 +196,11 @@
       "zh-CN": "韧性提升Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>인내</b>를 <b>20</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>인내</b>를 <b>20</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Endurance</b> by <b>20</b>.",
       "ja-JP": "旅ステータスのうち<b>忍耐</b>が<b>20</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>韌性</b><b>20</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>韧性</b><b>20</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>韌性</b><b>20</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>韧性</b><b>20</b>点。"
     },
     "stat_type": "JST_ENDURANCE",
     "stat_value": 20,
@@ -219,11 +219,11 @@
       "zh-CN": "专注提升Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>집중</b>을 <b>20</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>집중</b>을 <b>20</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Focus</b> by <b>20</b>.",
       "ja-JP": "旅ステータスのうち<b>集中</b>が<b>20</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>專注</b><b>20</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>专注</b><b>20</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>專注</b><b>20</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>专注</b><b>20</b>点。"
     },
     "stat_type": "JST_FOCUS",
     "stat_value": 20,
@@ -242,11 +242,11 @@
       "zh-CN": "专注提升Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>집중</b>을 <b>25</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>집중</b>을 <b>25</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Focus</b> by <b>25</b>.",
       "ja-JP": "旅ステータスのうち<b>集中</b>が<b>25</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>專注</b><b>25</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>专注</b><b>25</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>專注</b><b>25</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>专注</b><b>25</b>点。"
     },
     "stat_type": "JST_FOCUS",
     "stat_value": 25,
@@ -265,11 +265,11 @@
       "zh-CN": "专注提升Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>집중</b>을 <b>30</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>집중</b>을 <b>30</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Focus</b> by <b>30</b>.",
       "ja-JP": "旅ステータスのうち<b>集中</b>が<b>30</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>專注</b><b>30</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>专注</b><b>30</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>專注</b><b>30</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>专注</b><b>30</b>点。"
     },
     "stat_type": "JST_FOCUS",
     "stat_value": 30,
@@ -288,11 +288,11 @@
       "zh-CN": "保护提升Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>보호</b>를 <b>20</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>보호</b>를 <b>20</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Protection</b> by <b>20</b>.",
       "ja-JP": "旅ステータスのうち<b>保護</b>が<b>20</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>保護</b><b>20</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>保护</b><b>20</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>保護</b><b>20</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>保护</b><b>20</b>点。"
     },
     "stat_type": "JST_PROTECT",
     "stat_value": 20,
@@ -311,11 +311,11 @@
       "zh-CN": "保护提升Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>보호</b>를 <b>25</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>보호</b>를 <b>25</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Protection</b> by <b>25</b>.",
       "ja-JP": "旅ステータスのうち<b>保護</b>が<b>25</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>保護</b><b>25</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>保护</b><b>25</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>保護</b><b>25</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>保护</b><b>25</b>点。"
     },
     "stat_type": "JST_PROTECT",
     "stat_value": 25,
@@ -334,11 +334,11 @@
       "zh-CN": "保护提升Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>보호</b>를 <b>30</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>보호</b>를 <b>30</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Protection</b> by <b>30</b>.",
       "ja-JP": "旅ステータスのうち<b>保護</b>が<b>30</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>保護</b><b>30</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>保护</b><b>30</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>保護</b><b>30</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>保护</b><b>30</b>点。"
     },
     "stat_type": "JST_PROTECT",
     "stat_value": 30,
@@ -357,11 +357,11 @@
       "zh-CN": "力量增幅Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>힘</b>을 <b>25</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>힘</b>을 <b>25</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Strength</b> by <b>25</b>.",
       "ja-JP": "旅ステータスのうち<b>力</b>が<b>25</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>力量</b><b>25</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>力量</b><b>25</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>力量</b><b>25</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>力量</b><b>25</b>点。"
     },
     "stat_type": "JST_POWER",
     "stat_value": 25,
@@ -380,11 +380,11 @@
       "zh-CN": "力量增幅Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>힘</b>을 <b>30</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>힘</b>을 <b>30</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Strength</b> by <b>30</b>.",
       "ja-JP": "旅ステータスのうち<b>力</b>が<b>30</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>力量</b><b>30</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>力量</b><b>30</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>力量</b><b>30</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>力量</b><b>30</b>点。"
     },
     "stat_type": "JST_POWER",
     "stat_value": 30,
@@ -403,11 +403,11 @@
       "zh-CN": "力量增幅Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>힘</b>을 <b>35</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>힘</b>을 <b>35</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Strength</b> by <b>35</b>.",
       "ja-JP": "旅ステータスのうち<b>力</b>が<b>35</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>力量</b><b>35</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>力量</b><b>35</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>力量</b><b>35</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>力量</b><b>35</b>点。"
     },
     "stat_type": "JST_POWER",
     "stat_value": 35,
@@ -426,11 +426,11 @@
       "zh-CN": "体力增幅Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>체력</b>을 <b>25</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>체력</b>을 <b>25</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Vitality</b> by <b>25</b>.",
       "ja-JP": "旅ステータスのうち<b>体力</b>が<b>25</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>體力</b><b>25</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>体力</b><b>25</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>體力</b><b>25</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>体力</b><b>25</b>点。"
     },
     "stat_type": "JST_HEALTH",
     "stat_value": 25,
@@ -449,11 +449,11 @@
       "zh-CN": "体力增幅Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>체력</b>을 <b>30</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>체력</b>을 <b>30</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Vitality</b> by <b>30</b>.",
       "ja-JP": "旅ステータスのうち<b>体力</b>が<b>30</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>體力</b><b>30</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>体力</b><b>30</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>體力</b><b>30</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>体力</b><b>30</b>点。"
     },
     "stat_type": "JST_HEALTH",
     "stat_value": 30,
@@ -472,11 +472,11 @@
       "zh-CN": "体力增幅Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>체력</b>을 <b>35</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>체력</b>을 <b>35</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Vitality</b> by <b>35</b>.",
       "ja-JP": "旅ステータスのうち<b>体力</b>が<b>35</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>體力</b><b>35</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>体力</b><b>35</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>體力</b><b>35</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>体力</b><b>35</b>点。"
     },
     "stat_type": "JST_HEALTH",
     "stat_value": 35,
@@ -495,11 +495,11 @@
       "zh-CN": "韧性增幅Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>인내</b>를 <b>25</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>인내</b>를 <b>25</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Endurance</b> by <b>25</b>.",
       "ja-JP": "旅ステータスのうち<b>忍耐</b>が<b>25</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>韌性</b><b>25</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>韧性</b><b>25</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>韌性</b><b>25</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>韧性</b><b>25</b>点。"
     },
     "stat_type": "JST_ENDURANCE",
     "stat_value": 25,
@@ -518,11 +518,11 @@
       "zh-CN": "韧性增幅Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>인내</b>를 <b>30</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>인내</b>를 <b>30</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Endurance</b> by <b>30</b>.",
       "ja-JP": "旅ステータスのうち<b>忍耐</b>が<b>30</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>韌性</b><b>30</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>韧性</b><b>30</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>韌性</b><b>30</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>韧性</b><b>30</b>点。"
     },
     "stat_type": "JST_ENDURANCE",
     "stat_value": 30,
@@ -541,11 +541,11 @@
       "zh-CN": "韧性增幅Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>인내</b>를 <b>35</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>인내</b>를 <b>35</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Endurance</b> by <b>35</b>.",
       "ja-JP": "旅ステータスのうち<b>忍耐</b>が<b>35</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>韌性</b><b>35</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>韧性</b><b>35</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>韌性</b><b>35</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>韧性</b><b>35</b>点。"
     },
     "stat_type": "JST_ENDURANCE",
     "stat_value": 35,
@@ -564,11 +564,11 @@
       "zh-CN": "专注增幅Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>집중</b>을 <b>40</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>집중</b>을 <b>40</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Focus</b> by <b>40</b>.",
       "ja-JP": "旅ステータスのうち<b>集中</b>が<b>40</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>專注</b><b>40</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>专注</b><b>40</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>專注</b><b>40</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>专注</b><b>40</b>点。"
     },
     "stat_type": "JST_FOCUS",
     "stat_value": 40,
@@ -587,11 +587,11 @@
       "zh-CN": "专注增幅Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>집중</b>을 <b>45</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>집중</b>을 <b>45</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Focus</b> by <b>45</b>.",
       "ja-JP": "旅ステータスのうち<b>集中</b>が<b>45</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>專注</b><b>45</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>专注</b><b>45</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>專注</b><b>45</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>专注</b><b>45</b>点。"
     },
     "stat_type": "JST_FOCUS",
     "stat_value": 45,
@@ -610,11 +610,11 @@
       "zh-CN": "专注增幅Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>집중</b>을 <b>50</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>집중</b>을 <b>50</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Focus</b> by <b>50</b>.",
       "ja-JP": "旅ステータスのうち<b>集中</b>が<b>50</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>專注</b><b>50</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>专注</b><b>50</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>專注</b><b>50</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>专注</b><b>50</b>点。"
     },
     "stat_type": "JST_FOCUS",
     "stat_value": 50,
@@ -633,11 +633,11 @@
       "zh-CN": "保护增幅Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>보호</b>를 <b>40</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>보호</b>를 <b>40</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Protection</b> by <b>40</b>.",
       "ja-JP": "旅ステータスのうち<b>保護</b>が<b>40</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>保護</b><b>40</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>保护</b><b>40</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>保護</b><b>40</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>保护</b><b>40</b>点。"
     },
     "stat_type": "JST_PROTECT",
     "stat_value": 40,
@@ -656,11 +656,11 @@
       "zh-CN": "保护增幅Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>보호</b>를 <b>45</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>보호</b>를 <b>45</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Protection</b> by <b>45</b>.",
       "ja-JP": "旅ステータスのうち<b>保護</b>が<b>45</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>保護</b><b>45</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>保护</b><b>45</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>保護</b><b>45</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>保护</b><b>45</b>点。"
     },
     "stat_type": "JST_PROTECT",
     "stat_value": 45,
@@ -679,11 +679,11 @@
       "zh-CN": "保护增幅Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>보호</b>를 <b>50</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>보호</b>를 <b>50</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Protection</b> by <b>50</b>.",
       "ja-JP": "旅ステータスのうち<b>保護</b>が<b>50</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>保護</b><b>50</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>保护</b><b>50</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>保護</b><b>50</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>保护</b><b>50</b>点。"
     },
     "stat_type": "JST_PROTECT",
     "stat_value": 50,
@@ -702,11 +702,11 @@
       "zh-CN": "力量超越Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>힘</b>을 <b>40</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>힘</b>을 <b>40</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Strength</b> by <b>40</b>.",
       "ja-JP": "旅ステータスのうち<b>力</b>が<b>40</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>力量</b><b>40</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>力量</b><b>40</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>力量</b><b>40</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>力量</b><b>40</b>点。"
     },
     "stat_type": "JST_POWER",
     "stat_value": 40,
@@ -725,11 +725,11 @@
       "zh-CN": "力量超越Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>힘</b>을 <b>45</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>힘</b>을 <b>45</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Strength</b> by <b>45</b>.",
       "ja-JP": "旅ステータスのうち<b>力</b>が<b>45</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>力量</b><b>45</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>力量</b><b>45</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>力量</b><b>45</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>力量</b><b>45</b>点。"
     },
     "stat_type": "JST_POWER",
     "stat_value": 45,
@@ -748,11 +748,11 @@
       "zh-CN": "力量超越Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>힘</b>을 <b>50</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>힘</b>을 <b>50</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Strength</b> by <b>50</b>.",
       "ja-JP": "旅ステータスのうち<b>力</b>が<b>50</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>力量</b><b>50</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>力量</b><b>50</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>力量</b><b>50</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>力量</b><b>50</b>点。"
     },
     "stat_type": "JST_POWER",
     "stat_value": 50,
@@ -771,11 +771,11 @@
       "zh-CN": "体力超越Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>체력</b>을 <b>40</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>체력</b>을 <b>40</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Vitality</b> by <b>40</b>.",
       "ja-JP": "旅ステータスのうち<b>体力</b>が<b>40</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>體力</b><b>40</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>体力</b><b>40</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>體力</b><b>40</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>体力</b><b>40</b>点。"
     },
     "stat_type": "JST_HEALTH",
     "stat_value": 40,
@@ -794,11 +794,11 @@
       "zh-CN": "体力超越Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>체력</b>을 <b>45</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>체력</b>을 <b>45</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Vitality</b> by <b>45</b>.",
       "ja-JP": "旅ステータスのうち<b>体力</b>が<b>45</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>體力</b><b>45</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>体力</b><b>45</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>體力</b><b>45</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>体力</b><b>45</b>点。"
     },
     "stat_type": "JST_HEALTH",
     "stat_value": 45,
@@ -817,11 +817,11 @@
       "zh-CN": "体力超越Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>체력</b>을 <b>50</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>체력</b>을 <b>50</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Vitality</b> by <b>50</b>.",
       "ja-JP": "旅ステータスのうち<b>体力</b>が<b>50</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>體力</b><b>50</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>体力</b><b>50</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>體力</b><b>50</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>体力</b><b>50</b>点。"
     },
     "stat_type": "JST_HEALTH",
     "stat_value": 50,
@@ -840,11 +840,11 @@
       "zh-CN": "韧性超越Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>인내</b>를 <b>40</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>인내</b>를 <b>40</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Endurance</b> by <b>40</b>.",
       "ja-JP": "旅ステータスのうち<b>忍耐</b>が<b>40</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>韌性</b><b>40</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>韧性</b><b>40</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>韌性</b><b>40</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>韧性</b><b>40</b>点。"
     },
     "stat_type": "JST_ENDURANCE",
     "stat_value": 40,
@@ -863,11 +863,11 @@
       "zh-CN": "韧性超越Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>인내</b>를 <b>45</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>인내</b>를 <b>45</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Endurance</b> by <b>45</b>.",
       "ja-JP": "旅ステータスのうち<b>忍耐</b>が<b>45</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>韌性</b><b>45</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>韧性</b><b>45</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>韌性</b><b>45</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>韧性</b><b>45</b>点。"
     },
     "stat_type": "JST_ENDURANCE",
     "stat_value": 45,
@@ -886,11 +886,11 @@
       "zh-CN": "韧性超越Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>인내</b>를 <b>50</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>인내</b>를 <b>50</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Endurance</b> by <b>50</b>.",
       "ja-JP": "旅ステータスのうち<b>忍耐</b>が<b>50</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>韌性</b><b>50</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>韧性</b><b>50</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>韌性</b><b>50</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>韧性</b><b>50</b>点。"
     },
     "stat_type": "JST_ENDURANCE",
     "stat_value": 50,
@@ -909,11 +909,11 @@
       "zh-CN": "专注超越Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>집중</b>을 <b>60</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>집중</b>을 <b>60</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Focus</b> by <b>60</b>.",
       "ja-JP": "旅ステータスのうち<b>集中</b>が<b>60</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>專注</b><b>60</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>专注</b><b>60</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>專注</b><b>60</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>专注</b><b>60</b>点。"
     },
     "stat_type": "JST_FOCUS",
     "stat_value": 60,
@@ -932,11 +932,11 @@
       "zh-CN": "专注超越Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>집중</b>을 <b>65</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>집중</b>을 <b>65</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Focus</b> by <b>65</b>.",
       "ja-JP": "旅ステータスのうち<b>集中</b>が<b>65</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>專注</b><b>65</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>专注</b><b>65</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>專注</b><b>65</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>专注</b><b>65</b>点。"
     },
     "stat_type": "JST_FOCUS",
     "stat_value": 65,
@@ -955,11 +955,11 @@
       "zh-CN": "专注超越Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>집중</b>을 <b>70</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>집중</b>을 <b>70</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Focus</b> by <b>70</b>.",
       "ja-JP": "旅ステータスのうち<b>集中</b>が<b>70</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>專注</b><b>70</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>专注</b><b>70</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>專注</b><b>70</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>专注</b><b>70</b>点。"
     },
     "stat_type": "JST_FOCUS",
     "stat_value": 70,
@@ -978,11 +978,11 @@
       "zh-CN": "保护超越Ⅰ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>보호</b>를 <b>60</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>보호</b>를 <b>60</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Protection</b> by <b>60</b>.",
       "ja-JP": "旅ステータスのうち<b>保護</b>が<b>60</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>保護</b><b>60</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>保护</b><b>60</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>保護</b><b>60</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>保护</b><b>60</b>点。"
     },
     "stat_type": "JST_PROTECT",
     "stat_value": 60,
@@ -1001,11 +1001,11 @@
       "zh-CN": "保护超越Ⅱ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>보호</b>를 <b>65</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>보호</b>를 <b>65</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Protection</b> by <b>65</b>.",
       "ja-JP": "旅ステータスのうち<b>保護</b>が<b>65</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>保護</b><b>65</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>保护</b><b>65</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>保護</b><b>65</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>保护</b><b>65</b>点。"
     },
     "stat_type": "JST_PROTECT",
     "stat_value": 65,
@@ -1024,11 +1024,11 @@
       "zh-CN": "保护超越Ⅲ"
     },
     "desc": {
-      "ko-KR": "여정 스탯 중 <b>보호</b>를 <b>70</b> 올려주는 축복입니다.",
+      "ko-KR": "여정 능력치 중 <b>보호</b>를 <b>70</b> 올려주는 축복입니다.",
       "en-US": "A blessing that increases the Journey stat <b>Protection</b> by <b>70</b>.",
       "ja-JP": "旅ステータスのうち<b>保護</b>が<b>70</b>上昇する祝福です。",
-      "zh-TW": "此祝福可提升旅程屬性中的<b>保護</b><b>70</b>點。",
-      "zh-CN": "此祝福可提升旅程属性中的<b>保护</b><b>70</b>点。"
+      "zh-TW": "此祝福可提升旅程能力值中的<b>保護</b><b>70</b>點。",
+      "zh-CN": "此祝福可提升旅程能力值中的<b>保护</b><b>70</b>点。"
     },
     "stat_type": "JST_PROTECT",
     "stat_value": 70,

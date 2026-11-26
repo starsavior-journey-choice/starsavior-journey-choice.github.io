@@ -2356,11 +2356,11 @@
         "zh-CN": "序曲（无法解除）"
       },
       "desc": {
-        "ko-KR": "강인도 피해가 1 증가합니다.",
-        "en-US": "Increases Toughness DMG by 1.",
-        "ja-JP": "強靭度ダメージが1上がる。",
-        "zh-TW": "強韌度傷害增加1。",
-        "zh-CN": "强韧度伤害增加1。"
+        "ko-KR": "강인도 피해가 1 증가합니다. 서곡(해제불가), 광시곡(해제불가), 피날레(해제불가)는 동시에 하나만 적용되며 피날레(해제불가), 광시곡(해제불가), 서곡(해제불가) 순으로 우선 적용됩니다.",
+        "en-US": "Increases Toughness DMG by 1.Only one of Overture (Undispellable), Rhapsody (Undispellable), or Finale (Undispellable) can be active at a time, with priority from highest to lowest: Finale (Undispellable), Rhapsody (Undispellable), then Overture (Undispellable).",
+        "ja-JP": "強靭度ダメージが1上がる。序曲(解除不可)、狂詩曲(解除不可)、フィナーレ(解除不可)のうち、1つのみ適用される。フィナーレ(解除不可)、狂詩曲(解除不可)、序曲(解除不可)の順で優先適用される。",
+        "zh-TW": "強韌度傷害增加1。序曲（無法解除）、狂想曲（無法解除）、終曲（無法解除）同時只能套用其中1種，並依照終曲（無法解除）、狂想曲（無法解除）、序曲（無法解除）的順序優先套用。",
+        "zh-CN": "强韧度伤害增加1。序曲（无法解除）、狂想曲（无法解除）、终曲（无法解除）同时只能套用其中1种，并依照终曲（无法解除）、狂想曲（无法解除）、序曲（无法解除）的顺序优先套用。"
       },
       "image": "images/buffs/BUFF_PRELUDE.webp"
     },
@@ -2376,11 +2376,11 @@
         "zh-CN": "狂想曲（无法解除）"
       },
       "desc": {
-        "ko-KR": "강인도 피해가 1 증가하고 강인도가 격파된 대상에게 주는 피해량이 10% 증가합니다.",
-        "en-US": "Increases Toughness DMG by 1. Increases DMG dealt to targets in Toughness Break by 10%.",
-        "ja-JP": "強靭度ダメージが1上がり、強靭度が撃破された対象に与えるダメージが10％上がる。",
-        "zh-TW": "強韌度傷害增加1，並對強韌度被擊破的目標造成的傷害量增加10%。",
-        "zh-CN": "强韧度伤害增加1，并对强韧度被击破的目标造成的伤害量增加10%。"
+        "ko-KR": "강인도 피해가 1 증가하고 강인도가 격파된 대상에게 주는 피해량이 10% 증가합니다. 서곡(해제불가), 광시곡(해제불가), 피날레(해제불가)는 동시에 하나만 적용되며 피날레(해제불가), 광시곡(해제불가), 서곡(해제불가) 순으로 우선 적용됩니다.",
+        "en-US": "Increases Toughness DMG by 1. Increases DMG dealt to targets in Toughness Break by 10%. Only one of Overture (Undispellable), Rhapsody (Undispellable), or Finale (Undispellable) can be active at a time, with priority from highest to lowest: Finale (Undispellable), Rhapsody (Undispellable), then Overture (Undispellable).",
+        "ja-JP": "強靭度ダメージが1上がり、強靭度ブレイク状態の敵に与えるダメージが10％上がる。序曲(解除不可)、狂詩曲(解除不可)、フィナーレ(解除不可)のうち、1つのみ適用される。フィナーレ(解除不可)、狂詩曲(解除不可)、序曲(解除不可)の順で優先適用される。",
+        "zh-TW": "強韌度傷害增加1，並對強韌度被擊破的目標造成的傷害量增加10%。序曲（無法解除）、狂想曲（無法解除）、終曲（無法解除）同時只能套用其中1種，並依照終曲（無法解除）、狂想曲（無法解除）、序曲（無法解除）的順序優先套用。",
+        "zh-CN": "强韧度伤害增加1，并对强韧度被击破的目标造成的伤害量增加10%。序曲（无法解除）、狂想曲（无法解除）、终曲（无法解除）同时只能套用其中1种，并依照终曲（无法解除）、狂想曲（无法解除）、序曲（无法解除）的顺序优先套用。"
       },
       "image": "images/buffs/BUFF_RHAPSODY.webp"
     },
@@ -2396,11 +2396,11 @@
         "zh-CN": "终曲（无法解除）"
       },
       "desc": {
-        "ko-KR": "강인도 피해가 1 증가하고 강인도가 격파된 대상에게 주는 피해량이 20% 증가합니다.",
-        "en-US": "Increases Toughness DMG by 1. Increases DMG dealt to targets in Toughness Break by 20%.",
-        "ja-JP": "強靭度ダメージが1上がり、強靭度が撃破された対象に与えるダメージが20％上がる。",
-        "zh-TW": "強韌度傷害增加1，並對強韌度被擊破的目標造成的傷害量增加20%。",
-        "zh-CN": "强韧度伤害增加1，并对强韧度被击破的目标造成的伤害量增加20%。"
+        "ko-KR": "강인도 피해가 1 증가하고 강인도가 격파된 대상에게 주는 피해량이 20% 증가합니다. 서곡(해제불가), 광시곡(해제불가), 피날레(해제불가)는 동시에 하나만 적용되며 피날레(해제불가), 광시곡(해제불가), 서곡(해제불가) 순으로 우선 적용됩니다.",
+        "en-US": "Increases Toughness DMG by 1. Increases DMG dealt to targets in Toughness Break by 20%. Only one of Overture (Undispellable), Rhapsody (Undispellable), or Finale (Undispellable) can be active at a time, with priority from highest to lowest: Finale (Undispellable), Rhapsody (Undispellable), then Overture (Undispellable).",
+        "ja-JP": "強靭度ダメージが1上がり、強靭度ブレイク状態の敵に与えるダメージが20％上がる。序曲(解除不可)、狂詩曲(解除不可)、フィナーレ(解除不可)のうち、1つのみ適用される。フィナーレ(解除不可)、狂詩曲(解除不可)、序曲(解除不可)の順で優先適用される。",
+        "zh-TW": "強韌度傷害增加1，並對強韌度被擊破的目標造成的傷害量增加20%。序曲（無法解除）、狂想曲（無法解除）、終曲（無法解除）同時只能套用其中1種，並依照終曲（無法解除）、狂想曲（無法解除）、序曲（無法解除）的順序優先套用。",
+        "zh-CN": "强韧度伤害增加1，并对强韧度被击破的目标造成的伤害量增加20%。序曲（无法解除）、狂想曲（无法解除）、终曲（无法解除）同时只能套用其中1种，并依照终曲（无法解除）、狂想曲（无法解除）、序曲（无法解除）的顺序优先套用。"
       },
       "image": "images/buffs/BUFF_FINALE.webp"
     },

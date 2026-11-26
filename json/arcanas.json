@@ -4025,11 +4025,11 @@
     "image": "images/cards/ARCANA_APOSTLE_GILLE_SSR_01.webp",
     "assists": [
       {
-        "ko-KR": "",
-        "en-US": "",
-        "ja-JP": "",
-        "zh-TW": "",
-        "zh-CN": ""
+        "ko-KR": "공격력",
+        "en-US": "ATK",
+        "ja-JP": "攻撃力",
+        "zh-TW": "攻擊力",
+        "zh-CN": "攻击力"
       },
       {
         "ko-KR": "공용",
@@ -14630,11 +14630,11 @@
     "image": "images/cards/ARCANA_DARK_UNKNOWN_SSR_01.webp",
     "assists": [
       {
-        "ko-KR": "",
-        "en-US": "",
-        "ja-JP": "",
-        "zh-TW": "",
-        "zh-CN": ""
+        "ko-KR": "공격력",
+        "en-US": "ATK",
+        "ja-JP": "攻撃力",
+        "zh-TW": "攻擊力",
+        "zh-CN": "攻击力"
       },
       {
         "ko-KR": "공용",
@@ -14878,7 +14878,7 @@
             "name": {
               "ko-KR": "다음에는 다른 메뉴를 먹어보자",
               "en-US": "Then we should try something else here next time.",
-              "ja-JP": "",
+              "ja-JP": "今度は別のメニューも食べてみよう。",
               "zh-TW": "下次再來試試其他餐點吧。",
               "zh-CN": "下次再来试试其他餐点吧。"
             },
@@ -14915,7 +14915,7 @@
             "name": {
               "ko-KR": "다 먹고 디저트 먹으러 갈래?",
               "en-US": "Wanna get dessert after?",
-              "ja-JP": "",
+              "ja-JP": "食べ終わったら、デザートでもどうだ？",
               "zh-TW": "吃完之後，我們要不要去吃甜點？",
               "zh-CN": "吃完之后，我们要不要去吃甜点？"
             },
