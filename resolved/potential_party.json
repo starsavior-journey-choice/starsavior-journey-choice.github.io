@@ -9884,6 +9884,329 @@
       ]
     },
     {
+      "id": 7106401,
+      "name": {
+        "ko-KR": "그대에게 헌사를",
+        "en-US": "A Tribute to You",
+        "ja-JP": "其方に献辞を",
+        "zh-TW": "獻給你的題詞",
+        "zh-CN": "献给你的题词"
+      },
+      "char_name": {
+        "ko-KR": "레이시",
+        "en-US": "Lacy",
+        "ja-JP": "レイシー",
+        "zh-TW": "萊希",
+        "zh-CN": "莱希"
+      },
+      "rarity": "SSR",
+      "image": "images/cards/ARCANA_DRESS_DRAGON_SSR_01.webp",
+      "main_stat": "JST_POWER",
+      "potentials": [
+        {
+          "id": 11064,
+          "str_id": "POTEN_PASSIVE_11064",
+          "name": {
+            "ko-KR": "멈추지 않는 펜",
+            "en-US": "Unstoppable Pen",
+            "ja-JP": "止まらないペン",
+            "zh-TW": "不息之筆",
+            "zh-CN": "不息之笔"
+          },
+          "type": "특수 잠재력",
+          "unitId": 1049,
+          "class": "",
+          "desc": {
+            "ko-KR": "공격력이 15% 증가합니다. 궁극기 사용 후 궁극기 피해량이 10%씩 증가하며 최대 3회 중첩됩니다.",
+            "en-US": "Increases ATK by 15%. Increases Ultimate Skill DMG by 10% after using an Ultimate Skill. Stacks up to 3 times.",
+            "ja-JP": "攻撃力が15％上がる。究極スキル使用後、究極スキルのダメージが10％ずつ上がる。この効果は最大3回までスタックできる。",
+            "zh-TW": "攻擊力增加15%。使用必殺技後，必殺技傷害量增加10%，最多可疊加3次。",
+            "zh-CN": "攻击力增加15%。使用必杀技后，必杀技伤害量增加10%，最多可叠加3次。"
+          },
+          "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+          "levels": [
+            {
+              "level": 1,
+              "desc": {
+                "ko-KR": "공격력이 15% 증가합니다. 궁극기 사용 후 궁극기 피해량이 10%씩 증가하며 최대 3회 중첩됩니다.",
+                "en-US": "Increases ATK by 15%. Increases Ultimate Skill DMG by 10% after using an Ultimate Skill. Stacks up to 3 times.",
+                "ja-JP": "攻撃力が15％上がる。究極スキル使用後、究極スキルのダメージが10％ずつ上がる。この効果は最大3回までスタックできる。",
+                "zh-TW": "攻擊力增加15%。使用必殺技後，必殺技傷害量增加10%，最多可疊加3次。",
+                "zh-CN": "攻击力增加15%。使用必杀技后，必杀技伤害量增加10%，最多可叠加3次。"
+              },
+              "req_pp": 200,
+              "bp_check": true,
+              "stats": [
+                {
+                  "type": "atk",
+                  "is_percent": true,
+                  "value": 1500
+                }
+              ],
+              "se_list": [
+                {
+                  "id": 1106401,
+                  "target": "NSETT_SELF",
+                  "buff_str_id": "BI_POTEN_PASSIVE_110641",
+                  "buff_value": 0,
+                  "duration": 1,
+                  "cooltime": 0,
+                  "healStatType": null,
+                  "healRate": null,
+                  "barrierStatType": null,
+                  "barrierRate": null,
+                  "addDamageStatType": null,
+                  "addDamageRate": null
+                }
+              ]
+            }
+          ],
+          "kind": "special",
+          "frame": "#8B3428",
+          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_RED.webp"
+        },
+        {
+          "id": 20001,
+          "str_id": "POTEN_PASSIVE_0001",
+          "name": {
+            "ko-KR": "공격의 감각",
+            "en-US": "Sense of Attack",
+            "ja-JP": "攻撃の感覚",
+            "zh-TW": "攻擊感知",
+            "zh-CN": "攻击感知"
+          },
+          "type": "일반 잠재력",
+          "unitId": 0,
+          "class": "",
+          "desc": {
+            "ko-KR": "공격력이 일정 비율만큼 소폭 증가합니다.",
+            "en-US": "Slightly increases self ATK by a certain percentage.",
+            "ja-JP": "攻撃力が一定比率わずかに上がる。",
+            "zh-TW": "攻擊力小幅增加一定比例。",
+            "zh-CN": "攻击力小幅增加一定比例。"
+          },
+          "image": "images/potentials/POTEN_1_RATE_ATK.webp",
+          "levels": [
+            {
+              "level": 1,
+              "desc": {
+                "ko-KR": "공격력이 <b><color=#2A80D8>1%</color></b> 증가합니다.",
+                "en-US": "ATK increases by <b><color=#2A80D8>1%</color></b>.",
+                "ja-JP": "攻撃力が<b><color=#2A80D8>1%</color></b>上がる。",
+                "zh-TW": "攻擊力增加<b><color=#2A80D8>1%</color></b>。",
+                "zh-CN": "攻击力增加<b><color=#2A80D8>1%</color></b>。"
+              },
+              "req_pp": 100,
+              "bp_check": false,
+              "stats": [
+                {
+                  "type": "atk",
+                  "is_percent": true,
+                  "value": 100
+                }
+              ],
+              "se_list": []
+            },
+            {
+              "level": 2,
+              "desc": {
+                "ko-KR": "공격력이 <b><color=#2A80D8>2%</color></b> 증가합니다.",
+                "en-US": "ATK increases by <b><color=#2A80D8>2%</color></b>.",
+                "ja-JP": "攻撃力が<b><color=#2A80D8>2%</color></b>上がる。",
+                "zh-TW": "攻擊力增加<b><color=#2A80D8>2%</color></b>。",
+                "zh-CN": "攻击力增加<b><color=#2A80D8>2%</color></b>。"
+              },
+              "req_pp": 150,
+              "bp_check": false,
+              "stats": [
+                {
+                  "type": "atk",
+                  "is_percent": true,
+                  "value": 200
+                }
+              ],
+              "se_list": []
+            },
+            {
+              "level": 3,
+              "desc": {
+                "ko-KR": "공격력이 <b><color=#2A80D8>3%</color></b> 증가합니다.",
+                "en-US": "ATK increases by <b><color=#2A80D8>3%</color></b>.",
+                "ja-JP": "攻撃力が<b><color=#2A80D8>3%</color></b>上がる。",
+                "zh-TW": "攻擊力增加<b><color=#2A80D8>3%</color></b>。",
+                "zh-CN": "攻击力增加<b><color=#2A80D8>3%</color></b>。"
+              },
+              "req_pp": 200,
+              "bp_check": false,
+              "stats": [
+                {
+                  "type": "atk",
+                  "is_percent": true,
+                  "value": 300
+                }
+              ],
+              "se_list": []
+            },
+            {
+              "level": 4,
+              "desc": {
+                "ko-KR": "공격력이 <b><color=#2A80D8>4%</color></b> 증가합니다.",
+                "en-US": "ATK increases by <b><color=#2A80D8>4%</color></b>.",
+                "ja-JP": "攻撃力が<b><color=#2A80D8>4%</color></b>上がる。",
+                "zh-TW": "攻擊力增加<b><color=#2A80D8>4%</color></b>。",
+                "zh-CN": "攻击力增加<b><color=#2A80D8>4%</color></b>。"
+              },
+              "req_pp": 250,
+              "bp_check": false,
+              "stats": [
+                {
+                  "type": "atk",
+                  "is_percent": true,
+                  "value": 400
+                }
+              ],
+              "se_list": []
+            },
+            {
+              "level": 5,
+              "desc": {
+                "ko-KR": "공격력이 <b><color=#2A80D8>5%</color></b> 증가합니다.",
+                "en-US": "ATK increases by <b><color=#2A80D8>5%</color></b>.",
+                "ja-JP": "攻撃力が<b><color=#2A80D8>5%</color></b>上がる。",
+                "zh-TW": "攻擊力增加<b><color=#2A80D8>5%</color></b>。",
+                "zh-CN": "攻击力增加<b><color=#2A80D8>5%</color></b>。"
+              },
+              "req_pp": 300,
+              "bp_check": false,
+              "stats": [
+                {
+                  "type": "atk",
+                  "is_percent": true,
+                  "value": 500
+                }
+              ],
+              "se_list": []
+            }
+          ],
+          "kind": "normal",
+          "frame": "#D29A4C",
+          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+        },
+        {
+          "id": 21007,
+          "str_id": "POTEN_PASSIVE_1007",
+          "name": {
+            "ko-KR": "집중의 솜씨",
+            "en-US": "Skill of Focus",
+            "ja-JP": "集中の腕前",
+            "zh-TW": "專注技巧",
+            "zh-CN": "专注技巧"
+          },
+          "type": "일반 잠재력",
+          "unitId": 0,
+          "class": "",
+          "desc": {
+            "ko-KR": "효과 적중이 4% 증가합니다.",
+            "en-US": "Increases Effect Hit by 4%.",
+            "ja-JP": "効果命中が4%上がる。",
+            "zh-TW": "效果命中增加4%。",
+            "zh-CN": "效果命中增加4%。"
+          },
+          "image": "images/potentials/POTEN_2_RATE_EFFECT_HIT.webp",
+          "levels": [
+            {
+              "level": 1,
+              "desc": {
+                "ko-KR": "효과 적중이 4% 증가합니다.",
+                "en-US": "Increases Effect Hit by 4%.",
+                "ja-JP": "効果命中が4%上がる。",
+                "zh-TW": "效果命中增加4%。",
+                "zh-CN": "效果命中增加4%。"
+              },
+              "req_pp": 200,
+              "bp_check": false,
+              "stats": [
+                {
+                  "type": "eff_rate",
+                  "is_percent": true,
+                  "value": 400
+                }
+              ],
+              "se_list": []
+            }
+          ],
+          "kind": "normal",
+          "frame": "#D29A4C",
+          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+        }
+      ],
+      "potential_sets": [
+        {
+          "event_id": 710640101,
+          "event_name": {
+            "ko-KR": "동상이몽",
+            "en-US": "Same Place, Different Worlds",
+            "ja-JP": "同床異夢",
+            "zh-TW": "同床異夢",
+            "zh-CN": "同床异梦"
+          },
+          "options": [
+            {
+              "id": 20001,
+              "choices": []
+            }
+          ]
+        },
+        {
+          "event_id": 710640102,
+          "event_name": {
+            "ko-KR": "하고 싶은 이야기",
+            "en-US": "The Story I Want to Tell",
+            "ja-JP": "書きたい物語",
+            "zh-TW": "想說的故事",
+            "zh-CN": "想说的故事"
+          },
+          "options": [
+            {
+              "id": 21007,
+              "choices": []
+            }
+          ]
+        },
+        {
+          "event_id": 710640103,
+          "event_name": {
+            "ko-KR": "독자는 언제나 옳다",
+            "en-US": "The Reader Is Always Right",
+            "ja-JP": "読者は常に正しい",
+            "zh-TW": "讀者永遠是對的",
+            "zh-CN": "读者永远是对的"
+          },
+          "options": [
+            {
+              "id": 11064,
+              "choices": [
+                {
+                  "ko-KR": "시집에 도전해 보자.",
+                  "en-US": "Let's try a poetry collection.",
+                  "ja-JP": "詩集に挑戦してみよう。",
+                  "zh-TW": "來挑戰寫詩集吧。",
+                  "zh-CN": "来挑战写诗集吧。"
+                },
+                {
+                  "ko-KR": "내면의 야수를 풀어!",
+                  "en-US": "Unleash your inner beast!",
+                  "ja-JP": "内なる獣を解き放て！",
+                  "zh-TW": "釋放內心的野獸吧！",
+                  "zh-CN": "释放内心的野兽吧！"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 7150101,
       "name": {
         "ko-KR": "만족스러운 식사",
@@ -17440,6 +17763,210 @@
               "zh-CN": "速度小幅增加一定数值。"
             },
             "image": "images/potentials/POTEN_1_TRUN_SPEED.webp",
+            "kind": "normal",
+            "frame": "#D29A4C",
+            "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+          }
+        },
+        {
+          "step": 10,
+          "unlock_level": 200,
+          "poten": {
+            "id": 21001,
+            "str_id": "POTEN_PASSIVE_1001",
+            "name": {
+              "ko-KR": "공격의 솜씨",
+              "en-US": "Skill of Attack",
+              "ja-JP": "攻撃の腕前",
+              "zh-TW": "攻擊技巧",
+              "zh-CN": "攻击技巧"
+            },
+            "type": "일반 잠재력",
+            "unitId": 0,
+            "class": "",
+            "desc": {
+              "ko-KR": "공격력이 2% 증가합니다.",
+              "en-US": "Increases ATK by 2%.",
+              "ja-JP": "攻撃力が2%上がる。",
+              "zh-TW": "攻擊力增加2%。",
+              "zh-CN": "攻击力增加2%。"
+            },
+            "image": "images/potentials/POTEN_2_RATE_ATK.webp",
+            "kind": "normal",
+            "frame": "#D29A4C",
+            "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": 1064,
+      "name": {
+        "ko-KR": "레이시",
+        "en-US": "Lacy",
+        "ja-JP": "レイシー",
+        "zh-TW": "萊希",
+        "zh-CN": "莱希"
+      },
+      "image": "images/saviors/UFS_NKM_UNIT_S_DRESS_DRAGON.webp",
+      "rank": "SSR",
+      "class": "NURT_ASSASSIN",
+      "resonance_potens": [
+        {
+          "step": 3,
+          "unlock_level": 60,
+          "poten": {
+            "id": 20001,
+            "str_id": "POTEN_PASSIVE_0001",
+            "name": {
+              "ko-KR": "공격의 감각",
+              "en-US": "Sense of Attack",
+              "ja-JP": "攻撃の感覚",
+              "zh-TW": "攻擊感知",
+              "zh-CN": "攻击感知"
+            },
+            "type": "일반 잠재력",
+            "unitId": 0,
+            "class": "",
+            "desc": {
+              "ko-KR": "공격력이 일정 비율만큼 소폭 증가합니다.",
+              "en-US": "Slightly increases self ATK by a certain percentage.",
+              "ja-JP": "攻撃力が一定比率わずかに上がる。",
+              "zh-TW": "攻擊力小幅增加一定比例。",
+              "zh-CN": "攻击力小幅增加一定比例。"
+            },
+            "image": "images/potentials/POTEN_1_RATE_ATK.webp",
+            "kind": "normal",
+            "frame": "#D29A4C",
+            "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+          }
+        },
+        {
+          "step": 6,
+          "unlock_level": 120,
+          "poten": {
+            "id": 20005,
+            "str_id": "POTEN_PASSIVE_0005",
+            "name": {
+              "ko-KR": "통찰의 감각",
+              "en-US": "Sense of Insight",
+              "ja-JP": "洞察の感覚",
+              "zh-TW": "洞察感知",
+              "zh-CN": "洞察感知"
+            },
+            "type": "일반 잠재력",
+            "unitId": 0,
+            "class": "",
+            "desc": {
+              "ko-KR": "치명타 확률이 일정 비율만큼 소폭 증가합니다.",
+              "en-US": "Slightly increases self CRIT Rate by a certain percentage.",
+              "ja-JP": "会心率が一定割合だけわずかに上がる。",
+              "zh-TW": "暴擊率小幅增加一定比例。",
+              "zh-CN": "暴击率小幅增加一定比例。"
+            },
+            "image": "images/potentials/POTEN_1_RATE_CRITICAL.webp",
+            "kind": "normal",
+            "frame": "#D29A4C",
+            "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+          }
+        },
+        {
+          "step": 10,
+          "unlock_level": 200,
+          "poten": {
+            "id": 21001,
+            "str_id": "POTEN_PASSIVE_1001",
+            "name": {
+              "ko-KR": "공격의 솜씨",
+              "en-US": "Skill of Attack",
+              "ja-JP": "攻撃の腕前",
+              "zh-TW": "攻擊技巧",
+              "zh-CN": "攻击技巧"
+            },
+            "type": "일반 잠재력",
+            "unitId": 0,
+            "class": "",
+            "desc": {
+              "ko-KR": "공격력이 2% 증가합니다.",
+              "en-US": "Increases ATK by 2%.",
+              "ja-JP": "攻撃力が2%上がる。",
+              "zh-TW": "攻擊力增加2%。",
+              "zh-CN": "攻击力增加2%。"
+            },
+            "image": "images/potentials/POTEN_2_RATE_ATK.webp",
+            "kind": "normal",
+            "frame": "#D29A4C",
+            "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": 1065,
+      "name": {
+        "ko-KR": "카넬리아",
+        "en-US": "Carnelia",
+        "ja-JP": "カネリア",
+        "zh-TW": "卡奈莉亞",
+        "zh-CN": "卡奈莉亚"
+      },
+      "image": "images/saviors/UFS_NKM_UNIT_S_DRESS_LANTERN.webp",
+      "rank": "SSR",
+      "class": "NURT_STRIKER",
+      "resonance_potens": [
+        {
+          "step": 3,
+          "unlock_level": 60,
+          "poten": {
+            "id": 20001,
+            "str_id": "POTEN_PASSIVE_0001",
+            "name": {
+              "ko-KR": "공격의 감각",
+              "en-US": "Sense of Attack",
+              "ja-JP": "攻撃の感覚",
+              "zh-TW": "攻擊感知",
+              "zh-CN": "攻击感知"
+            },
+            "type": "일반 잠재력",
+            "unitId": 0,
+            "class": "",
+            "desc": {
+              "ko-KR": "공격력이 일정 비율만큼 소폭 증가합니다.",
+              "en-US": "Slightly increases self ATK by a certain percentage.",
+              "ja-JP": "攻撃力が一定比率わずかに上がる。",
+              "zh-TW": "攻擊力小幅增加一定比例。",
+              "zh-CN": "攻击力小幅增加一定比例。"
+            },
+            "image": "images/potentials/POTEN_1_RATE_ATK.webp",
+            "kind": "normal",
+            "frame": "#D29A4C",
+            "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+          }
+        },
+        {
+          "step": 6,
+          "unlock_level": 120,
+          "poten": {
+            "id": 20006,
+            "str_id": "POTEN_PASSIVE_0006",
+            "name": {
+              "ko-KR": "파괴의 감각",
+              "en-US": "Sense of Destruction",
+              "ja-JP": "破壊の感覚",
+              "zh-TW": "破壞感知",
+              "zh-CN": "破坏感知"
+            },
+            "type": "일반 잠재력",
+            "unitId": 0,
+            "class": "",
+            "desc": {
+              "ko-KR": "치명타 피해가 일정 비율만큼 소폭 증가합니다.",
+              "en-US": "Slightly increases self CRIT DMG by a certain percentage.",
+              "ja-JP": "会心ダメージが一定割合だけわずかに上がる。",
+              "zh-TW": "暴擊傷害小幅增加一定比例。",
+              "zh-CN": "暴击伤害小幅增加一定比例。"
+            },
+            "image": "images/potentials/POTEN_1_RATE_CRITICAL_DAMAGE.webp",
             "kind": "normal",
             "frame": "#D29A4C",
             "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"

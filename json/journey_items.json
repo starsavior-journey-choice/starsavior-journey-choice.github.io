@@ -6874,6 +6874,94 @@
     ]
   },
   {
+    "id": 5011064,
+    "type": "NT_CHARM",
+    "rarity": "IG_LEGENDARY",
+    "name": {
+      "ko-KR": "야청의 필적",
+      "en-US": "Indigo Handwriting",
+      "ja-JP": "鴉青の筆跡",
+      "zh-TW": "夜青墨痕",
+      "zh-CN": "夜青墨痕"
+    },
+    "description": {
+      "ko-KR": "드레스에 어울리도록 골라 들인 까마귀 깃펜. 정작 주인은 붓 쥐는 버릇을 버리지 못해, 아직 손에 익지 않은 모양이다.",
+      "en-US": "A crow quill pen chosen to match the dress. Its owner, however, can't shake the habit of gripping a brush, and the pen still doesn't seem to feel natural in hand.",
+      "ja-JP": "ドレスに合わせて選んだカラスの羽根ペン。持ち主は筆を握る癖が抜けず、まだ手になじんでいないようだ。",
+      "zh-TW": "為搭配禮服而精心挑選的烏鴉羽毛筆。然而，主人卻始終改不掉執毛筆的習慣，至今似乎仍不太順手。",
+      "zh-CN": "为搭配礼服而精心挑选的乌鸦羽毛笔。然而，主人却始终改不掉执毛笔的习惯，至今似乎仍不太顺手。"
+    },
+    "img": "images/items/JOURNEY_ITEM_DRESS_DRAGON_CHARM.webp",
+    "image": "images/items/JOURNEY_ITEM_DRESS_DRAGON_CHARM.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "턴 시작 시 자신에게 <b><color=#DD982C>점화</color></b> 스택을 2개 부여합니다. <b><color=#DD982C>엮어가는 꿈결</color></b> 사용 후 자신에게 2턴 간 <b><color=#DD982C>공격력 증가</color></b>를 발생시킵니다. 적 처치 시 자신의 행동 게이지를 50% 증가시키고 자신을 제외한 아군 전체의 행동 게이지를 15% 증가시킵니다.",
+          "en-US": "At the start of the turn, grants self 2 stacks of <b><color=#DD982C>Ignition</color></b>. After using <b><color=#DD982C>Weaving Dream</color></b>, grants self <b><color=#DD982C>ATK Up</color></b> for 2 turns. Upon defeating an enemy, increases self's Action Gauge by 50% and the Action Gauge of all allies except self by 15%.",
+          "ja-JP": "ターン開始時、自身に<b><color=#DD982C>点火</color></b>スタックを2つ付与する。<b><color=#DD982C>紡ぎ合う夢</color></b>使用後、自身に<b><color=#DD982C>攻撃力アップ</color></b>を2ターン付与する。敵を倒した時、自身の行動ゲージを50％増やし、自身を除く味方全体の行動ゲージを15％増やす。",
+          "zh-TW": "回合開始時，賦予自身2層<b><color=#DD982C>點火</color></b>。使用<b><color=#DD982C>交織的夢境</color></b>後，自身獲得2回合<b><color=#DD982C>攻擊力增加</color></b>。擊敗敵人時，自身行動條增加50%，且使除自身外的全體我軍行動條增加15%。",
+          "zh-CN": "回合开始时，赋予自身2层<b><color=#DD982C>点火</color></b>。使用<b><color=#DD982C>交织的梦境</color></b>后，自身获得2回合<b><color=#DD982C>攻击力增加</color></b>。击败敌人时，自身行动条增加50%，且使除自身外的全体我军行动条增加15%。"
+        }
+      ],
+      "pp": 12,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": [
+      {
+        "ko-KR": "[레이시(버터플라이 드림)-구원자 이벤트] 첫 만남",
+        "en-US": "[Lacy(Butterfly Dream)-Savior Event] First Encounter",
+        "ja-JP": "[レイシー(バタフライ・ドリーム)-救援者イベント] 出会い",
+        "zh-TW": "[萊希(蝶夢)-救援者事件] 初遇",
+        "zh-CN": "[莱希(蝶梦)-救援者事件] 初遇"
+      }
+    ]
+  },
+  {
+    "id": 5011065,
+    "type": "NT_CHARM",
+    "rarity": "IG_LEGENDARY",
+    "name": {
+      "ko-KR": "여명의 불꽃",
+      "en-US": "Flame of Dawn",
+      "ja-JP": "暁の炎",
+      "zh-TW": "黎明之焰",
+      "zh-CN": "黎明之焰"
+    },
+    "description": {
+      "ko-KR": "[여명의 빛]과 같은 뿌리를 가졌다고 전해지는 등불. 푸른 장미가 감긴 창살 너머로 불빛이 비치지만, 자물쇠는 아직 잠겨 있다.",
+      "en-US": "A lantern said to share the same roots as the [Light of Dawn]. Its light shines through bars entwined with blue roses, but the lock remains fastened.",
+      "ja-JP": "「暁の光」と同じ源を持つと伝えられる灯り。青い薔薇が絡む格子の向こうに火が揺らめくが、錠はまだ掛かっている。",
+      "zh-TW": "相傳與「黎明之光」同出一源的燈籠。微光自藍玫瑰纏繞的欄柵間透出，然而，那把鎖依舊未曾開啟。",
+      "zh-CN": "相传与「黎明之光」同出一源的灯笼。微光自蓝玫瑰缠绕的栏栅间透出，然而，那把锁依旧未曾打开。"
+    },
+    "img": "images/items/JOURNEY_ITEM_DRESS_LANTERN_CHARM.webp",
+    "image": "images/items/JOURNEY_ITEM_DRESS_LANTERN_CHARM.webp",
+    "charm_info": {
+      "se_list": [
+        {
+          "ko-KR": "전투 시작 시 혹은 턴 시작 시 자신에게 <b><color=#DD982C>멜로디(해제불가)</color></b>를 1회 발생시킵니다. <b><color=#DD982C>여명과 함께 춤을</color></b> 사용 시 피해량의 50%만큼 생명력을 회복합니다. <b><color=#DD982C>여명과 함께 춤을</color></b> 사용 후 <b><color=#DD982C>여로에 오르리</color></b>의 쿨타임을 초기화합니다. 쿨타임 초기화 효과는 4턴에 1번만 발생합니다.",
+          "en-US": "At the start of battle or at the start of the turn, grants self 1 stack of <b><color=#DD982C>Melody (Undispellable)</color></b>. When using <b><color=#DD982C>Dance with the Dawn</color></b>, recovers HP equal to 50% of the damage dealt. After using <b><color=#DD982C>Dance with the Dawn</color></b>, resets the cooldown of <b><color=#DD982C>I Shall Set Forth</color></b>. The cooldown reset effect can only occur once every 4 turns.",
+          "ja-JP": "戦闘開始時、またはターン開始時、自身に<b><color=#DD982C>メロディー(解除不可)</color></b>を1つ付与する。<b><color=#DD982C>暁と踊る</color></b>使用時、ダメージの50％分のHPを回復する。<b><color=#DD982C>暁と踊る</color></b>使用後、<b><color=#DD982C>旅に立とう</color></b>のクールタイムをリセットさせる。クールタイムリセット効果は4ターンに1回のみ発生する。",
+          "zh-TW": "戰鬥開始時或回合開始時，自身獲得1層<b><color=#DD982C>旋律（無法解除）</color></b>。使用<b><color=#DD982C>與黎明共舞</color></b>時，恢復相當於傷害量50%的生命力。使用<b><color=#DD982C>與黎明共舞</color></b>後，重置<b><color=#DD982C>踏上征途</color></b>的冷卻時間。冷卻時間重置效果每4回合僅觸發1次。",
+          "zh-CN": "战斗开始时或回合开始时，自身获得1层<b><color=#DD982C>旋律（无法解除）</color></b>。使用<b><color=#DD982C>与黎明共舞</color></b>时，恢复相当于伤害量50%的生命力。使用<b><color=#DD982C>与黎明共舞</color></b>后，重置<b><color=#DD982C>踏上征途</color></b>的冷却时间。冷却时间重置效果每4回合仅触发1次。"
+        }
+      ],
+      "pp": 12,
+      "stat_type": null,
+      "stat_value": null
+    },
+    "events": [
+      {
+        "ko-KR": "[카넬리아(나이트폴 이브)-구원자 이벤트] 첫 만남",
+        "en-US": "[Carnelia(Nightfall's Eve)-Savior Event] First Encounter",
+        "ja-JP": "[カネリア(ナイトフォール・イブ)-救援者イベント] 出会い",
+        "zh-TW": "[卡奈莉亞(夜幕前夕)-救援者事件] 初遇",
+        "zh-CN": "[卡奈莉亚(夜幕前夕)-救援者事件] 初遇"
+      }
+    ]
+  },
+  {
     "id": 5011501,
     "type": "NT_CHARM",
     "rarity": "IG_LEGENDARY",

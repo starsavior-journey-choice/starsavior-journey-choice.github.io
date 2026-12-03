@@ -388404,6 +388404,222 @@
             ]
           }
         ]
+      },
+      {
+        "id": 10561,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "데모라이기스 : 알파",
+          "en-US": "Demoraigis: Alpha",
+          "ja-JP": "デモライギス：アルファ",
+          "zh-TW": "德摩萊吉斯：α",
+          "zh-CN": "德摩莱吉斯：α"
+        },
+        "image": "images/battles/UI_COSMO_BOSS_DEMORAIGIS_CORE_LIGHT_01.webp",
+        "battles": [
+          {
+            "id": 1056101,
+            "name": {
+              "ko-KR": "데모라이기스 : 알파",
+              "en-US": "Demoraigis: Alpha",
+              "ja-JP": "デモライギス：アルファ",
+              "zh-TW": "德摩萊吉斯：α",
+              "zh-CN": "德摩莱吉斯：α"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_DEMORAIGIS_CORE_LIGHT_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8067,
+                "stats": [
+                  {
+                    "type": "NST_RATE_EFFECT_HIT",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "sun"
+                }
+              },
+              {
+                "id": 8059,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_HYPER",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "assassin"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 10562,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "밤의 절망",
+          "en-US": "Despair of Night",
+          "ja-JP": "夜の絶望",
+          "zh-TW": "夜之絕望",
+          "zh-CN": "夜之绝望"
+        },
+        "image": null,
+        "battles": [
+          {
+            "id": 1056201,
+            "name": {
+              "ko-KR": "밤의 절망",
+              "en-US": "Despair of Night",
+              "ja-JP": "夜の絶望",
+              "zh-TW": "夜之絕望",
+              "zh-CN": "夜之绝望"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_NIGHT_DESPAIR_WHITE_LEFT_COSMO_03",
+                  "special_skill_available": true,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_NIGHT_DESPAIR_WHITE_RIGHT_COSMO_03",
+                  "special_skill_available": true,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8057,
+                "stats": [
+                  {
+                    "type": "NST_NV_RATE_ATK",
+                    "value": 3000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "order"
+                }
+              },
+              {
+                "id": 8058,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_SPECIAL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "caster"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 10563,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "카넬리아",
+          "en-US": "Carnelia",
+          "ja-JP": "カネリア",
+          "zh-TW": "卡奈莉亞",
+          "zh-CN": "卡奈莉亚"
+        },
+        "image": "images/battles/UI_COSMO_BOSS_MAID_LANTERN_BLACK_01.webp",
+        "battles": [
+          {
+            "id": 1056301,
+            "name": {
+              "ko-KR": "카넬리아",
+              "en-US": "Carnelia",
+              "ja-JP": "カネリア",
+              "zh-TW": "卡奈莉亞",
+              "zh-CN": "卡奈莉亚"
+            },
+            "difficulty": "BOSS",
+            "battle_power": 64450,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_MAID_LANTERN_DARK_BOSS_COSMO_03",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ],
+            "step": "EASY",
+            "buffs": [
+              {
+                "id": 8068,
+                "stats": [
+                  {
+                    "type": "NST_RATE_EFFECT_EVADE",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "attr",
+                  "value": "chaos"
+                }
+              },
+              {
+                "id": 8060,
+                "stats": [
+                  {
+                    "type": "NST_RATE_DAMAGE_UP_SKILL_ENEMY_ALL",
+                    "value": 5000
+                  }
+                ],
+                "target": {
+                  "type": "class",
+                  "value": "ranger"
+                }
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -397360,27 +397576,45 @@
               "zh-CN": "首次战斗"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 3950,
+            "level": 15,
             "waves": [
               [
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_01",
                   "all_skill_available": true,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 10500
+                    }
+                  ]
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_TANKER_STONE_BLACK_MAINSTORY_01",
                   "all_skill_available": true,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 10500
+                    }
+                  ]
                 },
                 {
                   "spawn_index": 3,
                   "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_01",
                   "all_skill_available": true,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 10500
+                    }
+                  ]
                 }
               ]
             ]
@@ -397395,8 +397629,8 @@
               "zh-CN": "救援作战"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 3950,
+            "level": 15,
             "waves": [
               [
                 {
@@ -397411,7 +397645,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -1000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -1000
+                    }
+                  ]
                 },
                 {
                   "spawn_index": 4,
@@ -397432,8 +397677,8 @@
               "zh-CN": "深井"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 3950,
+            "level": 15,
             "waves": [
               [
                 {
@@ -397441,7 +397686,13 @@
                   "unit_str_id": "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_01",
                   "is_boss": true,
                   "all_skill_available": true,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -1000
+                    }
+                  ]
                 }
               ]
             ]
@@ -397568,8 +397819,8 @@
               "zh-CN": "预言者的战斗"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 8351,
+            "level": 45,
             "waves": [
               [
                 {
@@ -397578,7 +397829,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 9500
+                    }
+                  ]
                 }
               ]
             ]
@@ -397593,15 +397855,26 @@
               "zh-CN": "星尘要塞"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 9234,
+            "level": 51,
             "waves": [
               [
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_RAIDER_CROSSBOW_BLUE_MAINSTORY_02",
                   "all_skill_available": true,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -5000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -5000
+                    }
+                  ]
                 },
                 {
                   "spawn_index": 2,
@@ -397609,13 +397882,35 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -5000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -2500
+                    }
+                  ]
                 },
                 {
                   "spawn_index": 3,
                   "unit_str_id": "NKM_UNIT_MON_RAIDER_DAGGER_GREEN_MAINSTORY_02",
                   "all_skill_available": true,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -5000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -5000
+                    }
+                  ]
                 }
               ]
             ]
@@ -397644,8 +397939,8 @@
               "zh-CN": "对峙"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 10116,
+            "level": 56,
             "waves": [
               [
                 {
@@ -397654,7 +397949,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -4500
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -1500
+                    }
+                  ]
                 }
               ]
             ]
@@ -397669,8 +397975,8 @@
               "zh-CN": "变异体"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 10999,
+            "level": 62,
             "waves": [
               [
                 {
@@ -397679,7 +397985,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -6500
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -1500
+                    }
+                  ]
                 }
               ]
             ]
@@ -397736,8 +398053,8 @@
               "zh-CN": "对付冷酷都市男的方法1"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 29575,
+            "level": 175,
             "waves": [
               [
                 {
@@ -397746,7 +398063,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -1500
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 1500
+                    }
+                  ]
                 }
               ]
             ]
@@ -397761,8 +398089,8 @@
               "zh-CN": "对付冷酷都市男的方法2"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 30815,
+            "level": 183,
             "waves": [
               [
                 {
@@ -397771,7 +398099,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2500
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -1000
+                    }
+                  ]
                 },
                 {
                   "spawn_index": 3,
@@ -397821,8 +398160,8 @@
               "zh-CN": "剑中之子"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 32055,
+            "level": 191,
             "waves": [
               [
                 {
@@ -397854,7 +398193,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -4000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 1000
+                    }
+                  ]
                 }
               ]
             ]
@@ -397925,8 +398275,8 @@
               "zh-CN": "被包围的火车"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 64450,
+            "level": 400,
             "waves": [
               [
                 {
@@ -397934,21 +398284,39 @@
                   "unit_str_id": "NKM_UNIT_MON_MUGGING_CROWBAR_BLACK_MAINSTORY_04",
                   "type": "NUAT_MOON",
                   "all_skill_available": true,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 13500
+                    }
+                  ]
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_MUGGING_TORCH_BLACK_MAINSTORY_04",
                   "type": "NUAT_MOON",
                   "all_skill_available": true,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 13500
+                    }
+                  ]
                 },
                 {
                   "spawn_index": 3,
                   "unit_str_id": "NKM_UNIT_MON_MUGGING_CROWBAR_BLACK_MAINSTORY_04",
                   "type": "NUAT_MOON",
                   "all_skill_available": true,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 13500
+                    }
+                  ]
                 }
               ]
             ]
@@ -397963,8 +398331,8 @@
               "zh-CN": "阿卡农的大遗迹"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 65613,
+            "level": 408,
             "waves": [
               [
                 {
@@ -397973,7 +398341,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -5000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 2500
+                    }
+                  ]
                 }
               ]
             ]
@@ -397988,8 +398367,8 @@
               "zh-CN": "不死的存在们"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 66775,
+            "level": 415,
             "waves": [
               [
                 {
@@ -397999,7 +398378,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -3000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -3000
+                    }
+                  ]
                 }
               ]
             ]
@@ -398028,8 +398418,8 @@
               "zh-CN": "义务的主人"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 67938,
+            "level": 423,
             "waves": [
               [
                 {
@@ -398044,7 +398434,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2500
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -2500
+                    }
+                  ]
                 },
                 {
                   "spawn_index": 3,
@@ -398093,8 +398494,8 @@
               "zh-CN": "戴眼罩的少女"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 69100,
+            "level": 430,
             "waves": [
               [
                 {
@@ -398103,7 +398504,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -5500
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -2500
+                    }
+                  ]
                 }
               ]
             ]
@@ -398188,27 +398600,45 @@
               "zh-CN": "黑色翅膀"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 105525,
+            "level": 665,
             "waves": [
               [
                 {
                   "spawn_index": 1,
                   "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_05",
                   "all_skill_available": true,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 19500
+                    }
+                  ]
                 },
                 {
                   "spawn_index": 2,
                   "unit_str_id": "NKM_UNIT_MON_WIZARD_MARBLE_BLACK_MAINSTORY_05",
                   "all_skill_available": true,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 19500
+                    }
+                  ]
                 },
                 {
                   "spawn_index": 3,
                   "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_05",
                   "all_skill_available": true,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 19500
+                    }
+                  ]
                 }
               ]
             ]
@@ -398237,8 +398667,8 @@
               "zh-CN": "喜欢爬山吗？"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 107153,
+            "level": 676,
             "waves": [
               [
                 {
@@ -398253,7 +398683,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -500
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 1000
+                    }
+                  ]
                 },
                 {
                   "spawn_index": 4,
@@ -398274,8 +398715,8 @@
               "zh-CN": "策略合作"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 108780,
+            "level": 686,
             "waves": [
               [
                 {
@@ -398284,7 +398725,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 3000
+                    }
+                  ]
                 }
               ]
             ]
@@ -398333,7 +398785,7 @@
               [
                 {
                   "spawn_index": 2,
-                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_05",
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_05_EVENT",
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
@@ -398366,8 +398818,8 @@
               "zh-CN": "走过的路化作光芒"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 1,
+            "battle_power": 112035,
+            "level": 707,
             "waves": [
               [
                 {
@@ -398376,7 +398828,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -1500
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 3000
+                    }
+                  ]
                 }
               ]
             ]
@@ -398447,8 +398910,8 @@
               "zh-CN": "西部收复部队"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 100,
+            "battle_power": 164735,
+            "level": 1047,
             "waves": [
               [
                 {
@@ -398460,7 +398923,7 @@
                     {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -3000
+                      "value": 5000
                     }
                   ]
                 },
@@ -398474,7 +398937,7 @@
                     {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -3000
+                      "value": 5000
                     }
                   ]
                 },
@@ -398487,7 +398950,7 @@
                     {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -3000
+                      "value": 5000
                     }
                   ]
                 }
@@ -398518,8 +398981,8 @@
               "zh-CN": "熟悉的感觉"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 100,
+            "battle_power": 167758,
+            "level": 1067,
             "waves": [
               [
                 {
@@ -398531,7 +398994,7 @@
                     {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -3000
+                      "value": 2500
                     }
                   ]
                 },
@@ -398545,7 +399008,7 @@
                     {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -3000
+                      "value": 2500
                     }
                   ]
                 },
@@ -398558,7 +399021,7 @@
                     {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -3000
+                      "value": 2500
                     }
                   ]
                 }
@@ -398631,8 +399094,8 @@
               "zh-CN": "权宜之计"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 100,
+            "battle_power": 170780,
+            "level": 1086,
             "waves": [
               [
                 {
@@ -398644,7 +399107,7 @@
                     {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -3000
+                      "value": 4000
                     }
                   ]
                 },
@@ -398658,7 +399121,7 @@
                     {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -3000
+                      "value": 4000
                     }
                   ]
                 },
@@ -398671,7 +399134,7 @@
                     {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -3000
+                      "value": 4000
                     }
                   ]
                 }
@@ -398716,8 +399179,8 @@
               "zh-CN": "不屈之剑的狂想曲"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 100,
+            "battle_power": 173803,
+            "level": 1106,
             "waves": [
               [
                 {
@@ -398733,7 +399196,7 @@
                     {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -2000
+                      "value": -5000
                     },
                     {
                       "is_percent": false,
@@ -398754,7 +399217,7 @@
                     {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -2000
+                      "value": -5000
                     },
                     {
                       "is_percent": false,
@@ -398771,9 +399234,19 @@
                   "hyper_skill_available": false,
                   "stats": [
                     {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -2500
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 4500
+                    },
+                    {
                       "type": "spd",
                       "is_percent": false,
-                      "value": 35
+                      "value": 20
                     }
                   ]
                 },
@@ -398790,7 +399263,7 @@
                     {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -2000
+                      "value": -5000
                     },
                     {
                       "is_percent": false,
@@ -398811,7 +399284,7 @@
                     {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -2000
+                      "value": -5000
                     },
                     {
                       "is_percent": false,
@@ -398903,7 +399376,7 @@
             },
             "difficulty": "NORMAL",
             "battle_power": 100,
-            "level": 100,
+            "level": 1,
             "waves": [
               [
                 {
@@ -398934,7 +399407,7 @@
             },
             "difficulty": "NORMAL",
             "battle_power": 100,
-            "level": 100,
+            "level": 1,
             "waves": [
               [
                 {
@@ -398987,8 +399460,8 @@
               "zh-CN": "和睦之夜"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 100,
+            "battle_power": 239058,
+            "level": 1527,
             "waves": [
               [
                 {
@@ -398997,7 +399470,18 @@
                   "is_boss": true,
                   "special_skill_available": true,
                   "hyper_skill_available": false,
-                  "stats": []
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -4000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 1500
+                    }
+                  ]
                 }
               ]
             ]
@@ -399012,8 +399496,8 @@
               "zh-CN": "同心协力"
             },
             "difficulty": "NORMAL",
-            "battle_power": 100,
-            "level": 100,
+            "battle_power": 241344,
+            "level": 1541,
             "waves": [
               [
                 {
@@ -399024,9 +399508,14 @@
                   "hyper_skill_available": false,
                   "stats": [
                     {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 0
+                    },
+                    {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -6000
+                      "value": -3000
                     }
                   ]
                 }
@@ -399040,9 +399529,14 @@
                   "hyper_skill_available": false,
                   "stats": [
                     {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 0
+                    },
+                    {
                       "type": "hp",
                       "is_percent": true,
-                      "value": -6000
+                      "value": -3000
                     }
                   ]
                 }
@@ -399060,7 +399554,7 @@
             },
             "difficulty": "NORMAL",
             "battle_power": 100,
-            "level": 100,
+            "level": 1,
             "waves": [
               [
                 {
@@ -399093,6 +399587,381 @@
                 }
               ]
             ]
+          }
+        ]
+      },
+      {
+        "id": 1008001,
+        "type": "NORMAL",
+        "name": {
+          "ko-KR": "여정의 끝에서",
+          "en-US": "At the End of the Journey",
+          "ja-JP": "旅の果て",
+          "zh-TW": "旅程的終點",
+          "zh-CN": "旅程的终点"
+        },
+        "image": null,
+        "battles": [
+          {
+            "id": 1001008001,
+            "name": {
+              "ko-KR": "태초의 여정",
+              "en-US": "The Primordial Journey",
+              "ja-JP": "古の旅",
+              "zh-TW": "太初的旅程",
+              "zh-CN": "太初的旅程"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001008002,
+            "name": {
+              "ko-KR": "비상 연락망",
+              "en-US": "Emergency Contacts",
+              "ja-JP": "緊急連絡網",
+              "zh-TW": "緊急聯絡網",
+              "zh-CN": "紧急联系网"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 305165,
+            "level": 1953,
+            "waves": [
+              [
+                {
+                  "spawn_index": 0,
+                  "unit_str_id": "NKM_UNIT_MON_CONSIDER_WORM_BLACK_MAINSTORY_08",
+                  "type": "NUAT_CHAOS",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -3500
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -3500
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": -3500
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_PUNISHER_HANDS_BLACK_BOSS_MAINSTORY_08",
+                  "type": "NUAT_CHAOS",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 5000
+                    },
+                    {
+                      "type": "spd",
+                      "is_percent": false,
+                      "value": 10
+                    },
+                    {
+                      "is_percent": false,
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 4,
+                  "unit_str_id": "NKM_UNIT_MON_CONSIDER_WORM_BLACK_MAINSTORY_08",
+                  "type": "NUAT_CHAOS",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -3500
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": -3500
+                    },
+                    {
+                      "type": "def",
+                      "is_percent": true,
+                      "value": -3500
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001008003,
+            "name": {
+              "ko-KR": "막이 오르기 전에",
+              "en-US": "Before the Curtain Rises",
+              "ja-JP": "幕が上がる前に",
+              "zh-TW": "在序幕升起前",
+              "zh-CN": "在序幕升起前"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001008004,
+            "name": {
+              "ko-KR": "멈춘 도시",
+              "en-US": "The City That Stood Still",
+              "ja-JP": "止まった街",
+              "zh-TW": "停滯的城市",
+              "zh-CN": "停滞的城市"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 307451,
+            "level": 1968,
+            "waves": [
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_WIZARD_MARBLE_BLACK_MAINSTORY_08",
+                  "type": "NUAT_CHAOS",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_08",
+                  "type": "NUAT_CHAOS",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_WIZARD_MARBLE_BLACK_MAINSTORY_08",
+                  "type": "NUAT_CHAOS",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ],
+              [
+                {
+                  "spawn_index": 1,
+                  "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_08",
+                  "type": "NUAT_CHAOS",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                },
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_STALKER_DEATHBONE_BLACK_ELITE_MAINSTORY_08",
+                  "type": "NUAT_CHAOS",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "is_percent": false,
+                      "value": 1
+                    }
+                  ]
+                },
+                {
+                  "spawn_index": 3,
+                  "unit_str_id": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_08",
+                  "type": "NUAT_CHAOS",
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": []
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001008005,
+            "name": {
+              "ko-KR": "다시, 별들의 세계로",
+              "en-US": "Once More, to the World of Stars",
+              "ja-JP": "再び、星々の世界へ",
+              "zh-TW": "再次回到眾星的世界",
+              "zh-CN": "再次回到众星的世界"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001008006,
+            "name": {
+              "ko-KR": "마지막 시험을 앞두고",
+              "en-US": "Before the Final Trial",
+              "ja-JP": "最終試験の時",
+              "zh-TW": "最終考驗之際",
+              "zh-CN": "最终考验之际"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 309738,
+            "level": 1983,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_08",
+                  "type": "NUAT_CHAOS",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": 2000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 5000
+                    },
+                    {
+                      "type": "spd",
+                      "is_percent": false,
+                      "value": 10
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001008007,
+            "name": {
+              "ko-KR": "최종 평가전",
+              "en-US": "The Final Trial",
+              "ja-JP": "最終試験",
+              "zh-TW": "最終評鑑戰",
+              "zh-CN": "最终评鉴战"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 100,
+            "level": 1,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_MAINSTORY_08_01",
+                  "type": "NUAT_CHAOS",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 2000
+                    },
+                    {
+                      "is_percent": false,
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001008008,
+            "name": {
+              "ko-KR": "공허의 별",
+              "en-US": "The Void Star",
+              "ja-JP": "空虚の星",
+              "zh-TW": "虛空之星",
+              "zh-CN": "虚空之星"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 314310,
+            "level": 2012,
+            "waves": [
+              [
+                {
+                  "spawn_index": 2,
+                  "unit_str_id": "NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_MAINSTORY_08_02",
+                  "type": "NUAT_CHAOS",
+                  "is_boss": true,
+                  "special_skill_available": true,
+                  "hyper_skill_available": false,
+                  "stats": [
+                    {
+                      "type": "atk",
+                      "is_percent": true,
+                      "value": -3000
+                    },
+                    {
+                      "type": "hp",
+                      "is_percent": true,
+                      "value": 2000
+                    },
+                    {
+                      "type": "spd",
+                      "is_percent": false,
+                      "value": 10
+                    },
+                    {
+                      "is_percent": false,
+                      "value": 1
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "id": 1001008009,
+            "name": {
+              "ko-KR": "밤의 절망",
+              "en-US": "Despair of Night",
+              "ja-JP": "夜の絶望",
+              "zh-TW": "夜之絕望",
+              "zh-CN": "夜之绝望"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
+          },
+          {
+            "id": 1001008010,
+            "name": {
+              "ko-KR": "여정의 끝에서",
+              "en-US": "At the End of the Journey",
+              "ja-JP": "旅の果て",
+              "zh-TW": "旅程的終點",
+              "zh-CN": "旅程的终点"
+            },
+            "difficulty": "NORMAL",
+            "battle_power": 0,
+            "level": 0,
+            "waves": []
           }
         ]
       }

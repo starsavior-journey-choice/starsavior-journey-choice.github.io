@@ -3145,6 +3145,86 @@
       "image": "images/buffs/BUFF_WITCH_STIGMA.webp"
     },
     {
+      "id": 10641,
+      "str_id": "BI_DRESS_DRAGON_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "파토스(해제불가)",
+        "en-US": "Pathos (Undispellable)",
+        "ja-JP": "パトス(解除不可)",
+        "zh-TW": "情念（無法解除）",
+        "zh-CN": "情念（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "공격력이 15% 증가하고 궁극기 피해량이 10% 증가합니다.",
+        "en-US": "Increases ATK by 15% and Ultimate Skill DMG by 10%.",
+        "ja-JP": "攻撃力が15％上がり、究極スキルのダメージが10％上がる。",
+        "zh-TW": "攻擊力增加15%，必殺技傷害量增加10%。",
+        "zh-CN": "攻击力增加15%，必杀技伤害量增加10%。"
+      },
+      "image": "images/buffs/BUFF_PATHOS.webp"
+    },
+    {
+      "id": 10643,
+      "str_id": "BI_DRESS_DRAGON_3",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "카타르시스(해제불가)",
+        "en-US": "Catharsis (Undispellable)",
+        "ja-JP": "カタルシス(解除不可)",
+        "zh-TW": "宣洩（無法解除）",
+        "zh-CN": "宣泄（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "감정을 풀어낸 레이시가 다음 장을 준비합니다. 최대 3회까지 중첩됩니다.",
+        "en-US": "Having poured out her emotions, Lacy prepares the next chapter. Stacks up to 3 times.",
+        "ja-JP": "胸の内を解き放ったレイシーが、次の章を綴る支度をする。この効果は最大3回までスタックできる。",
+        "zh-TW": "盡情抒發情感的萊希，開始為下一個篇章做準備。最多可疊加3次。",
+        "zh-CN": "尽情抒发情感的莱希，开始为下一个篇章做准备。最多可叠加3次。"
+      },
+      "image": "images/buffs/BUFF_CATHARSIS.webp"
+    },
+    {
+      "id": 10651,
+      "str_id": "BI_DRESS_LANTERN_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "멜로디(해제불가)",
+        "en-US": "Melody (Undispellable)",
+        "ja-JP": "メロディー(解除不可)",
+        "zh-TW": "旋律（無法解除）",
+        "zh-CN": "旋律（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "카넬리아가 저물어 가는 날 위로 선율을 쌓아냅니다. 최대 10회까지 중첩됩니다.",
+        "en-US": "Carnelia layers melodies over the fading day. Stacks up to 10 times.",
+        "ja-JP": "カネリアが暮れゆく空に旋律を重ねる。この効果は最大10回までスタックできる。",
+        "zh-TW": "卡奈莉亞在漸沉的暮色中交織出層層旋律。最多可疊加10次。",
+        "zh-CN": "卡奈莉亚在渐沉的暮色中交织出层层旋律。最多可叠加10次。"
+      },
+      "image": "images/buffs/BUFF_MELODY.webp"
+    },
+    {
+      "id": 10652,
+      "str_id": "BI_DRESS_LANTERN_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "녹턴",
+        "en-US": "Nocturne",
+        "ja-JP": "ノクターン",
+        "zh-TW": "夜曲",
+        "zh-CN": "夜曲"
+      },
+      "desc": {
+        "ko-KR": "치명타 피해가 30% 증가합니다. 타격 후 해제됩니다.",
+        "en-US": "Increases CRIT DMG by 30%. Removed after attack.",
+        "ja-JP": "会心ダメージが30％上がる。この効果は攻撃後、解除される。",
+        "zh-TW": "暴擊傷害增加30%。攻擊後解除。",
+        "zh-CN": "暴击伤害增加30%。攻击后解除。"
+      },
+      "image": "images/buffs/BUFF_NOCTURNE.webp"
+    },
+    {
       "id": 16061,
       "str_id": "BI_CONSTRUCT_WRENCH_SSR_1",
       "kind": "buff",
@@ -6041,6 +6121,126 @@
         "zh-CN": "不会套用行动条增加效果。此效果将无视命中、效果抗性与免疫状态。"
       },
       "image": "images/buffs/DEBUFF_DETAINMENT.webp"
+    },
+    {
+      "id": 301171,
+      "str_id": "BI_NIGHT_DESPAIR_WHITE_BOSS_COSMO_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "끝을 잃은 밤(해제불가)",
+        "en-US": "Endless Night (Undispellable)",
+        "ja-JP": "果てなき夜(解除不可)",
+        "zh-TW": "無終之夜（無法解除）",
+        "zh-CN": "无终之夜（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "사망하지 않으며 모든 약화 효과와 일부 감소, 연장, 단축 효과가 적용되지 않습니다. 강화 효과 해제로 해제될 수 없습니다.",
+        "en-US": "Does not get defeated. All debuffs and some reduction, extension, and shortening effects do not apply. Cannot be removed by buff removal.",
+        "ja-JP": "戦闘不能にならない。すべての弱体化効果と一部のダウン、延長、短縮効果は適用されない。この効果は強化効果解除によって解除できない。",
+        "zh-TW": "不會死亡，且不套用所有弱化效果及部分減少、延長、縮短效果。無法透過解除強化效果來解除。",
+        "zh-CN": "不会死亡，且不套用所有弱化效果及部分减少、延长、缩短效果。无法通过解除强化效果来解除。"
+      },
+      "image": "images/buffs/BUFF_END_NIGHT.webp"
+    },
+    {
+      "id": 301172,
+      "str_id": "BI_NIGHT_DESPAIR_WHITE_BOSS_COSMO_2",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "종말의 유예",
+        "en-US": "Doomsday Reprieve",
+        "ja-JP": "終末の猶予",
+        "zh-TW": "終末緩期",
+        "zh-CN": "终末缓期"
+      },
+      "desc": {
+        "ko-KR": "주는 피해량이 50% 감소합니다.",
+        "en-US": "Damage dealt decreases by 50%.",
+        "ja-JP": "与ダメージが50％下がる。",
+        "zh-TW": "造成的傷害量減少50%。",
+        "zh-CN": "造成的伤害量减少50%。"
+      },
+      "image": "images/buffs/DEBUFF_END_LAYOFF.webp"
+    },
+    {
+      "id": 301181,
+      "str_id": "BI_NIGHT_DESPAIR_BLACK_BOSS_COSMO_1",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "불길한 가호(해제불가)",
+        "en-US": "Ominous Grace (Undispellable)",
+        "ja-JP": "不吉な加護(解除不可)",
+        "zh-TW": "不祥的庇佑（無法解除）",
+        "zh-CN": "不祥的庇佑（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "아군이 받는 피해의 50%를 자신이 대신 받습니다. 피해량 분배 효과는 가장 높은 효과만 적용됩니다. 모든 약화 효과와 일부 감소, 연장, 단축 효과가 적용되지 않습니다. 강화 효과 해제로 해제될 수 없습니다.",
+        "en-US": "Takes 50% of damage received by allies in their place. Only the highest damage-sharing effect applies. All debuffs and some reduction, extension, and shortening effects do not apply. Cannot be removed by buff removal.",
+        "ja-JP": "味方がダメージを受けると、そのダメージの50％を代わりに受ける。ダメージの分配効果は最も高い効果のみ適用される。すべての弱体化効果と一部のダウン、延長、短縮効果は適用されない。この効果は強化効果解除によって解除できない。",
+        "zh-TW": "代替我軍承受其所受傷害的50%。傷害量分攤效果僅套用最高效果。不套用所有弱化效果及部分減少、延長、縮短效果。無法透過解除強化效果來解除。",
+        "zh-CN": "代替我军承受其所受伤害的50%。伤害量分摊效果仅套用最高效果。不套用所有弱化效果及部分减少、延长、缩短效果。无法通过解除强化效果来解除。"
+      },
+      "image": "images/buffs/BUFF_OMINOUS_PROTECTION.webp"
+    },
+    {
+      "id": 301182,
+      "str_id": "BI_NIGHT_DESPAIR_BLACK_BOSS_COSMO_2",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "종언의 발걸음(해제불가)",
+        "en-US": "Footsteps of Demise (Undispellable)",
+        "ja-JP": "終焉の足音(解除不可)",
+        "zh-TW": "終焉的腳步（無法解除）",
+        "zh-CN": "终焉的脚步（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "속도가 10%씩 증가합니다. 최대 5회 중첩됩니다.",
+        "en-US": "SPD increases by 10%. Stacks up to 5 times.",
+        "ja-JP": "速度が10％ずつ上がる。この効果は最大5回までスタックできる。",
+        "zh-TW": "速度增加10%。最多可疊加5次。",
+        "zh-CN": "速度增加10%。最多可叠加5次。"
+      },
+      "image": "images/buffs/BUFF_END_STEP.webp"
+    },
+    {
+      "id": 301183,
+      "str_id": "BI_NIGHT_DESPAIR_BLACK_BOSS_COSMO_3",
+      "kind": "buff",
+      "name": {
+        "ko-KR": "공허의 장막(해제불가)",
+        "en-US": "Void Veil (Undispellable)",
+        "ja-JP": "空虚の帷(解除不可)",
+        "zh-TW": "虛空帷幕（無法解除）",
+        "zh-CN": "虚空帷幕（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "피해를 받을 때 생명력을 대신해 정해진 수치만큼 피해를 흡수합니다. 보호막과 관련된 효과에 영향을 받으며 강화 불가 효과와 관계없이 발생합니다.",
+        "en-US": "Absorbs a fixed amount of damage instead of losing HP when taking damage. Affected by Barrier-related effects. Ignores Buff Block.",
+        "ja-JP": "ダメージを受ける際、HPの代わりに一定分のダメージを吸収する。バリアに関連する効果に影響を受ける。この効果は強化不可効果と関係なく発生する。",
+        "zh-TW": "受到傷害時，代替生命力吸收固定數值的傷害。會受到護盾與相關效果的影響，且不受無法強化效果影響。",
+        "zh-CN": "受到伤害时，代替生命力吸收固定数值的伤害。会受到护盾与相关效果的影响，且不受无法强化效果影响。"
+      },
+      "image": "images/buffs/BUFF_EMPTINESS_VEIL.webp"
+    },
+    {
+      "id": 301184,
+      "str_id": "BI_NIGHT_DESPAIR_BLACK_BOSS_COSMO_4",
+      "kind": "debuff",
+      "name": {
+        "ko-KR": "일그러진 위상(해제불가)",
+        "en-US": "Distorted Phase (Undispellable)",
+        "ja-JP": "歪んだ位相(解除不可)",
+        "zh-TW": "扭曲位相（無法解除）",
+        "zh-CN": "扭曲位相（无法解除）"
+      },
+      "desc": {
+        "ko-KR": "전체 공격으로 받는 피해가 10%씩 증가합니다. 최대 10회 중첩됩니다.",
+        "en-US": "Takes 10% increased damage from attacks that target all. Stacks up to 10 times.",
+        "ja-JP": "全体攻撃で受けるダメージが10％ずつ上がる。この効果は最大10回までスタックできる。",
+        "zh-TW": "全體攻擊所受傷害量增加10%。最多可疊加10次。",
+        "zh-CN": "全体攻击所受伤害量增加10%。最多可叠加10次。"
+      },
+      "image": "images/buffs/DEBUFF_DISTORT_PHASE.webp"
     },
     {
       "id": 9999915,

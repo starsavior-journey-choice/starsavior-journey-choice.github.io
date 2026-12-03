@@ -940,6 +940,126 @@
     ]
   },
   {
+    "id": 11064,
+    "str_id": "POTEN_PASSIVE_11064",
+    "name": {
+      "ko-KR": "멈추지 않는 펜",
+      "en-US": "Unstoppable Pen",
+      "ja-JP": "止まらないペン",
+      "zh-TW": "不息之筆",
+      "zh-CN": "不息之笔"
+    },
+    "type": "특수 잠재력",
+    "unitId": 1049,
+    "class": "",
+    "desc": {
+      "ko-KR": "공격력이 15% 증가합니다. 궁극기 사용 후 궁극기 피해량이 10%씩 증가하며 최대 3회 중첩됩니다.",
+      "en-US": "Increases ATK by 15%. Increases Ultimate Skill DMG by 10% after using an Ultimate Skill. Stacks up to 3 times.",
+      "ja-JP": "攻撃力が15％上がる。究極スキル使用後、究極スキルのダメージが10％ずつ上がる。この効果は最大3回までスタックできる。",
+      "zh-TW": "攻擊力增加15%。使用必殺技後，必殺技傷害量增加10%，最多可疊加3次。",
+      "zh-CN": "攻击力增加15%。使用必杀技后，必杀技伤害量增加10%，最多可叠加3次。"
+    },
+    "img": "images/potentials/POTEN_ATTACK_BUFF.webp",
+    "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+    "levels": [
+      {
+        "level": 1,
+        "desc": {
+          "ko-KR": "공격력이 15% 증가합니다. 궁극기 사용 후 궁극기 피해량이 10%씩 증가하며 최대 3회 중첩됩니다.",
+          "en-US": "Increases ATK by 15%. Increases Ultimate Skill DMG by 10% after using an Ultimate Skill. Stacks up to 3 times.",
+          "ja-JP": "攻撃力が15％上がる。究極スキル使用後、究極スキルのダメージが10％ずつ上がる。この効果は最大3回までスタックできる。",
+          "zh-TW": "攻擊力增加15%。使用必殺技後，必殺技傷害量增加10%，最多可疊加3次。",
+          "zh-CN": "攻击力增加15%。使用必杀技后，必杀技伤害量增加10%，最多可叠加3次。"
+        },
+        "req_pp": 200,
+        "bp_check": true,
+        "stats": [
+          {
+            "type": "atk",
+            "is_percent": true,
+            "value": 1500
+          }
+        ],
+        "se_list": [
+          {
+            "id": 1106401,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_POTEN_PASSIVE_110641",
+            "buff_value": 0,
+            "duration": 1,
+            "cooltime": 0,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null,
+            "addDamageStatType": null,
+            "addDamageRate": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 11065,
+    "str_id": "POTEN_PASSIVE_11065",
+    "name": {
+      "ko-KR": "삶의 감각",
+      "en-US": "Sense of Living",
+      "ja-JP": "生の感覚",
+      "zh-TW": "生命的感知",
+      "zh-CN": "生命的感知"
+    },
+    "type": "특수 잠재력",
+    "unitId": 1005,
+    "class": "",
+    "desc": {
+      "ko-KR": "치명타 확률이 10% 증가합니다. 자신을 제외한 아군이 궁극기 사용 후 자신의 치명타 피해가 5%씩 증가하며 최대 5회 중첩됩니다.",
+      "en-US": "Increases CRIT Rate by 10%. Increases self CRIT DMG by 5% after another ally uses an Ultimate Skill. Stacks up to 5 times.",
+      "ja-JP": "会心率が10％上がる。自身を除く味方が究極スキル使用後、自身の会心ダメージが5％ずつ上がる。この効果は最大5回までスタックできる。",
+      "zh-TW": "暴擊率增加10%。除自身外的我軍使用必殺技後，自身的暴擊傷害增加5%。最多可疊加5次。",
+      "zh-CN": "暴击率增加10%。除自身外的我军使用必杀技后，自身的暴击伤害增加5%。最多可叠加5次。"
+    },
+    "img": "images/potentials/POTEN_ATTACK_BUFF.webp",
+    "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+    "levels": [
+      {
+        "level": 1,
+        "desc": {
+          "ko-KR": "치명타 확률이 10% 증가합니다. 자신을 제외한 아군이 궁극기 사용 후 자신의 치명타 피해가 5%씩 증가하며 최대 5회 중첩됩니다.",
+          "en-US": "Increases CRIT Rate by 10%. Increases self CRIT DMG by 5% after another ally uses an Ultimate Skill. Stacks up to 5 times.",
+          "ja-JP": "会心率が10％上がる。自身を除く味方が究極スキル使用後、自身の会心ダメージが5％ずつ上がる。この効果は最大5回までスタックできる。",
+          "zh-TW": "暴擊率增加10%。除自身外的我軍使用必殺技後，自身的暴擊傷害增加5%。最多可疊加5次。",
+          "zh-CN": "暴击率增加10%。除自身外的我军使用必杀技后，自身的暴击伤害增加5%。最多可叠加5次。"
+        },
+        "req_pp": 200,
+        "bp_check": true,
+        "stats": [
+          {
+            "type": "crit_rate",
+            "is_percent": true,
+            "value": 1000
+          }
+        ],
+        "se_list": [
+          {
+            "id": 1106501,
+            "target": "NSETT_SELF",
+            "buff_str_id": "BI_POTEN_PASSIVE_110651",
+            "buff_value": 0,
+            "duration": 1,
+            "cooltime": 0,
+            "healStatType": null,
+            "healRate": null,
+            "barrierStatType": null,
+            "barrierRate": null,
+            "addDamageStatType": null,
+            "addDamageRate": null
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": 13002,
     "str_id": "POTEN_PASSIVE_13002",
     "name": {

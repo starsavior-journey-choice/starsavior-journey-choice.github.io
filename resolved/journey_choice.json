@@ -6375,6 +6375,67 @@
         "frame": "#8B3428",
         "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_RED.webp"
       },
+      "11064": {
+        "id": 11064,
+        "str_id": "POTEN_PASSIVE_11064",
+        "name": {
+          "ko-KR": "멈추지 않는 펜",
+          "en-US": "Unstoppable Pen",
+          "ja-JP": "止まらないペン",
+          "zh-TW": "不息之筆",
+          "zh-CN": "不息之笔"
+        },
+        "type": "특수 잠재력",
+        "unitId": 1049,
+        "class": "",
+        "desc": {
+          "ko-KR": "공격력이 15% 증가합니다. 궁극기 사용 후 궁극기 피해량이 10%씩 증가하며 최대 3회 중첩됩니다.",
+          "en-US": "Increases ATK by 15%. Increases Ultimate Skill DMG by 10% after using an Ultimate Skill. Stacks up to 3 times.",
+          "ja-JP": "攻撃力が15％上がる。究極スキル使用後、究極スキルのダメージが10％ずつ上がる。この効果は最大3回までスタックできる。",
+          "zh-TW": "攻擊力增加15%。使用必殺技後，必殺技傷害量增加10%，最多可疊加3次。",
+          "zh-CN": "攻击力增加15%。使用必杀技后，必杀技伤害量增加10%，最多可叠加3次。"
+        },
+        "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+        "levels": [
+          {
+            "level": 1,
+            "desc": {
+              "ko-KR": "공격력이 15% 증가합니다. 궁극기 사용 후 궁극기 피해량이 10%씩 증가하며 최대 3회 중첩됩니다.",
+              "en-US": "Increases ATK by 15%. Increases Ultimate Skill DMG by 10% after using an Ultimate Skill. Stacks up to 3 times.",
+              "ja-JP": "攻撃力が15％上がる。究極スキル使用後、究極スキルのダメージが10％ずつ上がる。この効果は最大3回までスタックできる。",
+              "zh-TW": "攻擊力增加15%。使用必殺技後，必殺技傷害量增加10%，最多可疊加3次。",
+              "zh-CN": "攻击力增加15%。使用必杀技后，必杀技伤害量增加10%，最多可叠加3次。"
+            },
+            "req_pp": 200,
+            "bp_check": true,
+            "stats": [
+              {
+                "type": "atk",
+                "is_percent": true,
+                "value": 1500
+              }
+            ],
+            "se_list": [
+              {
+                "id": 1106401,
+                "target": "NSETT_SELF",
+                "buff_str_id": "BI_POTEN_PASSIVE_110641",
+                "buff_value": 0,
+                "duration": 1,
+                "cooltime": 0,
+                "healStatType": null,
+                "healRate": null,
+                "barrierStatType": null,
+                "barrierRate": null,
+                "addDamageStatType": null,
+                "addDamageRate": null
+              }
+            ]
+          }
+        ],
+        "frame": "#8B3428",
+        "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_RED.webp"
+      },
       "13002": {
         "id": 13002,
         "str_id": "POTEN_PASSIVE_13002",
@@ -42298,14 +42359,14 @@
                 [
                   {
                     "type": "RT_STAMINA",
-                    "min": -10,
-                    "max": -10,
+                    "min": -5,
+                    "max": -5,
                     "text": {
-                      "ko-KR": "스태미나 -10",
-                      "en-US": "Stamina -10",
-                      "ja-JP": "スタミナ -10",
-                      "zh-TW": "耐力 -10",
-                      "zh-CN": "耐力 -10"
+                      "ko-KR": "스태미나 -5",
+                      "en-US": "Stamina -5",
+                      "ja-JP": "スタミナ -5",
+                      "zh-TW": "耐力 -5",
+                      "zh-CN": "耐力 -5"
                     }
                   }
                 ],
@@ -58376,6 +58437,423 @@
                           "ja-JP": "体力 +8",
                           "zh-TW": "體力 +8",
                           "zh-CN": "体力 +8"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7106401,
+      "name": {
+        "ko-KR": "그대에게 헌사를",
+        "en-US": "A Tribute to You",
+        "ja-JP": "其方に献辞を",
+        "zh-TW": "獻給你的題詞",
+        "zh-CN": "献给你的题词"
+      },
+      "char_name": {
+        "ko-KR": "레이시",
+        "en-US": "Lacy",
+        "ja-JP": "レイシー",
+        "zh-TW": "萊希",
+        "zh-CN": "莱希"
+      },
+      "rarity": "SSR",
+      "image": "images/cards/ARCANA_DRESS_DRAGON_SSR_01.webp",
+      "events": [
+        {
+          "id": 710640101,
+          "name": {
+            "ko-KR": "동상이몽",
+            "en-US": "Same Place, Different Worlds",
+            "ja-JP": "同床異夢",
+            "zh-TW": "同床異夢",
+            "zh-CN": "同床异梦"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 20001,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 20001,
+                          "name": {
+                            "ko-KR": "공격의 감각",
+                            "en-US": "Sense of Attack",
+                            "ja-JP": "攻撃の感覚",
+                            "zh-TW": "攻擊感知",
+                            "zh-CN": "攻击感知"
+                          },
+                          "image": "images/potentials/POTEN_1_RATE_ATK.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_1_RATE_ATK.webp",
+                        "text": {
+                          "ko-KR": "공격의 감각 · 잠재력 할인율 1",
+                          "en-US": "Sense of Attack · Potential Discount Rates 1",
+                          "ja-JP": "攻撃の感覚 · 潜在力割引率 1",
+                          "zh-TW": "攻擊感知 · 潛力折扣率 1",
+                          "zh-CN": "攻击感知 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAMINA",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "스태미나 +10",
+                          "en-US": "Stamina +10",
+                          "ja-JP": "スタミナ +10",
+                          "zh-TW": "耐力 +10",
+                          "zh-CN": "耐力 +10"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 15,
+                        "max": 15,
+                        "text": {
+                          "ko-KR": "힘 +15",
+                          "en-US": "Strength +15",
+                          "ja-JP": "力 +15",
+                          "zh-TW": "力量 +15",
+                          "zh-CN": "力量 +15"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_FOCUS",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "집중 +10",
+                          "en-US": "Focus +10",
+                          "ja-JP": "集中 +10",
+                          "zh-TW": "專注 +10",
+                          "zh-CN": "专注 +10"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710640102,
+          "name": {
+            "ko-KR": "하고 싶은 이야기",
+            "en-US": "The Story I Want to Tell",
+            "ja-JP": "書きたい物語",
+            "zh-TW": "想說的故事",
+            "zh-CN": "想说的故事"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "",
+                "en-US": "",
+                "ja-JP": "",
+                "zh-TW": "",
+                "zh-CN": ""
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 21007,
+                        "min": 1,
+                        "max": 1,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 21007,
+                          "name": {
+                            "ko-KR": "집중의 솜씨",
+                            "en-US": "Skill of Focus",
+                            "ja-JP": "集中の腕前",
+                            "zh-TW": "專注技巧",
+                            "zh-CN": "专注技巧"
+                          },
+                          "image": "images/potentials/POTEN_2_RATE_EFFECT_HIT.webp",
+                          "frame": "#D29A4C",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_YELLOW.webp"
+                        },
+                        "icon": "images/potentials/POTEN_2_RATE_EFFECT_HIT.webp",
+                        "text": {
+                          "ko-KR": "집중의 솜씨 · 잠재력 할인율 1",
+                          "en-US": "Skill of Focus · Potential Discount Rates 1",
+                          "ja-JP": "集中の腕前 · 潜在力割引率 1",
+                          "zh-TW": "專注技巧 · 潛力折扣率 1",
+                          "zh-CN": "专注技巧 · 潜质折扣率 1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_CONDITION",
+                        "min": 1,
+                        "max": 1,
+                        "text": {
+                          "ko-KR": "컨디션 +1",
+                          "en-US": "Condition +1",
+                          "ja-JP": "コンディション +1",
+                          "zh-TW": "狀態 +1",
+                          "zh-CN": "状态 +1"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 5,
+                        "max": 5,
+                        "text": {
+                          "ko-KR": "힘 +5",
+                          "en-US": "Strength +5",
+                          "ja-JP": "力 +5",
+                          "zh-TW": "力量 +5",
+                          "zh-CN": "力量 +5"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_HEALTH",
+                        "min": 5,
+                        "max": 5,
+                        "text": {
+                          "ko-KR": "체력 +5",
+                          "en-US": "Vitality +5",
+                          "ja-JP": "体力 +5",
+                          "zh-TW": "體力 +5",
+                          "zh-CN": "体力 +5"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 710640103,
+          "name": {
+            "ko-KR": "독자는 언제나 옳다",
+            "en-US": "The Reader Is Always Right",
+            "ja-JP": "読者は常に正しい",
+            "zh-TW": "讀者永遠是對的",
+            "zh-CN": "读者永远是对的"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko-KR": "시집에 도전해 보자.",
+                "en-US": "Let's try a poetry collection.",
+                "ja-JP": "詩集に挑戦してみよう。",
+                "zh-TW": "來挑戰寫詩集吧。",
+                "zh-CN": "来挑战写诗集吧。"
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 11064,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 11064,
+                          "name": {
+                            "ko-KR": "멈추지 않는 펜",
+                            "en-US": "Unstoppable Pen",
+                            "ja-JP": "止まらないペン",
+                            "zh-TW": "不息之筆",
+                            "zh-CN": "不息之笔"
+                          },
+                          "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                          "frame": "#8B3428",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_RED.webp"
+                        },
+                        "icon": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                        "text": {
+                          "ko-KR": "멈추지 않는 펜",
+                          "en-US": "Unstoppable Pen",
+                          "ja-JP": "止まらないペン",
+                          "zh-TW": "不息之筆",
+                          "zh-CN": "不息之笔"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 12,
+                        "max": 12,
+                        "text": {
+                          "ko-KR": "힘 +12",
+                          "en-US": "Strength +12",
+                          "ja-JP": "力 +12",
+                          "zh-TW": "力量 +12",
+                          "zh-CN": "力量 +12"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_FOCUS",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "집중 +8",
+                          "en-US": "Focus +8",
+                          "ja-JP": "集中 +8",
+                          "zh-TW": "專注 +8",
+                          "zh-CN": "专注 +8"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_POTEN_POINT",
+                        "min": 20,
+                        "max": 20,
+                        "text": {
+                          "ko-KR": "잠재력 포인트 +20",
+                          "en-US": "Potential Points +20",
+                          "ja-JP": "潜在力ポイント +20",
+                          "zh-TW": "潛力點數 +20",
+                          "zh-CN": "潜质点数 +20"
+                        }
+                      }
+                    ]
+                  ],
+                  "failure_rewards": []
+                }
+              ]
+            },
+            {
+              "name": {
+                "ko-KR": "내면의 야수를 풀어!",
+                "en-US": "Unleash your inner beast!",
+                "ja-JP": "内なる獣を解き放て！",
+                "zh-TW": "釋放內心的野獸吧！",
+                "zh-CN": "释放内心的野兽吧！"
+              },
+              "variants": [
+                {
+                  "condition": null,
+                  "success_rewards": [
+                    [
+                      {
+                        "type": "RT_SE_POTEN",
+                        "reward_id": 11064,
+                        "ref": {
+                          "kind": "RT_SE_POTEN",
+                          "id": 11064,
+                          "name": {
+                            "ko-KR": "멈추지 않는 펜",
+                            "en-US": "Unstoppable Pen",
+                            "ja-JP": "止まらないペン",
+                            "zh-TW": "不息之筆",
+                            "zh-CN": "不息之笔"
+                          },
+                          "image": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                          "frame": "#8B3428",
+                          "frame_bg": "images/potentials/UI_POTENTIAL_BG_GRADE_RED.webp"
+                        },
+                        "icon": "images/potentials/POTEN_ATTACK_BUFF.webp",
+                        "text": {
+                          "ko-KR": "멈추지 않는 펜",
+                          "en-US": "Unstoppable Pen",
+                          "ja-JP": "止まらないペン",
+                          "zh-TW": "不息之筆",
+                          "zh-CN": "不息之笔"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_POWER",
+                        "min": 8,
+                        "max": 8,
+                        "text": {
+                          "ko-KR": "힘 +8",
+                          "en-US": "Strength +8",
+                          "ja-JP": "力 +8",
+                          "zh-TW": "力量 +8",
+                          "zh-CN": "力量 +8"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_STAT",
+                        "reward_stat": "JST_FOCUS",
+                        "min": 10,
+                        "max": 10,
+                        "text": {
+                          "ko-KR": "집중 +10",
+                          "en-US": "Focus +10",
+                          "ja-JP": "集中 +10",
+                          "zh-TW": "專注 +10",
+                          "zh-CN": "专注 +10"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "type": "RT_POTEN_POINT",
+                        "min": 20,
+                        "max": 20,
+                        "text": {
+                          "ko-KR": "잠재력 포인트 +20",
+                          "en-US": "Potential Points +20",
+                          "ja-JP": "潜在力ポイント +20",
+                          "zh-TW": "潛力點數 +20",
+                          "zh-CN": "潜质点数 +20"
                         }
                       }
                     ]

@@ -260,6 +260,66 @@
     }
   },
   {
+    "download": "ILLUST_BG_BALLROOM2.png",
+    "image": "images/illust/ILLUST_BG_BALLROOM2.webp",
+    "tags": [
+      {
+        "type": "ETC",
+        "name": {
+          "ko-KR": "기타",
+          "en-US": "ETC",
+          "ja-JP": "その他",
+          "zh-TW": "其他",
+          "zh-CN": "其他"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_BALLROOM2_COLLAPSE.png",
+    "image": "images/illust/ILLUST_BG_BALLROOM2_COLLAPSE.webp",
+    "tags": [
+      {
+        "type": "ETC",
+        "name": {
+          "ko-KR": "기타",
+          "en-US": "ETC",
+          "ja-JP": "その他",
+          "zh-TW": "其他",
+          "zh-CN": "其他"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_BALLROOM2_SPOTLIGHT.png",
+    "image": "images/illust/ILLUST_BG_BALLROOM2_SPOTLIGHT.webp",
+    "tags": [
+      {
+        "type": "ETC",
+        "name": {
+          "ko-KR": "기타",
+          "en-US": "ETC",
+          "ja-JP": "その他",
+          "zh-TW": "其他",
+          "zh-CN": "其他"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_BASKERVILLE_ROOFTOP.png",
     "image": "images/illust/ILLUST_BG_BASKERVILLE_ROOFTOP.webp",
     "tags": [
@@ -3961,6 +4021,96 @@
           "ja-JP": "リリー(ランパディス)",
           "zh-TW": "莉莉(蘭帕迪斯)",
           "zh-CN": "莉莉(兰帕迪斯)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_DRESS_DRAGON_01.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_DRESS_DRAGON_01.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "레이시(버터플라이 드림)",
+          "en-US": "Lacy(Butterfly Dream)",
+          "ja-JP": "レイシー(バタフライ・ドリーム)",
+          "zh-TW": "萊希(蝶夢)",
+          "zh-CN": "莱希(蝶梦)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_DRESS_LANTERN_01.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_DRESS_LANTERN_01.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "카넬리아(나이트폴 이브)",
+          "en-US": "Carnelia(Nightfall's Eve)",
+          "ja-JP": "カネリア(ナイトフォール・イブ)",
+          "zh-TW": "卡奈莉亞(夜幕前夕)",
+          "zh-CN": "卡奈莉亚(夜幕前夕)"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_JOURNEY_DRESS_LANTERN_01_2.png",
+    "image": "images/illust/ILLUST_BG_JOURNEY_DRESS_LANTERN_01_2.webp",
+    "tags": [
+      {
+        "type": "JOURNEY",
+        "name": {
+          "ko-KR": "여정 이벤트",
+          "en-US": "JOURNEY EVENT",
+          "ja-JP": "救援の旅イベント",
+          "zh-TW": "旅程事件",
+          "zh-CN": "旅程事件"
+        }
+      },
+      {
+        "type": "CHAR",
+        "name": {
+          "ko-KR": "카넬리아(나이트폴 이브)",
+          "en-US": "Carnelia(Nightfall's Eve)",
+          "ja-JP": "カネリア(ナイトフォール・イブ)",
+          "zh-TW": "卡奈莉亞(夜幕前夕)",
+          "zh-CN": "卡奈莉亚(夜幕前夕)"
         }
       }
     ],
@@ -9970,6 +10120,106 @@
     }
   },
   {
+    "download": "ILLUST_BG_SS_EVENT_ROYAL_01_A.png",
+    "image": "images/illust/ILLUST_BG_SS_EVENT_ROYAL_01_A.webp",
+    "tags": [
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_SS_EVENT_ROYAL_01_B.png",
+    "image": "images/illust/ILLUST_BG_SS_EVENT_ROYAL_01_B.webp",
+    "tags": [
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_SS_EVENT_ROYAL_02_A.png",
+    "image": "images/illust/ILLUST_BG_SS_EVENT_ROYAL_02_A.webp",
+    "tags": [
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_SS_EVENT_ROYAL_02_B.png.png",
+    "image": "images/illust/ILLUST_BG_SS_EVENT_ROYAL_02_B.png.webp",
+    "tags": [
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
+    "download": "ILLUST_BG_SS_EVENT_ROYAL_03.png",
+    "image": "images/illust/ILLUST_BG_SS_EVENT_ROYAL_03.webp",
+    "tags": [
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  {
     "download": "ILLUST_BG_SS_EVENT_WEDDING_01.png",
     "image": "images/illust/ILLUST_BG_SS_EVENT_WEDDING_01.webp",
     "tags": [
@@ -14311,6 +14561,36 @@
           "ja-JP": "キューブパレス",
           "zh-TW": "帕萊斯立方",
           "zh-CN": "帕莱斯立方"
+        }
+      },
+      {
+        "type": "EVENT",
+        "name": {
+          "ko-KR": "이벤트",
+          "en-US": "EVENT",
+          "ja-JP": "イベント",
+          "zh-TW": "事件",
+          "zh-CN": "事件"
+        }
+      }
+    ],
+    "size": {
+      "width": 2048,
+      "height": 948
+    }
+  },
+  {
+    "download": "ILLUST_LOADING_SS_EVENT_ROYAL_01.png",
+    "image": "images/illust/ILLUST_LOADING_SS_EVENT_ROYAL_01.webp",
+    "tags": [
+      {
+        "type": "LOADING",
+        "name": {
+          "ko-KR": "로딩 화면",
+          "en-US": "LOADING SCREEN",
+          "ja-JP": "",
+          "zh-TW": "",
+          "zh-CN": ""
         }
       },
       {
